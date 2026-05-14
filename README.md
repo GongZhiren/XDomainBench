@@ -34,6 +34,7 @@ Current dataset scale:
 ## Quick Links
 
 - Dataset on Hugging Face: [https://huggingface.co/datasets/ZHIREN001/XDomainBench](https://huggingface.co/datasets/ZHIREN001/XDomainBench)
+- Project website source: `website/`
 - Dataset usage: `dataset/README.md`
 - Evaluation usage: `evaluation/README.md`
 - Citation metadata: `CITATION.cff`
@@ -53,6 +54,12 @@ XDomainBench/
 │   ├── eval_config.example.json
 │   ├── model_registry.example.json
 │   ├── requirements.txt
+│   └── README.md
+├── website/
+│   ├── index.html
+│   ├── styles.css
+│   ├── script.js
+│   ├── assets/
 │   └── README.md
 ├── .env.example
 ├── .gitignore

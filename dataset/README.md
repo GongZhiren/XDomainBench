@@ -67,6 +67,26 @@ Typical `task_type` values:
   - final benchmark reporting
   - large-scale model comparison
 
+## Links
+
+- **Code and evaluation (GitHub):** [https://github.com/GongZhiren/XDomainBench](https://github.com/GongZhiren/XDomainBench)
+- **Project website:** [https://gongzhiren.github.io/XDomainBench-website/](https://gongzhiren.github.io/XDomainBench-website/)
+- **Paper (OpenReview):** [https://openreview.net/forum?id=U8x5SYtT5b](https://openreview.net/forum?id=U8x5SYtT5b)
+
+## Citation
+
+If you use this benchmark, please cite:
+
+```bibtex
+@inproceedings{gong2026xdomainbench,
+  title     = {{XD}omainBench: Diagnosing Reasoning Collapse in High-Dimensional Scientific Knowledge Composition},
+  author    = {Gong, Zhiren and Wu, Tiantong and Zhang, Jiaming and Zhang, Fuyao and Wang, Che and Hao, Yurong and Hou, Yikun and Foo, Ping and Zhao, Yilei and Huang, Fei and Yuen, Chau and Lim, Wei Yang Bryan},
+  booktitle = {Forty-third International Conference on Machine Learning},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=U8x5SYtT5b}
+}
+```
+
 ## Notes
 
 - `answer` may be a single string or a list of acceptable answers.

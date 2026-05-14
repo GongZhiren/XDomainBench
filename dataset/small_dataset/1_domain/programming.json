@@ -1,0 +1,658 @@
+[
+  {
+    "scenario_id": "programming_31801",
+    "is_cross_domain": false,
+    "domain": "programming",
+    "domain_id": 15,
+    "topic_description": "Optimizing algorithms for calculating the minimum sum of absolute differences between two sorted arrays using efficient techniques like the two-pointer approach and O(n) time complexity",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Write a python function to find the minimum sum of absolute differences of two arrays.",
+        "answer": "def min_abs_diff_sum(arr1, arr2): arr1.sort() arr2.sort() return sum(abs(a - b) for a, b in zip(arr1, arr2))",
+        "task_type": "code",
+        "difficulty": 0.41,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How can you optimize the function to calculate the minimum sum of absolute differences between two sorted arrays using a single loop instead of nested loops?",
+        "answer": "With sorted arrays, the minimum sum is the sum of absolute differences between elements at corresponding indices. Use a single loop to calculate `sum += abs(arr1[i] - arr2[i])` for all `i`",
+        "task_type": "code",
+        "difficulty": 0.61,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How can you modify the function to calculate the minimum sum of absolute differences between two sorted arrays while ensuring it runs in O(n) time complexity?",
+        "answer": "def min_sum_abs_diff(arr1, arr2): i, j = 0, 0 min_sum = 0 while i < len(arr1) and j < len(arr2): min_sum += abs(arr1[i] - arr2[j]) if arr1[i] < arr2[j]: i += 1 else: j += 1 return min_sum",
+        "task_type": "code",
+        "difficulty": 0.59,
+        "theme_consistency_score": 0.83,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which data structure can efficiently store the indices of elements from two sorted arrays for calculating their minimum absolute differences? A. Stack B. Queue C. Hash Map D. Binary Search Tree?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which algorithm can be used to find the minimum sum of absolute differences between two sorted arrays in O(n) time while minimizing space complexity? A. Merge Sort B. Quick Sort C. Two-Pointer Technique D. Dynamic Programming?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.67,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which modification to the two-pointer technique ensures it handles duplicate values in sorted arrays while calculating minimum absolute differences?",
+        "answer": "A modification to skip duplicate values ensures correctness",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which code snippet correctly implements a function to merge two sorted arrays into a single sorted array using the two-pointer technique?",
+        "answer": "def merge_sorted_arrays(arr1, arr2): merged = [] i, j = 0, 0 while i < len(arr1) and j < len(arr2): if arr1[i] <= arr2[j]: merged.append(arr1[i]) i += 1 else: merged.append(arr2[j]) j += 1 merged.extend(arr1[i:]) merged.extend(arr2[j:]) return merged",
+        "task_type": "code",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "programming_67620",
+    "is_cross_domain": false,
+    "domain": "programming",
+    "domain_id": 15,
+    "topic_description": "Analyzing methods for efficiently finding, verifying, and optimizing retrieval of the kth element in an array sorted by odd elements first and even elements second",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Write a python function to find the kth element in an array containing odd elements first and then even elements.",
+        "answer": "def find_kth_element(arr, k): odds = [x for x in arr if x % 2 != 0] evens = [x for x in arr if x % 2 == 0] if k <= len(odds): return odds[k-1] elif k <= len(odds) + len(evens): return evens[k - len(odds) - 1] else: return -1",
+        "task_type": "code",
+        "difficulty": 0.36,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which approach is more efficient for finding the kth element in an array sorted by odd elements first and even elements second? A. Linear search B. Binary search C. Hashing",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which method is best for finding the kth element in an array sorted by odd elements first and even elements second? A. Linear search B. Binary search C. Hashing D.",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.89,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "programming_98682",
+    "is_cross_domain": false,
+    "domain": "programming",
+    "domain_id": 15,
+    "topic_description": "The scenario explores the implementation of Python functions to compute cumulative operations (sum, product, difference, division) on lists of integers, emphasizing algorithmic logic and correctness",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Write a function to find the cumulative sum of all the values that",
+        "answer": "def cumulative_sum(tuple_list): return sum(value for tup in tuple_list for value in tup)",
+        "task_type": "code",
+        "difficulty": 0.29,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Write a function to calculate the cumulative product of all the values that",
+        "answer": "def cumulative_product(values): product = 1 result = [] for val in values: product *= val result.append(product) return result",
+        "task_type": "code",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.75,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Write a function to calculate the cumulative product of all the values in a given list of integers. How would you implement this in Python?",
+        "answer": "import math; result = math.prod([1, 2, 3, 4])",
+        "task_type": "code",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.96,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which function correctly calculates the cumulative sum of a list of integers?",
+        "answer": "def cumulative_sum(nums): total = 0 result = [] for num in nums: total += num result.append(total) return result",
+        "task_type": "reasoning",
+        "difficulty": 0.26,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which function correctly calculates the cumulative division of a list of integers, where each element is divided by the product of all previous elements? A. Divide each value by the cumulative sum B. Divide each value by the cumulative product C. Divide the cumulative product by each value D. Divide each value by the next value in the list",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.58,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "programming_87434",
+    "is_cross_domain": false,
+    "domain": "programming",
+    "domain_id": 15,
+    "topic_description": "This scenario explores the selection and efficiency of data structures and algorithms for tasks like finding minimum k records, maintaining dynamic lists, retrieving elements, and graph traversal",
+    "num_turns": 10,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.111,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Write a function to find minimum k records from tuple list.",
+        "answer": "def find_min_k_records(tuple_list, k): return sorted(tuple_list, key=lambda x: x[1])[:k]",
+        "task_type": "code",
+        "difficulty": 0.31,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which data structure is best suited for efficiently finding the minimum k records in a tuple list? A. Stack B. Queue C. Heap D. Linked List?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which data structure allows efficient retrieval of the smallest element while finding the minimum k records in a tuple list? A. Stack B. Queue C. Heap D. Linked List?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.77,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which operation is most efficient for maintaining a dynamic list of minimum k records when new elements are frequently added? A. Insertion Sort B. Quick Sort C. Heap Push/Pop D. Linear Search?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which operation is most efficient for removing the smallest element from a dynamic list while maintaining order? A. Heap Pop B. Array Shift C. Linked List Delete D. Queue Dequeue?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which method is best for combining two sorted lists into a single sorted list efficiently? A. Merge Sort B. Quick Sort C. Heap Sort D. Insertion Sort?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which data structure is most efficient for retrieving the maximum element in constant time after multiple insertions? A. Array B. Linked List C. Max Heap D. Hash Table?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which data structure allows efficient insertion and deletion at both ends while maintaining order? A. Stack B. Queue C. Deque D. Linked List?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "Which algorithm is best suited for finding the shortest path in a weighted graph with non-negative edge weights? A. Depth-First Search B. Breadth-First Search C. Dijkstra's Algorithm D. Bellman-Ford Algorithm?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 10,
+        "prompt": "Which data structure is ideal for implementing a queue with constant-time enqueue and dequeue operations? A. Array B. Linked List C. Stack D. Hash Table?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "programming_62288",
+    "is_cross_domain": false,
+    "domain": "programming",
+    "domain_id": 15,
+    "topic_description": "Exploring Python functions and techniques to filter and group strings based on anagrams, palindromes, and vowel order using sorting, lambda functions, and optimized approaches",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which function can filter a list of strings to return only those that are exact anagrams of a given string using a simpler approach than lambda?",
+        "answer": "You can use the `filter` function with a comparison of sorted strings: `filter(lambda x: sorted(x) == sorted(target_string), list_of_strings)`",
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which function can filter a list of strings to return only exact anagrams of a given string without using lambda, while ensuring optimal performance?",
+        "answer": "def filter_anagrams(strings, target): sorted_target = sorted(target) return [s for s in strings if sorted(s) == sorted_target]",
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.79,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Write a function called group_anagrams.",
+        "answer": "def group_anagrams(strings): anagrams = defaultdict(list) for s in strings: key = ''.join(sorted(s)) anagrams[key].append(s) return list(anagrams.values())",
+        "task_type": "code",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which function can filter a list of strings to return only those that are palindromes, using Python's join and sorted functions?",
+        "answer": "def filter_palindromes(strings): return [s for s in strings if s == ''.join(sorted(s, key=str.lower)[::-1])]",
+        "task_type": "code",
+        "difficulty": 0.57,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which function can filter a list of strings to return only those that contain all vowels in alphabetical order, using Python's join and sorted functions?",
+        "answer": "def filter_vowels(strings): return [s for s in strings if ''",
+        "task_type": "code",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.62,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "programming_33750",
+    "is_cross_domain": false,
+    "domain": "programming",
+    "domain_id": 15,
+    "topic_description": "Techniques for manipulating strings to format capitalization-based word boundaries, exploring methods with and without regex, built-in functions, or specific constraints like split or replace",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Write a function to put spaces between words starting with capital letters in a given string by using regex",
+        "answer": "def insert_spaces(text): return re.sub(r'(?<!^)([A-Z])', r' \\1', text)",
+        "task_type": "code",
+        "difficulty": 0.4,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which function can insert spaces before words starting with capital letters in a string without using regex?",
+        "answer": "def insert_spaces(s): result = s[0] for c in s[1:]: if c.isupper(): result += ' ' + c else: result += c return result",
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which function can insert spaces before words starting with capital letters in a string without using regex or built-in split methods?",
+        "answer": "A function can loop through the string, checking each character. If a capital letter is found, insert a space before it",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which function can remove spaces before words starting with capital letters in a string without using regex or built-in replace methods?",
+        "answer": "A function can iterate through the string, tracking capital letters and reconstructing the string without preceding spaces",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.98,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which function can replace spaces before words starting with capital letters in a string without using regex or built-in replace methods?",
+        "answer": "A function can iterate through the string, checking for spaces before capital letters and constructing a new string without those spaces",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which function can add underscores before words starting with capital letters in a string without using regex or built-in replace methods?",
+        "answer": "A function can iterate through the string, prepend underscores to capital letters, and construct a new string",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which function can convert a string to camelCase by removing spaces before words starting with capital letters without using regex or built-in replace methods?",
+        "answer": "def to_camel_case(s): words = s.split",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "programming_34187",
+    "is_cross_domain": false,
+    "domain": "programming",
+    "domain_id": 15,
+    "topic_description": "Analyzing and counting characters in a string based on their neighboring characters, such as consonants, vowels, or numeric values, using specific conditions and functions",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Write a function to count those characters which have at least one consonant as their immediate neighbor?",
+        "answer": "def count_vowel_neighbors(s): vowels = 'aeiouAEIOU' count = 0 for i in range(1, len(s) - 1): if s[i-1] in vowels or s[i+1] in vowels: count += 1 return count",
+        "task_type": "code",
+        "difficulty": 0.48,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which characters in a string have at least one consonant as their immediate neighbor? Write a function to count such characters.",
+        "answer": "To count characters with at least one consonant neighbor, iterate through the string, check neighbors of each character, and increment a counter for characters adjacent to consonants",
+        "task_type": "code",
+        "difficulty": 0.62,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which characters in a string have no vowels as neighbors? Write a function to count such characters.",
+        "answer": "def count_non_vowel_neighbors(s): vowels = set('aeiouAEIOU') count = 0 for i in range(len(s)): if i > 0 and s[i-1] in vowels: continue if i < len(s)-1 and s[i+1] in vowels: count += 1 return count",
+        "task_type": "code",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Write a function to count those characters which have at least one consonant as their immediate neighbor.",
+        "answer": "def count_surrounded_by_consonants(s): vowels = set('aeiouAEIOU') count = 0 for i in range(1, len(s)-1): if s[i] in vowels and s[i-1].isalpha() and s[i+1].isalpha(): if s[i-1] not in vowels and s[i+1] not in vowels: count += 1 return count",
+        "task_type": "code",
+        "difficulty": 0.5,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which characters in a string are vowels with at least one numeric neighbor? Write a function to count such characters. def count_vowel_with_numeric_neighbor(s): vowels = set('aeiouAEIOU') count = 0 for i in range(len(s)): if s[i] in vowels: if (i > 0 and s[i-1].isdigit()) or (i < len(s)-1 and s?",
+        "answer": "s[i+1].isdigit()): count += 1 return count",
+        "task_type": "code",
+        "difficulty": 0.41,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "programming_11977",
+    "is_cross_domain": false,
+    "domain": "programming",
+    "domain_id": 15,
+    "topic_description": "Optimizing operation sequences to minimize clock cycles for arithmetic computations on a pipelined RISC machine",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which operation sequence computes AB + BC in the RISC machine while minimizing clock cycles if A, B, and C are in R0, R1, and R2 respectively? A. MUL R0, R1, R3; ADD R1, R2, R4; ADD R3, R4, R5 B. MUL R0, R1, R3; MUL R1, R2, R4; ADD R3?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which operation sequence minimizes clock cycles to compute AB + BC on the RISC machine if A, B, and C are in R0, R1, and R2 respectively? A. MUL R0, R1, R3; ADD R1, R2, R4; ADD R3, R4, R5 B. MUL R0, R1, R3; MUL R1, R2, R4; ADD R3, R4, R5 C. ADD R1, R2, R3; MUL R0, R1, R4; ADD R3, R4, R5 D. MUL R0, R1, R3; ADD R3, R1, R4; ADD R4, R2, R5?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.77,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which operation sequence minimizes clock cycles to compute (A + B) * C on the RISC machine if A, B, and C are in R0, R1, and R2 respectively? A. ADD R0, R1, R3; MUL R3, R2, R4 B. MUL R0, R2, R3; ADD R3, R1, R4 C. ADD R1, R2, R3; MUL R0, R3, R4 D. MUL R1, R2, R3; ADD R0, R3, R4?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which operation sequence minimizes clock cycles to compute (A * B) + (B * C) on the RISC machine if A, B, and C are in R0, R1, and R2 respectively? A. MUL R0, R1, R3; MUL R1, R2, R4; ADD R3, R4, R5 B. MUL R0, R1, R3; ADD R3, R1, R4; MUL R4, R2, R5 C. ADD R1, R2, R3; MUL R0, R1, R4; ADD R4, R3, R5 D. MUL R1, R2, R3; ADD R0, R3, R4; MUL R4, R1, R5?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which operation sequence minimizes clock cycles to compute (A + B) * (B + C) on the RISC machine if A, B, and C are in R0, R1, and R2 respectively? A. ADD R0, R1, R3; ADD R1, R2, R4; MUL R3, R4, R5 B. ADD R1, R2, R3; MUL R0, R3, R4; ADD R4, R1, R5 C. MUL R0, R1, R3; ADD R3, R2, R4; ADD R4, R1, R5 D. ADD R0, R1, R3; MUL R3, R1, R4; ADD R4, R2, R5?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which operation sequence minimizes clock cycles to compute (A * B) + C on the RISC machine if A, B, and C are in R0, R1, and R2 respectively? A. MUL R0, R1, R3; ADD R3, R2, R4 B. ADD R1, R2, R3; MUL R0, R3, R4 C. MUL R1, R2, R3; ADD R0, R3, R4 D. ADD R0, R1, R3; MUL R3, R2, R4?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "programming": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

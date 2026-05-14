@@ -1,0 +1,3629 @@
+[
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_55412",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay between benzene's quantum mechanical stability, enzyme interactions, and biological/physical implications in medical treatments involving aromatic compounds",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the valence bond theory explain the stability of benzene in a scenario where its aromatic properties influence a biological enzyme's activity under high-energy physics conditions, and what medical implications could arise? A. Enzyme denaturation B. Increased reaction rates C. Altered drug metabolism D. No effect?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.23,
+          "medical": 0.13,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the stability of benzene's aromatic system, explained by valence bond theory, influence enzyme kinetics in a biological pathway and relate to medical treatments involving resonance-stabilized inhibitors?",
+        "answer": "Stabilizes inhibitors, enhances specificity, improves treatment outcomes",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.24,
+          "medical": 0.12,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the stability of benzene's aromatic system, explained by valence bond theory, influence enzyme kinetics in a biological pathway and relate to A. quantum mechanical resonance energy B. hydrogen bonding in DNA C. Michaelis-Menten constants D. drug-binding affinities",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.33,
+          "medical": 0.08,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the role of quantum mechanical resonance in benzene's stability, and how does this affect enzyme-substrate interactions in aromatic amino acid metabolism?",
+        "answer": "Resonance increases benzene's stability, affecting enzyme binding affinity",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "chemistry": 0.49,
+          "physics": 0.2,
+          "medical": 0.13,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the quantum mechanical stability of benzene's aromatic system (chemistry) influence enzyme-substrate interactions (biology) and energy transfer in biological membranes (physics), with implications for drug design targeting metabolic disorders (medical)?",
+        "answer": "Enhances drug specificity, stability, and membrane interaction",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.26,
+          "medical": 0.13,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the quantum mechanical stability of benzene's aromatic system (chemistry) affect enzyme-substrate binding energy (biology), thermal conductivity in cellular environments (physics), and drug efficacy in aromatic-based treatments (medical)?",
+        "answer": "Enhances stability, specificity, and drug-target interactions",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.35,
+          "medical": 0.21,
+          "biology": 0.19
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the thermal conductivity of aromatic compounds (physics) influence enzyme activity (biology) in medical treatments involving benzene derivatives (medical), considering resonance stabilization (chemistry)?",
+        "answer": "Thermal conductivity minimally impacts enzyme activity",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.28,
+          "medical": 0.22,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_20046",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay between glucose metabolism, enzyme kinetics, light interactions in tissues, and cellular/bacterial energy dynamics across medical, chemical, and physical perspectives",
+    "num_turns": 10,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.556,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy released from breaking down glucose in digestion (medical) relate to light reflection by tissues (physics), conservation of matter in metabolic reactions (chemistry), and nutrient absorption influenced by gut bacteria (biology)? A. Energy powers cellular work B. Light reflection indicates health C. Matter is recycled D. Bacteria aid absorption",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.23,
+          "physics": 0.13,
+          "medical": 0.38,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the energy from glucose breakdown (medical) affect light absorption in tissues (physics), chemical bond stability (chemistry), and bacterial metabolism (biology)? A. Increases light absorption, weakens bonds, slows metabolism B. Decreases light absorption, strengthens bonds, accelerates metabolism C. Increases light absorption, weakens bonds, accelerates metabolism D. Decreases light absorption, strengthens bonds,?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.26,
+          "medical": 0.21,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How does glucose breakdown in cells (medical) influence tissue light absorption (physics), enzyme bond stability (chemistry), and bacterial metabolic activity (biology)?",
+        "answer": "Increases absorption, destabilizes enzyme bonds, enhances bacterial activity",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.27,
+          "medical": 0.33,
+          "biology": 0.16
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the energy transfer during glucose oxidation (medical) affect enzyme kinetics (chemistry), light scattering in tissues (physics), and cellular metabolic efficiency (biology)?",
+        "answer": "Increases enzyme activity, alters tissue optics, boosts metabolic efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.22,
+          "medical": 0.15,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does glucose oxidation (medical) play in altering enzyme-substrate affinity (chemistry), tissue light penetration (physics), and cellular respiration efficiency (biology)?",
+        "answer": "Increases efficiency, does not affect affinity or penetration",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.14,
+          "medical": 0.27,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the pH change during glucose metabolism (medical) affect enzyme catalytic efficiency (chemistry), light interaction with biological tissues (physics), and bacterial growth dynamics (biology)? A. Increases efficiency, enhances light absorption, promotes growth B. Decreases efficiency, reduces light absorption, inhibits growth C. Increases efficiency, reduces light absorption, inhibits growth D. Decreases efficiency, enhances light?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.18,
+          "medical": 0.27,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 7,
+        "prompt": "How does oxygen availability during cellular respiration (medical) influence enzyme reaction rates (chemistry), light absorption in hemoglobin (physics), and mitochondrial function (biology)?",
+        "answer": "Increases enzyme activity, hemoglobin oxygen binding, mitochondrial energy production",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.18,
+          "physics": 0.18,
+          "medical": 0.35,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the interplay between oxygen availability in cellular respiration (medical), enzyme kinetics (chemistry), light scattering in tissues (physics), and metabolic rate regulation (biology) influence overall tissue health and function?",
+        "answer": "Enhances efficiency and health of tissue functions",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.26,
+          "medical": 0.2,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the change in oxygen saturation during hypoxia (medical) alter enzyme kinetics (chemistry), affect light absorption by hemoglobin (physics), and influence cellular energy production (biology)?",
+        "answer": "Decreases enzyme efficiency, alters absorption spectrum, reduces ATP production",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.24,
+          "medical": 0.31,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 10,
+        "prompt": "How does hypoxia (medical) alter enzyme kinetics (chemistry), influence light absorption in hemoglobin (physics), and affect cellular energy production (biology)? A. Decreases reaction rates, reduces light absorption, lowers ATP synthesis B. Increases reaction rates, enhances light absorption, boosts ATP synthesis C. Stabilizes enzymes, shifts light absorption, maintains ATP levels D. Destabilizes enzymes?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.28,
+          "medical": 0.23,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_84174",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay of antibiotic properties—chemical structure, molecular geometry, charge, and hydrophobicity—and their effects on tissue diffusion, bacterial interaction, and suitability for endocarditis prophylaxis in penicillin-allergic patients",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "A patient allergic to penicillin requires prophylaxis for endocarditis before a dental procedure; which factor most influences the choice of antibiotic if sunlight exposure alters drug stability, photosynthesis analogs are contraindicated, and molecular orbital symmetry affects absorption? A. Drug’s half-life B. Drug’s aromatic structure C. Drug’s light sensitivity D. Drug’s solubility?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.21,
+          "medical": 0.32,
+          "biology": 0.14
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the chemical structure of an alternative antibiotic, its diffusion through tissue (physics), its effect on bacterial cell walls (biology), and its suitability for endocarditis prophylaxis in penicillin-allergic patients (medical) collectively determine treatment efficacy?",
+        "answer": "Chemical properties, diffusion, bacterial impact, and allergy suitability determine efficacy",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.25,
+          "medical": 0.26,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the molecular geometry of an alternative antibiotic affect its tissue diffusion rate, interaction with bacterial cell membranes, and suitability for endocarditis prophylaxis in penicillin-allergic patients?",
+        "answer": "Affects diffusion rate, membrane interaction, and prophylaxis suitability",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.18,
+          "medical": 0.11,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the impact of an antibiotic's molecular charge (chemistry) on its tissue penetration depth (physics), disruption of bacterial biofilms (biology), and suitability for prophylaxis in immunocompromised patients (medical)?",
+        "answer": "Positive charge enhances penetration, disrupts biofilms, increases prophylaxis suitability",
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.14,
+          "medical": 0.34,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the hydrophobicity of an antibiotic (chemistry) influence its diffusion through infected tissue (physics), disruption of bacterial quorum sensing (biology), and effectiveness in treating respiratory infections (medical)?",
+        "answer": "Enhances diffusion, disrupts signaling, improves treatment efficacy",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.26,
+          "medical": 0.11,
+          "biology": 0.33
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_94785",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay of aromatic compounds, light refraction during solar eclipses, antioxidant-rich berries, and medical implications on human health",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the interaction of aromatic compounds (chemistry), light refraction during a solar eclipse (physics), antioxidant-rich berries (biology), and mobile medical units (medical) contribute to health outcomes? A. Enhanced brain function B. Improved drug delivery C. Increased vitamin absorption D. Better emergency response?",
+        "answer": "D",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.18,
+          "physics": 0.24,
+          "medical": 0.36,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do aromatic compounds (chemistry) play in the biological absorption of antioxidants during a solar eclipse, considering light refraction effects (physics) and their medical implications for human health?",
+        "answer": "No significant role in this context",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.23,
+          "physics": 0.3,
+          "medical": 0.21,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the refraction of light during a solar eclipse (physics) influence the absorption of aromatic compounds (chemistry) in antioxidant-rich berries (biology), impacting human cellular health (medical)?",
+        "answer": "No direct influence or correlation exists",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.2,
+          "physics": 0.21,
+          "medical": 0.33,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the medical significance of antioxidant-rich berries (biology) absorbing aromatic compounds (chemistry) under the influence of light refraction during a solar eclipse (physics)?",
+        "answer": "No significant medical impact established",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.23,
+          "medical": 0.27,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the biological metabolism of antioxidant-rich berries (biology) during a solar eclipse (physics) affect the chemical stability of aromatic compounds (chemistry) in relation to their therapeutic use in medicine? A. Enhances compound degradation B. Reduces antioxidant potency C. Stabilizes aromatic structures D. Increases medical efficacy?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.26,
+          "medical": 0.11,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the refraction of light during a solar eclipse (physics) alter the metabolic breakdown of aromatic compounds (chemistry) in antioxidant-rich berries (biology), and what are the potential medical implications for human health?",
+        "answer": "No significant impact or medical implications established",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.12,
+          "medical": 0.41,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 7,
+        "prompt": "How could the medical benefits of antioxidant-rich berries (biology) be influenced by the chemical degradation of aromatic compounds (chemistry) during light refraction changes in a solar eclipse (physics)?",
+        "answer": "Minimal impact; solar eclipse duration too brief",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.2,
+          "physics": 0.34,
+          "medical": 0.22,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.79
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_35872",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay of glycolysis, enzyme kinetics, and mitochondrial function illustrates energy transformation principles across chemistry, physics, biology, and medicine, with implications for metabolic diseases and cellular respiration",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the breakdown of glucose in glycolysis, facilitated by enzymes and cofactors, demonstrate energy transformation principles while supporting cellular functions?",
+        "answer": "Glucose breakdown releases energy, enabling cellular activities",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.22,
+          "medical": 0.17,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do enzymes and cofactors play in glycolysis, and how does this biochemical process illustrate the interplay of energy transformation principles across chemistry, physics, biology, and medical sciences?",
+        "answer": "Enzymes catalyze reactions; cofactors assist, demonstrating energy conversion",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.19,
+          "medical": 0.21,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the role of NAD+ in glycolysis connect biochemical electron transfer (chemistry), energy conservation (physics), cellular respiration (biology), and its disruption in metabolic diseases (medical)?",
+        "answer": "NAD+ facilitates electron transfer, energy storage, and metabolic regulation",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.2,
+          "medical": 0.25,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay of enzyme kinetics (chemistry), thermodynamic energy transfer (physics), mitochondrial function (biology), and metabolic disorders (medical) illustrate the systemic impact of glycolysis disruption? A. Enzyme deficiency causes energy deficits in cells B. Thermodynamic inefficiency leads to heat loss C. Mitochondrial dysfunction triggers apoptosis D. Metabolic disorders result in systemic pH imbalance?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.21,
+          "medical": 0.25,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How does mitochondrial dysfunction (biology) affect electron transfer efficiency (chemistry), energy conservation laws (physics), and treatment of metabolic disorders (medical)? A. Reduces ATP production and increases oxidative stress B. Enhances enzyme kinetics and thermodynamic stability C. Disrupts cellular respiration but improves cofactor activity D. Increases metabolic rate without clinical consequences?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.16,
+          "medical": 0.35,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_63411",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay of enzyme kinetics, thermodynamics, and mitochondrial function in cellular respiration and its impact on muscle energy transfer, metabolic efficiency, and dysfunction in diseases like diabetes",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the potential energy stored in nutrient molecules get converted into usable energy through metabolic processes involving diffusion across membranes?",
+        "answer": "Nutrient molecules release energy through cellular respiration",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.17,
+          "medical": 0.29,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interplay of enzyme kinetics (chemistry), thermodynamic energy transfer (physics), cellular respiration (biology), and metabolic dysfunction in diabetes (medical) affect the conversion of stored nutrient energy into usable forms? A. Enzyme inhibition halts energy production B. Thermodynamic inefficiency causes energy loss C. Cellular respiration adapts to compensate for dysfunction D. All of the?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.2,
+          "physics": 0.27,
+          "medical": 0.25,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the thermodynamic efficiency of enzyme-catalyzed reactions in cellular respiration (chemistry, biology) affect energy transfer in muscle cells (physics) and contribute to metabolic disorders like diabetes (medical)?",
+        "answer": "Enhances energy efficiency, potentially exacerbating diabetes",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.2,
+          "medical": 0.24,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How might mitochondrial dysfunction (medical) alter the thermodynamic efficiency of enzyme-catalyzed reactions (chemistry, biology) and impact energy transfer in muscle cells during physical activity (physics)?",
+        "answer": "Decreases ATP production, reducing muscle efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.16,
+          "physics": 0.2,
+          "medical": 0.37,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "A patient with mitochondrial dysfunction (medical) shows reduced ATP production. How might this affect muscle thermodynamics (physics), enzyme kinetics in cellular respiration (chemistry), and overall cell survival (biology)? A. Increased thermodynamic efficiency B. Enhanced enzyme activity C. Reduced energy transfer D. Unchanged cellular function?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "chemistry": 0.23,
+          "physics": 0.21,
+          "medical": 0.37,
+          "biology": 0.19
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "How might changes in enzyme kinetics (chemistry) due to mitochondrial dysfunction (medical) alter muscle thermodynamics (physics) and impact cellular respiration efficiency (biology)?",
+        "answer": "Decreases efficiency, increases heat production, reduces ATP generation",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.26,
+          "medical": 0.27,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 7,
+        "prompt": "A patient with mitochondrial dysfunction shows reduced ATP production. How might this affect muscle thermodynamics and enzyme kinetics? A. Increased thermodynamic efficiency due to slower reactions B. Decreased thermodynamic efficiency and impaired enzyme activity C. No change in thermodynamic efficiency but faster enzyme kinetics D. Enhanced enzyme activity compensating for energy loss?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.21,
+          "medical": 0.34,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 8,
+        "prompt": "How might altered enzyme kinetics (chemistry) and reduced ATP production (biology) in a patient with mitochondrial dysfunction (medical) affect muscle thermoregulation (physics) during exercise? A. Increased heat dissipation B. Decreased metabolic efficiency C. Elevated oxygen demand D. Reduced muscle fatigue?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.18,
+          "medical": 0.33,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.8
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_12230",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay between aromatic compounds' absorption, gravitational lensing during lunar eclipses, genetic mutations in photoreceptors, and their collective impact on diagnosing and understanding retinal conditions",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 7,
+    "task_type_change_frequency": 0.875,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the interaction of aromatic compounds' electron distribution (chemistry), light refraction during a lunar eclipse (physics), genetic mutations affecting cellular metabolism (biology), and mobile healthcare delivery systems (medical) collectively impact patient treatment in remote areas? A. Enhanced drug design B. Improved diagnostic imaging C. Personalized medicine accessibility D. Increased surgical precision?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.2,
+          "physics": 0.23,
+          "medical": 0.33,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interaction of aromatic compounds' electron distribution (chemistry), light refraction during a lunar eclipse (physics), genetic mutation effects on cellular function (biology), and their combined impact on human circadian rhythms (medical) manifest? A. Disruption in melatonin production B. Enhanced visual acuity at night C. Increased metabolic rate D. Suppression of immune response?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.16,
+          "physics": 0.16,
+          "medical": 0.36,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the absorption spectrum of aromatic compounds (chemistry), gravitational lensing during a lunar eclipse (physics), a genetic mutation affecting melanin production (biology), and its medical implications for vision disorders (medical) interconnect?",
+        "answer": "Interdisciplinary study of light and biological effects",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.15,
+          "physics": 0.26,
+          "medical": 0.35,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "What role does the interaction between aromatic compounds' absorption spectrum (chemistry), gravitational lensing effects during a lunar eclipse (physics), a genetic mutation altering light sensitivity (biology), and its implications for diagnosing photophobia (medical) play in understanding sensory disorders?",
+        "answer": "No direct role in understanding sensory disorders",
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.18,
+          "physics": 0.19,
+          "medical": 0.25,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the interaction between aromatic compounds' absorption spectrum, gravitational lensing during a lunar eclipse, and genetic mutations influence the diagnosis of light-sensitive medical conditions?",
+        "answer": "No direct influence on diagnosis observed",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.2,
+          "physics": 0.28,
+          "medical": 0.32,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 6,
+        "prompt": "How could the interaction between aromatic compounds' absorption spectrum, gravitational lensing during a lunar eclipse, genetic mutations in photoreceptor cells, and their medical implications affect human vision diagnostics?",
+        "answer": "No direct correlation; highly speculative scenario",
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.29,
+          "medical": 0.17,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 7,
+        "prompt": "How might the interaction between aromatic compounds' absorption spectrum, gravitational lensing during a lunar eclipse, genetic mutations in photoreceptors, and their impact on retinal imaging influence diagnostic accuracy in medical imaging?",
+        "answer": "No significant interaction affecting diagnostic accuracy",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.24,
+          "medical": 0.22,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 8,
+        "prompt": "How might the interaction between aromatic compounds' absorption spectrum, gravitational lensing effects during a lunar eclipse, genetic mutations in photoreceptor cells, and their implications for retinal health influence diagnostic approaches in ophthalmology?",
+        "answer": "No significant influence on diagnostic approaches",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.19,
+          "medical": 0.31,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.91
+      },
+      {
+        "turn": 9,
+        "prompt": "What is the combined effect of aromatic compounds' absorption spectrum, gravitational lensing during a lunar eclipse, genetic mutations in photoreceptors, and their implications for diagnosing retinal diseases?",
+        "answer": "No direct correlation; highly interdisciplinary and complex",
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.16,
+          "physics": 0.21,
+          "medical": 0.29,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.85
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_99943",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interdisciplinary study of how UV radiation (physics) alters aromatic hydrocarbons (chemistry), impacting metabolic enzyme activity (biology) and its implications for liver health and toxicity in marine organisms and humans (medical)",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the interaction of aromatic hydrocarbons (chemistry), exposure to solar radiation (physics), and their metabolic processing in sea horses (biology) influence the annual incidence of hepatic diseases in IV drug users (medical)? A. Increased solar absorption B. Enhanced aromatic toxicity C. Reduced biological resilience D. Altered metabolic pathways?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.14,
+          "medical": 0.4,
+          "biology": 0.19
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the effect of aromatic hydrocarbon exposure (chemistry), influenced by ultraviolet solar radiation (physics), on the metabolic pathways in sea horses (biology), and how does this impact their health in medical terms?",
+        "answer": "Increases metabolic stress, potentially harming health",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.2,
+          "physics": 0.32,
+          "medical": 0.27,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "How does UV radiation (physics) alter the chemical structure of aromatic hydrocarbons (chemistry), affecting their metabolism in seahorses (biology) and potential toxicity to human liver cells (medical)? A. Increases hydrocarbon stability, reducing biological impact B. Enhances metabolic breakdown, increasing toxicity C. Triggers photochemical reactions, forming harmful byproducts D. Has no significant effect on hydro?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.25,
+          "medical": 0.29,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the photochemical alteration of aromatic hydrocarbons (chemistry) by UV radiation (physics) influence enzyme activity (biology) and its implications for liver health in marine organisms (medical)?",
+        "answer": "UV-induced toxicity can impair liver enzyme function in marine life",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.26,
+          "medical": 0.16,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interaction between UV radiation (physics) and aromatic hydrocarbons (chemistry) affect metabolic enzyme activity (biology) and its role in diagnosing liver toxicity (medical)?",
+        "answer": "UV radiation increases enzyme activity, affecting liver toxicity diagnosis",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.24,
+          "medical": 0.24,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the effect of UV radiation (physics) on the photochemical breakdown of aromatic hydrocarbons (chemistry) and its subsequent impact on enzyme kinetics (biology) in relation to cancer risk (medical)?",
+        "answer": "UV radiation accelerates breakdown, increasing cancer risk",
+        "task_type": "factual",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.29,
+          "medical": 0.24,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How might the photochemical transformation of aromatic hydrocarbons (chemistry) by UV radiation (physics) alter enzyme kinetics (biology) and impact drug metabolism in liver cells (medical)?",
+        "answer": "May inhibit enzymes, slowing drug metabolism in liver cells",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.17,
+          "medical": 0.36,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 8,
+        "prompt": "How could UV-induced photochemical alterations of aromatic hydrocarbons (chemistry) affect liver enzyme activity (biology), disrupt cellular repair mechanisms (medical), and relate to energy absorption patterns (physics)?",
+        "answer": "UV-induced changes can increase toxic metabolites, disrupting enzyme functions",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.2,
+          "medical": 0.4,
+          "biology": 0.13
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_35670",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The biochemical and physiological effects of lemon juice's pH on muscle proteins, energy transfer, nerve signaling, and potential medical applications in muscle disorders",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the chemical reaction of lemon juice on meat involve energy transformation and relate to neurotransmitter activity in living organisms? A. Heat degradation B. Protein denaturation C. Enzyme activation D. Ion channel modulation?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.43,
+          "physics": 0.3,
+          "medical": 0.07,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the pH change caused by lemon juice on meat affect protein denaturation, energy transfer in muscle fibers, and its implications for nerve signal transmission in humans? A. Chemical reaction disrupts hydrogen bonds B. Physics of energy alters fiber tension C. Biology shows protein misfolding D. Medical relevance links to neuromuscular disorders",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.3,
+          "medical": 0.14,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the pH change from lemon juice on meat influence protein denaturation, muscle fiber energy dynamics, nerve signal transmission, and its medical relevance in dietary interventions? A. Chemical reaction rates B. Energy transfer mechanisms C. Neurotransmitter activity D. Clinical nutrition impact?",
+        "answer": "D",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.26,
+          "medical": 0.15,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the energy transfer during muscle contraction, influenced by lemon juice's chemical reaction and pH change, affect nerve signal transmission and have potential medical implications for muscle disorders? A. Increased energy efficiency B. Reduced neurotransmitter activity C. Enhanced protein denaturation D. Altered ion channel dynamics",
+        "answer": "D",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.37,
+          "medical": 0.18,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the pH-induced alteration of muscle fiber proteins by lemon juice affect energy transfer, nerve signal efficiency, and potential medical implications for muscle disorders?",
+        "answer": "No significant impact on energy transfer or nerve efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.18,
+          "physics": 0.3,
+          "medical": 0.14,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_67460",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay between chemical energy (ATP), mechanical work, and biological processes in muscle function and recovery, with implications for metabolic health and post-surgical rehabilitation",
+    "num_turns": 10,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 6,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy stored in chemical bonds (chemistry) convert into potential energy (physics) that influences biological weight gain (biology) and impacts metabolic processes (medical)?",
+        "answer": "Chemical bond energy fuels metabolic reactions, increasing mass",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.18,
+          "medical": 0.34,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does the conversion of chemical bond energy (chemistry) into mechanical work (physics) play in muscle contraction (biology) and its impact on metabolic health (medical)?",
+        "answer": "Chemical energy conversion drives muscle contraction, affecting metabolism",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.2,
+          "physics": 0.18,
+          "medical": 0.35,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the breakdown of ATP (chemistry) into mechanical energy (physics) during muscle contraction (biology) affect recovery in patients with muscular disorders (medical)?",
+        "answer": "Impaired ATP synthesis delays muscle recovery",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.22,
+          "medical": 0.25,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between ATP hydrolysis (chemistry) and energy transfer (physics) during muscle repair (biology) influence rehabilitation strategies for muscular dystrophy patients (medical)?",
+        "answer": "Optimizes energy efficiency, enhances muscle function restoration",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.19,
+          "physics": 0.27,
+          "medical": 0.32,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the efficiency of ATP hydrolysis (chemistry) and energy transfer (physics) during muscle contraction (biology) affect post-surgical recovery outcomes (medical)?",
+        "answer": "Higher efficiency improves recovery speed and outcomes",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.2,
+          "physics": 0.24,
+          "medical": 0.28,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the role of ATP in muscle contraction (biology) relate to energy transfer mechanisms (physics), chemical reaction rates (chemistry), and patient recovery outcomes (medical)?",
+        "answer": "ATP hydrolysis releases energy, accelerating muscle contraction and recovery",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.13,
+          "medical": 0.2,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "What role does the pH level (chemistry) play in influencing muscle contraction efficiency (biology), energy transfer dynamics (physics), and patient recovery outcomes (medical)?",
+        "answer": "Regulates enzyme activity, cellular processes, and metabolic functions",
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.21,
+          "medical": 0.27,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the interplay between enzyme kinetics (chemistry), thermodynamic energy transfer (physics), muscle fiber composition (biology), and post-surgical rehabilitation strategies (medical) influence recovery outcomes?",
+        "answer": "Optimizes biochemical processes for efficient healing",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.17,
+          "physics": 0.25,
+          "medical": 0.27,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the interaction between proton gradients (chemistry), mechanical work in muscle fibers (physics), mitochondrial function (biology), and recovery post-surgery (medical) influence overall patient rehabilitation?",
+        "answer": "Enhances energy production, muscle repair, and recovery efficiency",
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.25,
+          "medical": 0.25,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 10,
+        "prompt": "How does the regulation of ATP synthesis (chemistry) influence muscle contraction force (biology), mechanical energy transfer (physics), and recovery post-surgery (medical)?",
+        "answer": "Regulates energy availability, affecting performance and healing",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.18,
+          "physics": 0.2,
+          "medical": 0.26,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_11428",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay between the exothermic reaction of lemon juice altering milk's pH (chemistry), its effects on thermal regulation and energy metabolism in muscle cells (physics), and implications for enzyme activity and patient recovery (biology)",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.625,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the chemical reaction of adding lemon juice to milk (chemistry) affect the energy transformation processes (physics) in a living organism's digestion (biology), and what neurotransmitter might be involved in signaling this change (medical)? A. Heat production increases, serotonin B. Heat production decreases, dopamine C. Heat production increases, acetylcholine D. Heat production decreases, glutamate?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.23,
+          "medical": 0.2,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the decrease in pH from adding lemon juice to milk (chemistry) influence metabolic energy production (physics) and its impact on cellular function (biology) in patients with lactose intolerance (medical)?",
+        "answer": "Decreased pH can inhibit lactose fermentation, reducing discomfort",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.24,
+          "medical": 0.11,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the decrease in pH from adding lemon juice to milk (chemistry) affect metabolic energy production (physics), cellular function in muscle tissue (biology), and its implications for treating acidosis in patients (medical)?",
+        "answer": "Decreases metabolic energy, impairs muscle function, treats acidosis",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.24,
+          "medical": 0.18,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the exothermic reaction of lemon juice with milk (chemistry) alter thermal energy transfer (physics), impact muscle cell metabolism (biology), and potentially affect patient recovery rates (medical)? A. Increases energy production, enhancing recovery B. Decreases energy availability, slowing recovery C. No significant effect on recovery D. Alters cellular pH, indirectly affecting recovery?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.23,
+          "medical": 0.13,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the exothermic reaction of lemon juice with milk (chemistry) influence thermal regulation in muscle cells (physics), alter metabolic pathways (biology), and affect patient recovery in physical therapy (medical)?",
+        "answer": "No significant influence or effect detected",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.27,
+          "medical": 0.19,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the exothermic reaction of lemon juice altering milk's pH (chemistry) impact thermal regulation in muscle cells (physics), modify metabolic enzyme activity (biology), and influence recovery in physical therapy patients (medical)?",
+        "answer": "No direct impact on these processes",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.29,
+          "medical": 0.17,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the exothermic reaction of lemon juice with milk (chemistry) affect thermal energy distribution in muscle tissue (physics), alter cellular respiration rates (biology), and influence recovery in patients with metabolic disorders (medical)?",
+        "answer": "No significant impact on these processes",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.24,
+          "medical": 0.17,
+          "biology": 0.33
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the effect of an exothermic reaction, such as lemon juice altering milk's pH (chemistry), on muscle cell thermal regulation (physics), enzyme activity in metabolic pathways (biology), and its implications for treating muscle fatigue (medical)?",
+        "answer": "Increases enzyme efficiency, potentially reducing muscle fatigue",
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.23,
+          "physics": 0.27,
+          "medical": 0.24,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 9,
+        "prompt": "How might the exothermic reaction of lemon juice altering milk's pH (chemistry) influence muscle cell thermodynamics (physics), enzyme kinetics in metabolic pathways (biology), and patient recovery rates post-exercise (medical)?",
+        "answer": "Increases metabolic efficiency, potentially speeding recovery",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.23,
+          "medical": 0.21,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.8
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_11712",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay of thermodynamics, enzyme kinetics, and mitochondrial function in glycolysis and ATP production, and their roles in cellular energy homeostasis and metabolic disease progression",
+    "num_turns": 10,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.556,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy transformation during glycolysis, which converts glucose to pyruvate, illustrate the interplay of chemical bond energy, heat dissipation, metabolic pathways, and its role in cellular respiration?",
+        "answer": "Energy release through ATP, heat; drives cellular functions",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "chemistry": 0.47,
+          "physics": 0.21,
+          "medical": 0.08,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does the conservation of energy during glycolysis play in maintaining cellular homeostasis, considering ATP production, thermodynamic principles, enzymatic regulation, and its impact on metabolic disorders?",
+        "answer": "Ensures efficient ATP production, regulates metabolism, prevents disorders",
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.44,
+          "physics": 0.26,
+          "medical": 0.1,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the thermodynamic efficiency of ATP production during glycolysis influence cellular respiration rates, enzyme kinetics, and patient metabolic health?",
+        "answer": "Higher efficiency boosts respiration, enzyme activity, and metabolic health",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.36,
+          "medical": 0.13,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the thermodynamic efficiency of ATP synthesis during glycolysis correlate with enzyme kinetics, heat dissipation, and its impact on metabolic disorders in patients?",
+        "answer": "Inefficient synthesis can exacerbate metabolic disorders",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.29,
+          "medical": 0.12,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the role of enzyme catalysis in optimizing ATP yield during glycolysis while minimizing heat loss, and how does this relate to metabolic disorders?",
+        "answer": "Enzymes increase efficiency and specificity, reducing metabolic errors",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.28,
+          "medical": 0.21,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between enzyme kinetics (chemistry), thermodynamic heat dissipation (physics), ATP production in mitochondria (biology), and metabolic disorders (medical) affect cellular energy efficiency?",
+        "answer": "Reduces efficiency, increases metabolic disorder risk",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.23,
+          "medical": 0.18,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the effect of temperature (physics) on enzyme activity (chemistry) in mitochondrial ATP production (biology) and its implications for metabolic diseases (medical)?",
+        "answer": "Temperature affects enzyme kinetics, altering ATP production and metabolic disease risk",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.26,
+          "medical": 0.19,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the thermodynamic efficiency (physics) of enzyme-catalyzed reactions (chemistry) in mitochondria (biology) affect metabolic disorders and patient recovery rates (medical)?",
+        "answer": "Improves recovery rates by enhancing metabolic efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.26,
+          "medical": 0.25,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the interplay between thermodynamic heat transfer (physics), enzyme reaction rates (chemistry), mitochondrial dysfunction (biology), and metabolic syndrome progression (medical) influence cellular energy balance?",
+        "answer": "Disrupts ATP production, increasing metabolic imbalance",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.23,
+          "physics": 0.24,
+          "medical": 0.27,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 10,
+        "prompt": "What role does mitochondrial thermogenesis (physics) play in regulating enzyme kinetics (chemistry) during ATP synthesis (biology) and its impact on metabolic diseases (medical)?",
+        "answer": "Mitochondrial thermogenesis enhances enzyme activity, affecting metabolic disease",
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.2,
+          "physics": 0.26,
+          "medical": 0.18,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_85186",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay between chemical, physical, and biological factors—such as aromatic hydrocarbons, gravitational forces, genetic mutations, and medical advancements—in understanding disease mechanisms and environmental health impacts",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the principles governing aromatic hydrocarbon stability, gravitational lensing during celestial events, genetic inheritance patterns, and legal protections for healthcare workers intersect in a scenario where a doctor is assaulted after explaining a benzene-related toxicity case during a solar eclipse? A. Chemical bonding laws B. Celestial phenomena reversal C. Mendelian genetics D. Legal accountability frameworks?",
+        "answer": "D",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.24,
+          "medical": 0.4,
+          "biology": 0.14
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do aromatic hydrocarbons, gravitational forces, genetic mutations, and medical imaging play in diagnosing diseases linked to environmental exposure?",
+        "answer": "Identifying biomarkers, assessing risk, and monitoring effects",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.09,
+          "medical": 0.28,
+          "biology": 0.33
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "How can the interaction between aromatic hydrocarbons' chemical stability, gravitational effects on cellular structures, genetic mutations induced by pollutants, and advancements in medical imaging improve early detection of environmentally linked cancers?",
+        "answer": "Integrated analysis enhances early cancer detection",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.2,
+          "medical": 0.29,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the stability of aromatic hydrocarbons, gravitational forces on cellular integrity, genetic mutations from environmental exposure, and medical advancements in targeted therapies collectively inform strategies for treating hereditary diseases?",
+        "answer": "Integrate multidisciplinary approaches for personalized treatment",
+        "task_type": "reasoning",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.16,
+          "medical": 0.28,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between aromatic hydrocarbons' reactivity (chemistry), gravitational force's impact on cellular morphology (physics), mutagenic potential in DNA (biology), and advancements in diagnostic imaging (medical) influence cancer progression?",
+        "answer": "Increases cancer risk through multiple biological mechanisms",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.19,
+          "medical": 0.3,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_63324",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The impact of thermal energy dissipation on alkyl group stability in neurotransmitters and its effects on synaptic transmission efficiency and neurological disease progression",
+    "num_turns": 10,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.111,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the degradation of energy into heat during synaptic transmission influence the chemical stability of alkyl groups in neurotransmitter molecules? A. Increases stability B. Decreases stability C. No effect D. Converts alkyl groups into chloride groups?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.19,
+          "medical": 0.27,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the thermal energy dissipation during synaptic transmission affect alkyl group stability in neurotransmitters and its implications for neuronal signal efficiency?",
+        "answer": "No significant effect on alkyl group stability or signal efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.31,
+          "medical": 0.2,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How does thermal energy dissipation during synaptic transmission alter alkyl group stability in neurotransmitters, impacting neuronal signaling and clinical outcomes?",
+        "answer": "No significant impact on alkyl group stability observed",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.25,
+          "medical": 0.19,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between thermal energy dissipation, alkyl group stability, and synaptic transmission efficiency affect neurological disorders?",
+        "answer": "Alters neurotransmitter release, potentially exacerbating symptoms",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.23,
+          "physics": 0.29,
+          "medical": 0.13,
+          "biology": 0.35
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the dissipation of thermal energy during synaptic transmission influence alkyl group stability in neurotransmitters and its role in neurological disorders?",
+        "answer": "No direct influence on alkyl group stability observed",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.32,
+          "medical": 0.11,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 6,
+        "prompt": "What role does thermal energy dissipation play in maintaining alkyl group stability during synaptic transmission and its impact on neurological disease progression?",
+        "answer": "No significant role in synaptic transmission or disease progression",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.16,
+          "medical": 0.34,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interplay between thermal energy transfer, alkyl group conformation in neurotransmitters, synaptic transmission efficiency, and neurological disease progression manifest?",
+        "answer": "Alters synaptic efficiency, potentially exacerbating neurological disorders",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.2,
+          "physics": 0.37,
+          "medical": 0.26,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the thermal stability of alkyl groups in neurotransmitters affect synaptic transmission efficiency?",
+        "answer": "Thermal stability does not directly affect synaptic efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.32,
+          "medical": 0.21,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the thermal energy transfer in alkyl groups of neurotransmitters influence synaptic transmission efficiency and its implications for neurological disorders?",
+        "answer": "No significant influence on synaptic transmission efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.33,
+          "medical": 0.2,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 10,
+        "prompt": "What is the effect of thermal energy on alkyl group conformation in neurotransmitters, and how does this influence synaptic transmission efficiency in neurological disorders?",
+        "answer": "Increases flexibility, potentially altering receptor binding efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.23,
+          "physics": 0.3,
+          "medical": 0.23,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.84
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_21603",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay between benzene's delocalized electrons, UV light absorption, seahorse photoreceptor biology, and medical implications for trigeminal neuralgia treatment",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the valence bond theory of benzene's structure relate to the biological role of sunlight in seahorses and influence trigeminal nerve function during a solar eclipse? A. It alters electron distribution B. It triggers photosynthesis C. It disrupts neural pathways D. It reverses orbital alignment?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.75,
+        "domain_weights": {
+          "chemistry": 0.18,
+          "physics": 0.35,
+          "medical": 0.2,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the role of benzene's delocalized electrons in chemical stability, and how does this relate to sunlight absorption in seahorses, pressure effects on cellular membranes, and treatment of trigeminal neuralgia?",
+        "answer": "No direct relation between these topics",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.19,
+          "medical": 0.22,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How do benzene's delocalized electrons influence its chemical stability, affect sunlight absorption in seahorses, alter pressure effects on biological membranes, and relate to trigeminal neuralgia treatments?",
+        "answer": "Increases stability; unrelated to mentioned effects",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.23,
+          "medical": 0.27,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interaction of benzene's delocalized electrons with UV light (chemistry, physics) affect seahorse photoreceptor cells (biology) and influence trigeminal neuralgia treatment (medical)?",
+        "answer": "No known direct relationship or influence exists",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.2,
+          "physics": 0.25,
+          "medical": 0.23,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the delocalized electron system in benzene (chemistry) affect its UV absorption spectrum (physics), and what implications does this have for seahorse photoreceptor damage (biology) and potential treatments for light-induced medical conditions (medical)?",
+        "answer": "Delocalized electrons increase UV absorption, potentially damaging seahorse photoreceptors",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.24,
+          "medical": 0.22,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "What role do benzene's delocalized electrons play in UV light absorption (chemistry, physics), its impact on seahorse photoreceptor cell function (biology), and potential medical applications for UV-related therapies?",
+        "answer": "Absorbs UV, affects vision, potential in phototherapy treatments",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.28,
+          "medical": 0.25,
+          "biology": 0.15
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_63856",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay between thermodynamic efficiency in biochemical reactions, heat distribution, and cellular metabolism, and its medical implications for nutrient absorption, hyperthermia, and metabolic diseases",
+    "num_turns": 10,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.556,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy released during digestion (medical) relate to equilibrium in nutrient absorption (chemistry), light reflection affecting body temperature (physics), and egg-laying behavior in adult flies (biology)? A. Energy drives equilibrium B. Light boosts digestion C. Behavior impacts energy D. Temperature alters absorption?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.26,
+          "medical": 0.35,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the thermodynamic efficiency of nutrient absorption in digestion (medical) relate to enzyme kinetics (chemistry), heat exchange via conduction (physics), and metabolic rate regulation (biology)?",
+        "answer": "Enzyme kinetics optimize absorption, affecting metabolic heat and rate regulation",
+        "task_type": "reasoning",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "chemistry": 0.16,
+          "physics": 0.28,
+          "medical": 0.25,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does enzyme specificity (chemistry) play in the thermodynamic efficiency of nutrient absorption (medical), considering heat transfer via conduction (physics) and cellular metabolic processes (biology)?",
+        "answer": "Enzyme specificity maximizes metabolic efficiency and minimizes energy loss",
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.18,
+          "medical": 0.3,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between enzyme kinetics (chemistry) and heat dissipation (physics) influence metabolic rates (biology) during nutrient absorption in medical conditions like hyperthermia?",
+        "answer": "Increased enzyme activity and metabolic rates, risk of nutrient malabsorption",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.19,
+          "medical": 0.3,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the balance between biochemical reaction rates (chemistry) and thermal regulation (physics) affect cellular metabolism (biology) during nutrient absorption in the human digestive system (medical)?",
+        "answer": "Optimizes enzyme activity and heat dissipation for efficient digestion",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.22,
+          "medical": 0.31,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the thermodynamic efficiency of biochemical reactions (chemistry) influence heat distribution in tissues (physics), impacting cellular function (biology) and patient recovery rates (medical)?",
+        "answer": "Higher efficiency reduces heat, improving cellular function and recovery",
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.23,
+          "physics": 0.31,
+          "medical": 0.17,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the thermodynamic efficiency of biochemical reactions (chemistry) affect heat distribution in tissues (physics), and what medical implications arise for metabolic diseases? A. Increased efficiency reduces tissue damage B. Decreased efficiency leads to hyperthermia C. Efficiency changes alter enzyme activity, impacting disease progression D. No significant medical implications exist?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.19,
+          "physics": 0.22,
+          "medical": 0.41,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the interplay between enzyme kinetics (chemistry) and heat dissipation mechanisms (physics) alter cellular homeostasis (biology) in patients with hyperthermia-related conditions (medical)?",
+        "answer": "Enzyme activity decreases, impairing metabolic and heat regulation",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.14,
+          "physics": 0.34,
+          "medical": 0.28,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the role of thermodynamic efficiency in enzyme-catalyzed reactions (chemistry) affect heat distribution in tissues (physics), alter cellular signaling pathways (biology), and influence treatment strategies for hyperthermic patients (medical)?",
+        "answer": "Enzyme efficiency impacts heat, signaling, and hyperthermia treatments",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.23,
+          "medical": 0.29,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 10,
+        "prompt": "How does the thermodynamic efficiency of enzyme-catalyzed reactions (chemistry) influence heat dissipation in tissues (physics), impact cellular metabolism (biology), and affect patient recovery rates (medical)?",
+        "answer": "Increases recovery rates by enhancing metabolic efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.19,
+          "physics": 0.23,
+          "medical": 0.26,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_30452",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay between mitochondrial energy metabolism, proton gradients, and thermodynamic efficiency in ATP production, and their roles in metabolic diseases and cellular processes",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.222,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy stored in food molecules (potential energy) get converted into a form usable by cells, and what happens if calorie intake exceeds metabolic needs? A. Waste materials accumulate B. Cells store excess as fat C. Gas is released D. Energy dissipates as heat",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.25,
+          "medical": 0.24,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the thermodynamic efficiency of ATP production in mitochondria (chemistry, physics) affect cellular metabolism (biology) and what are the medical implications of reduced efficiency in energy conversion?",
+        "answer": "Reduced ATP efficiency disrupts metabolism, causing fatigue and disease",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.15,
+          "medical": 0.28,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the role of proton gradients (chemistry, physics) in ATP synthesis within mitochondria (biology), and how do disruptions in this process contribute to metabolic diseases (medical)?",
+        "answer": "Proton gradients drive ATP synthesis; disruptions cause metabolic disorders",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.23,
+          "physics": 0.22,
+          "medical": 0.34,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the impact of mitochondrial uncoupling proteins (chemistry, biology) on thermodynamic efficiency (physics) and how does this affect metabolic diseases (medical)?",
+        "answer": "Decreases thermodynamic efficiency, potentially exacerbating metabolic disorders",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.15,
+          "physics": 0.31,
+          "medical": 0.25,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between proton leak (chemistry), mitochondrial membrane potential (physics), oxidative stress (biology), and its role in metabolic diseases (medical) influence cellular energy balance? A. Increases ATP production efficiency B. Reduces oxidative phosphorylation capacity C. Enhances thermogenesis at the cost of ATP D. Stabilizes cellular metabolism without trade-offs?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.19,
+          "physics": 0.15,
+          "medical": 0.35,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How does mitochondrial dysfunction (biology) influence proton gradient stability (chemistry), alter cellular thermodynamics (physics), and contribute to the pathogenesis of metabolic diseases (medical)?",
+        "answer": "Disrupts proton gradient, alters energy production, increases disease risk",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.22,
+          "medical": 0.33,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 7,
+        "prompt": "How does mitochondrial uncoupling (biology) affect ATP synthesis efficiency (chemistry), alter cellular energy balance (physics), and influence treatment strategies for metabolic disorders (medical)? A. Increases ATP, improves balance, enhances treatment B. Decreases ATP, disrupts balance, complicates treatment C. No effect on ATP, maintains balance, no impact on treatment D. Decreases ATP, improves balance?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.28,
+          "medical": 0.32,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 8,
+        "prompt": "How does proton leak (chemistry) alter mitochondrial membrane thermodynamics (physics), impact cellular respiration efficiency (biology), and influence metabolic disease treatments (medical)?",
+        "answer": "Reduces efficiency, increases heat production, potential therapeutic target",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.28,
+          "medical": 0.23,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 9,
+        "prompt": "What role does proton leak (chemistry) play in modulating mitochondrial thermogenesis (physics), influencing metabolic diseases (medical), and altering cellular signaling pathways (biology)?",
+        "answer": "Regulates heat production, affects metabolism, modifies signaling pathways",
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.18,
+          "physics": 0.17,
+          "medical": 0.36,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 10,
+        "prompt": "How does mitochondrial uncoupling (biology) alter proton gradient stability (chemistry), affect thermal energy distribution (physics), and improve metabolic disease treatment outcomes (medical)?",
+        "answer": "Reduces proton gradient, increases heat production, enhances metabolic efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.19,
+          "physics": 0.13,
+          "medical": 0.37,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_63849",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The impact of ionizing radiation on neurotransmitter chemistry, thermal energy distribution in tissues, synaptic transmission efficiency, and its potential medical implications for neurological disorders",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does radioactivity in a biological system lead to heat production and affect neurotransmitter binding at the postsynaptic membrane? A. Ionization disrupts metabolic pathways, releasing heat and altering receptor affinity B. Radiation directly stimulates heat generation without impacting neurotransmission C. Chemical energy absorption halts all cellular functions, including neurotransmitter release D. Radioactive decay increases thermal energy, indirectly modifying synaptic activity?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.39,
+          "medical": 0.12,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does radioactive decay in biological tissues influence thermal energy production, alter molecular interactions at synapses, and potentially impact neurological conditions? A. Ionization B. Radiation sickness C. Enzyme denaturation D. Heat shock response?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.47,
+          "medical": 0.07,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does radioactive decay in tissues generate thermal energy, alter synaptic molecular interactions via ionization, and potentially influence neurotransmitter binding in medical contexts? A. Heat production B. Molecular disruption C. Synaptic dysfunction D. Clinical implications?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.42,
+          "medical": 0.11,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How does ionizing radiation from radioactive decay alter synaptic transmission by affecting neurotransmitter chemistry, thermal energy distribution in tissues, and cellular integrity in medical contexts?",
+        "answer": "Damages neurotransmitters, disrupts thermal balance, impairs cell structures",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.31,
+          "medical": 0.19,
+          "biology": 0.19
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "How does ionizing radiation affect synaptic transmission by altering neurotransmitter chemistry and thermal energy distribution in tissues?",
+        "answer": "Ionizing radiation disrupts neurotransmitter release and tissue heating",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.34,
+          "medical": 0.17,
+          "biology": 0.16
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the effect of ionizing radiation on neurotransmitter molecular bonds, thermal energy transfer in tissues, synaptic signal transmission, and its implications for neurological disorders?",
+        "answer": "Damages molecular bonds, disrupts synaptic transmission, increases neurological disorder risk",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.32,
+          "medical": 0.17,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the disruption of molecular bonds in neurotransmitters by ionizing radiation influence synaptic transmission, thermal energy distribution in tissues, and potential medical implications for neural function?",
+        "answer": "Impairs synaptic function, alters tissue heat distribution, risks neural damage",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.26,
+          "medical": 0.21,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the thermal energy transfer from ionizing radiation disrupt molecular bonds in neurotransmitters, alter synaptic transmission efficiency, and potentially lead to tissue damage or medical complications?",
+        "answer": "Ionizing radiation breaks bonds, altering neurotransmitter structure and function",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.17,
+          "physics": 0.35,
+          "medical": 0.22,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the interaction of ionizing radiation with neurotransmitter molecular bonds (chemistry) affect thermal energy distribution in tissues (physics), alter synaptic transmission efficiency (biology), and influence clinical outcomes in radiation therapy (medical)? A. Increases bond stability, reduces thermal effects, enhances transmission, improves outcomes B. Disrupts bonds, increases thermal effects, impairs transmission, worsens outcomes C. Disrupt?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.15,
+          "physics": 0.28,
+          "medical": 0.24,
+          "biology": 0.33
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_76093",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The role of molecular orbital interactions, electron spin physics, and bacterial cell wall chemistry in selecting stable, effective non-penicillin antibiotics for endocarditis prophylaxis in penicillin-allergic patients",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "A patient allergic to penicillin requires antibiotic prophylaxis for endocarditis before a dental procedure; considering molecular interactions, orbital hybridization in drug compounds, and the role of sunlight in biological processes, which factor is most critical? A. sp2 Hybridization stability B. Drug-light interaction C. Gravitational effects D. Antibiotic solubility?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.15,
+          "medical": 0.31,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "A patient allergic to penicillin needs antibiotic prophylaxis for endocarditis before a dental procedure. Considering molecular interactions, orbital hybridization, and drug efficacy, which factor is critical? A. Antibiotic solubility in blood plasma B. Electron distribution in drug molecules C. Gravitational force on drug absorption D. Mitochondrial activity in cardiac cells?",
+        "answer": "B",
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.2,
+          "physics": 0.38,
+          "medical": 0.27,
+          "biology": 0.15
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 3,
+        "prompt": "A patient allergic to penicillin requires antibiotic prophylaxis for endocarditis before a dental procedure; how do molecular orbital interactions, electromagnetic wave effects on bacterial cell walls, immune system responses, and drug pharmacokinetics collectively determine the safest antibiotic choice?",
+        "answer": "Clindamycin or azithromycin recommended due to allergy",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.14,
+          "physics": 0.34,
+          "medical": 0.29,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How do molecular orbital interactions, electron spin physics, bacterial cell wall chemistry, and medical guidelines for endocarditis prophylaxis interconnect in selecting an antibiotic for a penicillin-allergic patient undergoing a dental procedure?",
+        "answer": "Select clindamycin to avoid beta-lactam allergy risks",
+        "task_type": "reasoning",
+        "difficulty": 0.74,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.25,
+          "medical": 0.15,
+          "biology": 0.33
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the role of electron spin in molecular orbital interactions during the synthesis of non-penicillin antibiotics used for endocarditis prophylaxis in penicillin-allergic patients?",
+        "answer": "Electron spin influences molecular orbital stability and reactivity",
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.24,
+          "medical": 0.21,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the effect of electron spin pairing in molecular orbitals on the stability of non-penicillin antibiotics used in endocarditis prophylaxis for a patient with bacterial infection and penicillin allergy?",
+        "answer": "No direct effect on stability or antibiotic efficacy",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.19,
+          "medical": 0.37,
+          "biology": 0.16
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interplay of electron spin physics and molecular orbital stability influence bacterial cell wall disruption in non-penicillin antibiotics for endocarditis treatment?",
+        "answer": "No direct influence; different mechanisms involved",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.2,
+          "medical": 0.32,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_74794",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The impact of thermal energy from exothermic catalytic reactions on synaptic transmission efficiency, neuronal membrane potential, and neurological recovery or disorders",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.222,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the heat generated during a chemical reaction that poisons a catalyst affect neurotransmitter binding in a biological system? A. Increases binding efficiency B. Decreases binding efficiency C. No effect on binding D. Alters receptor specificity?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.24,
+          "medical": 0.13,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the entropy change in a chemical reaction that generates heat and poisons a catalyst influence synaptic transmission efficiency in neurons? A. Increases transmission B. Decreases transmission C. No effect D. Alters receptor affinity?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.24,
+          "medical": 0.24,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the entropy change in a chemical reaction that generates heat and poisons a catalyst influence synaptic transmission efficiency in neurons? A. Increases binding affinity B. Decreases neurotransmitter release C. Disrupts ion channel function D. Enhances enzyme activity?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.26,
+          "medical": 0.24,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the thermal energy dissipation from a poisoned catalyst in a chemical reaction alter synaptic transmission efficiency and affect neurological disorders? A. Increases disorder B. Decreases efficiency C. Stabilizes synapses D. No effect?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.41,
+          "medical": 0.26,
+          "biology": 0.12
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between thermal energy dissipation in a poisoned catalyst and synaptic transmission efficiency influence neurological recovery post-injury?",
+        "answer": "No direct chemical relationship established",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.12,
+          "physics": 0.34,
+          "medical": 0.23,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the rate of heat dissipation in a catalytic reaction (chemistry) affect the kinetic energy transfer (physics), altering synaptic transmission efficiency (biology) and impacting neurological recovery rates (medical)?",
+        "answer": "Increased heat dissipation speeds up kinetic energy transfer, enhancing recovery",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.3,
+          "medical": 0.28,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the effect of a catalyst's heat dissipation rate on the kinetic energy transfer in neurons, influencing synaptic transmission and neurological recovery?",
+        "answer": "No direct effect; unrelated chemical and biological processes",
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.3,
+          "medical": 0.2,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the thermal energy released during an exothermic catalytic reaction influence neuronal membrane potential changes and synaptic transmission efficiency in neurological recovery?",
+        "answer": "No direct influence on neuronal membrane potential changes",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.31,
+          "medical": 0.12,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the exothermic release of thermal energy during a catalytic reaction alter neuronal membrane potential and influence synaptic transmission in neurological disorders?",
+        "answer": "No direct influence on neuronal membrane potential",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.19,
+          "physics": 0.23,
+          "medical": 0.37,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 10,
+        "prompt": "What is the role of exothermic catalytic reactions in altering thermal gradients across neuronal membranes and how does this influence synaptic transmission efficiency in neurological disorders?",
+        "answer": "No known direct influence on synaptic transmission efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.25,
+          "medical": 0.27,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.79
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_64577",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interdisciplinary study of how aromatic hydrocarbons, light refraction during lunar eclipses, cellular membrane integrity, and medical implications interact to influence biological processes and drug absorption",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the interaction of aromatic hydrocarbons (chemistry), light refraction during a lunar eclipse (physics), cellular membrane integrity (biology), and hospital safety protocols (medical) collectively impact patient care during an emergency?",
+        "answer": "No direct impact on patient care during an emergency",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "chemistry": 0.14,
+          "physics": 0.18,
+          "medical": 0.36,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do aromatic hydrocarbons (chemistry) play in altering cellular membrane integrity (biology) under the influence of light refraction patterns during a lunar eclipse (physics), and how might this impact phototherapy treatments in medicine?",
+        "answer": "No known relationship or impact exists",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.21,
+          "medical": 0.19,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the effect of aromatic hydrocarbons on cellular membrane fluidity during lunar eclipses, considering light refraction and its implications for medical imaging?",
+        "answer": "No known effect or relevant connection",
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.32,
+          "medical": 0.19,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How might aromatic hydrocarbons (chemistry) affect cellular membrane integrity (biology) during a lunar eclipse, considering light refraction patterns (physics) and potential medical implications for vision?",
+        "answer": "No effect related to lunar eclipse conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.31,
+          "medical": 0.09,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 5,
+        "prompt": "How could the photochemical behavior of aromatic hydrocarbons during a lunar eclipse impact cellular membrane permeability and influence drug absorption in medical treatments?",
+        "answer": "No significant impact on drug absorption observed",
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.32,
+          "medical": 0.25,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_73177",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay between thermodynamics, enzyme kinetics, and mitochondrial function in ATP production, and its implications for cellular metabolism and metabolic disorders",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do nucleotides, through energy transformations involving heat loss, enable two methods of obtaining chemical energy in organisms while some viruses encode enzymes within their DNA?",
+        "answer": "Nucleotides facilitate cellular respiration and photosynthesis",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.25,
+          "medical": 0.06,
+          "biology": 0.41
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the energy transformation involving nucleotides and heat loss in metabolic reactions relate to entropy changes (physics), biochemical pathways (biology), bond energies (chemistry), and mitochondrial dysfunction in disease (medical)?",
+        "answer": "Increased entropy and energy inefficiency in disease states",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.29,
+          "medical": 0.15,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How do entropy changes in metabolic reactions involving nucleotides and heat loss (physics) correlate with enzyme kinetics (chemistry), cellular energy production (biology), and their impact on metabolic disorders (medical)?",
+        "answer": "Entropy influences enzyme activity, affecting metabolic efficiency and disorder risks",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.2,
+          "medical": 0.16,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the role of ATP in cellular respiration (biology) demonstrate principles of thermodynamics (physics), enzyme catalysis (chemistry), and its application in diagnosing metabolic disorders (medical)?",
+        "answer": "ATP links energy transfer, enzyme activity, and metabolic diagnostics",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.21,
+          "medical": 0.21,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the thermodynamic efficiency of ATP synthesis in mitochondria (biology, physics) relate to enzyme regulation (chemistry) and its impact on metabolic disorders (medical)?",
+        "answer": "Enzyme regulation optimizes ATP synthesis, affecting metabolic health",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.28,
+          "medical": 0.17,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the role of proton gradients in ATP synthase activity within mitochondria, and how does this process integrate thermodynamic principles, enzyme kinetics, and its impact on cellular metabolism?",
+        "answer": "Proton gradients drive ATP synthesis by enabling enzyme kinetics",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.3,
+          "medical": 0.08,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the role of ATP synthase in proton gradient-driven energy conversion, and how does this process demonstrate enzyme kinetics (chemistry), thermodynamic principles (physics), mitochondrial function (biology), and its relevance to metabolic disorders (medical)?",
+        "answer": "ATP synthase converts proton gradient energy into ATP",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.29,
+          "medical": 0.14,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the interplay between enzyme kinetics (chemistry), thermodynamic efficiency (physics), mitochondrial proton gradients (biology), and their disruption in metabolic diseases (medical) affect cellular energy production?",
+        "answer": "Disrupts ATP synthesis, decreasing energy availability",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.3,
+          "medical": 0.18,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the disruption of mitochondrial proton gradients (biology) affect ATP production (chemistry), and what are the thermodynamic (physics) and clinical (medical) implications? A. Reduced ATP, increased entropy, metabolic disorders B. Increased ATP, decreased entropy, no clinical impact C. Unchanged ATP, stable entropy, improved health outcomes D. Reduced ATP, unchanged entropy, enhanced cellular function?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.15,
+          "physics": 0.24,
+          "medical": 0.25,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_92257",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay between aromatic compounds, seahorse metabolism, gravitational lensing data, and mobile medical units to optimize diagnostics and treatment strategies for metabolic disorders in healthcare delivery",
+    "num_turns": 6,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the interaction of aromatic compounds, gravitational lensing, seahorse metabolism, and mobile medical units affect healthcare delivery? A. Enhances imaging B. Improves drug synthesis C. Reduces solar dependency D. Increases mobility options?",
+        "answer": "D",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.16,
+          "medical": 0.29,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do aromatic compounds play in seahorse metabolism, and how might gravitational lensing observations inform medical strategies in mobile healthcare units? A. Metabolic inhibitors B. Energy source C. Diagnostic tools D. Structural support?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.22,
+          "medical": 0.28,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the chemical structure of aromatic compounds influence seahorse metabolic rates, and could insights from gravitational lensing optimize mobile medical diagnostics? A. Enhanced imaging resolution B. Increased metabolic efficiency C. Improved compound synthesis D. Advanced treatment delivery?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.12,
+          "medical": 0.3,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How could the structural properties of aromatic compounds, gravitational lensing data, seahorse metabolic adaptations, and mobile medical unit logistics collectively enhance treatment strategies for metabolic disorders?",
+        "answer": "Integrative approach improves personalized metabolic disorder treatments",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.19,
+          "physics": 0.24,
+          "medical": 0.29,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the interaction between aromatic compounds and seahorse metabolic enzymes, influenced by gravitational lensing-derived environmental data, optimize mobile medical diagnostics?",
+        "answer": "No scientifically plausible connection exists",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.29,
+          "medical": 0.33,
+          "biology": 0.16
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How could the enzymatic breakdown of aromatic compounds in seahorses, influenced by gravitational lensing-derived environmental stressors, inform mobile medical strategies for metabolic disorders?",
+        "answer": "No scientifically established connection exists",
+        "task_type": "reasoning",
+        "difficulty": 0.76,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.21,
+          "medical": 0.3,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_70186",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay between enzyme kinetics, thermal energy regulation, and cellular metabolism in muscle tissue, and its implications for energy balance, thermoregulation, and drug-induced myopathies",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the equilibrium of a biochemical reaction in living organisms relate to energy transformation into heat and the role of neurotransmitters in cellular communication?",
+        "answer": "Equilibrium shifts affect neurotransmitter synthesis and heat production",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.23,
+          "physics": 0.31,
+          "medical": 0.09,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the role of enzyme kinetics (chemistry) in regulating thermal energy distribution (physics) during metabolic reactions in muscle cells (biology), and how does this impact thermoregulation in feverish conditions (medical)?",
+        "answer": "Enzyme kinetics modulate heat production, affecting body temperature regulation",
+        "task_type": "reasoning",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.14,
+          "medical": 0.29,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the activation energy barrier in enzyme-catalyzed reactions (chemistry) influence thermal energy dissipation (physics) and muscle contraction efficiency (biology) in patients with metabolic disorders (medical)?",
+        "answer": "Lowers energy barrier, improves efficiency, reduces fatigue",
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.25,
+          "medical": 0.19,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between enzyme specificity (chemistry), thermal regulation (physics), cellular metabolism (biology), and therapeutic drug action (medical) affect energy equilibrium in muscle tissue?",
+        "answer": "Optimizes energy utilization and muscle performance",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.32,
+          "medical": 0.13,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the effect of enzyme inhibitors (chemistry) on thermal energy balance (physics), muscle cell viability (biology), and their implications in drug-induced myopathies (medical)?",
+        "answer": "Inhibitors disrupt energy balance, reduce cell viability, risk myopathies",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.24,
+          "medical": 0.2,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_96421",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The influence of aromatic compound properties, particularly carbon hybridization and π-electron behavior, on cellular membrane stability, fluidity, signaling, and nerve transmission under varying conditions",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the resonance energy of aromatic compounds, influenced by carbon hybridization, affect cellular membrane fluidity and nerve signal transmission under varying electromagnetic field exposure?",
+        "answer": "No direct correlation established between these factors",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.16,
+          "medical": 0.37,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the resonance energy of aromatic compounds, influenced by carbon hybridization, affect cellular membrane fluidity and nerve signal transmission under varying electromagnetic field strengths?",
+        "answer": "No direct correlation established between these factors",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.17,
+          "medical": 0.1,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does the quantum mechanical behavior of π-electrons in aromatic compounds play in stabilizing cellular membranes and influencing nerve signal transmission efficiency?",
+        "answer": "Stabilizes membranes, enhances nerve signal efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.18,
+          "medical": 0.09,
+          "biology": 0.43
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interaction between π-electron delocalization in aromatic compounds and membrane lipid composition influence cellular signaling and patient response to anesthetic drugs?",
+        "answer": "Enhances anesthetic potency by affecting membrane fluidity",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.2,
+          "medical": 0.26,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the effect of π-electron delocalization in aromatic compounds on membrane potential stability and its implications for cardiac arrhythmia treatment?",
+        "answer": "π-Electron delocalization stabilizes membranes, reducing arrhythmia risks",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.17,
+          "medical": 0.29,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_69426",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The influence of benzene's resonance energy on electron behavior in biological aromatic compounds and its medical implications, particularly in cellular signaling, metabolism, and drug interactions",
+    "num_turns": 7,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the resonance stability of benzene (chemistry) influence the energy levels of electrons (physics) in DNA bases (biology), and what medical implications arise if this stability is disrupted during drug interactions? A. Increased mutation rates B. Enhanced electron flow C. Reduced biological activity D. No significant effect?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.43,
+          "physics": 0.28,
+          "medical": 0.1,
+          "biology": 0.19
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the resonance energy of benzene (chemistry) affect electron excitation levels (physics) in aromatic amino acids (biology), and what role does this play in diagnosing metabolic disorders (medical)?",
+        "answer": "Stabilizes proteins, aiding in diagnostic biomarker identification",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.29,
+          "medical": 0.12,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does the resonance energy of benzene (chemistry) play in stabilizing electron excitation levels (physics) within aromatic amino acids (biology), and how might this stability impact medical treatments targeting protein dysfunction?",
+        "answer": "Enhances protein stability, potentially improving treatment efficacy",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.3,
+          "medical": 0.15,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the role of benzene's resonance energy (chemistry) in determining electron transition probabilities (physics) within aromatic compounds in cellular metabolism (biology), and how does this impact drug design (medical)?",
+        "answer": "Stabilizes electron configurations, influencing metabolic pathways and drug efficacy",
+        "task_type": "reasoning",
+        "difficulty": 0.75,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.3,
+          "medical": 0.12,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the resonance energy of benzene (chemistry) influence electron excitation levels (physics) in aromatic amino acids (biology), and what medical implications arise from altered cellular signaling? A. It stabilizes electron transitions, enhancing metabolic pathways B. It disrupts electron flow, leading to protein misfolding C. It increases resonance stability, reducing oxidative stress D. It destabilizes aromatic interactions?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.23,
+          "medical": 0.21,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the resonance energy of benzene (chemistry) affect electron transition rates (physics) in aromatic amino acids (biology), and what medical implications arise from altered cellular signaling pathways?",
+        "answer": "Increases electron mobility, potentially affecting signal transduction",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.23,
+          "physics": 0.31,
+          "medical": 0.19,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the resonance energy of benzene (chemistry) alter electron transition dynamics (physics) in aromatic amino acids (biology), impacting drug-binding affinities in medical treatments?",
+        "answer": "Increases stability, enhancing selective drug-binding interactions",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.34,
+          "medical": 0.13,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.79
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_medical_31695",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      11
+    ],
+    "topic_description": "The interplay between pH-dependent neurotransmitter ionization, thermodynamic efficiency of ion pumps, and synaptic transmission in neurological disorders, integrating biology, chemistry, and physics to explore medical implications",
+    "num_turns": 10,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.222,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy transformation in cellular respiration (biology) relate to the release of heat (physics), the role of neurotransmitters in signaling (medical), and the balanced chemical equation for glucose metabolism (chemistry)? A. Energy is conserved B. Heat is a byproduct C. Neurotransmitters regulate enzymes D. All of the above?",
+        "answer": "D",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.27,
+          "medical": 0.18,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the thermodynamic efficiency of cellular respiration (biology) influence neurotransmitter synthesis (medical), heat dissipation in tissues (physics), and pH balance via metabolic byproducts (chemistry)?",
+        "answer": "Enhances synthesis, regulates heat, maintains pH stability",
+        "task_type": "reasoning",
+        "difficulty": 0.78,
+        "domain_weights": {
+          "chemistry": 0.16,
+          "physics": 0.15,
+          "medical": 0.41,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the thermodynamic efficiency of cellular respiration (biology) influence neurotransmitter synthesis (medical), heat dissipation in tissues (physics), and enzyme kinetics (chemistry)?",
+        "answer": "Increases synthesis efficiency, heat production, and enzyme activity rates",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.14,
+          "medical": 0.29,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the pH-dependent ionization of neurotransmitters (chemistry) affect synaptic transmission efficiency (biology), thermal regulation in neural tissues (physics), and treatment strategies for neurological disorders (medical)? A. It alters enzyme activity, reducing heat production and requiring pH-adjusted medications B. It stabilizes membrane potential, increasing heat dissipation and demanding enzyme inhibitors C. It disrupts receptor binding, impairing?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.25,
+          "medical": 0.16,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the effect of pH-induced changes in neurotransmitter ionization (chemistry) on synaptic transmission efficiency (biology), thermoregulation in neural tissues (physics), and its implications for neurological disorders (medical)?",
+        "answer": "Alters neurotransmitter release, affecting neural function and disorder risks",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.16,
+          "medical": 0.35,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the thermodynamic efficiency of ion pumps (physics) during neurotransmitter release (biology) relate to pH regulation (chemistry) and its impact on neurological disorders (medical)? A. It increases energy demand, disrupting pH balance B. It stabilizes membrane potential, preventing acidosis C. It reduces ATP usage, enhancing neural signaling D. It triggers heat production, worsening medical symptoms?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.23,
+          "physics": 0.22,
+          "medical": 0.28,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interplay between pH-dependent ionization of neurotransmitters (chemistry), thermodynamic efficiency of ion pumps (physics), synaptic transmission regulation (biology), and its impact on neurological disorders (medical) influence overall brain function?",
+        "answer": "Alters neurotransmission, affecting cognitive and emotional processes",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.21,
+          "medical": 0.3,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 8,
+        "prompt": "How does pH-dependent ionization of neurotransmitters (chemistry) and thermodynamic efficiency of ion pumps (physics) influence synaptic transmission (biology) in patients with neurological disorders (medical)?",
+        "answer": "Alters neurotransmitter release and neuronal signaling efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.14,
+          "medical": 0.34,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 9,
+        "prompt": "How does pH-dependent ionization of neurotransmitters (chemistry) affect synaptic transmission efficiency (biology) in patients with thermodynamic pump disorders (physics), and what medical interventions could optimize this process? A. Increase ion pump activity B. Adjust neurotransmitter levels C. Neutralize pH imbalance D. Combine all approaches?",
+        "answer": "D",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.17,
+          "physics": 0.16,
+          "medical": 0.4,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 10,
+        "prompt": "How does the pH-dependent ionization of neurotransmitters (chemistry) and thermodynamic efficiency of ion pumps (physics) affect synaptic transmission in neurological disorders with impaired ion gradients?",
+        "answer": "Impairs neurotransmitter release and synaptic efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.28,
+          "medical": 0.09,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.89
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

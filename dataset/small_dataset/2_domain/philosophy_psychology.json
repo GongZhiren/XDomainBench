@@ -1,0 +1,2277 @@
+[
+  {
+    "scenario_id": "cross_philosophy_psychology_70946",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "The interplay between philosophical concepts (e.g., existentialism, Stoicism, virtue ethics) and psychological theories in shaping emotional well-being, resilience, moral development, identity formation, and coping strategies across various life stages and challenges",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the pursuit of knowledge (philosophy) influence emotional well-being (psychology)? A. It creates confusion B. It leads to elation C. It causes indifference D. It fosters personal growth?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "philosophy": 0.68,
+          "psychology": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the philosophical concept of existentialism affect psychological resilience in facing life’s challenges? A. It increases dependency on external validation B. It enhances self-reliance and adaptability C. It leads to heightened anxiety and avoidance D. It has no significant impact on resilience?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "philosophy": 0.5,
+          "psychology": 0.5
+        },
+        "theme_consistency_score": 0.54,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.43 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How does virtue ethics, emphasizing eudaimonia and phronesis, challenge or complement psychological theories of moral development?",
+        "answer": [
+          "Focuses on character development",
+          "Virtue ethics complements psychological moral development through shared focus on character and practical wisdom"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "philosophy": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the philosophical concept of Stoicism influence psychological coping mechanisms in high-stress environments?",
+        "answer": [
+          "Promotes emotional resilience, rational responses",
+          "Stoicism fosters resilience through rational acceptance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.58,
+          "psychology": 0.42
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the philosophical concept of existentialism inform psychological approaches to identity formation in adolescence?",
+        "answer": [
+          "Emphasizes individual authenticity, freedom",
+          "Existentialism informs identity formation by emphasizing personal freedom, choice, and responsibility in adolescence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.58,
+          "psychology": 0.42
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 6,
+        "prompt": "How can philosophical notions of authenticity enhance psychological interventions for midlife crises?",
+        "answer": [
+          "Promoting genuine self-understanding",
+          "Authenticity fosters self-awareness, easing midlife transitions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "philosophy": 0.57,
+          "psychology": 0.43
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_24275",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "Dave's acceptance of punishment is analyzed through the interplay of philosophical beliefs (justice, Stoicism, existentialism, Nietzschean power, Kantian duty) and psychological mechanisms (guilt, coping, resilience, self-efficacy), exploring their combined influence on his behavior",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When Dave accepts punishment without resentment, is it due to his philosophical belief in justice or his psychological tendency to feel guilt? A. Justice B. Guilt C. Hatred D. Retribution?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "philosophy": 0.45,
+          "psychology": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "When Dave accepts punishment, is his calmness due to Stoic philosophy or psychological coping mechanisms? A. Stoicism B. Coping C. Resentment D. Indifference?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "philosophy": 0.45,
+          "psychology": 0.55
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Dave's acceptance of punishment reflect a balance between Nietzschean will to power and psychological self-efficacy? A. Will to power B. Self-efficacy C. Resignation D. Indifference?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "philosophy": 0.47,
+          "psychology": 0.53
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Dave's acceptance of punishment reflect a synthesis of Kantian duty and psychological resilience theory? A. Duty B. Resilience C. Indifference D. Conflict?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.47,
+          "psychology": 0.53
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_51717",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "The ethical and philosophical implications of using psychological techniques to influence emotions, beliefs, and moral behavior, considering intent, consent, outcomes, and philosophical frameworks",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Is it morally wrong to manipulate someone’s emotions to prevent their suicide? A. Wrong B. Not wrong C. Depends on intent D. Depends on outcome",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.51,
+          "psychology": 0.49
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Is it ethical to use psychological conditioning to alter someone’s beliefs if it prevents harm? A. Always ethical B. Never ethical C. Depends on autonomy D. Depends on societal norms",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.4,
+          "psychology": 0.6
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "Is it morally justifiable to use cognitive behavioral techniques to alter beliefs for the greater good? A. Always B. Never C. Depends on consent D. Depends on consequences",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "philosophy": 0.44,
+          "psychology": 0.56
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "Is it morally permissible to use psychological priming to subtly influence ethical decision-making? A. Always permissible B. Never permissible C. Depends on intention D. Depends on outcome",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.51,
+          "psychology": 0.49
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "Can psychological egoism philosophically justify using cognitive dissonance to promote altruistic behavior? A. Always B. Never C. Depends on intent D. Depends on societal norms",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "philosophy": 0.47,
+          "psychology": 0.53
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 6,
+        "prompt": "Can training improve someone's moral behavior according to virtue ethics?",
+        "answer": [
+          "Yes, through habituation and practice",
+          "Yes, through habituation and reflection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.51,
+          "psychology": 0.49
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 7,
+        "prompt": "Can psychological resilience, informed by Stoic philosophy, enhance moral decision-making under stress? A. Always B. Never C. Depends on individual traits D. Depends on external circumstances",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "philosophy": 0.39,
+          "psychology": 0.61
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_51904",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "Dave's acceptance of punishment is analyzed through the lenses of justice, guilt, Stoic resilience, cognitive dissonance, psychological coping, and emotional states, exploring whether his response stems from moral reasoning, philosophical discipline, or psychological mechanisms",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When Dave accepts punishment without resentment, is it due to his sense of justice or guilt? A. justice B. guilt C. hatred D. retribution?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.55,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Does Dave's acceptance of punishment reflect Stoic resilience or cognitive dissonance reduction? A. Stoic resilience B. Cognitive dissonance C. Emotional suppression D. Moral obligation",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.42,
+          "psychology": 0.58
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "Does Dave's acceptance of punishment align more with Stoic resilience or cognitive dissonance reduction? A. Stoic resilience B. Cognitive dissonance C. Emotional suppression D. Moral obligation",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.42,
+          "psychology": 0.58
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 4,
+        "prompt": "Does Dave's acceptance of punishment demonstrate Stoic virtue or psychological coping mechanisms? A. Stoic virtue B. Psychological coping C. Emotional resilience D. Moral duty",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "philosophy": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "Does Dave's acceptance of punishment reflect Stoic ataraxia or psychological ego depletion? A. Ataraxia B. Ego depletion C. Rational resilience D. Emotional exhaustion",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "philosophy": 0.42,
+          "psychology": 0.58
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_41601",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "The integration of philosophical concepts like virtue ethics and eudaimonia with psychological theories and practices to explore their impact on moral development, well-being, and therapeutic interventions",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the pursuit of knowledge (philosophy) influence emotional well-being (psychology)? A. It creates confusion B. It leads to elation C. It causes indifference D. It fosters personal growth?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.73,
+          "psychology": 0.27
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the philosophical concept of virtue ethics influence psychological theories of moral development?",
+        "answer": [
+          "Emphasizes character development",
+          "Virtue ethics inspires psychology's focus on character development"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "philosophy": 0.59,
+          "psychology": 0.41
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 3,
+        "prompt": "How does virtue ethics, with its emphasis on character and moral virtues, inform psychological models of moral reasoning and decision-making processes?",
+        "answer": [
+          "Focuses on character development",
+          "Character virtues guide moral reasoning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "philosophy": 0.58,
+          "psychology": 0.42
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Aristotle’s concept of eudaimonia, as intrinsic fulfillment through virtuous activity, intersect with modern psychological hedonic and eudaimonic well-being models?",
+        "answer": [
+          "Informs modern well-being theories",
+          "Virtue aligns with psychological well-being"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "philosophy": 0.59,
+          "psychology": 0.41
+        },
+        "theme_consistency_score": 0.52
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_85229",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "Dave's acceptance of punishment is analyzed through the interplay of Stoic principles, psychological mechanisms, and moral agency, exploring whether his actions stem from justice, guilt, or resilience",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When Dave accepts punishment without resentment, is it due to his belief in justice or his guilt-driven psychology? A. Justice B. Guilt C. Hatred D. Retribution?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "philosophy": 0.32,
+          "psychology": 0.68
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Does Dave's acceptance of punishment align more with Stoic principles of justice or psychological mechanisms of guilt? A. Stoic justice B. Psychological guilt C. Both equally D. Neither",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "philosophy": 0.39,
+          "psychology": 0.61
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "Does Dave's acceptance of punishment reflect Stoic endurance or psychological coping mechanisms? A. Stoic endurance B. Psychological coping C. Both equally D. Neither",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "philosophy": 0.43,
+          "psychology": 0.57
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "Does Dave's acceptance of punishment demonstrate Stoic resilience or psychological defense mechanisms? A. Stoic resilience B. Psychological defense C. Both equally D. Neither",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "philosophy": 0.4,
+          "psychology": 0.6
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Dave's acceptance of punishment reflect an integration of Stoic virtue ethics, psychological self-concept alignment, and potential epistemic dissonance within his moral agency?",
+        "answer": [
+          "Harmonizing internal moral conflict",
+          "Reflects Stoic resilience, self-concept clarity, and resolves epistemic conflict"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_29462",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "Dave's responses to punishment and adversity are analyzed through the lens of Stoic philosophy and psychological concepts, exploring the interplay between moral reasoning, emotional resilience, and personal growth",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When Dave accepts punishment without resentment, is it due to guilt or a belief in justice? A. hatred B. feel sorry for C. feel guilty D. retribution?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "philosophy": 0.58,
+          "psychology": 0.42
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Does Dave's equanimity under duress stem from Stoic prohairesis or psychological adaptability?",
+        "answer": [
+          "Stoic prohairesis and adaptability",
+          "Stoic prohairesis and psychological adaptability intertwined"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "philosophy": 0.47,
+          "psychology": 0.53
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 3,
+        "prompt": "Is Dave's acceptance of punishment rooted in Stoic ataraxia or psychological resilience? A. Stoic ataraxia B. Psychological resilience C. Both D. Neither",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "philosophy": 0.41,
+          "psychology": 0.59
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "Does Dave's sustained calm reflect Stoic euthymia or psychological flow state? A. Stoic euthymia B. Psychological flow state C. Both D. Neither",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "philosophy": 0.41,
+          "psychology": 0.59
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "Does Dave's moral decision-making reflect Stoic oikeiosis or psychological altruism? A. Stoic oikeiosis B. Psychological altruism C. Both D. Neither",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.47,
+          "psychology": 0.53
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 6,
+        "prompt": "Does Dave's response to adversity reflect Stoic autarkeia or psychological self-efficacy? A. Stoic autarkeia B. Psychological self-efficacy C. Both D. Neither",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "philosophy": 0.45,
+          "psychology": 0.55
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 7,
+        "prompt": "Does Dave's pursuit of meaning align more with Stoic prosoché or psychological purpose-driven motivation? A. Stoic prosoché B. Psychological purpose-driven motivation C. Both D. Neither",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "philosophy": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_17909",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "The scenario explores the interplay between ethical frameworks and psychological mechanisms in Dave's acceptance of punishment, examining whether his responses stem from moral principles, cognitive processes, or a combination of both",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When Dave accepts punishment without resentment, is it due to his ethical belief in justice or his psychological tendency to feel guilt? A. Justice B. Guilt C. Hatred D. Retribution?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.44,
+          "psychology": 0.56
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "When Dave accepts punishment, is his calmness due to Stoic ethics or psychological resilience? A. Stoicism B. Resilience C. Guilt D. Justice?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.56,
+          "psychology": 0.44
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "When Dave remains calm under punishment, is it due to Stoic detachment or psychological coping mechanisms? A. Stoicism B. Coping C. Guilt D. Justice?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "philosophy": 0.37,
+          "psychology": 0.63
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "When Dave reflects on his punishment, is his acceptance rooted in Kantian deontological duty, cognitive dissonance reduction, or a synthesis of both ethical frameworks?",
+        "answer": [
+          "Synthesis of both ethical frameworks",
+          "Synthesis of both frameworks"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.37,
+          "psychology": 0.63
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "When Dave evaluates his punishment, is his reasoning guided more by Aristotelian virtue ethics or cognitive appraisal theory? A. Virtue Ethics B. Cognitive Appraisal C. Both D. Neither",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "philosophy": 0.54,
+          "psychology": 0.46
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "When Dave processes his punishment, is his resilience more influenced by existentialist acceptance or psychological resilience theory? A. Existentialism B. Resilience Theory C. Both D. Neither",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "philosophy": 0.5,
+          "psychology": 0.5
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_14413",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "The interplay between psychological processes and ethical decision-making, exploring moral intuitions, biases, resilience, and philosophical frameworks like virtue ethics in shaping moral judgments under uncertainty and conflict",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the psychological impact of moral dilemmas influence decision-making? A. Increases empathy B. Reduces cognitive load C. Causes indecision D. Enhances logical reasoning?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.29,
+          "psychology": 0.71
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do moral intuitions influence decision-making in conflicts?",
+        "answer": [
+          "Guide intuitive ethical choices",
+          "Moral intuitions guide conflict resolution through emotional and rational integration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.54,
+          "psychology": 0.46
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological mechanisms align with virtue ethics' concept of habituation in moral development?",
+        "answer": [
+          "Operant conditioning, reinforcement learning",
+          "Habituation aligns with psychological conditioning and virtue ethics' moral development through repeated actions forming character"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "philosophy": 0.48,
+          "psychology": 0.52
+        },
+        "theme_consistency_score": 0.64,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.34 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How do biases affect rational decision-making in ethics?",
+        "answer": [
+          "Impair ethical judgment and objectivity",
+          "Biases skew ethical judgment and reasoning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "philosophy": 0.71,
+          "psychology": 0.29
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How do moral intuitions relate to emotional control in ethical dilemmas?",
+        "answer": [
+          "Emotions influence moral judgments",
+          "Moral intuitions guide emotional regulation in dilemmas"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "philosophy": 0.45,
+          "psychology": 0.55
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "How can psychological resilience inform the philosophical concept of eudaimonia in overcoming adversity?",
+        "answer": [
+          "Resilience fosters flourishing amidst adversity",
+          "Resilience fosters eudaimonia through adversity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.53,
+          "psychology": 0.47
+        },
+        "theme_consistency_score": 0.44,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_97110",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "Dave's acceptance of punishment is analyzed through the interplay of Kantian ethics, psychological responses like guilt and cognitive dissonance, and their impact on his moral decision-making, emotional resilience, and identity formation",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Why might Dave's acceptance of punishment reflect both a philosophical view on justice and a psychological response of guilt? A. hatred B. retribution C. feel guilty D. feel sorry for?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "philosophy": 0.51,
+          "psychology": 0.49
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Why might Dave accept punishment according to Kantian ethics? A. moral duty B. emotional distress C. social conformity D. self-justification?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "philosophy": 0.76,
+          "psychology": 0.24
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How might Dave's acceptance of punishment reflect both Kantian duty and cognitive dissonance? A. moral obligation B. emotional conflict C. social pressure D. self-deception?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "philosophy": 0.43,
+          "psychology": 0.57
+        },
+        "theme_consistency_score": 0.74,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How might Dave's internal conflict between moral duty and emotional distress manifest in his decision-making process?",
+        "answer": [
+          "Hesitation in decision-making",
+          "Moral duty may override emotional distress in decision-making"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "philosophy": 0.44,
+          "psychology": 0.56
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Dave's adherence to Kantian duty influence his psychological resilience during punishment? A. moral strength B. emotional suppression C. cognitive restructuring D. social reinforcement?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "philosophy": 0.38,
+          "psychology": 0.62
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How might Dave's Kantian duty-based actions affect his psychological identity formation? A. moral consistency B. emotional instability C. cognitive dissonance D. social conformity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "philosophy": 0.44,
+          "psychology": 0.56
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_42406",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "The interplay between philosophical beliefs (justice, moral desert, existentialism, authenticity, responsibility) and psychological responses (emotions, coping mechanisms, identity integration) in shaping Dave's reactions to punishment, injustice, crises, and guilt",
+    "num_turns": 6,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might Dave's sense of justice (philosophy) influence his emotional response (psychology) to being punished? A. feel guilty B. feel indifferent C. feel angry D. feel relieved?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "philosophy": 0.34,
+          "psychology": 0.66
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might Dave's belief in moral desert (philosophy) shape his psychological response to perceived injustice? A. guilt B. resentment C. acceptance D. apathy?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.47,
+          "psychology": 0.53
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How might Dave's belief in moral desert (philosophy) influence his psychological response to perceived injustice? A. guilt B. resentment C. acceptance D. apathy?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "philosophy": 0.4,
+          "psychology": 0.6
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 4,
+        "prompt": "How might Dave's existential anxiety (philosophy) interact with his psychological coping mechanisms in a crisis? A. denial B. rationalization C. acceptance D. avoidance?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "philosophy": 0.34,
+          "psychology": 0.66
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Dave's philosophical view on authenticity (47.8%) affect his psychological identity integration (52.2%)? A. fragmentation B. coherence C. denial D. compartmentalization?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "philosophy": 0.5,
+          "psychology": 0.5
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "How might Dave's philosophical understanding of moral responsibility (43.3%) influence his psychological response to guilt (56.7%)? A. repression B. rationalization C. acceptance D. projection?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "philosophy": 0.47,
+          "psychology": 0.53
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_99275",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "The integration of philosophical frameworks and psychological concepts to explore intrinsic motivation, cognitive restructuring, and moral decision-making in personal growth and self-actualization",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the pursuit of knowledge potentially lead to emotional states like elation when learning aligns with personal passion? A. Frustration B. Enlightenment C. Indifference D. Overwhelm?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "philosophy": 0.37,
+          "psychology": 0.63
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which philosophical framework, emphasizing intrinsic motivation and self-actualization, integrates existentialist authenticity with Maslow's metaneeds?",
+        "answer": [
+          "Humanistic existential psychology",
+          "Existential humanism integrates authenticity and metaneeds"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.7,
+          "psychology": 0.3
+        },
+        "theme_consistency_score": 0.46
+      },
+      {
+        "turn": 3,
+        "prompt": "Which psychological concept aligns with Sartre's notion of radical freedom in existential philosophy? A. Cognitive dissonance B. Self-efficacy C. Learned helplessness D. Confirmation bias?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.56,
+          "psychology": 0.44
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the psychological concept of self-determination theory intersect with Aristotle's virtue ethics in fostering intrinsic motivation?",
+        "answer": [
+          "Promoting virtuous, autonomous actions",
+          "Intrinsic motivation arises from aligning personal values with virtuous actions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "philosophy": 0.65,
+          "psychology": 0.35
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the psychological mechanism of cognitive dissonance challenge Kant's categorical imperative in moral decision-making?",
+        "answer": [
+          "Creates moral inconsistency",
+          "Cognitive dissonance undermines universal moral law adherence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "philosophy": 0.43,
+          "psychology": 0.57
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_76327",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "The interplay between philosophical beliefs and psychological responses in moral and ethical decision-making, focusing on justice, consistency, injustice, harm, crisis, and sacrifice",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might Dave's belief in justice as fairness influence his emotional response to punishment? A. hatred B. guilt C. retribution D. empathy?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.43,
+          "psychology": 0.57
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might Dave's adherence to Rawls' theory of justice interact with his psychological need for cognitive consistency when facing unequal punishment? A. rationalization B. denial C. acceptance D. rebellion?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.61,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How might Dave's belief in Rawls' difference principle affect his psychological response to perceived injustice? A. rationalization B. denial C. acceptance D. rebellion?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "philosophy": 0.35,
+          "psychology": 0.65
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How might Dave's philosophical commitment to Kantian ethics influence his psychological response to a moral dilemma involving harm? A. guilt B. rationalization C. detachment D. empathy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "philosophy": 0.62,
+          "psychology": 0.38
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Dave's philosophical belief in existentialism influence his psychological coping mechanism during a personal crisis? A. denial B. rationalization C. acceptance D. detachment?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.51,
+          "psychology": 0.49
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "How might Dave's philosophical belief in utilitarianism affect his psychological response to sacrificing one life to save many? A. guilt B. rationalization C. detachment D. acceptance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "philosophy": 0.48,
+          "psychology": 0.52
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_52467",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "The interplay between Dave's philosophical beliefs and psychological responses in navigating justice, closure, forgiveness, freedom, and control",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might Dave's belief in justice influence his emotional response to punishment? A. hatred B. empathy C. guilt D. indifference?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "domain_weights": {
+          "philosophy": 0.25,
+          "psychology": 0.75
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might Dave's philosophical view of justice interact with his psychological need for closure to shape his response to unresolved conflict? A. avoidance B. acceptance C. frustration D. detachment?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "philosophy": 0.45,
+          "psychology": 0.55
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How might Dave's philosophical stance on forgiveness interact with his psychological coping mechanisms when facing betrayal? A. denial B. reconciliation C. resentment D. detachment?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "philosophy": 0.45,
+          "psychology": 0.55
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How might Dave's philosophical belief in existential freedom interact with his psychological resilience when confronting life-altering decisions? A. empowerment B. paralysis C. adaptation D. denial?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "philosophy": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Dave's philosophical view of determinism interact with his psychological response to perceived lack of control in step 6? A. resignation B. empowerment C. anxiety D. adaptation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.56,
+          "psychology": 0.44
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_42271",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "Dave's psychological and moral responses to guilt and punishment are examined through existentialist, Stoic, and psychological frameworks, exploring themes of responsibility, resilience, and ethical integration",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might Dave's guilt influence his perception of justice when facing punishment? A. hatred B. empathy C. indifference D. retribution?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "philosophy": 0.24,
+          "psychology": 0.76
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might Dave's guilt influence his moral reasoning and emotional resilience when facing punishment? A. Rationalization B. Acceptance C. Denial D. Defiance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "philosophy": 0.52,
+          "psychology": 0.48
+        },
+        "theme_consistency_score": 0.68,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How might Dave's psychological response to guilt align with existentialist views on moral responsibility? A. Rationalization B. Acceptance C. Denial D. Defiance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "philosophy": 0.4,
+          "psychology": 0.6
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How might Dave's psychological response to guilt reflect existentialist views on freedom and responsibility? A. Rationalization B. Acceptance C. Denial D. Defiance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "philosophy": 0.48,
+          "psychology": 0.52
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Dave's acceptance of guilt reflect both existentialist views on authenticity and psychological theories of self-actualization? A. Rationalization B. Acceptance C. Denial D. Defiance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 6,
+        "prompt": "How might Dave's psychological resilience align with Stoic philosophy on emotional regulation? A. Rationalization B. Acceptance C. Denial D. Defiance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "philosophy": 0.47,
+          "psychology": 0.53
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 7,
+        "prompt": "How might Dave's psychological adaptation to adversity reflect both Stoic resilience and cognitive-behavioral coping strategies? A. Rationalization B. Acceptance C. Denial D. Defiance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "philosophy": 0.31,
+          "psychology": 0.69
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 8,
+        "prompt": "How might Dave's psychological integration of virtue ethics and self-determination theory influence his long-term well-being? A. Rationalization B. Acceptance C. Denial D. Defiance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "philosophy": 0.56,
+          "psychology": 0.44
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_39657",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "Dave's acceptance of punishment is analyzed through the lenses of Stoicism, psychological resilience, justice, and virtue ethics, exploring whether his calmness stems from philosophical principles or psychological mechanisms",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.571,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When Dave accepts punishment without resentment, is it due to guilt or a belief in justice? A. Guilt B. Justice C. Hatred D. Sympathy?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "philosophy": 0.53,
+          "psychology": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Why does Dave stay calm when punished? Is it Stoicism or coping?",
+        "answer": [
+          "Stoicism or effective coping",
+          "Stoic coping mechanism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "philosophy": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "Is Dave's calmness during punishment rooted in Stoic principles or psychological resilience? A. Stoicism B. Resilience C. Guilt D. Justice",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.47,
+          "psychology": 0.53
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "Is Dave's acceptance of punishment influenced more by Stoic detachment or psychological coping mechanisms? A. Stoic detachment B. Coping mechanisms C. Guilt D. Justice",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "philosophy": 0.38,
+          "psychology": 0.62
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "Does Dave's response to punishment align more with Stoic ataraxia or psychological flow state? A. Ataraxia B. Flow state C. Guilt D. Justice",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "philosophy": 0.43,
+          "psychology": 0.57
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "Is Dave's sense of justice based on Stoic virtue ethics or moral development?",
+        "answer": [
+          "Stoic virtue ethics",
+          "Stoic virtue ethics guides Dave's justice sense"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "philosophy": 0.71,
+          "psychology": 0.29
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 7,
+        "prompt": "Does Dave's resilience stem more from Stoic endurance or psychological resilience theory? A. Stoic endurance B. Resilience theory C. Justice D. Guilt",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "philosophy": 0.44,
+          "psychology": 0.56
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 8,
+        "prompt": "Does Dave's pursuit of eudaimonia align more with Maslow's self-actualization or Stoic virtue ethics? A. Maslow's self-actualization B. Stoic virtue ethics C. Psychological resilience D. Existential fulfillment",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "philosophy": 0.63,
+          "psychology": 0.37
+        },
+        "theme_consistency_score": 0.67,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.28 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_48136",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "The interplay between philosophical beliefs and psychological resilience, exploring how existential and personal frameworks shape emotional well-being, coping mechanisms, and identity formation across various life challenges",
+    "num_turns": 4,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the pursuit of knowledge influence emotional well-being when learning about a passion? A. It creates confusion B. It leads to elation C. It causes indifference D. It generates frustration?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.23,
+        "domain_weights": {
+          "philosophy": 0.41,
+          "psychology": 0.59
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do personal beliefs about meaning affect feelings after failure?",
+        "answer": [
+          "Shape resilience or despair",
+          "Beliefs shape resilience and emotional response"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "philosophy": 0.36,
+          "psychology": 0.64
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 3,
+        "prompt": "How do beliefs about self-worth affect resilience after failure?",
+        "answer": [
+          "Positive beliefs boost recovery",
+          "Self-worth beliefs shape resilience through existential meaning and psychological coping"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "philosophy": 0.38,
+          "psychology": 0.62
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 4,
+        "prompt": "How do philosophical views on determinism interact with psychological coping mechanisms during adversity?",
+        "answer": [
+          "Determinism may reduce perceived control",
+          "Determinism influences coping by shaping perceived control"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.58,
+          "psychology": 0.42
+        },
+        "theme_consistency_score": 0.5
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_18119",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "Dave’s acceptance of punishment and suppression of resentment are examined through Kantian ethics, Stoicism, and cognitive dissonance, highlighting the interplay of moral duty, emotional regulation, and philosophical resilience",
+    "num_turns": 5,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When Dave accepts punishment without resentment, is it due to moral duty or guilt? A. moral duty B. guilt C. fear D. indifference?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "philosophy": 0.53,
+          "psychology": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Dave’s suppression of resentment exemplify Kantian duty through the interplay of moral reasoning and emotional regulation?",
+        "answer": [
+          "Prioritizing duty over emotion",
+          "Regulating resentment aligns duty with reason"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "philosophy": 0.8,
+          "psychology": 0.2
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Dave’s internal conflict between moral duty and emotional suppression reflect Kantian ethics and cognitive dissonance theory?",
+        "answer": [
+          "Duty versus emotional authenticity",
+          "Duty clashes with suppressed emotion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "philosophy": 0.58,
+          "psychology": 0.42
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "What philosophical concept aligns with Dave’s psychological suppression of resentment as a form of moral self-discipline? A. Utilitarianism B. Stoicism C. Existentialism D. Empiricism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "philosophy": 0.68,
+          "psychology": 0.32
+        },
+        "theme_consistency_score": 0.61,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.28 > 0.25"
+        ]
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Dave’s resilience relate to Stoic ideas about emotions?",
+        "answer": [
+          "Embraces emotional indifference",
+          "Dave’s resilience aligns with Stoic emotional control"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "philosophy": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_36814",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "The interplay between philosophical concepts and psychological processes, examining how various philosophies influence emotional well-being, cognitive biases, decision-making, emotional regulation, motivation, and resilience",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the pursuit of knowledge (philosophy) influence emotional well-being (psychology)? A. It creates confusion B. It leads to elation C. It causes indifference D. It fosters personal growth?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "philosophy": 0.6,
+          "psychology": 0.4
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the Socratic method (philosophy) affect cognitive biases (psychology)? A. It reinforces biases B. It eliminates biases C. It uncovers biases D. It has no effect?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "philosophy": 0.41,
+          "psychology": 0.59
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Kantian ethics (philosophy) influence decision-making biases (psychology)? A. It amplifies biases B. It reduces biases C. It redefines biases D. It ignores biases?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "philosophy": 0.64,
+          "psychology": 0.36
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Stoic philosophy (philosophy) influence emotional regulation strategies (psychology)? A. It enhances them B. It suppresses them C. It redefines them D. It ignores them?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "philosophy": 0.44,
+          "psychology": 0.56
+        },
+        "theme_consistency_score": 0.63,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.39 > 0.25"
+        ]
+      },
+      {
+        "turn": 5,
+        "prompt": "How does utilitarianism (philosophy) affect the psychological concept of intrinsic motivation? A. It enhances it B. It diminishes it C. It redefines it D. It ignores it?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "philosophy": 0.54,
+          "psychology": 0.46
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the philosophical concept of virtue ethics (philosophy) influence psychological resilience-building strategies (psychology)? A. It enhances them B. It diminishes them C. It redefines them D. It ignores them?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "philosophy": 0.61,
+          "psychology": 0.39
+        },
+        "theme_consistency_score": 0.7,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.34 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_51645",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "The interplay between existentialist philosophy, psychological theories, and societal influences in understanding moral judgments, conflicts, and recovery dynamics related to self-harm",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Is the moral judgment of self-harm influenced more by societal norms or individual psychological resilience? A. Societal norms B. Psychological resilience C. Both equally D. Neither",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "philosophy": 0.35,
+          "psychology": 0.65
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Can existentialist views on freedom and cognitive dissonance theory explain the moral ambiguity in self-harm? A. Yes, fully B. Partially C. No, neither can D. Depends on context",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "philosophy": 0.56,
+          "psychology": 0.44
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "Can the interplay between existentialist notions of responsibility and psychological coping mechanisms explain variations in self-harm recovery outcomes? A. Yes, fully B. Partially C. No, neither can D. Depends on context",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "philosophy": 0.33,
+          "psychology": 0.67
+        },
+        "theme_consistency_score": 0.59,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.30 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "Can existentialist views on authenticity and psychological identity theories explain self-harm recovery resistance? A. Yes, fully B. Partially C. No, neither can D. Depends on context",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.32,
+          "psychology": 0.68
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_91577",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "The interplay between philosophical concepts and psychological theories in shaping one's pursuit of passion, purpose, and authenticity",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the pursuit of knowledge about a passion subject influence one's sense of purpose? A. create confusion B. enhance meaning C. cause indifference D. lead to frustration?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "philosophy": 0.6,
+          "psychology": 0.4
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the interplay between existential purpose and cognitive biases shape one’s pursuit of passion? A. amplify focus B. distort priorities C. enhance clarity D. reduce motivation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "philosophy": 0.3,
+          "psychology": 0.7
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the tension between existential authenticity and confirmation bias impact one’s pursuit of passion? A. deepen fulfillment B. create internal conflict C. reinforce self-deception D. promote clarity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "philosophy": 0.53,
+          "psychology": 0.47
+        },
+        "theme_consistency_score": 0.63,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.34 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the philosophical notion of free will interact with psychological theories of self-regulation to influence one’s pursuit of passion? A. enhance autonomy B. increase dependency C. reduce consistency D. promote adaptability?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.56,
+          "psychology": 0.44
+        },
+        "theme_consistency_score": 0.69,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.28 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_70322",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "The ethical implications of emotional manipulation in preventing suicide, analyzed through harm reduction theories, virtue ethics, and Stoic principles",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Is it morally wrong to manipulate someone’s emotions to prevent their suicide? A. Wrong B. Not wrong C. Depends on intent D. Depends on outcome",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Can emotional manipulation be ethically justified if it aligns with psychological theories of harm reduction? A. Always B. Never C. Sometimes D. Depends on context",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.38,
+          "psychology": 0.62
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "Can ethical justifications for emotional manipulation be grounded in virtue ethics and psychological harm reduction theories? A. Always B. Never C. Sometimes D. Depends on context",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "philosophy": 0.65,
+          "psychology": 0.35
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "Can psychological theories of emotional resilience align with Stoic principles to ethically address manipulation? A. Always B. Never C. Sometimes D. Depends on context",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "philosophy": 0.37,
+          "psychology": 0.63
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_68677",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "The interplay between philosophical frameworks and psychological concepts in shaping emotional well-being, cognitive processes, resilience, moral development, identity formation, and existential adaptation",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the pursuit of knowledge influence emotional well-being? A. Creates confusion B. Leads to elation C. Causes indifference D. Triggers frustration?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "philosophy": 0.57,
+          "psychology": 0.43
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the Socratic method of questioning impact cognitive dissonance in decision-making? A. Reduces clarity B. Increases discomfort C. Enhances resolution D. Causes apathy?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "philosophy": 0.33,
+          "psychology": 0.67
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does applying Stoic principles affect psychological resilience in high-stress environments? A. Increases vulnerability B. Enhances adaptability C. Reduces awareness D. Causes overconfidence?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "philosophy": 0.39,
+          "psychology": 0.61
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the eudaimonic philosophical framework of \"the good life\" (62%) integrate with psychological resilience theories (38%) to address existential challenges?",
+        "answer": [
+          "Fostering resilience through flourishing",
+          "Eudaimonia fosters resilience through purpose and growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "philosophy": 0.57,
+          "psychology": 0.43
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_psychology_94815",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      12,
+      13
+    ],
+    "topic_description": "Dave's calm acceptance of punishment is analyzed through the interplay of Stoic philosophical principles and psychological resilience mechanisms, exploring their influence on his response and long-term adaptation",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When Dave accepts punishment without resentment, is it due to guilt or a belief in justice? A. Guilt B. Justice C. Hatred D. Retribution?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "domain_weights": {
+          "philosophy": 0.54,
+          "psychology": 0.46
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Is Dave's acceptance of punishment influenced more by Stoic philosophy or psychological resilience? A. Stoicism B. Resilience C. Guilt D. Justice",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "philosophy": 0.48,
+          "psychology": 0.52
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "Is Dave's calm acceptance of punishment rooted in Stoic detachment or psychological coping mechanisms? A. Stoic detachment B. Psychological coping C. Guilt D. Justice",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.34,
+          "psychology": 0.66
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "Does Dave's response to punishment reflect Stoic ataraxia or psychological flow state? A. Ataraxia B. Flow state C. Both D. Neither",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "philosophy": 0.39,
+          "psychology": 0.61
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "Does Dave's response to punishment align more with Stoic virtue ethics or psychological self-actualization? A. Virtue ethics B. Self-actualization C. Both D. Neither",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "philosophy": 0.62,
+          "psychology": 0.38
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "Does Dave's resilience under punishment reflect Stoic prohairesis or psychological hardiness? A. Prohairesis B. Hardiness C. Both D. Neither",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "philosophy": 0.41,
+          "psychology": 0.59
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 7,
+        "prompt": "Does Dave's long-term adaptation to punishment demonstrate Stoic eudaimonia or psychological post-traumatic growth? A. Eudaimonia B. Post-traumatic growth C. Both D. Neither",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "philosophy": 0.47,
+          "psychology": 0.53
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

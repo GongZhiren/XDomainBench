@@ -1,0 +1,1576 @@
+[
+  {
+    "scenario_id": "cross_art_history_51372",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "history"
+    ],
+    "cross_domain_id": [
+      0,
+      6
+    ],
+    "topic_description": "The interplay between historical, economic, and cultural contexts and their influence on art movements, focusing on Andy Warhol's work and the broader evolution of American art during periods of societal change",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Andy Warhol's work reflect the economic tensions described by Benjamin Franklin in his 1766 Parliament examination?",
+        "answer": [
+          "No direct reflection on Franklin's economic views",
+          "Warhol's work does not reflect these tensions",
+          "Warhol’s art critiqued consumerism, echoing Franklin’s concerns about taxation and commerce"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.54,
+          "art": 0.46
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the historical context of the Industrial Revolution influence Warhol's artistic choices in portraying societal change?",
+        "answer": [
+          "Highlighted mass production and consumerism",
+          "Embracing mechanical reproduction and consumer goods",
+          "Mass production and consumerism inspired Warhol's repetitive, mechanized art style"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Warhol's Campbell's Soup Cans reflect both Pop Art principles and post-WWII consumer culture?",
+        "answer": [
+          "Celebrated mass consumerism and uniformity",
+          "Elevated a mass-produced object to fine art",
+          "Campbell's Soup Cans symbolized mass production and artistic irony"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the historical events of the Cold War influence the evolution of abstract expressionism as an art movement?",
+        "answer": [
+          "Fostered expressive freedom against political repression",
+          "Became a cultural weapon symbolizing American freedom",
+          "Cold War tensions fueled abstract expressionism's rise as a symbol of freedom"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_history_61072",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "history"
+    ],
+    "cross_domain_id": [
+      0,
+      6
+    ],
+    "topic_description": "Andy Warhol's art explored the intersection of economics, culture, and politics in the 1960s-70s, using pop art to reflect Cold War tensions, historical narratives, and the evolving relationship between art, celebrity, and ideology",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Andy Warhol's art reflect the economic and cultural shifts of the 1960s in America?",
+        "answer": [
+          "Captured consumerism and media influence",
+          "It mirrored America's obsession with consumerism and celebrity",
+          "Warhol’s art mirrored 1960s consumerism and cultural mass production"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Andy Warhol's use of historical figures in his art reflect both cultural trends and historical narratives of the 1960s?",
+        "answer": [
+          "Highlighted celebrity culture and political issues",
+          "Flattened history into mass-produced celebrity icons",
+          "Warhol’s use of historical figures reflected 1960s cultural fascination with celebrity and historical nostalgia"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Warhol use pop art to show Mao Zedong during the Cold War?",
+        "answer": [
+          "Iconic, colorful portraits blending ideology and celebrity",
+          "He commodified the political icon into a celebrity",
+          "Warhol’s pop art portrayed Mao as a cultural icon during the Cold War"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Warhol’s art show Mao Zedong in a way that connected Cold War ideas with pop culture?",
+        "answer": [
+          "Mao as colorful, iconic pop imagery",
+          "Transformed a political icon into a pop celebrity",
+          "Warhol’s Mao portraits fused Cold War politics with pop art aesthetics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_history_56390",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "history"
+    ],
+    "cross_domain_id": [
+      0,
+      6
+    ],
+    "topic_description": "The interplay of artistic techniques, historical context, and visual symbolism in Schindler's List, Nazi art, and post-war European art movements, highlighting moral ambiguity, ideological influences, and cultural reflections of the Holocaust era",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical event inspired the predominantly black-and-white visual style of Schindler's List?",
+        "answer": [
+          "Holocaust during World War II",
+          "Documentary footage of the Holocaust",
+          "The Holocaust inspired Schindler's List visual style"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "history": 0.56,
+          "art": 0.44
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the use of light and shadow in Schindler's List reflect both cinematographic techniques and the historical context of the Holocaust?",
+        "answer": [
+          "Highlighted moral contrasts and historical darkness",
+          "Chiaroscuro lighting conveyed hope amid moral darkness",
+          "Light and shadow in Schindler's List emphasized moral contrasts and historical suffering"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the interplay of chiaroscuro in Schindler's List symbolize both artistic innovation and the moral ambiguity of historical figures during the Holocaust?",
+        "answer": [
+          "Contrasting morality and human complexity",
+          "Illuminating moral ambiguity through stark visual contrast",
+          "Chiaroscuro in Schindler's List contrasted light and shadow to depict moral complexity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the use of color in Schindler's List serve as both an artistic choice and a historical reference to the Holocaust?",
+        "answer": [
+          "Red coat symbolizes innocence, highlights tragedy",
+          "Symbolized individual life amidst historical horror",
+          "Color highlighted innocence and loss, symbolizing both artistic focus and historical tragedy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the architectural style of the Schindler Factory reflect both Bauhaus artistic principles and the historical context of pre-World War II Poland?",
+        "answer": [
+          "Functional, modernist design reflecting industrial growth",
+          "Through Polish Functionalism, influenced by Bauhaus",
+          "Functional design met industrial needs in pre-war Poland"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the art style of Schindler's List posters reflect both historical symbolism and artistic movements of the 20th century?",
+        "answer": [
+          "Incorporated minimalist and symbolic design",
+          "Minimalist design, expressionist color, historical symbolism",
+          "Minimalist imagery reflected Holocaust gravity and modernist abstraction"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 7,
+        "prompt": "How did the collapse of the Third Reich influence post-war art movements in Europe between 1945 and 1950?",
+        "answer": [
+          "Spurred abstract expressionism and existentialist themes",
+          "It fueled abstraction and existentialist art",
+          "Post-war trauma fueled existential themes in art"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 0.857
+  },
+  {
+    "scenario_id": "cross_art_history_78685",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "history"
+    ],
+    "cross_domain_id": [
+      0,
+      6
+    ],
+    "topic_description": "The influence of historical events and political climates on Baroque art, particularly its role in reflecting Catholic Church responses, propaganda, and European power dynamics during the Thirty Years' War",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.8,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical event inspired the visual style of Schindler's List?",
+        "answer": [
+          "Holocaust documentary footage",
+          "The Holocaust",
+          "The Holocaust inspired Schindler's List visual style"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "history": 0.56,
+          "art": 0.44
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Baroque art movement reflect the political climate of 17th-century Europe?",
+        "answer": [
+          "Displayed absolutism and religious authority",
+          "Glorifying absolutism and the Counter-Reformation",
+          "Baroque art emphasized drama and grandeur, reflecting absolutism and Catholic resurgence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "history": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.47,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.41 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Baroque art's dramatic style reflect the Catholic Church's response to the Protestant Reformation?",
+        "answer": [
+          "Emphasized emotional, religious intensity",
+          "Inspiring faith through dramatic emotional appeal",
+          "Baroque art's dramatic style reflected the Catholic Church's Counter-Reformation efforts by inspiring devotion and conveying spiritual intensity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "history": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the Counter-Reformation influence Baroque art's role in Catholic propaganda during the Thirty Years' War?",
+        "answer": [
+          "Promoted religious themes, emotional intensity",
+          "Fostered dramatic, emotional art for Catholic propaganda",
+          "Baroque art visually reinforced Catholic doctrine during the Thirty Years' War"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Baroque art's depiction of historical battles reflect the political agendas of European powers during the Thirty Years' War?",
+        "answer": [
+          "Glorified military power and sovereignty",
+          "Glorifying rulers' power and military victories",
+          "Baroque art glorified victories, legitimizing power"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.54,
+          "art": 0.46
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Baroque art's portrayal of historical treaties, such as the Peace of Westphalia, reflect both artistic techniques and political power dynamics?",
+        "answer": [
+          "Dramatized power, allegorical grandeur",
+          "Allegorical grandeur glorified the new political order",
+          "Baroque art depicted treaties with dramatic realism, emphasizing power and divine authority"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_history_75131",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "history"
+    ],
+    "cross_domain_id": [
+      0,
+      6
+    ],
+    "topic_description": "Andy Warhol's art reflected economic and cultural shifts of 1960s America, redefined cultural memory through historical figures, and innovatively depicted leaders and events using color and style",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Andy Warhol's work reflect the economic and cultural shifts of the 1960s in America?",
+        "answer": [
+          "Celebrated consumerism and media culture",
+          "By celebrating mass production and celebrity culture",
+          "Warhol’s art mirrored 1960s consumerism and cultural rebellion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Warhol’s art show famous people like Marilyn Monroe and Mao Zedong?",
+        "answer": [
+          "Through stylized silkscreen portraits",
+          "As colorful, repeated silkscreen portraits",
+          "Warhol’s art celebrated Monroe and Mao through vibrant, iconic pop art portraits"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "history": 0.41,
+          "art": 0.59
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Warhol’s art show historical events in a new way?",
+        "answer": [
+          "Pop art aesthetic, iconic imagery repetition",
+          "He repeated mass media images of tragedies",
+          "Warhol’s art redefined historical events through bold, repetitive imagery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "history": 0.44,
+          "art": 0.56
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Warhol show historical events in his art?",
+        "answer": [
+          "Through silkscreen prints and repetition",
+          "Through repetitive screenprints of media images",
+          "Warhol depicted historical events through vibrant, repetitive silkscreen prints"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "history": 0.41,
+          "art": 0.59
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Warhol use color to show changes in art and culture?",
+        "answer": [
+          "Vibrant colors to reflect consumerism and fame",
+          "Bold, commercial colors mirrored mass production",
+          "Warhol used bold, vibrant colors to reflect cultural shifts and mass consumerism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "history": 0.41,
+          "art": 0.59
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_history_13089",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "history"
+    ],
+    "cross_domain_id": [
+      0,
+      6
+    ],
+    "topic_description": "The intersection of Romantic and Neoclassical art in depicting revolutionary events, particularly the French Revolution, highlighting artists like Delacroix and David, and their symbolic portrayals of figures such as Marat and Napoleon",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artist, known for his influence on modern art, also played a role in documenting the American Revolution through his works? A. Andy Warhol B. Pablo Picasso C. John Singleton Copley D. Claude Monet",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which art movement, tied to revolutionary ideals, influenced both Neoclassicism and historical depictions of the French Revolution? A. Impressionism B. Baroque C. Romanticism D. Realism?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "Which historical event inspired both Romantic art and a major political revolution? A. The Industrial Revolution B. The French Revolution C. The American Civil War D. The Renaissance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "history": 0.57,
+          "art": 0.43
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Romantic artist’s depiction of the French Revolution was influenced by Neoclassical techniques? A. Delacroix B. Goya C. Turner D. Constable",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "domain_weights": {
+          "history": 0.37,
+          "art": 0.63
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "Which historical figure, central to the French Revolution, was depicted in Romantic art using Neoclassical symbolism? A. Napoleon B. Louis XVI C. Robespierre D. Marat",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "Which painting shows a French Revolution scene in a classical style?",
+        "answer": [
+          "The Death of Marat by Jacques-Louis David",
+          "The Death of Marat",
+          "\"The Oath of the Horatii by Jacques-Louis David\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 7,
+        "prompt": "Which Romantic painting uses Neoclassical techniques to depict a key event during the French Revolution? A. Liberty Leading the People B. The Death of Marat C. Napoleon Crossing the Alps D. The Raft of the Medusa?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "history": 0.47,
+          "art": 0.53
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 8,
+        "prompt": "Which Romantic artist’s depiction of a French Revolution martyr was influenced by both Neoclassical techniques and historical symbolism? A. Delacroix B. Géricault C. David D. Ingres",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "history": 0.41,
+          "art": 0.59
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.125
+  },
+  {
+    "scenario_id": "cross_art_history_49529",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "history"
+    ],
+    "cross_domain_id": [
+      0,
+      6
+    ],
+    "topic_description": "The influence of historical events, particularly World War II and its aftermath, on cinematic techniques and artistic symbolism in films like Schindler’s List and European cinema",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.571,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical event inspired the predominantly black-and-white visual style of Schindler's List?",
+        "answer": [
+          "Holocaust documentary footage influence",
+          "The Holocaust",
+          "The Holocaust inspired Schindler's List visual style"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.56,
+          "art": 0.44
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the historical context of World War II influence the use of light and shadow in Schindler's List to convey emotional depth?",
+        "answer": [
+          "Highlighted stark moral contrasts and suffering",
+          "Stark contrast conveyed hope amid overwhelming despair",
+          "Contrasting light and shadow reflected WWII's moral ambiguity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How did World War II’s historical events shape Schindler’s List’s cinematographic use of chiaroscuro to reflect moral ambiguity?",
+        "answer": [
+          "Highlighted moral complexities and choices",
+          "Shadows and light depict the era's moral grayness",
+          "Chiaroscuro mirrors WWII's moral ambiguity through light and shadow"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the historical symbolism of the girl in red in Schindler’s List influence its artistic use of color to evoke emotional and moral responses?",
+        "answer": [
+          "Highlighted innocence amidst pervasive darkness",
+          "Symbolized lost innocence, compelling Schindler's moral awakening",
+          "The girl in red symbolized innocence and moral urgency, using color to evoke empathy and highlight historical tragedy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the historical significance of World War II's end influence the artistic portrayal of hope and despair in Schindler’s List’s final scenes?",
+        "answer": [
+          "Emphasized liberation and human resilience",
+          "Color symbolizes hope emerging from historical despair",
+          "Hope and despair intertwine, reflecting WWII's legacy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the historical context of post-World War II recovery influence the artistic representation of resilience in European cinema?",
+        "answer": [
+          "Highlighted resilience through realistic, gritty narratives",
+          "Through neorealism's focus on everyday human struggle",
+          "Post-war recovery shaped European cinema's resilience themes through neorealism and human endurance stories"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 7,
+        "prompt": "How did the historical events of the Cold War influence the artistic portrayal of tension and division in European films?",
+        "answer": [
+          "Highlighted ideological conflicts and divisions",
+          "Through allegories of paranoia and ideological conflict",
+          "Cold War tensions shaped European films' themes of division and mistrust"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 8,
+        "prompt": "How did the fall of the Berlin Wall influence both the historical narrative and artistic symbolism in German films post-1989?",
+        "answer": [
+          "Explored themes of reunification and freedom",
+          "Re-evaluating GDR history and symbolizing reunification",
+          "Symbolized unity and change in films, reflecting historical reunification"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 8,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_history_16297",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "history"
+    ],
+    "cross_domain_id": [
+      0,
+      6
+    ],
+    "topic_description": "The interplay between Renaissance and Baroque art techniques, historical events, and their influence on early Hollywood cinematography, including chiaroscuro, linear perspective, and dynamic compositions in cinematic storytelling",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which Renaissance painting technique influenced a historical figure’s cinematographic innovations in early Hollywood?",
+        "answer": [
+          "Chiaroscuro influenced Cecil B. DeMille",
+          "Chiaroscuro lighting",
+          "Chiaroscuro inspired cinematic lighting techniques in early Hollywood"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 2,
+        "prompt": "Which Renaissance painting, inspired by the fall of Constantinople, influenced Hollywood's chiaroscuro lighting techniques?",
+        "answer": [
+          "The Last Judgment by Michelangelo",
+          "The Flagellation of Christ",
+          "\"The Resurrection of Christ by Piero della Francesca\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "history": 0.38,
+          "art": 0.62
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Renaissance painting, inspired by the fall of Constantinople, employed linear perspective to influence Hollywood's cinematic set design evolution?",
+        "answer": [
+          "The Gates of Hell by Rodin",
+          "Piero della Francesca's The Flagellation of Christ",
+          "\"The Battle of San Romano influenced cinematic design.\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "history": 0.38,
+          "art": 0.62
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the historical context of the Protestant Reformation influence the evolution of Baroque art techniques in cinematic storytelling?",
+        "answer": [
+          "Emphasized emotional expression and drama",
+          "No direct historical influence exists",
+          "Baroque art techniques evolved to reflect Protestant Reformation themes through dramatic realism and emotional intensity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "history": 0.47,
+          "art": 0.53
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the Counter-Reformation's influence on Baroque art manifest through chiaroscuro, dynamic compositions, and the interplay of religious symbolism with theatrical realism?",
+        "answer": [
+          "Enhanced emotional impact and spiritual engagement",
+          "Evoking intense spiritual drama and emotional piety",
+          "Baroque art reflected Counter-Reformation goals through dramatic realism, chiaroscuro, and symbolic narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.42,
+          "art": 0.58
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the Thirty Years' War's socio-political upheavals shape Baroque art’s allegorical representations of Catholic triumph and existential despair?",
+        "answer": [
+          "Emphasized dramatic tension and divine victory",
+          "Fueled dramatic allegories of faith and mortality",
+          "Catholic triumph and despair reflected Baroque art's dramatic response to war's upheavals"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_history_72809",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "history"
+    ],
+    "cross_domain_id": [
+      0,
+      6
+    ],
+    "topic_description": "The interplay between historical revolutions, modern democracy, and Andy Warhol’s reinterpretation of their visual symbolism to critique 20th-century consumerism through pop art",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artist, known for his Campbell's Soup Cans, was influenced by the same era as Benjamin Franklin's critique of taxation without representation? A. Pablo Picasso B. Andy Warhol C. Vincent van Gogh D. Claude Monet",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "history": 0.37,
+          "art": 0.63
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which event inspired Andy Warhol’s art and the Boston Tea Party? A. Industrial Revolution B. American Revolution C. French Revolution D. Renaissance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "history": 0.69,
+          "art": 0.31
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 3,
+        "prompt": "Which event helped shape Andy Warhol’s art and modern democracy? A. American Revolution B. Industrial Revolution C. Enlightenment D. French Revolution?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "history": 0.54,
+          "art": 0.46
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "Which historical period's revolutionary ideals influenced both Andy Warhol’s pop art and the rise of modern democratic governance? A. Renaissance B. Enlightenment C. Industrial Revolution D. Romantic Era?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "history": 0.61,
+          "art": 0.39
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "Which historical event's visual symbolism did Andy Warhol reinterpret in his art? A. American Revolution B. French Revolution C. Industrial Revolution D. Renaissance",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "history": 0.47,
+          "art": 0.53
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "Which historical movement’s visual motifs did Warhol use to critique 20th-century consumerism? A. Baroque B. Rococo C. Enlightenment D. Industrial Revolution",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "history": 0.47,
+          "art": 0.53
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 7,
+        "prompt": "Which historical period’s art and political ideologies did Warhol’s work most directly critique? A. Renaissance B. Enlightenment C. Industrial Revolution D. Romantic Era",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_art_history_41840",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "history"
+    ],
+    "cross_domain_id": [
+      0,
+      6
+    ],
+    "topic_description": "The interplay between art, historical events, and cultural shifts, focusing on how artists like Warhol and Picasso responded to economic changes, political tensions, and societal transformations through innovative techniques and thematic expressions",
+    "num_turns": 6,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Andy Warhol's work reflect the economic and cultural shifts of the 1960s in America? A. By critiquing industrialization B. By celebrating consumerism C. By rejecting modernism D. By promoting minimalism",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Andy Warhol’s use of color in his 1960s portraits reflect both artistic innovation and Cold War cultural tensions?",
+        "answer": [
+          "Vibrant colors symbolized consumerism and anxiety",
+          "Mass-produced color commodified Cold War icons",
+          "Vivid colors symbolized both artistic rebellion and Cold War anxieties"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.58,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.39 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the historical context of the Cuban Missile Crisis influence Warhol’s color choices in his 1962 Marilyn Monroe portraits?",
+        "answer": [
+          "No direct influence on color choices",
+          "It did not influence his color choices",
+          "Cuban Missile Crisis tension influenced Warhol's bold, contrasting colors"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "history": 0.44,
+          "art": 0.56
+        },
+        "theme_consistency_score": 0.57,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.34 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Warhol use silkscreen to show creativity and cultural concerns in the 1960s?",
+        "answer": [
+          "Mass-produced images critiqued consumer culture",
+          "Critiquing culture through mass-produced popular imagery",
+          "Warhol used silkscreen to mass-produce art, reflecting 1960s consumerism and cultural uniformity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "history": 0.41,
+          "art": 0.59
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "How did war influence Picasso’s art?",
+        "answer": [
+          "Inspired \"Guernica,\" reflecting war horrors",
+          "It provoked powerful anti-war masterpieces",
+          "War's devastation inspired Picasso’s Guernica, reflecting historical trauma through abstract art"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "history": 0.47,
+          "art": 0.53
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the fall of the Berlin Wall affect themes in German art?",
+        "answer": [
+          "Increased exploration of freedom and unity themes",
+          "Explored reunification, identity, and collective memory",
+          "Inspired themes of unity and freedom in art"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.31,
+        "domain_weights": {
+          "history": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.53
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.833
+  },
+  {
+    "scenario_id": "cross_art_history_51182",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "history"
+    ],
+    "cross_domain_id": [
+      0,
+      6
+    ],
+    "topic_description": "The artistic and historical analysis of Schindler's List, focusing on its cinematography, symbolism, and portrayal of Oskar Schindler's transformation against the backdrop of the Holocaust",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical event inspired the predominantly black-and-white Best Picture Oscar winner Schindler's List?",
+        "answer": [
+          "The Holocaust during World War II",
+          "The Holocaust",
+          "The Holocaust inspired Schindler's List"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "history": 0.71,
+          "art": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the artistic choice of black-and-white cinematography in Schindler's List reflect the historical gravity of the Holocaust?",
+        "answer": [
+          "Enhances emotional impact and historical authenticity",
+          "Created a stark, documentary-like reality",
+          "Black-and-white cinematography emphasized the stark, somber reality of the Holocaust"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.7,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.34 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the use of light and shadow in Schindler's List's cinematography symbolize both artistic innovation and historical suffering?",
+        "answer": [
+          "Contrasted moral clarity and human darkness",
+          "Stark chiaroscuro symbolized moral darkness, historical truth",
+          "Light and shadow in Schindler's List symbolized both artistic depth and historical tragedy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the historical context of World War II influence the artistic decision to focus on the girl in the red coat in Schindler's List?",
+        "answer": [
+          "Symbolizes innocence amidst horror",
+          "Symbolized Allied indifference to the Holocaust",
+          "Symbolized innocence amidst WWII's horrors, focusing attention"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross_art_history_82572",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "history"
+    ],
+    "cross_domain_id": [
+      0,
+      6
+    ],
+    "topic_description": "Andy Warhol’s art is analyzed for its reflection of economic, cultural, and historical shifts, showcasing his innovative techniques and unique portrayal of historical figures across different eras",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Andy Warhol’s art reflect the economic shifts during the era of Benjamin Franklin’s taxation debates?",
+        "answer": [
+          "Warhol's era did not overlap with Franklin's",
+          "It did not reflect that era",
+          "Warhol’s art mirrored consumerism amid Franklin’s tax debates"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.56,
+          "art": 0.44
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Andy Warhol’s use of color in his portraits reflect the cultural shifts during the American Revolutionary period?",
+        "answer": [
+          "Warhol was not active during that period",
+          "It did not reflect that historical period",
+          "Warhol’s bold colors mirrored revolutionary cultural vibrancy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "history": 0.68,
+          "art": 0.32
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Andy Warhol’s use of silkscreen techniques reflect both artistic innovation and historical commentary during the 1960s?",
+        "answer": [
+          "Mass-produced imagery critiquing consumer culture",
+          "Mass-produced art critiqued consumer culture",
+          "Warhol’s silkscreen techniques revolutionized art and critiqued consumer culture"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.47,
+          "art": 0.53
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Andy Warhol’s art show historical figures in a unique style?",
+        "answer": [
+          "Silkscreened, repetitive, colorful portraits",
+          "As mass-produced, colorful celebrity icons",
+          "Warhol used vibrant colors and repetitive silkscreen techniques to depict historical figures in a modern, pop art style"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.3,
+        "domain_weights": {
+          "history": 0.37,
+          "art": 0.63
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Andy Warhol’s portrayal of Mao Zedong combine artistic techniques with Cold War historical context?",
+        "answer": [
+          "Pop art style, political irony",
+          "Pop Art techniques commodified a communist propaganda icon",
+          "Warhol’s vibrant silkscreen of Mao fused Pop Art boldness with Cold War symbolism"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Warhol use color in his portraits to show creativity and culture?",
+        "answer": [
+          "Vibrant, contrasting colors to reflect personalities",
+          "Vibrant, non-naturalistic colors reflected consumer culture",
+          "Vivid colors reflected cultural icons and creativity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "history": 0.37,
+          "art": 0.63
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.833
+  },
+  {
+    "scenario_id": "cross_art_history_48712",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "history"
+    ],
+    "cross_domain_id": [
+      0,
+      6
+    ],
+    "topic_description": "The influence of historical events and religious contexts on the evolution of chiaroscuro in cinema and art, comparing Caravaggio’s Baroque Catholic style with Rembrandt’s Dutch Golden Age adaptation",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical event inspired the predominantly black-and-white cinematography in a recent Best Picture Oscar-winning film?",
+        "answer": [
+          "German Expressionist cinema",
+          "The Holocaust",
+          "The Holocaust inspired Schindler's List cinematography"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which 19th-century historical event inspired the chiaroscuro technique central to the film’s visual style?",
+        "answer": [
+          "Caravaggio's tenebrism influence",
+          "The Napoleonic Wars",
+          "The chiaroscuro technique was inspired by the Industrial Revolution"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the film’s visual style reflect Caravaggio’s chiaroscuro technique compared to Rembrandt’s?",
+        "answer": [
+          "High contrast, dramatic lighting, more theatrical",
+          "Harsh, dramatic contrasts over Rembrandt's soft light",
+          "Caravaggio’s chiaroscuro emphasizes stark contrasts, while Rembrandt’s uses softer gradients"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.28,
+          "art": 0.72
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the historical context of the Baroque period influence Caravaggio’s use of chiaroscuro in contrast to Rembrandt’s adaptation during the Dutch Golden Age?",
+        "answer": [
+          "Baroque drama versus Dutch realism influences",
+          "Catholic drama versus Protestant psychological introspection",
+          "Baroque drama shaped Caravaggio’s stark chiaroscuro; Dutch realism softened Rembrandt’s"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the political climate of the Counter-Reformation influence Caravaggio’s chiaroscuro compared to Rembrandt’s use during the Dutch Republic’s rise?",
+        "answer": [
+          "Catholic austerity versus Protestant individualism",
+          "Divine drama versus psychological introspection",
+          "Caravaggio’s chiaroscuro reflected Counter-Reformation drama, while Rembrandt’s aligned with Dutch Republic’s introspection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the Protestant Reformation’s impact on Dutch art markets influence Rembrandt’s chiaroscuro compared to Caravaggio’s Catholic patronage?",
+        "answer": [
+          "Protestantism encouraged Rembrandt's personal style exploration",
+          "Rembrandt's light revealed psychology; Caravaggio's divine drama",
+          "Dutch art markets' Protestant shift emphasized realism, influencing Rembrandt's subtler chiaroscuro compared to Caravaggio's dramatic Catholic patronage"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.42,
+          "art": 0.58
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_history_42703",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "history"
+    ],
+    "cross_domain_id": [
+      0,
+      6
+    ],
+    "topic_description": "The interplay of light and shadow in Baroque art, its historical inspirations, and its role in conveying religious, political, and emotional themes during 17th-century Europe’s turbulent era",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical event inspired the predominantly black-and-white visual style of Schindler's List?",
+        "answer": [
+          "Holocaust documentation and realism",
+          "The Holocaust",
+          "The Holocaust inspired Schindler's List visual style"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "history": 0.56,
+          "art": 0.44
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the use of light and shadow in Baroque art reflect the political climate of 17th-century Europe?",
+        "answer": [
+          "Emphasized drama, power, and control",
+          "Mirrored the era's political and religious conflict",
+          "Dramatic contrasts mirrored political tension and divine authority"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.45
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Caravaggio use light and shadow in his paintings?",
+        "answer": [
+          "Dramatic chiaroscuro, contrasting light and dark",
+          "With dramatic contrasts to create emotional intensity",
+          "Dramatic contrasts reflected Baroque style and Counter-Reformation themes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "history": 0.28,
+          "art": 0.72
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the Thirty Years' War affect Baroque artists' use of light?",
+        "answer": [
+          "Increased dramatic and emotional lighting",
+          "Amplified dramatic contrasts of light and shadow",
+          "Baroque artists emphasized dramatic light to reflect war's turmoil"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 1.0
+  }
+]

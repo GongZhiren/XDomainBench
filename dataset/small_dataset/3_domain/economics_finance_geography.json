@@ -1,0 +1,3044 @@
+[
+  {
+    "scenario_id": "cross3_economics_finance_geography_81825",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "Karachi's geographic location as Pakistan's principal Arabian Sea port and its economic policies shape its financial trade, competitiveness, and resilience compared to other regional ports",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Karachi's role as Pakistan's principal seaport on the Arabian Sea impact its economic growth and financial trade with neighboring regions?",
+        "answer": [
+          "Boosts trade and growth",
+          "Karachi's port boosts trade, GDP, and regional connectivity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.37,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Karachi's geographic location influence its financial trade routes and economic policies compared to Arabian Sea ports?",
+        "answer": [
+          "Strategic trade hub access",
+          "Karachi's strategic Arabian Sea location boosts trade, attracts investment, and shapes economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.33,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How do Karachi's geographic advantages and economic policies affect its financial trade competitiveness compared to Arabian Sea ports?",
+        "answer": [
+          "Enhanced strategic positioning",
+          "Karachi's strategic location, trade-friendly policies, and port infrastructure enhance its financial competitiveness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.41,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Karachi's geographic position influence its financial trade policies and economic resilience compared to Arabian Sea ports?",
+        "answer": [
+          "Strategic trade hub advantage",
+          "Karachi's strategic Arabian Sea location boosts trade, economic resilience, and financial policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.37,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Karachi's geographic location impact its financial trade policies and economic stability compared to Arabian Sea ports?",
+        "answer": [
+          "Enhanced trade, strategic location",
+          "Karachi's strategic Arabian Sea location boosts trade, stabilizes finance, and enhances economic growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.26,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.85
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_48132",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The influence of Myanmar's mountainous geography on its agricultural economy, financial policies, trade agreements, currency valuation, investment patterns, risk management, and sustainable development strategies in the context of global trade dynamics",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which Asian country, known for its mountainous geography and economic reliance on agriculture, uses the Kyat as its currency and has a finance system impacted by international trade sanctions?",
+        "answer": [
+          "Myanmar",
+          "Myanmar, with mountains, agriculture, and trade-sanctioned finance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.4,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Myanmar's mountainous regions affect its agricultural trade balance and financial policies?",
+        "answer": [
+          "Limits exports, influences policies",
+          "Mountainous regions limit arable land, reducing agricultural exports and worsening trade balance; financial policies adjust to fund imports"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.5,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How do Myanmar's mountainous regions influence its financial investment in sustainable economic development and global trade policies?",
+        "answer": [
+          "Increases infrastructure costs",
+          "Mountainous regions limit infrastructure, raising investment costs and shaping trade policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.42,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.84
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_75491",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The economic and geographic significance of cities with major ports, financial hubs, and proximity to rivers, focusing on their trade, GDP contributions, and financial resilience",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which city hosts a major financial hub, a professional basketball team, and is geographically significant as a port city? A. Boston B. New York C. Sheffield D. Los Angeles?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.3,
+          "finance": 0.42
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which city's port contributes most to its GDP, hosts a stock exchange, and is near a major river? A. Boston B. New York C. Sheffield D. Los Angeles?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.41,
+          "finance": 0.24
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "Which city's GDP benefits most from its port, hosts a stock exchange, and is geographically near a major river? A. Boston B. New York C. Sheffield D. Los Angeles?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.34,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 4,
+        "prompt": "Which city's stock exchange benefits most from its geographic location near a major river and its economic reliance on trade? A. Boston B. New York C. Sheffield D. Los Angeles?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.27,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 5,
+        "prompt": "Which city's economic growth is most influenced by its port, stock exchange, and proximity to a major river? A. Boston B. New York C. Sheffield D. Los Angeles",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.41,
+          "finance": 0.24
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 6,
+        "prompt": "Which city's financial district benefits most from geographic proximity to a major river and economic trade routes? A. Boston B. New York C. Sheffield D. Los Angeles?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.29,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 7,
+        "prompt": "Which city’s economic resilience is most supported by its geographic features, financial infrastructure, and trade-related economic policies? A. Boston B. New York C. Sheffield D. Los Angeles",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.36,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_85044",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The interplay between geographic trade routes, economic policies, and financial market stability in the Bay of Bengal’s largest economy, focusing on stock market impacts and regional trade dependencies",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country on the Bay of Bengal uses a stock exchange motto reflecting trust and borders nations influencing its trade policies?",
+        "answer": [
+          "Bangladesh",
+          "Myanmar uses \"Trust\" motto, borders China, Laos, Thailand, Bangladesh, Nepal"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.37,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which country on the Bay of Bengal has a trade policy influenced by neighboring nations and a stock exchange reflecting economic trust?",
+        "answer": [
+          "Bangladesh",
+          "Bangladesh reflects economic trust with regional trade influence"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.31,
+          "finance": 0.38
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "Which country on the Bay of Bengal has a stock exchange influenced by geographic trade routes and economic policies?",
+        "answer": [
+          "Bangladesh",
+          "Bangladesh’s Dhaka Stock Exchange is influenced by Bay of Bengal trade routes and economic policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.24,
+          "finance": 0.38
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Bay of Bengal country’s economic policies most influence its stock market and geographic trade dependencies?",
+        "answer": [
+          "India's economic policies",
+          "Bangladesh’s trade-dependent policies impact stock market and geography"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.41,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 5,
+        "prompt": "Which Bay of Bengal nation’s stock market reflects geographic trade route impacts, economic policy shifts, and financial market trends?",
+        "answer": [
+          "India's stock market",
+          "Bangladesh’s stock market reflects trade, policy, and trends"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.3,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_70585",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The interplay between geographic factors, economic policies, and financial strategies in the Bay of Bengal region, focusing on monsoon impacts and risk management for sustainable economic resilience",
+    "num_turns": 3,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the economic policy of the country from Step 1 influence its stock exchange's performance and regional trade dynamics?",
+        "answer": [
+          "Affects investment and trade",
+          "Economic policy drives stock exchange performance and shapes regional trade dynamics through fiscal measures, market liquidity, and geographic trade routes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.43,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the geography of the Bay of Bengal region impact the financial performance and economic policies of the country identified in Step 1?",
+        "answer": [
+          "Enhances trade, influences policies",
+          "Bay of Bengal's geography boosts trade, stabilizes currency, and attracts investments"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.41,
+          "finance": 0.21
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "What economic policies are most effective in mitigating financial losses caused by monsoon-related geographic disruptions in the Bay of Bengal region?",
+        "answer": [
+          "Infrastructure investment, insurance subsidies",
+          "Implement adaptive fiscal policies, insure high-risk zones, and invest in resilient infrastructure"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.48,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_36246",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The interplay of geopolitics, trade economics, and geographic factors in the Bay of Bengal, focusing on Chinese investment, regional tensions, and their impact on financial stability and strategic alliances",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country on the Bay of Bengal's eastern coast, known for its strategic trade routes and influenced by both Chinese investment and Hezbollah's regional activities, borders Bangladesh and Thailand?",
+        "answer": "Myanmar",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.42,
+          "finance": 0.19
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Chinese investment in the Bay of Bengal's eastern coast impact trade route economics, financial stability, and geopolitical geography?",
+        "answer": [
+          "Enhances trade, geopolitical influence",
+          "Boosts trade efficiency, stabilizes regional finance, reshapes geopolitical influence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.17,
+          "economics": 0.51,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How do geopolitical tensions in the Bay of Bengal affect trade economics, financial investments, and regional geographic strategies?",
+        "answer": [
+          "Disrupts trade, investment stability",
+          "Geopolitical tensions disrupt trade routes, deter investments, and reshape strategic alliances"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "geography": 0.43,
+          "economics": 0.31,
+          "finance": 0.26
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How do financial investments in Bay of Bengal ports influence economic growth and geographic trade route dominance?",
+        "answer": [
+          "Boosts growth, enhances dominance",
+          "Boosts trade, attracts investments, enhances regional connectivity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.32,
+          "finance": 0.4
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How might increased economic competition in the Bay of Bengal affect financial investment patterns and regional geographic alliances?",
+        "answer": [
+          "Boosts investment, shifts alliances",
+          "Increased competition may shift investments and strengthen regional alliances"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.46,
+          "finance": 0.26
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "How do geographic chokepoints in the Bay of Bengal affect financial risk assessments and economic trade balances?",
+        "answer": [
+          "Increases trade and risk costs",
+          "Chokepoints raise trade costs, increase financial risks, and disrupt economic balances"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.3,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 7,
+        "prompt": "How might economic policies in the Bay of Bengal region influence financial investments and geographic infrastructure development?",
+        "answer": [
+          "Boost investment and infrastructure development",
+          "Bay of Bengal economic policies can boost investments and infrastructure by leveraging regional trade agreements, attracting foreign capital through stable financial regulations, and enhancing connectivity via strategic geographic development projects"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.46,
+          "finance": 0.25
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.286
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_12937",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The economic integration initiated by the Treaties of Rome and its impact on financial systems, trade routes, regional disparities, and urban development in Europe",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What is the capital city where the Treaties of Rome were signed, establishing the European Economic Community?",
+        "answer": "Rome, Italy",
+        "task_type": "factual",
+        "difficulty": 0.24,
+        "domain_weights": {
+          "geography": 0.7,
+          "economics": 0.19,
+          "finance": 0.11
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the economic policies established in the Treaties of Rome influence financial systems and geographic trade routes in Europe?",
+        "answer": [
+          "Boosted trade, integrated markets",
+          "Established common market, unified financial regulations, and optimized trade routes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.33,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the economic integration from the Treaties of Rome alter financial regulations and reshape trade flows across European regions?",
+        "answer": [
+          "Harmonized regulations, increased trade",
+          "Economic integration harmonized financial rules, boosting trade across European regions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.34,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the economic integration from the Treaties of Rome influence the relocation of financial hubs and alter geographic trade route efficiencies in Europe?",
+        "answer": [
+          "Boosted trade, shifted hubs",
+          "Boosted economic integration, shifted financial hubs, optimized trade routes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.36,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the economic integration from the Treaties of Rome affect the geographic distribution of financial services and regional economic disparities in Europe?",
+        "answer": [
+          "Increased financial centralization",
+          "Centralized financial hubs reduced regional disparities post-integration"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.41,
+          "economics": 0.33,
+          "finance": 0.26
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How did post-Treaties of Rome economic policies affect geographic shifts in financial centers and regional GDP disparities?",
+        "answer": [
+          "Increased financial centralization, regional disparities",
+          "Economic integration post-Rome shifted financial hubs, widened regional GDP gaps"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.39,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 7,
+        "prompt": "How did geographic relocation of financial hubs post-Treaties of Rome alter regional economic resilience and investment flows in Europe?",
+        "answer": [
+          "Boosted investment, enhanced resilience",
+          "Relocation boosted economic resilience, redirected investment flows, and reshaped geographic financial hubs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.42,
+          "finance": 0.24
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.286
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_23961",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The economic and geographic factors influencing the financial strategies, trade relationships, and GDP growth of the country that left the Commonwealth in 1949 to become a republic and later joined the European Economic Community",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country, geographically located in Europe, left the Commonwealth to become a republic in 1949 and later joined the European Economic Community established by the Treaty of Rome?",
+        "answer": [
+          "Ireland",
+          "Ireland joined the EEC after leaving the Commonwealth in 1949"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.41,
+          "economics": 0.37,
+          "finance": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which European country's GDP growth was influenced by its geographic location and financial investments after leaving the Commonwealth in 1949?",
+        "answer": [
+          "Ireland",
+          "Ireland's GDP growth benefited from its Atlantic location and foreign investments"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.35,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How did geographic location influence the financial investment strategies and economic policies of the country that left the Commonwealth in 1949?",
+        "answer": [
+          "Focused on trade diversification",
+          "Ireland's coastal location influenced trade-focused economic policies and finance strategies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.29,
+          "finance": 0.4
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How did geographic location and financial investments impact the economic policies of the country that left the Commonwealth in 1949?",
+        "answer": [
+          "Promoted economic independence",
+          "Ireland's coastal location, trade investments, and export-focused policies drove economic shifts after leaving the Commonwealth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.29,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 5,
+        "prompt": "How did geographic trade routes influence the financial investments and economic growth of the country that left the Commonwealth in 1949?",
+        "answer": [
+          "Boosted trade and investment",
+          "Ireland's Atlantic trade routes boosted financial investments and economic growth post-1949"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.16,
+          "economics": 0.35,
+          "finance": 0.49
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 6,
+        "prompt": "How did geographic proximity to major economies influence the financial strategies and economic policies of the country that left the Commonwealth in 1949?",
+        "answer": [
+          "Adopted trade-focused policies",
+          "Proximity to major economies guided financial strategies and economic policies post-1949"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.36,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 7,
+        "prompt": "How did geographic isolation and financial constraints shape the economic resilience of the country that left the Commonwealth in 1949?",
+        "answer": [
+          "Limited economic growth potential",
+          "Geographic isolation limited trade, financial constraints hindered investment, fostering economic resilience through self-reliance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.35,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 7,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_52975",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The impact of Otto von Bismarck's economic policies and unification of Germany on the Ruhr Valley's financial growth, trade routes, market resilience, and global economic adaptability",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Otto von Bismarck's economic policies and unification of Germany influence the financing of infrastructure in regions like the Ruhr Valley?",
+        "answer": [
+          "Boosted industrial investment",
+          "Bismarck's policies boosted Ruhr Valley's industrial financing through economic unification and geographic focus"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.1,
+          "economics": 0.53,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's economic reforms impact Ruhr Valley's financial growth and geographic trade routes?",
+        "answer": [
+          "Boosted industrialization and trade",
+          "Boosted coal-steel trade, attracted investments, expanded Rhine-Ruhr routes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.39,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck's economic reforms influence Ruhr Valley's financial investment patterns and geographic trade accessibility?",
+        "answer": [
+          "Boosted investment, improved trade access",
+          "Bismarck's reforms boosted Ruhr Valley's coal exports and attracted global financial investment"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.28,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck's trade policies impact Ruhr Valley's financial resilience and geographic market reach?",
+        "answer": [
+          "Enhanced resilience, expanded markets",
+          "Bismarck's tariffs boosted Ruhr's finance, expanded markets, and secured regional dominance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.26,
+          "finance": 0.42
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck's legacy shape Ruhr Valley's financial strategies, geographic trade routes, and economic adaptability in global markets?",
+        "answer": [
+          "Industrialization and protectionism policies",
+          "Ruhr Valley's coal-driven finance strategies adapted globally via Bismarck's industrial policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.39,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_72446",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "Myanmar's mountainous geography and its impact on trade deficits, currency valuation, economic policies, foreign investment, and financial sector reliance on international aid",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which Asian country, known for its mountainous terrain and significant trade deficits, uses the Kyat as its official currency?",
+        "answer": [
+          "Myanmar",
+          "Myanmar, with mountains and trade deficits, uses Kyat"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.43,
+          "economics": 0.26,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Myanmar's mountainous terrain affect its economic policies, currency valuation, and trade routes?",
+        "answer": [
+          "Restricts trade, influences policies",
+          "Mountainous terrain limits trade routes, inflates currency valuation, and shapes protectionist economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.43,
+          "finance": 0.24
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Myanmar's mountainous geography influence its financial sector's reliance on international aid and trade policies?",
+        "answer": [
+          "Increases dependency on aid",
+          "Myanmar's mountains limit trade routes, increasing reliance on aid and shaping financial policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.46,
+          "economics": 0.29,
+          "finance": 0.25
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_48736",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The interplay between geographic, economic, and financial factors in a Bay of Bengal nation, focusing on stock exchange dynamics, trade balance, maritime reliance, global trade risks, monsoon impacts, and investment strategies",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the country’s GDP growth rate influence its stock exchange performance and regional trade dynamics?",
+        "answer": [
+          "Boosts stocks, enhances trade",
+          "GDP growth boosts stock exchange and regional trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.17,
+          "economics": 0.51,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the country’s trade balance, influenced by its GDP growth and geographic location, affect investor confidence in its stock exchange?",
+        "answer": [
+          "Boosts investor confidence",
+          "Trade balance, GDP growth, and geographic location shape investor confidence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.4,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the country's geographic position on the Bay of Bengal impact its financial sector’s reliance on maritime trade and economic stability?",
+        "answer": [
+          "Increases maritime trade dependency",
+          "Bay of Bengal location boosts maritime trade, stabilizes economy, and strengthens financial sector reliance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.4,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the country's geographic proximity to major shipping routes influence its financial sector's exposure to global economic cycles and trade financing risks?",
+        "answer": [
+          "Increases trade financing risks",
+          "Proximity boosts trade financing risks and economic cycle exposure"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.33,
+          "finance": 0.42
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How does geographic access to the Bay of Bengal affect financial investment flows and economic diversification strategies?",
+        "answer": [
+          "Enhances trade, attracts investment",
+          "Bay of Bengal access boosts trade, attracts investments, diversifies economies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.27,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_14204",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The interplay between geographic factors, economic policies, and financial dynamics in the Bay of Bengal region, focusing on trade routes, tariffs, monsoon patterns, and their collective impact on markets and resilience",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does a shift in trade tariffs impact financial markets and geographic trade routes in the Bay of Bengal region?",
+        "answer": [
+          "Redistributes trade, affects markets",
+          "Tariff shifts alter trade flows, impact regional GDP, and reroute shipping lanes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.35,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 2,
+        "prompt": "How do geographic chokepoints in the Bay of Bengal affect financial risk assessments and economic trade balances?",
+        "answer": [
+          "Increases trade costs, risks",
+          "Chokepoints raise trade costs, inflate financial risks, and skew economic balances"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.27,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How do geographic disruptions in the Bay of Bengal influence financial liquidity and economic policy adjustments?",
+        "answer": [
+          "Increases policy response needs",
+          "Geopolitical tensions disrupt trade, tightening liquidity and prompting policy shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.24,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How do economic policies in Bay of Bengal nations adapt to geographic trade route shifts and financial market pressures?",
+        "answer": [
+          "Adjust policies, enhance connectivity",
+          "Bay of Bengal nations adjust policies by leveraging geographic trade routes, stabilizing financial markets, and fostering economic integration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.4,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_41406",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The impact of geographic location, economic policies, and financial reforms on capital cities' GDP growth, trade balance, and economic resilience after joining the European Economic Community",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which capital city, known for its early abolition of capital punishment, was crucial in signing the treaties that established the European Economic Community?",
+        "answer": [
+          "Rome, Italy",
+          "Rome, known for early abolition of capital punishment, signed the treaties"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.19,
+          "economics": 0.53,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which capital city's GDP growth was most influenced by its geographic location and financial reforms after joining the European Economic Community?",
+        "answer": [
+          "Dublin, Ireland",
+          "Dublin's GDP growth benefited from its coastal location and financial reforms after joining the EEC"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.15,
+          "economics": 0.49,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "Which capital city's economic policies, influenced by its geographic location and financial reforms, most significantly impacted its GDP growth after joining the European Economic Community?",
+        "answer": [
+          "Dublin, Ireland",
+          "Dublin's GDP surged post-EEC via trade, tax reforms, and Atlantic access"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.41,
+          "finance": 0.24
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "Which capital city's financial reforms, driven by its geographic location and economic policies, most effectively attracted foreign direct investment after joining the European Economic Community?",
+        "answer": [
+          "Dublin, Ireland",
+          "Dublin's reforms, location, and policies attracted FDI post-EEC"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.23,
+          "economics": 0.43,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "Which capital city's trade balance improved most due to its geographic location, economic integration, and financial market reforms after joining the European Economic Community?",
+        "answer": [
+          "Dublin, Ireland",
+          "Dublin's trade balance improved most due to its location, integration, and reforms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.4,
+          "finance": 0.18
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "Which capital city's geographic location most enhanced its financial market liquidity and economic resilience after European Economic Community membership?",
+        "answer": [
+          "London, United Kingdom",
+          "London's location boosted liquidity and resilience post-EEC"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.33,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.833
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_83845",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The interplay between a major Mediterranean port city's geographic location, financial infrastructure, and economic policies in shaping its trade dominance, resilience, and adaptability to global market shifts",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which economic and financial hub on the Mediterranean Sea is a key port city in southern Europe?",
+        "answer": [
+          "Barcelona, Spain",
+          "Barcelona"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.44,
+          "finance": 0.17
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the financial infrastructure of a major Mediterranean port city influence its economic resilience and geographic trade dominance?",
+        "answer": [
+          "Enhances trade and stability",
+          "Mediterranean port's financial hubs boost trade dominance, economic resilience via global connectivity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.3,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a Mediterranean port city's economic policy balance financial growth with geographic trade constraints?",
+        "answer": [
+          "Strategic infrastructure investments",
+          "Balances trade routes, invests in port infrastructure, and fosters financial hubs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.39,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the geographic location of a Mediterranean port city influence its financial policy and economic trade networks?",
+        "answer": [
+          "Enhances trade, attracts investment",
+          "Mediterranean port cities leverage geographic centrality to enhance trade networks and financial policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.42,
+          "finance": 0.24
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 5,
+        "prompt": "How does a Mediterranean port city's geographic trade routes impact its financial stability and economic policy adaptation?",
+        "answer": [
+          "Enhances trade, economic resilience",
+          "Mediterranean port city thrives on trade routes, boosting financial stability and adaptive economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.36,
+          "finance": 0.25
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 6,
+        "prompt": "How does a Mediterranean port city's economic policy adapt to geographic trade shifts and financial market pressures?",
+        "answer": [
+          "Adjusting trade and fiscal policies",
+          "Adapts by diversifying trade routes, leveraging financial tools, and optimizing port geography"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.38,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_67905",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The Treaty of Rome's economic and financial policies and their impact on European trade, regional development, geographic disparities, urbanization, migration, and wealth distribution",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What international agreement, signed in Rome, established the European Economic Community and significantly impacted global trade?",
+        "answer": [
+          "Treaty of Rome 1957",
+          "Treaty of Rome established EEC, impacting global trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.44,
+          "finance": 0.21
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Treaty of Rome's economic policies influence financial systems and regional development in Europe?",
+        "answer": [
+          "Promoted integration, boosted growth",
+          "Integrated economic policies boosted financial systems and regional cohesion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.2,
+          "economics": 0.45,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the Treaty of Rome's financial reforms affect regional economic disparities and geographic development patterns in Europe?",
+        "answer": [
+          "Reduced regional disparities",
+          "Reduced disparities, boosted development in peripheral regions through financial integration"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.44,
+          "economics": 0.26,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the Treaty of Rome's economic policies influence financial integration and geographic specialization in Europe?",
+        "answer": [
+          "Boosted trade and specialization",
+          "Fostered economic unity, financial interdependence, and regional specialization"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.17,
+          "economics": 0.49,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the Treaty of Rome's financial policies impact economic growth and geographic urbanization patterns in Europe?",
+        "answer": [
+          "Boosted economic integration, urbanization",
+          "Boosted integration, trade, and urban hubs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.14,
+          "economics": 0.48,
+          "finance": 0.38
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the Treaty of Rome's financial policies influence geographic migration patterns and regional economic resilience in Europe?",
+        "answer": [
+          "Boosted regional economic integration",
+          "Integrated policies boosted migration, diversified economies, and strengthened regional resilience"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.34,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 7,
+        "prompt": "How might the Treaty of Rome's economic and financial policies affect geographic disparities in wealth distribution across Europe?",
+        "answer": [
+          "Reduce regional inequalities",
+          "Integrated policies may reduce disparities through trade and investment"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.38,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.571
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_29015",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The influence of a Bay of Bengal nation's geographic location on its economic trade policies, financial stability, risk management, and resilience to disruptions",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the country from Step 1's geographic location influence its economic trade policies and financial stability?",
+        "answer": [
+          "Shapes trade routes, stability",
+          "Geographic location shapes trade routes, economic policies, and financial stability through access to markets and resources"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.19,
+          "economics": 0.39,
+          "finance": 0.42
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the country's location on the Bay of Bengal affect its financial trade routes and economic policies?",
+        "answer": [
+          "Enhances maritime trade access",
+          "Bay of Bengal location boosts maritime trade, attracts investments, and shapes economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.39,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the country's economic policy, influenced by its Bay of Bengal location, affect its foreign investment and trade balance?",
+        "answer": [
+          "Boosts trade and investment",
+          "Bay of Bengal location boosts trade, attracts foreign investment through economic policy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.1,
+          "economics": 0.49,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the country's Bay of Bengal location impact its financial risk management and economic trade diversification?",
+        "answer": [
+          "Enhances trade, reduces risks",
+          "Bay of Bengal location enhances trade diversification, reduces financial risk through strategic maritime access"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.23,
+          "economics": 0.36,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "What financial instruments are most influenced by the country's Bay of Bengal location and its economic trade policies?",
+        "answer": [
+          "Maritime shipping stocks",
+          "Maritime trade bonds and port infrastructure funds"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.2,
+          "economics": 0.33,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_35205",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The influence of a European capital's geographic centrality and financial market strength on its role in shaping global economic policies, trade agreements, and resilience during crises",
+    "num_turns": 6,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European capital, formed by merging two towns along a river, hosted the signing of treaties creating the European Economic Community?",
+        "answer": [
+          "Rome, Italy",
+          "Rome, formed by merging towns along the Tiber River, hosted the EEC treaties"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.19,
+          "economics": 0.58,
+          "finance": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the geographic location of a European capital, known for economic treaties, impact its role in global financial markets?",
+        "answer": [
+          "Enhances financial influence",
+          "Strategic location boosts treaty-driven economic influence and financial market access"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.12,
+          "economics": 0.46,
+          "finance": 0.42
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the economic influence of a European capital, shaped by its geographic location and financial markets, affect global trade policies?",
+        "answer": [
+          "Influences trade agreements",
+          "Strategic location and financial hubs amplify trade policy influence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.45,
+          "finance": 0.26
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the geographic location of a European capital, known for economic treaties, influence its financial institutions' global trade policies?",
+        "answer": [
+          "Enhances strategic trade advantages",
+          "Strategic location boosts trade policy influence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.35,
+          "finance": 0.26
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the economic policy of a European capital, influenced by its geographic centrality and financial market strength, impact regional trade agreements?",
+        "answer": [
+          "Enhances trade agreement efficiency",
+          "Centrally-located capitals with strong financial markets negotiate favorable trade agreements"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.36,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "What impact does the geographic location of a European capital have on its financial institutions' ability to influence global economic policies?",
+        "answer": [
+          "Minimal to moderate impact",
+          "Proximity to global financial hubs enhances influence"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.25,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.833
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_79518",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "Thailand's geographic location, shared currency with Burma, and financial infrastructure influence its trade policies and economic impact on regional trade balances and currency stability in Southeast Asia",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which Asian country, bordered by Laos, Cambodia, and Malaysia, uses a currency that is also shared with Burma?",
+        "answer": [
+          "Thailand and Burma",
+          "Thailand uses the Baht, shared with Burma, and borders Laos, Cambodia, Malaysia"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.46,
+          "economics": 0.25,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the shared currency between Thailand and Burma impact trade balances within Southeast Asia?",
+        "answer": [
+          "No shared currency exists",
+          "Shared currency boosts trade, reduces costs, and integrates Southeast Asian markets"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.51,
+          "finance": 0.24
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Thailand's geographic location influence its financial trade policies with neighboring countries using the shared currency?",
+        "answer": [
+          "Thailand does not use shared currency",
+          "Thailand's location boosts trade with neighbors using shared currency"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.29,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Thailand's geographic position affect its economic policies regarding shared currency trade with Laos and Cambodia?",
+        "answer": [
+          "Facilitates regional trade cooperation",
+          "Thailand's geographic centrality boosts trade efficiency, influencing economic policies for shared currency stability with Laos and Cambodia"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.4,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Thailand's financial infrastructure, influenced by its geography and economic policies, affect regional currency stability?",
+        "answer": [
+          "Promotes regional currency stability",
+          "Thailand's geography-driven trade hubs and economic policies stabilize regional currency through robust financial infrastructure"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.29,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Thailand's economic policy, influenced by its geographic location and financial infrastructure, impact regional trade balances?",
+        "answer": [
+          "Enhances regional trade surplus",
+          "Thailand's strategic location and financial infrastructure boost exports, improving trade balances"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.4,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_82049",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The impact of geographic factors—such as wealth distribution, trade routes, and resource allocation—on financial markets, economic policies, investment strategies, and stability",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the geographic distribution of wealth influence financial markets and economic policies?",
+        "answer": [
+          "Shapes investment and policy",
+          "Wealth distribution affects market stability and policy decisions globally"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.33,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do geographic wealth disparities affect economic growth and financial investment strategies?",
+        "answer": [
+          "Influences investment decisions",
+          "Geographic wealth disparities drive economic growth unevenly, shape financial investment strategies toward high-potential regions, and reflect geographic resource distribution impacts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.39,
+          "finance": 0.26
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How do geographic wealth disparities influence economic growth and financial investment strategies?",
+        "answer": [
+          "Drive targeted investments",
+          "Geographic wealth disparities drive economic growth and shape financial investment strategies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.11,
+          "economics": 0.52,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 4,
+        "prompt": "How do geographic trade routes impact financial investment patterns and economic stability?",
+        "answer": [
+          "Influences investment flows, stability",
+          "Trade routes shape investment flows and economic stability globally"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.4,
+          "economics": 0.33,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How do geographic resource distributions influence economic policies and financial risk assessments?",
+        "answer": [
+          "Shapes policy, alters risks",
+          "Resource distribution shapes economic policies and financial risk assessments globally"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.39,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_14523",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "How a Bay of Bengal country's geographic location and trade routes influence its financial markets, economic policies, and global trade impact",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does a country on the Bay of Bengal leverage its geographic position to enhance trade policies and impact global financial markets?",
+        "answer": [
+          "Strategic maritime trade routes",
+          "Bay of Bengal nations use strategic ports to boost trade, attract investments, and stabilize regional markets"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.43,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 2,
+        "prompt": "How does a Bay of Bengal country's geographic trade route influence its economic policies and financial market stability?",
+        "answer": [
+          "Enhances trade, stabilizes markets",
+          "Trade routes boost GDP, stabilize currency, and link markets"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.44,
+          "finance": 0.23
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How does geographic proximity to Bay of Bengal trade routes affect a country's financial investment patterns and economic resilience?",
+        "answer": [
+          "Enhances investment, boosts resilience",
+          "Proximity boosts trade, attracts investments, and stabilizes economies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.34,
+          "finance": 0.38
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Bay of Bengal country’s geographic location most significantly impacts its financial risk management strategies and economic trade balance?",
+        "answer": [
+          "Bangladesh",
+          "Bangladesh’s location impacts trade and financial risk strategies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.26,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_74623",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The interplay between Connecticut's 19th-century geography, economic policies, and financial markets, focusing on trade routes, market stability, liquidity, resilience, and integration",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Connecticut's economic policies influence financial markets and geographical trade routes in the 19th century?",
+        "answer": [
+          "Boosted maritime trade routes",
+          "Connecticut's protectionist policies boosted local finance and redirected trade routes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.16,
+          "economics": 0.51,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Connecticut's trade route geography in the 19th century impact its financial market stability and economic policy decisions?",
+        "answer": [
+          "Enhanced economic stability",
+          "Connecticut's river access boosted trade, stabilized markets, and guided economic policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.51,
+          "finance": 0.25
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Connecticut's 19th-century geography affect its financial market liquidity and economic trade policies?",
+        "answer": [
+          "Enhanced port accessibility, trade",
+          "Connecticut's rivers and ports boosted trade, enhancing market liquidity and economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.37,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Connecticut's 19th-century financial market reliance on coastal geography shape its economic resilience during trade disruptions?",
+        "answer": [
+          "Enhanced maritime trade adaptability",
+          "Coastal geography enabled diversified trade, stabilizing finance and economy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.36,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Connecticut's 19th-century coastal geography influence its financial market integration and economic trade balances?",
+        "answer": [
+          "Enhanced trade and integration",
+          "Connecticut's coastal geography facilitated financial market integration and trade balances through accessible ports"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.33,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_11033",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The interplay between Karachi's geographic location, its role as a principal seaport, and the resulting impacts on financial trade, economic policies, and regional geopolitical significance",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Karachi's role as Pakistan's principal seaport impact its economic growth, financial trade activities, and regional geopolitical significance?",
+        "answer": [
+          "Boosts trade, economic significance",
+          "Karachi's port drives economic growth, financial trade, and regional geopolitical importance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "geography": 0.23,
+          "economics": 0.47,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Karachi's geographic location influence its financial trade dominance and economic policy challenges?",
+        "answer": [
+          "Strategic port, trade facilitation",
+          "Karachi's port geography boosts trade, attracts finance, but strains economic policy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.31,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Karachi's geographic proximity to major shipping routes affect its financial trade volume and economic policy decisions?",
+        "answer": [
+          "Boosts trade volume, influences policy decisions",
+          "Karachi's location boosts trade, attracts investment, and shapes economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.39,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Karachi's geographic position influence its financial trade policies and economic stability?",
+        "answer": [
+          "Enhances trade, economic growth",
+          "Karachi's port geography boosts trade, stabilizes finance, and strengthens economics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.25,
+          "finance": 0.4
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Karachi's economic policy adapt to geographic trade route shifts and financial market pressures?",
+        "answer": [
+          "Adjusting trade and fiscal policies",
+          "Karachi adjusts trade routes via port upgrades, financial reforms, and regional connectivity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.56,
+          "finance": 0.19
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "What geographic factors most significantly impact Karachi's financial trade policies and economic growth potential?",
+        "answer": [
+          "Port location, trade routes",
+          "Port access, trade routes, and urban density drive Karachi's economic and financial policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.3,
+          "finance": 0.25
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "How do geographic trade routes influence Karachi's financial policy adjustments and economic resilience?",
+        "answer": [
+          "Enhances trade flexibility",
+          "Karachi's port geography drives trade-dependent financial policies and economic adaptability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.49,
+          "economics": 0.25,
+          "finance": 0.26
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 8,
+        "prompt": "How do geographic chokepoints affect Karachi's financial trade balances and economic policy adjustments?",
+        "answer": [
+          "Influences trade and policy adjustments",
+          "Chokepoints disrupt trade, strain finances, and prompt policy shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.39,
+          "finance": 0.22
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 9,
+        "prompt": "How do geographic trade hubs impact Karachi's financial stability and economic policy adaptation?",
+        "answer": [
+          "Enhances stability, policy flexibility",
+          "Geographic trade hubs boost Karachi's financial stability and adapt economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.47,
+          "economics": 0.28,
+          "finance": 0.25
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 7,
+    "open_world_ratio": 0.778
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_55132",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The interplay between geographic features, economic policies, and financial markets in the Bay of Bengal region, focusing on trade routes, bond market liquidity, and foreign investment influences",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do geographic trade routes in the Bay of Bengal influence bond market liquidity and economic policy effectiveness?",
+        "answer": [
+          "Enhances liquidity, policy impact",
+          "Trade routes boost liquidity, aiding policy transmission"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.37,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 2,
+        "prompt": "How do geographic features of the Bay of Bengal affect the cost of capital for regional economic development projects?",
+        "answer": [
+          "Increases infrastructure costs",
+          "Bay of Bengal's geography increases project risks, raising cost of capital"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.29,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "What economic indicators most influence foreign investment in the Bay of Bengal's coastal regions? A. GDP growth rate B. Exchange rate stability C. Trade balance D. Inflation rate?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.16,
+          "economics": 0.55,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "How do geographic chokepoints in the Bay of Bengal impact regional equity market volatility and economic trade balances?",
+        "answer": [
+          "Increases volatility, affects trade balance",
+          "Chokepoints increase trade costs, raising equity volatility and worsening trade balances"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.35,
+          "finance": 0.4
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the economic impact of geographic features in the Bay of Bengal influence regional financial market liquidity and trade policies?",
+        "answer": [
+          "Enhances trade, improves liquidity",
+          "Bay of Bengal's geography boosts trade, liquidity via economic corridors"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.13,
+          "economics": 0.47,
+          "finance": 0.4
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_95048",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "Seoul's strategic geographic location and its impact on economic policies, financial market accessibility, trade agreements, investment flows, regulatory frameworks, risk management, and resilience in global crises",
+    "num_turns": 7,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which Asian city, connected to global trade routes via Incheon International Airport, benefits economically from its strategic geographic location and financial hub status?",
+        "answer": "Seoul, South Korea",
+        "task_type": "factual",
+        "difficulty": 0.2,
+        "domain_weights": {
+          "geography": 0.49,
+          "economics": 0.27,
+          "finance": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Seoul's geographic location influence its economic policies and financial market accessibility?",
+        "answer": [
+          "Enhances regional trade connectivity",
+          "Seoul's location boosts trade, attracts investors, and stabilizes markets"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.19,
+          "economics": 0.45,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Seoul's geographic proximity to major Asian markets impact its financial regulations and trade policies?",
+        "answer": [
+          "Promotes trade liberalization",
+          "Seoul's proximity boosts trade, shapes financial rules, and aligns economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.24,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Seoul's geographic location influence its economic trade agreements and financial investment flows?",
+        "answer": [
+          "Enhances regional trade access",
+          "Seoul's location boosts trade, attracts finance, and links global markets"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.3,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "What financial strategies does Seoul implement to leverage its geographic position for economic growth?",
+        "answer": [
+          "Trade hubs, foreign investment incentives",
+          "Seoul fosters trade hubs, invests in tech finance, and leverages its Asia-Pacific location for growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.28,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Seoul's geographic location affect its financial risk management strategies in international trade?",
+        "answer": [
+          "Enhanced logistical risk assessment",
+          "Seoul's location drives trade risk strategies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.25,
+          "finance": 0.4
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 7,
+        "prompt": "How does Seoul's geographic location influence its financial institutions' economic resilience in global crises?",
+        "answer": [
+          "Strategic regional connectivity",
+          "Seoul's strategic location boosts financial resilience through trade and economic adaptability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.44,
+          "economics": 0.29,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.571
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_43427",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The interplay between the Bay of Bengal's geographic features, trade routes, and climate patterns, and their influence on economic policies, financial trust, and market stability in coastal nations",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which financial hub in the Bay of Bengal region, known for its economic policies and geographic trade routes, influences global market trust through verbal agreements?",
+        "answer": [
+          "Singapore",
+          "Singapore influences trust via verbal agreements, leveraging economic policies, financial expertise, and strategic Bay of Bengal routes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.35,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the geographic location of the Bay of Bengal's financial hub impact its economic policies and global market trust?",
+        "answer": [
+          "Enhances international trade relations",
+          "Strategic location boosts trade, attracts investment, and stabilizes policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.32,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the Bay of Bengal's geographic trade routes influence financial trust and economic policy adaptation in its coastal nations?",
+        "answer": [
+          "Enhances economic cooperation",
+          "Bay of Bengal trade routes boost coastal nations' economic policy adaptation and financial trust through geography-driven commerce"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.27,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How do geographic trade winds in the Bay of Bengal influence economic policy adjustments and financial market stability in coastal regions?",
+        "answer": [
+          "Adjusts agricultural, trade policies",
+          "Trade winds boost coastal trade, stabilizing markets and adjusting policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.4,
+          "finance": 0.21
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_46289",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The impact of Otto von Bismarck's financial and economic strategies on European geopolitical dynamics, trade, connectivity, regional disparities, and long-term investment patterns",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Otto von Bismarck's economic policies and financing of the German unification impact the geopolitical landscape of Europe?",
+        "answer": [
+          "Strengthened German power",
+          "Bismarck's tariffs and war funds unified Germany, shifting European power"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.14,
+          "economics": 0.45,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's financing of railways influence economic integration and geographic connectivity in Europe?",
+        "answer": [
+          "Boosted economic and geographic integration",
+          "Railways boosted trade, unified markets, and connected regions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.17,
+          "economics": 0.44,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck's financial strategies affect trade routes and economic zones in Europe?",
+        "answer": [
+          "Strengthened economic unity",
+          "Bismarck's tariffs boosted German industries, altered European trade routes, and reshaped economic zones"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.17,
+          "economics": 0.47,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck's financial policies alter economic trade balances and geographic market access in Europe?",
+        "answer": [
+          "Improved trade, expanded markets",
+          "Bismarck's tariffs boosted German industries, shifted trade balances, and expanded Central European market access"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.32,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck's financial reforms impact regional economic disparities and geographic investment patterns in Europe?",
+        "answer": [
+          "Reduced regional disparities",
+          "Bismarck's reforms reduced disparities, redirected investments regionally"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.43,
+          "economics": 0.28,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross3_economics_finance_geography_31287",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5
+    ],
+    "topic_description": "The economic and financial impacts of an Italian-city agreement on European trade integration, geographic trade routes, investment patterns, and regional economic disparities",
+    "num_turns": 9,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.375,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What economic agreement, signed in a major Italian city, influenced financial integration and defined regional trade zones?",
+        "answer": [
+          "Treaty of Rome",
+          "Treaty of Rome established EEC, fostering financial integration and regional trade zones"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.2,
+          "economics": 0.36,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the financial integration from the Italian agreement affect regional trade balances and economic geography?",
+        "answer": [
+          "Improved regional economic disparities",
+          "Boosted trade, reshaped economic hubs, integrated finance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.21,
+          "economics": 0.3,
+          "finance": 0.49
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the Italian agreement's financial integration alter trade flows and economic geography in neighboring regions?",
+        "answer": [
+          "Increased regional trade flows",
+          "Boosted trade, reshaped economic zones, integrated finance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.36,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the Italian agreement's economic policies reshape financial hubs and geographic trade routes in Europe?",
+        "answer": [
+          "Redefined trade dynamics",
+          "Shifted hubs, rerouted trade, boosted Euro finance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.3,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the Italian agreement's financial policies influence geographic investment patterns and regional economic growth?",
+        "answer": [
+          "Boosted regional investments",
+          "Italian policies boosted regional growth via targeted investments"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.22,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the Italian agreement's financial reforms impact geographic investment flows and economic stability in peripheral EU regions?",
+        "answer": [
+          "Increase peripheral investment stability",
+          "Boosts investment, stabilizes economies, and integrates regions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.24,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How could the Italian agreement's economic incentives alter financial risk assessments and geographic trade dependencies in Southern Europe?",
+        "answer": [
+          "Reduce financial risk, diversify trade",
+          "Southern Europe's trade shifts amid economic incentives and financial risk reassessments"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.17,
+          "economics": 0.43,
+          "finance": 0.4
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 8,
+        "prompt": "How might the Italian agreement's financial strategies affect geographic investment risks and economic resilience in Mediterranean regions?",
+        "answer": [
+          "Reduces investment risks",
+          "Diversified investments bolster resilience against regional risks"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.26,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 9,
+        "prompt": "How might the Italian agreement's financial policies influence geographic capital allocation and economic growth disparities in Mediterranean coastal regions?",
+        "answer": [
+          "Increase regional investment disparities",
+          "Italian financial policies may redirect capital, boosting growth in targeted coastal regions while widening disparities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.36,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.333
+  }
+]

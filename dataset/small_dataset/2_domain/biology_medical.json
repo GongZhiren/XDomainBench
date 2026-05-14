@@ -1,0 +1,1551 @@
+[
+  {
+    "scenario_id": "cross_biology_medical_81770",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The physiological and molecular mechanisms regulating blood pressure, focusing on smooth muscle function, ion pathways, hormonal influences, and therapeutic interventions for hypertension and vascular health",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the irregular arrangement of actin and myosin in smooth muscle cells affect their function in regulating blood pressure? A. It prevents contraction entirely. B. It allows for sustained, involuntary contractions. C. It enables rapid, voluntary movements. D. It limits muscle activity to short bursts.",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interaction between calcium ions and calmodulin in smooth muscle cells influence vasodilation and blood pressure regulation? A. Calcium binds directly to myosin. B. Calmodulin activates myosin light-chain kinase. C. Calcium blocks actin filaments. D. Calmodulin inhibits muscle contraction.",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "medical": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the role of nitric oxide in smooth muscle relaxation interact with calcium-calmodulin pathways to regulate blood pressure? A. Nitric oxide inhibits calmodulin binding. B. Nitric oxide activates guanylyl cyclase, reducing calcium influx. C. Nitric oxide directly binds to calcium ions. D. Nitric oxide increases calmodulin affinity for myosin.",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the biological role of endothelin-1 in vascular smooth muscle contraction integrate with medical treatments for hypertension?",
+        "answer": [
+          "Endothelin-1 inhibitors are used to reduce hypertension",
+          "Endothelin receptor antagonists treat hypertension by blocking ET-1-induced vasoconstriction",
+          "Endothelin-1 induces vasoconstriction, targeted by hypertension drugs like endothelin receptor antagonists"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the biological mechanism of angiotensin II receptor activation influence the medical choice of antihypertensive drugs targeting renin-angiotensin system pathways?",
+        "answer": [
+          "Angiotensin II receptor blockers selectively inhibit vasoconstriction and aldosterone release",
+          "It determines the choice between inhibiting angiotensin II synthesis or blocking its receptor",
+          "Angiotensin II receptor blockers reduce vasoconstriction and aldosterone secretion, guiding antihypertensive drug selection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the biological action of aldosterone on sodium-potassium exchange influence medical strategies for managing hyperkalemia?",
+        "answer": [
+          "Aldosterone promotes sodium retention and potassium excretion, used to treat hyperkalemia",
+          "It supports using mineralocorticoids to increase renal potassium excretion",
+          "Aldosterone promotes sodium reabsorption and potassium excretion, guiding hyperkalemia treatment"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.5
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_biology_medical_46022",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The scenario explores the interplay of cellular biology, muscle function, and medical treatments in cardiovascular physiology, focusing on calcium regulation, smooth and cardiac muscle contraction, and related disorders",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the irregular arrangement of actin and myosin in smooth muscle cells affect their function in regulating blood pressure? A. It prevents contraction entirely. B. It allows for sustained, slow contractions. C. It enables rapid, twitch-like responses. D. It causes uncontrolled spasms.",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Calcium ions help smooth muscles contract; how do calcium channel blockers reduce high blood pressure?",
+        "answer": [
+          "Calcium channel blockers relax blood vessels by limiting calcium entry, lowering blood pressure",
+          "They relax arterial smooth muscle, causing vasodilation and lowering blood pressure",
+          "Calcium channel blockers reduce high blood pressure by inhibiting calcium ion influx, relaxing smooth muscles in blood vessels"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "medical": 0.52,
+          "biology": 0.48
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How do calcium channel blockers, by targeting smooth muscle contraction, leverage both cellular biology principles and medical treatment strategies to lower blood pressure?",
+        "answer": [
+          "Calcium channel blockers relax blood vessels by inhibiting smooth muscle contraction, reducing blood pressure",
+          "They block calcium influx, causing vasodilation and reducing arterial pressure",
+          "Block calcium influx, relax smooth muscle, reduce vascular resistance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.69,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.39 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "A patient with hypertension is prescribed a calcium channel blocker; how does this drug's effect on cardiac muscle contraction (biology) and blood pressure regulation (medical) demonstrate cross-domain interaction?",
+        "answer": [
+          "Calcium channel blockers reduce contraction force, lowering blood pressure",
+          "Biological calcium channel blockade reduces cardiac contraction, medically lowering blood pressure",
+          "Calcium channel blockers reduce cardiac contraction force and lower blood pressure by inhibiting calcium influx"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "medical": 0.52,
+          "biology": 0.48
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does a mutation in the ryanodine receptor gene affect calcium release in cardiac muscle cells and contribute to arrhythmias in patients with catecholaminergic polymorphic ventricular tachycardia (CPVT)?",
+        "answer": [
+          "Mutations increase calcium leak, triggering abnormal heart rhythms",
+          "The mutation causes spontaneous diastolic calcium release, leading to delayed afterdepolarizations and arrhythmias",
+          "Mutation disrupts calcium release, causing arrhythmias in CPVT"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 6,
+        "prompt": "A patient with a mitochondrial disorder shows elevated lactate levels. Which process explains this symptom? A. Impaired glycolysis in muscle cells B. Reduced ATP production due to defective oxidative phosphorylation C. Increased anaerobic respiration in hepatocytes D. Enhanced fatty acid oxidation in cardiac cells?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "medical": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.46
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_biology_medical_95770",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The role of calcium ions in smooth muscle contraction and their interaction with calmodulin, influencing the effectiveness of calcium channel blockers in treating hypertension",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the irregular arrangement of actin and myosin in smooth muscle cells affect their function in regulating blood pressure? A. It prevents contraction entirely. B. It allows for sustained contractions. C. It limits contractions to short durations. D. It enables rapid, twitch-like contractions.",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "medical": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interaction between calcium ions and calmodulin in smooth muscle cells (biology) influence the treatment of hypertension using calcium channel blockers (medical)? A. It enhances drug efficacy. B. It reduces drug absorption. C. It increases side effects. D. It has no impact",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the role of calcium ions in smooth muscle contraction (biology) inform the choice of calcium channel blockers for treating hypertension (medical)?",
+        "answer": [
+          "Calcium ions trigger smooth muscle contraction; blockers reduce this, lowering blood pressure",
+          "Blocking calcium influx into smooth muscle causes vasodilation, lowering blood pressure",
+          "Calcium ions trigger smooth muscle contraction; blockers reduce hypertension by inhibiting this process"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the biological mechanism of calcium sequestration in smooth muscle (biology) affect the long-term efficacy of calcium channel blockers in managing chronic hypertension (medical)? A. It enhances drug tolerance. B. It reduces therapeutic effects. C. It increases drug dependency. D. It stabilizes blood pressure control.",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "Calcium helps vascular smooth muscle contract; how does this affect the use of calcium channel blockers in treating high blood pressure?",
+        "answer": [
+          "Calcium channel blockers reduce blood pressure by relaxing vascular smooth muscle",
+          "They block calcium entry, causing vasodilation and reducing blood pressure",
+          "Calcium channel blockers reduce smooth muscle contraction, lowering blood pressure"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "medical": 0.58,
+          "biology": 0.42
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_biology_medical_57903",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The role of smooth muscle cell mechanisms, calcium ions, calmodulin, and nitric oxide in regulating blood vessel tone, resistance, and pressure, particularly in hypertensive patients",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the irregular arrangement of actin and myosin in smooth muscle cells affect their function in regulating blood pressure? A. It prevents contraction entirely. B. It allows for sustained, slow contractions. C. It enables rapid, twitch-like responses. D. It increases elasticity without contraction.",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "medical": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Calcium ions binding to calmodulin in smooth muscle cells lead to relaxation by inhibiting myosin light-chain kinase. What effect does this have on blood vessels in hypertensive patients? A. Reduced contraction B. Increased contraction C. Promoted relaxation D. Stiffened vessel walls",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "medical": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "Calmodulin affects vascular resistance in hypertensive patients by interacting with myosin light-chain kinase. Does it increase or decrease resistance?",
+        "answer": [
+          "Calmodulin increases vascular resistance in hypertensive patients",
+          "It increases vascular resistance by causing smooth muscle contraction",
+          "Increases vascular resistance in hypertensive patients"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "medical": 0.52,
+          "biology": 0.48
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "In hypertensive patients, impaired nitric oxide synthesis leads to what effect on blood vessels and pressure? A. Tighter vessels, higher pressure B. Looser vessels, lower pressure C. No change in vessels, higher pressure D. Tighter vessels, lower pressure?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "medical": 0.6,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How does nitric oxide from endothelial cells affect blood vessel resistance?",
+        "answer": [
+          "Nitric oxide decreases blood vessel resistance by causing vasodilation",
+          "Nitric oxide causes vasodilation, which decreases blood vessel resistance",
+          "Nitric oxide relaxes smooth muscle, reducing vessel resistance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "medical": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_medical_78372",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The role of cartilage biology, extracellular matrix interactions, and synovial factors in osteoarthritis progression and treatment outcomes",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What role does cartilage play in joint health, and how do medical interventions aim to preserve its function in diseases like osteoarthritis? A. Structural support B. Pain reduction C. Inflammation control D. Regeneration promotion?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "medical": 0.55,
+          "biology": 0.45
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the biological composition of cartilage influence the effectiveness of medical treatments for osteoarthritis? A. Collagen structure B. Proteoglycan content C. Cell density D. Water retention ability?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interaction between cartilage's extracellular matrix components and anti-inflammatory drugs affect osteoarthritis progression? A. Enhanced drug absorption B. Reduced collagen degradation C. Increased proteoglycan synthesis D. Altered immune response?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "medical": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "Explain how hyaluronic acid's rheological properties in synovial fluid modulate joint lubrication, mitigate mechanical stress, and influence inflammatory cytokine profiles in osteoarthritis pathophysiology?",
+        "answer": [
+          "Hyaluronic acid enhances joint lubrication, absorbs shocks, and modulates inflammatory responses",
+          "Viscoelasticity provides lubrication, shock absorption, and modulates inflammatory cytokines in osteoarthritis",
+          "Hyaluronic acid enhances lubrication, reduces stress, and modulates cytokines in osteoarthritis"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between chondrocyte autophagy and synovial inflammation influence therapeutic outcomes in osteoarthritis treatment?",
+        "answer": [
+          "Enhanced autophagy reduces synovial inflammation, improving osteoarthritis treatment effectiveness",
+          "Inflammation suppresses autophagy, impairing cartilage homeostasis and reducing treatment efficacy",
+          "Chondrocyte autophagy mitigates synovial inflammation, improving osteoarthritis outcomes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "medical": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "What role does hyaluronan synthesis by synovial fibroblasts play in regulating joint inflammation and cartilage degradation during late-stage osteoarthritis progression?",
+        "answer": [
+          "Hyaluronan synthesis exacerbates inflammation and cartilage breakdown",
+          "Low molecular weight hyaluronan synthesis promotes pro-inflammatory responses and cartilage degradation",
+          "Hyaluronan synthesis by synovial fibroblasts exacerbates joint inflammation and cartilage degradation in late-stage osteoarthritis"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "medical": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross_biology_medical_88893",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The role of smooth muscle myosin phosphorylation, calcium signaling, and ATP-dependent mechanisms in regulating blood pressure and their contribution to hypertension-related vascular dysfunction and organ damage",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the irregular arrangement of actin and myosin in smooth muscle cells affect their function in regulating blood pressure? A. It prevents contraction entirely. B. It allows for sustained contractions. C. It limits contractions to short durations. D. It enables rapid, twitch-like contractions.",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "medical": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the latch state of myosin in smooth muscle, maintained through low ATP conditions, contribute to prolonged vasoconstriction during hypertension? A. By increasing calcium sensitivity B. By reducing actin detachment C. By enhancing cross-bridge cycling D. By promoting rapid ATP replenishment",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "medical": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interplay between myosin phosphorylation and calcium signaling in smooth muscle cells influence the pathophysiology of chronic hypertension?",
+        "answer": [
+          "Increased myosin phosphorylation and calcium signaling enhance smooth muscle contraction, raising blood pressure",
+          "Increased calcium sensitivity enhances myosin phosphorylation, causing sustained vasoconstriction and elevated blood pressure",
+          "Increased myosin phosphorylation and calcium signaling enhance smooth muscle contraction, contributing to vascular resistance and chronic hypertension"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How does prolonged myosin phosphorylation in smooth muscle exacerbate hypertension-related organ damage, considering calcium desensitization mechanisms?",
+        "answer": [
+          "Prolonged myosin phosphorylation increases smooth muscle contraction, elevating blood pressure and organ stress",
+          "Sustained vasoconstriction increases vascular resistance, causing chronic organ ischemia and damage",
+          "Prolonged myosin phosphorylation sustains smooth muscle contraction, impairing calcium desensitization and worsening hypertension-induced organ damage"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "medical": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "A patient with chronic hypertension shows abnormal myosin phosphorylation. What therapeutic strategy targets both calcium desensitization and vascular remodeling? A. Calcium channel blockers B. ACE inhibitors C. Beta-blockers D. Myosin phosphatase activators?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "medical": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross_biology_medical_39871",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The biological mechanisms of vascular smooth muscle and endothelial function in regulating blood pressure and their implications for medical treatments of hypertension and related cardiovascular conditions",
+    "num_turns": 10,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.556,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the irregular arrangement of actin and myosin in smooth muscle cells affect their function in regulating blood pressure? A. It prevents contraction entirely. B. It allows for sustained, involuntary contractions. C. It enables rapid, voluntary movements. D. It reduces cellular energy consumption.",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interaction between calcium ions and calmodulin in smooth muscle cells influence vasodilation in hypertensive patients? A. It blocks calcium channels, reducing contraction. B. It activates myosin light-chain kinase, increasing contraction. C. It inhibits actin polymerization, preventing contraction. D. It stabilizes microtubules, promoting relaxation.",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "medical": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.64,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.29 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the biological role of calmodulin in calcium signaling influence the medical treatment of hypertension through vasodilation mechanisms? A. By directly blocking calcium channels B. By activating enzymes that reduce vascular tone C. By inhibiting myosin light-chain kinase D. By stabilizing actin filaments",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.65,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.39 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the biological mechanism of endothelial nitric oxide production interact with medical therapies targeting vascular smooth muscle to regulate blood pressure?",
+        "answer": [
+          "Endothelial nitric oxide dilates vessels, enhancing effects of antihypertensive drugs",
+          "Endothelial nitric oxide causes vasodilation, complementing therapies that also relax vascular smooth muscle",
+          "Endothelial nitric oxide relaxes vascular smooth muscle, enhancing blood pressure regulation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the biological role of potassium channels in vascular smooth muscle cells influence medical strategies for managing hypertension through membrane potential regulation? A. By hyperpolarizing the membrane to reduce contraction B. By depolarizing the membrane to increase contraction C. By directly blocking calcium influx D. By activating sodium-potassium pumps",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the biological regulation of angiotensin-converting enzyme activity influence medical approaches to treating hypertension through renin-angiotensin system modulation? A. By increasing bradykinin breakdown B. By reducing aldosterone secretion C. By promoting sodium reabsorption D. By inhibiting vascular remodeling",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the biological role of endothelin-1 in vascular tone regulation affect medical strategies for managing pulmonary hypertension?",
+        "answer": [
+          "Endothelin-1 inhibitors are used to reduce pulmonary arterial pressure",
+          "Its vasoconstrictive action makes endothelin receptor antagonists a primary therapy for pulmonary hypertension",
+          "Endothelin-1's vasoconstrictive role informs pulmonary hypertension drug targets like endothelin receptor antagonists"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "medical": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the biological interaction between nitric oxide and cyclic GMP influence medical treatments for hypertension through vasodilation? A. By activating protein kinase G B. By inhibiting phosphodiesterase C. By reducing calcium sensitivity D. By promoting endothelial repair",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the biological mechanism of vascular smooth muscle cell hyperplasia influence medical strategies for preventing restenosis after angioplasty?",
+        "answer": [
+          "Targeting hyperplasia with drugs like sirolimus reduces restenosis rates",
+          "Strategies use drug-eluting stents to inhibit the proliferation that causes restenosis",
+          "Vascular smooth muscle cell hyperplasia drives restenosis; medical strategies target this via antiproliferative drugs and stents"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 10,
+        "prompt": "How does the biological role of endothelial progenitor cells in vascular repair influence medical approaches to treating chronic ischemic diseases?",
+        "answer": [
+          "Endothelial progenitor cells promote angiogenesis, enhancing therapies for ischemic conditions",
+          "Their vasculogenic potential drives cell therapies to revascularize ischemic tissues",
+          "Endothelial progenitor cells promote vascular repair, guiding therapies for chronic ischemic diseases"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "medical": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross_biology_medical_71119",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The role of cartilage biology, including proteoglycans and chondrocytes, in joint health, osteoarthritis prevention, and treatment efficacy, with a focus on medical interventions like hyaluronic acid and anti-inflammatory drugs",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What role does cartilage play in joint health and disease prevention? A. Provides structural support only B. Reduces friction and absorbs shock C. Produces synovial fluid exclusively D. Prevents bone growth?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "medical": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the biological composition of cartilage influence its role in preventing osteoarthritis, and what medical interventions target this process? A. Collagen structure only B. Proteoglycan hydration and anti-inflammatory drugs C. Bone density exclusively D. Synovial fluid production and surgery?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "How do proteoglycans in cartilage contribute to joint lubrication, and which medical treatments enhance their function? A. Collagen synthesis B. Hyaluronic acid supplementation C. Bone marrow stimulation D. Anti-inflammatory drugs?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "Which treatment helps restore cartilage function in osteoarthritis? A. Collagen replacement B. Hyaluronic acid injections C. Anti-inflammatory drugs D. Bone marrow stimulation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "medical": 0.67,
+          "biology": 0.33
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How does cartilage cell activity affect treatments like hyaluronic acid for osteoarthritis? A. Glycolysis only B. Proteoglycan synthesis and drug synergy C. Inflammation reduction exclusively D. Collagen degradation and surgical outcomes?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "Which effect do anti-inflammatory drugs have on cartilage repair in osteoarthritis? A. More proteoglycan production B. Less collagen breakdown C. Higher glycolysis D. Lower immune activity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "medical": 0.55,
+          "biology": 0.45
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 7,
+        "prompt": "How does chondrocyte apoptosis in osteoarthritis influence the efficacy of intra-articular corticosteroids? A. Reduces drug absorption B. Enhances anti-inflammatory effects C. Increases proteoglycan loss D. Triggers immune-mediated cartilage repair?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "medical": 0.55,
+          "biology": 0.45
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_medical_10578",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The scenario explores how insulin deficiency in diabetes impacts metabolic processes, focusing on glucose regulation, protein breakdown, muscle loss, and potential interventions to improve insulin sensitivity and protein synthesis",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "A patient with diabetes has elevated blood glucose despite dietary changes; which biological process, if impaired, could directly worsen their condition? A. Glycolysis B. Lipolysis C. Proteolysis D. Gluconeogenesis?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "In a diabetic patient, which process breaks down proteins more due to low insulin? A. Ubiquitin-proteasome pathway B. Autophagy C. Glycolysis D. Lipolysis?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "medical": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "Insulin helps muscle cells take in amino acids. Which process does insulin support in muscles? A. Glycolysis B. Proteolysis C. Lipogenesis D. Gluconeogenesis?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "medical": 0.32,
+          "biology": 0.68
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "A diabetic patient with muscle loss should focus on what to improve both insulin resistance and protein synthesis? A. Insulin therapy B. Amino acid supplements C. Metformin D. Resistance training?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "medical": 0.55,
+          "biology": 0.45
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "In diabetic patients, insulin deficiency leads to reduced muscle protein synthesis by primarily affecting which process? A. Ribosome activity B. Protein breakdown C. mTOR signaling D. Amino acid transport",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "medical": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_medical_74096",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The impact of chronic insulin resistance on muscle cell metabolism, mitochondrial function, and repair, and the comparative effectiveness of interventions like insulin therapy, metformin, dietary changes, and exercise in restoring cellular homeostasis",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does impaired glycolysis in a diabetic patient affect cellular energy production and what is the preferred initial treatment to manage this condition? A. Insulin therapy B. Metformin C. Dietary modification D. Exercise regimen?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "medical": 0.55,
+          "biology": 0.45
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does prolonged insulin resistance alter mitochondrial function in muscle cells, and what medical intervention best restores cellular metabolism? A. Insulin therapy B. Metformin C. Dietary modification D. Exercise regimen?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How does chronic insulin resistance impact mitochondrial biogenesis in muscle cells, and which pharmacological agent best reverses this effect? A. Insulin therapy B. Metformin C. Dietary modification D. Exercise regimen?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "medical": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How does chronic insulin resistance affect the expression of PGC-1α in muscle cells, and which medical intervention most effectively restores its function? A. Insulin therapy B. Metformin C. Dietary modification D. Exercise regimen?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How does chronic insulin resistance influence the role of mitochondria in regulating apoptosis in muscle cells, and which intervention most effectively mitigates this effect? A. Insulin therapy B. Metformin C. Dietary modification D. Exercise regimen?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How does chronic insulin resistance alter the balance of pro- and anti-inflammatory cytokines in muscle tissue, and which intervention best restores this balance? A. Insulin therapy B. Metformin C. Dietary modification D. Exercise regimen?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "medical": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "How does chronic insulin resistance impact the role of autophagy in muscle cell homeostasis, and which intervention best restores it? A. Insulin therapy B. Metformin C. Dietary modification D. Exercise regimen?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 8,
+        "prompt": "How does chronic insulin resistance affect the interplay between mitochondrial biogenesis and muscle cell regeneration, and which intervention best supports both processes? A. Insulin therapy B. Metformin C. Dietary modification D. Exercise regimen?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "medical": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 9,
+        "prompt": "How does insulin resistance affect muscle repair, and which intervention helps most? A. Insulin therapy B. Metformin C. Diet changes D. Exercise?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "medical": 0.55,
+          "biology": 0.45
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 10,
+        "prompt": "Which medical intervention best helps muscle cells use insulin properly? A. Insulin therapy B. Metformin C. Dietary modification D. Exercise regimen?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "medical": 0.62,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_medical_52443",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The role of calcium in smooth muscle contraction and its clinical implications for treating hypertension, particularly through calcium channel blockers and endothelial dysfunction management",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the irregular arrangement of actin and myosin in smooth muscle cells affect their function in regulating blood vessel constriction? A. Enhances rapid contraction B. Allows sustained contraction C. Prevents any contraction D. Limits contraction to specific regions?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "medical": 0.35,
+          "biology": 0.65
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the role of calcium ions in smooth muscle contraction (biology) relate to their clinical significance in treating hypertension with calcium channel blockers (medical)?",
+        "answer": [
+          "Calcium channel blockers reduce calcium entry, decreasing smooth muscle contraction, lowering blood pressure",
+          "Calcium channel blockers inhibit calcium-dependent vasoconstriction, thus lowering blood pressure",
+          "Calcium ions trigger smooth muscle contraction; blocking them lowers blood pressure"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the biological mechanism of calcium-induced smooth muscle contraction influence the choice of calcium channel blockers in treating specific types of hypertension?",
+        "answer": [
+          "Calcium channel blockers selectively target vascular smooth muscle to reduce blood pressure",
+          "Vascular-selective blockers are chosen to cause vasodilation, lowering blood pressure",
+          "Calcium-induced contraction guides blocker selection for vascular-specific hypertension"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "medical": 0.52,
+          "biology": 0.48
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "A patient with hypertension shows reduced endothelial nitric oxide production. Which treatment option best addresses both the biological and clinical aspects? A. Increase dietary calcium intake B. Administer a beta-blocker C. Use a nitric oxide donor drug D. Prescribe a diuretic?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "medical": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "A patient with chronic hypertension and endothelial dysfunction shows abnormal vascular smooth muscle calcium handling. Which therapeutic strategy integrates both biological mechanisms of calcium regulation and clinical management of hypertension? A. Calcium supplements B. ACE inhibitors C. Beta-blockers D. Nitric oxide donors?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross_biology_medical_29270",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The scenario explores how impaired glycolysis and insulin resistance in diabetic patients affect cellular energy production, focusing on the role of metformin in enhancing glucose uptake and activating AMPK to improve metabolic processes",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does impaired glycolysis in a diabetic patient affect cellular energy production and what is the primary treatment to manage this condition? A. Reduced ATP production; Insulin therapy B. Increased ATP production; Metformin C. Reduced ATP production; Metformin D. Increased ATP production; Insulin therapy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Insulin resistance in muscle cells reduces glucose uptake; which drug helps improve this process? A. Metformin B. Insulin C. Glucagon D. Glyburide?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "medical": 0.57,
+          "biology": 0.43
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "Metformin activates AMPK in muscle cells, which increases glucose uptake by moving GLUT4 to the cell surface. What is the main location of this process? A. Mitochondria B. Nucleus C. Cell membrane D. Cytoplasm",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "medical": 0.35,
+          "biology": 0.65
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "Metformin helps muscle cells in diabetic patients by boosting which process? A. Energy production B. Sugar breakdown C. Fat burning D. ATP creation",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "Metformin activates AMPK in muscle cells, which helps lower blood sugar levels. This is most beneficial for patients with A. Diabetes B. Hypertension C. Obesity D. Cancer?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "medical": 0.55,
+          "biology": 0.45
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_medical_56565",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The impact of impaired glycolysis and mitochondrial dysfunction in diabetic patients on cellular energy metabolism, insulin function, nerve health, and potential treatments like alpha-lipoic acid",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does impaired glycolysis in a diabetic patient affect pyruvate production and subsequent cellular energy metabolism? A. Increases ATP synthesis B. Reduces pyruvate formation C. Enhances glucose uptake D. Stimulates glycogen breakdown?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "medical": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Reduced pyruvate in diabetic patients leads to lower ATP production and impacts insulin function. Which process is most directly affected? A. Oxidative phosphorylation B. Fatty acid oxidation C. Insulin resistance D. Glycolysis?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "Reduced pyruvate in diabetic patients impairs mitochondrial function by disrupting which process? A. ATP synthase activity B. NADH production C. Fatty acid synthesis D. Oxygen consumption",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "medical": 0.38,
+          "biology": 0.62
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "In diabetic neuropathy, which treatment helps repair nerves and supports energy production? A. Insulin therapy B. Antioxidant supplementation C. Neurotrophic factors D. Glucose monitoring?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "medical": 0.62,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "In diabetic neuropathy, which pharmacological agent helps improve nerve health by supporting mitochondrial function? A. Metformin B. Alpha-lipoic acid C. Gabapentin D. Insulin",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "medical": 0.63,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 6,
+        "prompt": "In diabetic neuropathy, how does the role of mitochondrial biogenesis in nerve repair relate to the clinical use of alpha-lipoic acid? A. It enhances ATP production B. It reduces oxidative stress C. It promotes insulin sensitivity D. It stimulates neurotrophic factor release?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "medical": 0.52,
+          "biology": 0.48
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_medical_20753",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The interplay between mitochondrial dysfunction, impaired glycolysis, inflammation, and insulin resistance in muscle cells, and how these factors contribute to type 2 diabetes development and potential treatments",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does impaired glycolysis in muscle cells contribute to the development of type 2 diabetes? A. Reduced ATP production B. Increased insulin sensitivity C. Enhanced glucose uptake D. Decreased pyruvate levels?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "medical": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Chronic inflammation in muscle tissue reduces insulin sensitivity by inhibiting which key regulator of mitochondrial function? A. NF-κB B. PGC-1α C. GLUT4 D. ROS scavenging",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "medical": 0.38,
+          "biology": 0.62
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "Reduced PGC-1α in muscle cells leads to what effect on mitochondria and insulin sensitivity? A. Less mitochondria, less insulin sensitivity B. More mitochondria, less insulin sensitivity C. Less mitochondria, more insulin sensitivity D. More mitochondria, more insulin sensitivity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "medical": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "A patient has trouble burning fats and is insulin resistant. Which treatment helps both issues? A. Statins B. Metformin C. Beta-blockers D. Thiazolidinediones?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "medical": 0.63,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.46
+      },
+      {
+        "turn": 5,
+        "prompt": "A patient has trouble burning fats and feels tired. Which helps fix energy production and makes them feel better? A. High-carb diet B. Aerobic exercise C. Antibiotics D. Corticosteroids?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "medical": 0.55,
+          "biology": 0.45
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_medical_62303",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "medical"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The impact of impaired glycolysis and metformin treatment on energy metabolism, ATP production, and glucose regulation in diabetic patients",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does impaired glycolysis in a diabetic patient affect pyruvate production and subsequent energy metabolism? A. Increases pyruvate and ATP production B. Decreases pyruvate and ATP production C. Increases pyruvate but decreases ATP production D. Decreases pyruvate but increases ATP production?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "medical": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Diabetic patients often have low energy production; which helps restore it? A. More glucose uptake B. Taking metformin C. Less oxygen use D. Breaking down fats?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "Metformin reduces glucose production in the liver. What is the effect on ATP levels in diabetic patients? A. Increases ATP B. Decreases ATP C. No change in ATP D. Reduces oxygen use?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "medical": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "Metformin reduces glucose production in the liver. How does this affect red blood cell energy levels? A. Increases energy use B. Reduces ATP production C. Enhances oxygen delivery D. Stabilizes cell structure?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "domain_weights": {
+          "medical": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "Metformin reduces ATP production in muscle cells. What is the effect on oxygen use? A. Increases B. Decreases C. No change?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "medical": 0.35,
+          "biology": 0.65
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "Metformin lowers glucose production in the liver and boosts insulin sensitivity. Which option matches these effects? A. More glucose, less sensitivity B. Less glucose, more sensitivity C. More of both D. Less of both?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "domain_weights": {
+          "medical": 0.63,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

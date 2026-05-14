@@ -1,0 +1,2565 @@
+[
+  {
+    "scenario_id": "cross3_economics_geography_history_52259",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The interplay of British colonial trade policies, geographic isolation of the Bay of Bengal, and agricultural reliance in shaping the Salt March's historical trajectory and regional resistance strategies",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country, historically significant in the British colonial trade network and located on the eastern coast of the Bay of Bengal, is known for its economic reliance on agriculture and was a focal point during the 1930s Salt March led by Gandhi?",
+        "answer": "India",
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.33,
+          "history": 0.38
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the economic reliance on agriculture in a historically significant British colonial trade hub on the Bay of Bengal influence its role in the Salt March and regional trade dynamics?",
+        "answer": [
+          "Boosted salt trade importance",
+          "Agricultural reliance fueled protest and trade shifts"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.39,
+          "history": 0.29
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "How did geographic features of the Bay of Bengal impact the economic and historical significance of the Salt March region?",
+        "answer": [
+          "Enhanced trade and accessibility",
+          "Bay of Bengal's geography fueled Salt March's economic and historical impact"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.31,
+          "history": 0.31
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_88650",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The impact of a 1998 state economic policy on urban geography, historical landmarks, and trade routes connected to a region tied to a legendary boxer's legacy",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which state's 1998 economic decision renewed a license tied to a historic boxing figure?",
+        "answer": [
+          "Nevada's Muhammad Ali license",
+          "Nevada renewed Tyson's license in 1998"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.53,
+          "history": 0.16
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which state's 1998 economic policy shift affected a region tied to a historic boxer's legacy?",
+        "answer": [
+          "Pennsylvania's Philadelphia policy",
+          "Kentucky's tax reform impacted Muhammad Ali's Louisville"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.42,
+          "history": 0.2
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "Which state's 1998 economic policy influenced a region historically linked to a boxing legend and geographically tied to urban development?",
+        "answer": [
+          "Pennsylvania's urban renewal initiatives",
+          "Michigan's policy impacted Detroit, linked to Joe Louis and urban growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.4,
+          "history": 0.25
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_37222",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The economic and geopolitical impacts of trade route shifts, policy changes, and regional power dynamics in the Baltic Sea area from the 19th century to the post-Cold War era",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck’s trade redirection impact Baltic Sea economies and regional power dynamics post-unification?",
+        "answer": [
+          "Boosted trade, shifted dominance",
+          "Boosted German ports, shifted trade routes, altered Baltic power balance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.41,
+          "history": 0.23
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s economic reforms alter trade routes and geopolitical power in the Baltic region post-unification?",
+        "answer": [
+          "Boosted German maritime dominance",
+          "Boosted Baltic trade, unified German power"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.44,
+          "history": 0.24
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the 19th-century Baltic trade route shifts impact regional GDP, geopolitical borders, and historical alliances?",
+        "answer": [
+          "Boosted trade, shifted alliances",
+          "Baltic trade shifts altered GDP, borders, alliances"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.33,
+          "history": 0.36
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the 19th-century decline of Hanseatic League trade hubs reshape Baltic economic zones, regional power dynamics, and historical territorial claims?",
+        "answer": [
+          "Shifted trade and power centers",
+          "Shifted trade routes, altered power balances, and redefined territorial claims"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.28,
+          "history": 0.37
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How did post-WWII economic policies alter Baltic trade routes and influence regional geopolitical borders?",
+        "answer": [
+          "Redirected trade, shifted borders",
+          "Shifted trade routes, redrawn borders post-war"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.44,
+          "economics": 0.4,
+          "history": 0.16
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "How did post-Cold War economic reforms influence Baltic Sea trade routes and regional historical territorial disputes?",
+        "answer": [
+          "Boosted trade, reduced disputes",
+          "Boosted trade, resolved disputes, reshaped routes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.4,
+          "economics": 0.42,
+          "history": 0.18
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_46160",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The impact of Otto von Bismarck’s economic policies on German unification, European trade routes, alliances, and their lasting influence on geopolitical boundaries in the 19th century",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck’s economic reforms impact trade routes and alliances in Europe post-unification?",
+        "answer": [
+          "Strengthened economic alliances",
+          "Boosted German trade, reshaped alliances, and centralized economic power post-1871"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.4,
+          "economics": 0.39,
+          "history": 0.21
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s economic policies alter trade routes and geopolitical alliances in post-unification Europe?",
+        "answer": [
+          "Strengthened central European trade",
+          "Boosted German trade, reshaped European alliances"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.37,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s economic strategies influence post-unification European trade routes and alliances?",
+        "answer": [
+          "Strengthened economic alliances",
+          "Bismarck’s tariffs reshaped trade routes, fostering Central European alliances"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.18,
+          "economics": 0.41,
+          "history": 0.41
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 4,
+        "prompt": "What economic policy shift in 19th-century Germany most impacted its trade routes and geopolitical alliances?",
+        "answer": [
+          "Zollverein customs union",
+          "Zollverein creation shifted trade and alliances"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.46,
+          "history": 0.32
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck’s economic reforms reshape 19th-century European trade hubs and their historical influence on modern geopolitical boundaries?",
+        "answer": [
+          "Centralized economic control",
+          "Bismarck’s reforms centralized trade, altered borders"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.34,
+          "history": 0.31
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_97135",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The historical, geographic, and economic factors shaping Arizona's development, policies, and trade relationships from statehood to the modern era",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Arizona's admission as the 48th state in 1912 impact its economic development and historical role in the Western U.S.?",
+        "answer": [
+          "Boosted mining and agriculture industries",
+          "Arizona's statehood boosted mining, trade, and regional influence"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.5,
+          "history": 0.2
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role did Arizona's geographic isolation play in shaping its economic policies during the Great Depression?",
+        "answer": [
+          "Promoted self-sufficiency policies",
+          "Arizona's isolation fostered self-reliant Depression-era policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.4,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Arizona's historical reliance on mining and geographic constraints shape its economic recovery strategies after World War II?",
+        "answer": [
+          "Diversified industrial development",
+          "Diversified economy through geographic adaptation and historical mining legacy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.42,
+          "history": 0.25
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Arizona's geographic features and historical economic shifts influence its post-war trade policies?",
+        "answer": [
+          "Promoted cross-border trade",
+          "Arizona's desert geography and mining history shaped post-war trade policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.43,
+          "economics": 0.28,
+          "history": 0.29
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Arizona's historical trade routes, geographic terrain, and economic policies influence its role in 20th-century regional development?",
+        "answer": [
+          "Enhanced infrastructure and trade",
+          "Trade routes, desert terrain, and mining policies shaped Arizona's 20th-century growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.33,
+          "history": 0.37
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "What role did Arizona's geographic isolation and historical economic policies play in shaping its trade relationships during the late 20th century?",
+        "answer": [
+          "Limited, regional-focused trade",
+          "Arizona's isolation and policies limited trade growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.33,
+          "history": 0.34
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 7,
+        "prompt": "How did Arizona's historical trade policies, geographic location, and economic challenges shape its modern cross-border relationships?",
+        "answer": [
+          "Enhanced trade, strategic cooperation",
+          "Proximity to Mexico, historical trade routes, and economic diversification strengthened Arizona's cross-border ties"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.26,
+          "history": 0.39
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.571
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_99133",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The economic and geopolitical impacts of Otto von Bismarck’s policies on German unification, industrialization, trade routes, and Europe’s economic geography during the late 19th century",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck’s policies alter Germany’s trade routes and economic alliances in the late 19th century?",
+        "answer": [
+          "Expanded trade, strengthened alliances",
+          "Bismarck’s policies strengthened German trade routes and alliances through industrial growth, geographic centralization, and historical unification"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.41,
+          "history": 0.34
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s unification impact Germany’s economic geography and historical trade dominance in Europe?",
+        "answer": [
+          "Boosted industrialization and trade",
+          "Unified Germany boosted industrial hubs, reshaping European trade dominance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.33,
+          "history": 0.43
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s unification reshape Germany’s economic geography and influence its historical trade dominance in Europe?",
+        "answer": [
+          "Industrialization and trade integration",
+          "Unified Germany boosted industrial hubs, reshaping trade dominance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.41,
+          "history": 0.27
+        },
+        "theme_consistency_score": 0.84
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_32991",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The influence of Otto von Bismarck's economic policies and geographic trade strategies on German unification, European borders, and Central Europe's historical trade dynamics and economic geography",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What role did geographic trade routes play in Bismarck's economic strategies during German unification?",
+        "answer": [
+          "Facilitated economic integration",
+          "Trade routes unified markets, boosting German economic power"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.41,
+          "economics": 0.42,
+          "history": 0.17
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s economic reforms alter trade route significance in Central Europe post-unification?",
+        "answer": [
+          "Boosted rail and river trade",
+          "Boosted Central European trade hubs post-unification"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.4,
+          "economics": 0.42,
+          "history": 0.18
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How did post-unification economic policies reshape Central Europe’s historical trade hubs and geographic influence?",
+        "answer": [
+          "Shifted trade routes, economic centers",
+          "Shifted trade hubs eastward, boosting industrial growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.41,
+          "history": 0.24
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck’s economic reforms impact Central Europe’s geographic trade dominance historically?",
+        "answer": [
+          "Strengthened trade competitiveness",
+          "Boosted trade via railroads and tariffs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.47,
+          "economics": 0.33,
+          "history": 0.2
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How did historical treaties post-unification alter Central Europe’s economic geography and trade dominance?",
+        "answer": [
+          "Redistributed trade networks",
+          "Treaties reshaped trade routes and economic hubs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.22,
+          "history": 0.4
+        },
+        "theme_consistency_score": 0.8
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_25147",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "Nevada's economic policies, shaped by its mining history and geographic isolation, influenced its regional economy, sports industry, and trade resilience from the late 20th century through the 2008 financial crisis",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1998 economic policy in Nevada, influenced by its historical mining boom and geographic location, affect its regional economy and sports industry?",
+        "answer": [
+          "Boosted tourism and sports investments",
+          "Mining-driven growth diversified Nevada's economy and boosted sports tourism"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.64,
+          "history": 0.14
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Nevada's 1998 economic policy, shaped by its historical mining boom and geographic location, influence its sports industry?",
+        "answer": [
+          "Boosted sports tourism development",
+          "Mining wealth and desert location boosted sports tourism"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.44,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Nevada's 1998 economic reforms, influenced by its historical mining legacy and geographic isolation, shape its current trade policies?",
+        "answer": [
+          "Diversified, less protectionist policies",
+          "Mining legacy and isolation shaped trade policies through economic reforms"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.35,
+          "history": 0.33
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Nevada's geographic isolation and historical mining economy influence its 20th-century trade policies?",
+        "answer": [
+          "Promoted resource-based trade",
+          "Mining wealth drove trade despite isolation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.34,
+          "history": 0.3
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Nevada's historical reliance on mining and its geographic constraints influence its economic resilience during the 2008 financial crisis?",
+        "answer": [
+          "Reduced economic impact",
+          "Mining legacy and geographic isolation limited economic diversification"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.37,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_11990",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The impact of Otto von Bismarck’s economic policies on German unification, European trade routes, geopolitical power dynamics, and historical territorial disputes from the late 19th century to 1914",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck's use of economic alliances alter trade routes and geopolitical power dynamics in Europe post-unification?",
+        "answer": [
+          "Centralized trade, increased influence",
+          "Bismarck's alliances reshaped European trade and power"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.18,
+          "economics": 0.31,
+          "history": 0.51
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's economic reforms impact trade routes and regional power balances in post-unification Europe?",
+        "answer": [
+          "Strengthened German economic dominance",
+          "Boosted German trade, shifted European power"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.4,
+          "economics": 0.42,
+          "history": 0.18
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s policies alter Europe’s economic geography and historical alliances?",
+        "answer": [
+          "Unified German market, shifted alliances",
+          "Unified Germany, reshaped trade routes, and alliances"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.41,
+          "history": 0.25
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck’s economic strategies reshape European trade hubs and their historical significance by 1900?",
+        "answer": [
+          "Centralized German trade dominance",
+          "Bismarck’s tariffs shifted trade hubs east, uniting Germany economically by 1900"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.41,
+          "history": 0.37
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck’s economic reforms influence geographic trade routes and historical territorial disputes by 1914?",
+        "answer": [
+          "Strengthened German economic power",
+          "Boosted German trade, reshaped European borders, heightened tensions by 1914"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.31,
+          "history": 0.38
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_88454",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The interplay of geography, trade routes, and colonial tensions in shaping British economic policies and historical conflicts during the 18th century, with a focus on taxation disputes and strategic trade hubs",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical event involving taxation disputes in a geographically strategic British trade hub influenced modern economic policies?",
+        "answer": "Boston Tea Party",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.37,
+          "history": 0.31
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the economic policies emerging from the Boston Tea Party, located in a geographically strategic British colonial port, reflect historical trade route influences?",
+        "answer": [
+          "Protectionist trade policies",
+          "Colonial port trade fueled economic defiance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.44,
+          "economics": 0.36,
+          "history": 0.2
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the geographic location of a key British trade hub influence economic policies and historical outcomes during the 18th century?",
+        "answer": [
+          "Boosted trade and imperialism",
+          "Portsmouth's location boosted naval trade and empire expansion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.45,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How did geographic advantages of British trade hubs shape historical conflicts and economic policy shifts in the 18th century?",
+        "answer": [
+          "Fueled colonial expansion, trade wars",
+          "British ports fueled trade wars and policy shifts"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.23,
+          "history": 0.48
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How did economic motivations, geographic trade routes, and historical colonial tensions shape British policies in the late 18th century?",
+        "answer": [
+          "Expanding trade, protecting interests",
+          "Trade routes, colonial rivalry, economic gain"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.46,
+          "history": 0.27
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the economic reliance on trade hubs, geographic vulnerabilities, and historical precedents influence British decisions in the late 18th century?",
+        "answer": [
+          "Expanded colonial trade control",
+          "Trade hubs, geography, and history guided British expansion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.36,
+          "history": 0.36
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_69963",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The impact of Otto von Bismarck’s economic policies on German unification, European trade routes, alliances, migration, urbanization, and regional power dynamics from the late 19th century to 1900",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck's economic reforms impact trade routes and alliances in Europe post-unification?",
+        "answer": [
+          "Strengthened economic alliances",
+          "Boosted German trade, reshaped alliances, and centralized economic power post-1871"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.34,
+          "history": 0.41
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's economic policies alter trade routes and regional power dynamics in post-unification Europe?",
+        "answer": [
+          "Strengthened German economic dominance",
+          "Boosted German industrial exports, reshaping European trade and power"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.46,
+          "economics": 0.36,
+          "history": 0.18
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck's unification strategies affect post-1871 European migration patterns and economic power balances?",
+        "answer": [
+          "Increased German economic dominance",
+          "Shifted economic hubs, altered migration routes post-unification"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.38,
+          "history": 0.32
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck’s economic reforms influence 19th-century urbanization patterns in Europe?",
+        "answer": [
+          "Boosted industrial workforce growth",
+          "Industrial growth spurred urban migration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.19,
+          "economics": 0.43,
+          "history": 0.38
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "What economic policies of Bismarck caused geographic shifts in trade and historical alliances by 1890?",
+        "answer": [
+          "Protectionist tariffs, colonial expansion",
+          "Bismarck's tariffs shifted trade routes and alliances by 1890"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.43,
+          "history": 0.3
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_46434",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The historical and economic impact of the Mississippi River's geography on Gulf states, particularly post-Louisiana Purchase, shaping agriculture, trade, settlement, and policy",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical event involving French Louisiana most significantly impacted the agricultural economy of a Gulf state with key geographic features like the Mississippi River?",
+        "answer": [
+          "Louisiana Purchase, 1803",
+          "Louisiana Purchase transformed Mississippi Delta agriculture"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.22,
+          "history": 0.53
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the geography of the Mississippi River delta influence the economic development and historical significance of a Gulf state post-Louisiana Purchase?",
+        "answer": [
+          "Boosted trade and agriculture",
+          "Mississippi Delta's fertile land and trade routes boosted Gulf state economies post-Louisiana Purchase"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.31,
+          "history": 0.34
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the economic policies post-Louisiana Purchase, influenced by the river's geography and historical trade routes, shape the Gulf state’s development?",
+        "answer": [
+          "Boosted trade and infrastructure growth",
+          "River trade routes boosted Gulf economies post-Louisiana Purchase"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.4,
+          "history": 0.31
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 4,
+        "prompt": "What role did the Mississippi River play in the historical economic growth of Gulf states, considering its geographic features and trade route significance?",
+        "answer": [
+          "Facilitated trade and transport",
+          "Mississippi River fueled Gulf states' growth via trade routes, fertile geography, and historical commerce"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.23,
+          "economics": 0.31,
+          "history": 0.46
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How did economic policies post-Louisiana Purchase leverage geographic advantages of the Mississippi River delta to reshape historical trade dynamics in Gulf states?",
+        "answer": [
+          "Enhanced riverine trade routes",
+          "Mississippi trade hub boosted Gulf commerce post-1803"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.44,
+          "history": 0.2
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_57633",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The historical, economic, and geographic interplay of the Dust Bowl, Great Depression, wheat production, Ogallala Aquifer reliance, and New Deal policies in shaping a U.S. state's development and recovery",
+    "num_turns": 10,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.111,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which state, known for its historical significance in the Great Depression and Dust Bowl, is also a leading producer of wheat and was the birthplace of Peggy Lee?",
+        "answer": "North Dakota",
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.45,
+          "history": 0.19
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which state, historically affected by the Great Depression and Dust Bowl, ranks economically in wheat production and geographically spans the Great Plains?",
+        "answer": "Kansas",
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.39,
+          "history": 0.25
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "Which state, historically impacted by the Dust Bowl and Great Depression, ranks economically in wheat production and geographically includes the Ogallala Aquifer region?",
+        "answer": "Kansas",
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.4,
+          "history": 0.22
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "Which state, historically tied to the Dust Bowl and Great Depression, relies economically on wheat farming and geographically overlaps with the Ogallala Aquifer?",
+        "answer": "Kansas",
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.36,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 5,
+        "prompt": "Which state, historically shaped by the Dust Bowl and Great Depression, economically depends on wheat exports and geographically includes a major river system?",
+        "answer": [
+          "Kansas",
+          "Kansas, shaped by Dust Bowl and Great Depression, relies on wheat exports, traversed by the Arkansas River"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.46,
+          "history": 0.2
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "Which state, historically affected by the Dust Bowl and Great Depression, relies economically on wheat exports and geographically features a major river system connected to the Ogallala Aquifer?",
+        "answer": "Kansas",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.35,
+          "history": 0.29
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 7,
+        "prompt": "Which state, historically impacted by the Dust Bowl and Great Depression, economically relies on wheat exports while geographically featuring a major river system connected to the Ogallala Aquifer?",
+        "answer": "Kansas",
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.31,
+          "history": 0.27
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 8,
+        "prompt": "Which state's historical Dust Bowl recovery relied on wheat exports, geographic access to the Ogallala Aquifer, and economic policies shaped by the New Deal?",
+        "answer": "Kansas",
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.31,
+          "history": 0.36
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 9,
+        "prompt": "Which state's economic reliance on wheat exports, geographic connection to the Ogallala Aquifer, and historical Dust Bowl recovery efforts were influenced by New Deal policies?",
+        "answer": "Kansas",
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.4,
+          "economics": 0.28,
+          "history": 0.32
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 10,
+        "prompt": "Which state's historical Dust Bowl recovery, geographic reliance on the Ogallala Aquifer, and economic dependence on wheat exports were shaped by 20th-century agricultural policies?",
+        "answer": "Kansas",
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.4,
+          "economics": 0.24,
+          "history": 0.36
+        },
+        "theme_consistency_score": 0.86
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.1
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_36410",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The interplay between Arizona's geography, historical events, and economic policies from statehood to the late 20th century shaped its development, trade, and diversification in the Southwest",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Arizona's admission as the 48th U.S. state in 1912 impact its economic development and historical role in the Southwest?",
+        "answer": [
+          "Boosted mining and agriculture industries",
+          "Arizona's statehood boosted mining, trade, and regional influence"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.31,
+          "history": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Arizona's geographic features and historical events post-statehood influence its economic policies in the early 20th century?",
+        "answer": [
+          "Mining-driven development policies",
+          "Arizona's desert geography and post-statehood mining booms shaped water-focused economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.35,
+          "history": 0.39
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Arizona's economic policies in the early 20th century reflect its geographic constraints and historical development post-statehood?",
+        "answer": [
+          "Focused on mining, agriculture",
+          "Mining-driven growth addressed arid geography post-statehood"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.42,
+          "history": 0.23
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Arizona's economic recovery post-World War II rely on its geographic resources and historical trade routes?",
+        "answer": [
+          "Mining, tourism, agriculture",
+          "Arizona's recovery relied on mining, desert tourism, and historic trade routes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.4,
+          "economics": 0.4,
+          "history": 0.2
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_89032",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The impact of the 1766 Stamp Act on Burma's trade policies, economic relations, geographic trade routes, and regional alliances with neighboring countries",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1766 Stamp Act alter Burma's trade routes, considering its historical ties and economic reliance on neighboring regions?",
+        "answer": [
+          "No impact on Burma",
+          "Burma's trade adapted due to economic pressures and geographic shifts"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.35,
+          "history": 0.27
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the 1766 Stamp Act reshape Burma's historical trade policies, geographic resource distribution, and economic alliances with neighboring regions?",
+        "answer": [
+          "No impact on Burma",
+          "Burma's trade policies shifted due to economic pressures, geographic resource reallocation, and historical British colonial influence"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.26,
+          "history": 0.49
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "How did post-1766 economic sanctions alter Burma's geographic trade hubs and historical alliances?",
+        "answer": [
+          "Shifted to China, Thailand",
+          "Shifted trade routes, strained alliances, economic decline"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.38,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_77664",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The interplay between economic policies, geographic factors, and historical mining trends during Taft's presidency and beyond shaped Arizona's statehood, development, and regional influence",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the Payne-Aldrich Tariff Act's economic impact on Arizona's mining industry reflect broader historical and geographical shifts during Taft's presidency?",
+        "answer": [
+          "Increased mining industry costs",
+          "Mining tariffs reshaped Arizona's economy during Taft's era"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.19,
+          "economics": 0.3,
+          "history": 0.51
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the economic policies of Taft's presidency, combined with Arizona's geographic features and historical mining trends, influence its transition to statehood?",
+        "answer": [
+          "Boosted mining investment growth",
+          "Mining wealth, desert geography, and Taft's tariffs sped Arizona's statehood"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.36,
+          "history": 0.35
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Arizona's historical mining disputes, shaped by its geography and Taft-era economic policies, influence regional power dynamics in the early 20th century?",
+        "answer": [
+          "Strengthened regional economic control",
+          "Mining disputes reshaped Arizona's economic geography"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.21,
+          "history": 0.53
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Arizona's historical mining boom, shaped by its desert geography and post-Depression economic policies, alter its long-term settlement patterns and trade routes?",
+        "answer": [
+          "Boosted urbanization, redirected trade",
+          "Mining boom reshaped Arizona's trade and settlement patterns"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.36,
+          "history": 0.38
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_68218",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The interplay between a historically boxing-centric state's 1998 economic policies, geographic trade routes, and cultural legacy, and their lasting impact on regional commerce and identity",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which state's 1998 economic decision renewed a boxer's license, impacting both its geography and historical sports legacy?",
+        "answer": [
+          "Nevada's economic decision",
+          "Nevada's 1998 Tyson decision impacted geography and sports history"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.55,
+          "history": 0.17
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which state's 1998 economic policy shift, tied to its historical boxing culture and geographic location, influenced regional sports economics?",
+        "answer": [
+          "Nevada's casino sports betting",
+          "Nevada's 1998 policy shift boosted sports economics through boxing history and desert geography"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.45,
+          "history": 0.27
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "Which state's 1998 economic policy, influenced by its historical boxing culture and geographic trade routes, shaped regional sports commerce?",
+        "answer": [
+          "Nevada's sports betting policies",
+          "Nevada's 1998 policy boosted sports commerce"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.43,
+          "history": 0.3
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the 1998 economic policy of a state with historical boxing ties and strategic geographic trade routes influence its regional sports economy?",
+        "answer": [
+          "Boosted sports-related investments",
+          "Boosted sports via trade and legacy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.5,
+          "history": 0.24
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the 1998 economic policy changes in a historically boxing-centric state, influenced by its geographic trade routes, affect long-term regional commerce and cultural identity?",
+        "answer": [
+          "Boosted trade, altered identity",
+          "Trade liberalization boosted commerce, reshaped identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.4,
+          "history": 0.3
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the 1998 economic reforms in a historically boxing-focused region with key geographic trade routes shape its modern cultural and commercial identity?",
+        "answer": [
+          "Boosted trade and tourism",
+          "Trade reforms boosted commerce, blending boxing heritage with global routes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.35,
+          "history": 0.29
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "How did geographic trade route changes post-1998, combined with historical boxing culture and economic policy shifts, influence regional commerce and identity?",
+        "answer": [
+          "Boosted regional economic identity",
+          "Trade shifts reshaped commerce and identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.33,
+          "history": 0.31
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 8,
+        "prompt": "Which historical event in a geographically strategic boxing region most significantly influenced its economic policies post-1998?",
+        "answer": [
+          "Asian financial crisis 1997",
+          "Hong Kong's 1997 handover impacted its post-1998 economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.26,
+          "history": 0.35
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.375
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_13521",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The historical trade interactions between Abyssinia and Gulf states, including routes, policies, conflicts, and alliances, have profoundly shaped its modern economic geography, policies, and regional stability",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Abyssinia’s historical trade relations with Gulf states like Mississippi impact its economic geography?",
+        "answer": [
+          "No historical trade relations",
+          "Ethiopia's Gulf trade shaped its economic geography"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.43,
+          "economics": 0.27,
+          "history": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did historical trade routes between Abyssinia and Gulf states influence its current economic geography?",
+        "answer": [
+          "Enhanced trade infrastructure development",
+          "Trade routes shaped Abyssinia's economic hubs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.32,
+          "history": 0.36
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 3,
+        "prompt": "How did historical trade policies between Abyssinia and Gulf states shape its modern economic geography?",
+        "answer": [
+          "Enhanced regional trade hubs",
+          "Trade routes historically linked Abyssinia to Gulf states, shaping its economic geography through commerce and cultural exchange"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.35,
+          "history": 0.4
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "How might historical trade alliances between Abyssinia and Gulf states influence current geographic economic disparities and policy decisions?",
+        "answer": [
+          "Influences investment and policies",
+          "Historic trade routes shape modern economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.37,
+          "history": 0.29
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_98554",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The impact of Otto von Bismarck’s economic policies on German unification, industrial growth, trade routes, migration, and European power dynamics from the late 19th century to 1900",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Otto von Bismarck’s economic policies affect German unification and its global standing in the late 19th century?",
+        "answer": [
+          "Strengthened economy, enhanced influence",
+          "Bismarck’s tariffs united Germany, boosted industry, and strengthened global trade influence"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.14,
+          "economics": 0.4,
+          "history": 0.46
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s economic reforms impact German migration patterns and regional power balances in the 1870s?",
+        "answer": [
+          "Reduced internal migration",
+          "Boosted industrial growth, reduced emigration, strengthened Prussian dominance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.35,
+          "history": 0.41
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s policies reshape European trade routes, influence post-unification migration, and alter historical alliances by 1900?",
+        "answer": [
+          "Redefined trade, migration, alliances",
+          "Bismarck unified Germany, shifting trade routes and alliances"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.17,
+          "history": 0.53
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_55490",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The historical and geographic factors shaping Pitcairn Island's economic development, trade patterns, sustainability, and societal evolution from the mutineers' settlement to the 21st century",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the geographic isolation of Pitcairn Island shape its economic practices and historical interactions with European powers?",
+        "answer": [
+          "Limited economic development",
+          "Geographic isolation limited economic practices and historical European interactions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.42,
+          "history": 0.27
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Pitcairn Island's geographic isolation influence its economic sustainability and historical resilience compared to other South Pacific settlements?",
+        "answer": [
+          "Limited economic development opportunities",
+          "Geographic isolation fostered self-reliance and unique economic practices"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.29,
+          "history": 0.42
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Pitcairn Island's geographic and historical context influence its economic trade patterns in the 19th century?",
+        "answer": [
+          "Isolated trade, limited resources",
+          "Isolated location limited 19th-century trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.39,
+          "history": 0.22
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Pitcairn Island's geographic features and historical events shape its economic role in the South Pacific trade networks of the 19th century?",
+        "answer": [
+          "Limited trade, remote location",
+          "Remote location limited trade, mutineers shaped subsistence economy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.29,
+          "history": 0.38
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_43038",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The impact of Otto von Bismarck’s 19th-century economic policies on German unification, European trade routes, geographic borders, and historical alliances",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck’s use of economic alliances in the late 19th century alter historical territorial disputes and trade routes in Europe?",
+        "answer": [
+          "Stabilized trade, reduced conflicts",
+          "Bismarck’s alliances reshaped European trade and borders"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.23,
+          "history": 0.55
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s economic strategies impact trade routes and alliances in 19th-century Europe?",
+        "answer": [
+          "Strengthened economic alliances",
+          "Strengthened German trade routes and alliances through economic unification and strategic geography"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.42,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s economic reforms in the 19th century influence geographic trade hubs and historical power shifts in Europe?",
+        "answer": [
+          "Strengthened German economic power",
+          "Bismarck’s tariffs boosted German hubs, shifting European power"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.4,
+          "economics": 0.32,
+          "history": 0.28
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck’s economic reforms in the 19th century influence geographic trade routes and reshape historical power dynamics in Europe?",
+        "answer": [
+          "Boosted Central European trade",
+          "Bismarck’s reforms boosted German industrial hubs, altering European trade and power"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.17,
+          "economics": 0.22,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_39547",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The historical and economic development of a British-colonized nation near the Bay of Bengal, influenced by Silk Road trade routes and global economic events from WWI to post-WWII decolonization",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country, historically tied to British colonial trade and geographically bordering ancient Silk Road nations, saw its economic policies shaped by post-WWI recovery efforts?",
+        "answer": "India",
+        "task_type": "reasoning",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.34,
+          "history": 0.36
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 2,
+        "prompt": "Which country, historically influenced by British colonial trade and geographically positioned near ancient Silk Road nations, implemented economic reforms in response to the 1929 Great Depression?",
+        "answer": [
+          "India",
+          "India implemented reforms after 1929"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.38,
+          "history": 0.25
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "Which country, historically shaped by British colonial trade and geographically near ancient Silk Road nations, adjusted its economic policies in response to the 1944 Bretton Woods Conference?",
+        "answer": [
+          "India",
+          "India adjusted policies post-Bretton Woods"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.41,
+          "history": 0.25
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "Which country, historically influenced by British colonial trade and geographically positioned near ancient Silk Road nations, saw its economic policies shaped by post-WWII decolonization efforts?",
+        "answer": "India",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.21,
+          "economics": 0.25,
+          "history": 0.54
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 5,
+        "prompt": "How did post-WWII economic recovery plans, influenced by Silk Road trade routes and colonial history, shape the industrial growth of a specific nation?",
+        "answer": [
+          "Boosted Japan's technological sectors",
+          "Japan rebuilt via trade routes, colonial ties, and U.S. aid"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.34,
+          "history": 0.38
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_64990",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "Bismarck’s economic and diplomatic strategies, including tariffs, trade alliances, and geographic leverage, strengthened German unification, expanded its influence, and reshaped European trade dynamics in the late 19th century",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck’s use of tariffs and trade alliances alter Germany’s geopolitical position in Europe during the late 19th century?",
+        "answer": [
+          "Strengthened economic power",
+          "Strengthened economy, unified regions, reshaped alliances"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.44,
+          "history": 0.2
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s strategic use of geographic chokepoints and historical rivalries impact Germany’s economic trade dominance in the late 19th century?",
+        "answer": [
+          "Boosted trade control and influence",
+          "Bismarck leveraged chokepoints and rivalries to boost German trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.4,
+          "economics": 0.24,
+          "history": 0.36
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s diplomatic strategies leverage geographic barriers and historical conflicts to stabilize European trade routes?",
+        "answer": [
+          "Alliances and buffer zones",
+          "Bismarck used geography and history to secure trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.3,
+          "history": 0.35
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_79537",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The historical, geographic, and economic influences of Persian trade routes on a Gulf state's development, identity, and modern economy",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which state on the Gulf of Mexico, once influenced by trade routes from Persia, has the longest name?",
+        "answer": [
+          "Mississippi",
+          "Mississippi once traded with Persia"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.46,
+          "economics": 0.14,
+          "history": 0.4
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which Gulf state's name reflects its historical Persian trade ties, geographic location, and economic legacy?",
+        "answer": [
+          "Persian Gulf",
+          "Bahrain reflects Persian trade ties, location, and legacy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.34,
+          "history": 0.38
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 3,
+        "prompt": "How did historical trade policies and geographic positioning influence the economic development of a Gulf state with Persian ties?",
+        "answer": [
+          "Boosted trade and strategic location",
+          "Strategic Gulf location boosted trade, oil wealth, and Persian ties"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.38,
+          "history": 0.35
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_52782",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The historical and economic development of a British colony on the Bay of Bengal, shaped by trade, geography, and colonial policies from the 19th to early 20th centuries",
+    "num_turns": 4,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country, historically significant in the British colonial trade network and located on the eastern coast of the Bay of Bengal, shares borders with five nations and is known for its role in the global rice market during the 19th century?",
+        "answer": [
+          "Burma (Myanmar)",
+          "Burma"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.46,
+          "economics": 0.19,
+          "history": 0.35
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did geographic factors and colonial policies shape the economic rise of a Bay of Bengal colony in the 19th century?",
+        "answer": [
+          "Trade routes and resource exploitation",
+          "Port's location and colonial trade policies boosted economic rise"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.35,
+          "history": 0.31
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How did historical trade routes and geographic features influence the economic policies of a Bay of Bengal colony in the late 19th century?",
+        "answer": [
+          "Promoted trade-focused policies",
+          "Trade routes shaped tariffs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.24,
+          "history": 0.46
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How did geographic and economic factors influence the historical decline of the Bay of Bengal colony's trade dominance in the early 20th century?",
+        "answer": [
+          "Colonial competition, trade shifts",
+          "Geopolitical shifts and economic competition reduced trade dominance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.26,
+          "history": 0.38
+        },
+        "theme_consistency_score": 0.82
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross3_economics_geography_history_46552",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6
+    ],
+    "topic_description": "The impact of 1998 economic reforms in a historically significant trade hub on its geopolitical influence, cultural heritage, and historical sports rivalries",
+    "num_turns": 5,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which state's 1998 economic decision renewed a boxing license tied to a historic rivalry?",
+        "answer": [
+          "Nevada's boxing license renewal",
+          "Nevada's 1998 decision reignited Tyson-Holyfield rivalry"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.49,
+          "history": 0.21
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which geographic region's 1998 economic policy shift reignited a historical sports rivalry tied to its cultural identity?",
+        "answer": [
+          "South Korea's 1998 policy",
+          "Catalonia's 1998 fiscal shift reignited rivalry with Madrid"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.44,
+          "history": 0.23
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "Which geographic region's historical trade routes shaped its 1998 economic policy and cultural identity?",
+        "answer": [
+          "Silk Road region",
+          "Silk Road's legacy influenced Central Asia's 1998 trade reforms"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.35,
+          "history": 0.31
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "Which geographic region's historical trade routes and cultural identity were most impacted by its 1998 economic reforms?",
+        "answer": [
+          "Southeast Asia",
+          "Southeast Asia's trade routes and identity shifted after 1998 reforms"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.37,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the 1998 economic reforms in a historically significant trade hub alter its geopolitical influence and cultural heritage?",
+        "answer": [
+          "Increased influence, preserved heritage",
+          "Boosted trade, reshaped influence, preserved heritage"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "geography": 0.47,
+          "economics": 0.25,
+          "history": 0.28
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  }
+]

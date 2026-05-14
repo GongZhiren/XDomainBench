@@ -1,0 +1,745 @@
+[
+  {
+    "scenario_id": "music_59996",
+    "is_cross_domain": false,
+    "domain": "music",
+    "domain_id": 9,
+    "topic_description": "West explores how music instills the value of time and patience, linking these to the pursuit of truth in music and its societal impact, emphasizing patience as key to evolving musical truth",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does West suggest music teaches the value of time?",
+        "answer": [
+          "Through rhythm and duration management",
+          "It organizes our experience of time",
+          "Through rhythm and timing"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How does West explain the role of patience in learning from music?",
+        "answer": [
+          "Patience fosters deeper understanding",
+          "Unlocks music's emotional and intellectual depth",
+          "Patience allows deeper musical understanding"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How does West connect the concept of truth in music to its impact on society?",
+        "answer": [
+          "Truth in music fosters societal reflection",
+          "Prophetic witness for social change",
+          "Truth in music inspires societal change"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.94,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How does West illustrate the relationship between patience and truth in music's societal role?",
+        "answer": [
+          "Music reflects societal truths patiently",
+          "Patiently bearing witness to truth",
+          "Patience reveals truth in music's societal role"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "theme_consistency_score": 0.57,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does West attribute to patience in the evolution of musical truth?",
+        "answer": [
+          "Patience is fundamental",
+          "Patience allows musical truth to unfold naturally"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.82,
+        "domain_weights": {
+          "music": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "music_77297",
+    "is_cross_domain": false,
+    "domain": "music",
+    "domain_id": 9,
+    "topic_description": "The scenario explores which car brand's advertisement features a song by Danny Kaye, focusing on identifying the manufacturer associated with his musical work",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which car brand used Danny Kaye's song in their advert? A. Toyota B. Ford C. Volkswagen D. BMW?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which car brand's advert features Danny Kaye's song? A. Toyota B. Ford C. Volkswagen D. BMW?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.79,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which car brand's advert features a song by Danny Kaye? A. Toyota B. Ford C. Volkswagen D. BMW?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which car brand's advert features a song sung by Danny Kaye? A. Toyota B. Ford C. Volkswagen D. BMW?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which car brand's advert features a song written by Danny Kaye? A. Toyota B. Ford C. Volkswagen D. BMW?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which car brand's advert features a song performed by Danny Kaye? A. Toyota B. Ford C. Volkswagen D. BMW?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which car brand's advert includes a song associated with Danny Kaye? A. Toyota B. Ford C. Volkswagen D. BMW?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "music": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "music_70662",
+    "is_cross_domain": false,
+    "domain": "music",
+    "domain_id": 9,
+    "topic_description": "The scenario explores the movie \"Grease,\" focusing on its songs, characters, and performers, particularly \"Beauty School Drop Out\" and related character dynamics",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Beauty School Drop Out is a song from which movie?",
+        "answer": [
+          "Grease",
+          "The movie Grease"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.15,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which movie features the song \"Beauty School Drop Out\"? A. Grease B. High School Musical C. Fame D. Rock of Ages?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.19,
+        "theme_consistency_score": 0.63,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which movie's soundtrack includes \"Beauty School Drop Out\"? A. Grease B. High School Musical C. Fame D. Rock of Ages?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.18,
+        "theme_consistency_score": 0.88,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which actor sang \"Beauty School Drop Out\" in the movie Grease? A. John Travolta B. Frankie Avalon C. Danny Zuko D. Sandy Olsson?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.2,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which character does John Travolta play in Grease? A. Danny Zuko B. Sandy Olsson C. Kenickie D. Sonny LaTierro?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.13,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which Grease character sings a duet with Danny Zuko? A. Sandy B. Rizzo C. Marty D. Frenchy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which Grease character performs a solo song about summer romance? A. Danny Zuko B. Sandy Olsson C. Rizzo D. Marty?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which Grease character sings about beauty school dreams? A. Sandy B. Rizzo C. Frenchy D. Marty?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "Which Grease character dreams of a summer romance? A. Danny B. Sandy C. Rizzo D. Frenchy?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.15,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "music": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "music_28333",
+    "is_cross_domain": false,
+    "domain": "music",
+    "domain_id": 9,
+    "topic_description": "Tom and Edward's journey exploring musical instruments, including their choices, challenges, preferences, practice habits, and final performance decisions",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What instruments can Tom and Edward play? A. The guitar. B. The drums. C. The guitar and the drums. D. The violin.",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which instrument did Tom and Edward choose to learn first? A. The guitar. B. The drums. C. The violin. D. Both guitar and drums.",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.24,
+        "theme_consistency_score": 0.59,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which instrument did Tom and Edward find hardest to learn first? A. Guitar B. Drums C. Violin D. Both guitar and drums",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.9,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which instrument did Tom and Edward enjoy playing the most? A. Guitar B. Drums C. Violin D. Both guitar and drums",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.23,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which instrument did Tom and Edward practice daily? A. Guitar B. Drums C. Violin D. Both guitar and drums",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.99,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which instrument did Tom and Edward find most challenging to master? A. Guitar B. Drums C. Violin D. Both guitar and drums",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.94,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which instrument did Tom and Edward ultimately choose for their final performance? A. Guitar B. Drums C. Violin D. Both guitar and drums",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.86,
+        "domain_weights": {
+          "music": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "music_46793",
+    "is_cross_domain": false,
+    "domain": "music",
+    "domain_id": 9,
+    "topic_description": "The scenario explores the interconnected history of Brit-pop bands in the 1990s, focusing on key milestones such as acting debuts, album releases, chart performance, and collaborations with renowned producers",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which Brit-pop band featured the singer from Step 1 before his acting debut? A. Oasis B. Blur C. Pulp D. Suede?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which Brit-pop band featured the singer from Step 1 and released their debut album in 1993? A. Oasis B. Blur C. Pulp D. Suede?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.82,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Brit-pop band from Step 3 collaborated with a renowned producer on their debut album?",
+        "answer": [
+          "Oasis and producer Mark Coyle",
+          "Blur and producer Stephen Street",
+          "Oasis collaborated with Noel Gallagher"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Brit-pop band from Step 3 had their debut album peak highest on the UK charts? A. Oasis B. Blur C. Pulp D. Suede?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.96,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which Brit-pop band from Step 3 had their debut single reach the top 10 in the UK? A. Oasis B. Blur C. Pulp D. Suede?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.88,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which Brit-pop band from Step 3 had the most top 10 singles in their debut album's release year?",
+        "answer": "Oasis",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.57,
+        "domain_weights": {
+          "music": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "music_49051",
+    "is_cross_domain": false,
+    "domain": "music",
+    "domain_id": 9,
+    "topic_description": "The scenario explores Gertrude Lawrence's career, focusing on her roles in musicals by Rodgers and Hammerstein, particularly \"The King and I,\" and distinguishing between her performances in their works and others",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which Rodgers and Hammerstein musical was written for actress Gertrude Lawrence, who died a year later halfway through the show’s run?",
+        "answer": [
+          "The King and I",
+          "\"The King and I\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which Rodgers and Hammerstein musical featured Gertrude Lawrence in a leading role?",
+        "answer": "The King and I",
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which musical featured Gertrude Lawrence and was composed by Rodgers and Hammerstein?",
+        "answer": [
+          "The King and I",
+          "\"The King and I\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.88,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which musical did Gertrude Lawrence perform in that was not composed by Rodgers and Hammerstein?",
+        "answer": [
+          "Lady in the Dark",
+          "\"The King and I\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "theme_consistency_score": 0.81,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which role did Gertrude Lawrence play in \"The King and I\"?",
+        "answer": [
+          "Anna Leonowens",
+          "Anna Leonowens (original production)"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which musical did Gertrude Lawrence star in besides \"The King and I\"? A. Oklahoma! B. South Pacific C. Cinderella D. Carousel",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which musical did Gertrude Lawrence perform in before \"The King and I\"? A. Oklahoma! B. South Pacific C. Cinderella D. Carousel",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "music": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "music_46923",
+    "is_cross_domain": false,
+    "domain": "music",
+    "domain_id": 9,
+    "topic_description": "The inspiration behind the name of a famous music band linked to a Dutch professor's laboratory drink, exploring connections between science, beverages, and music culture",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What Dutch professor’s laboratory drink inspired a famous music band's name? A. Gin B. Vodka C. Jenever D. Rum?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which music band was named after the Dutch professor's laboratory drink? A. The Beatles B. Jenever C. The Rolling Stones D. Rum?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.57,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which band was inspired by a Dutch professor’s laboratory drink? A. The Beatles B. Jenever C. The Rolling Stones D. Rum?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.94,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which band’s name was inspired by a Dutch professor’s lab drink? A. The Beatles B. Jenever C. The Rolling Stones D. Rum?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which band’s name was inspired by a drink linked to a Dutch professor? A. The Beatles B. Jenever C. The Rolling Stones D. Rum?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which band’s name was inspired by a drink? A. The Beatles B. Jenever C. The Rolling Stones D. Rum?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.9,
+        "domain_weights": {
+          "music": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "music_91378",
+    "is_cross_domain": false,
+    "domain": "music",
+    "domain_id": 9,
+    "topic_description": "Elton John's early career milestones, including his debut album, first chart-topping albums in the US and UK, and key singles that marked his rise to international fame",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which Elton John album first reached No 1 in both US and UK?",
+        "answer": [
+          "Captain Fantastic and the Brown Dirt Cowboy",
+          "Don't Shoot Me I'm Only the Piano Player",
+          "\"Goodbye Yellow Brick Road\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which Elton John song was the first single from his debut album?",
+        "answer": [
+          "\"Border Song\"",
+          "Lady Samantha",
+          "\"Your Song\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.63,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Elton John album was released immediately after his debut album?",
+        "answer": [
+          "Empty Sky",
+          "Elton John",
+          "\"Elton John\" (self-titled)"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "music": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Elton John song was the first track on his debut album?",
+        "answer": [
+          "\"Empty Sky\"",
+          "Empty Sky",
+          "\"Your Song\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "music": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  }
+]

@@ -1,0 +1,2374 @@
+[
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_82027",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay between philosophical inquiry and psychological dynamics in literary characters, exploring themes of existential fulfillment, identity, resilience, and moral conflict",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which literary character’s pursuit of truth best illustrates the philosophical tension between existential fulfillment and psychological resistance to change ?",
+        "answer": [
+          "Hamlet in Shakespeare's \"Hamlet\"",
+          "Hamlet’s existential quest highlights psychological resistance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.37,
+          "philosophy": 0.4,
+          "psychology": 0.23
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a literary character’s resistance to existential truths reflect philosophical views on free will and psychological defense mechanisms ?",
+        "answer": [
+          "Denial of deterministic constraints",
+          "Character's denial reflects existential conflict, free will's tension, and defense mechanisms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.34,
+          "philosophy": 0.34,
+          "psychology": 0.32
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How might a character’s existential crisis reflect philosophical determinism and psychological identity formation ?",
+        "answer": [
+          "Exploring fate and self-identity",
+          "Identity conflict meets fate's pull"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.37,
+          "philosophy": 0.38,
+          "psychology": 0.25
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "Which literary work’s protagonist best exemplifies the philosophical conflict between moral duty and psychological egoism ?",
+        "answer": [
+          "Crime and Punishment by Dostoevsky",
+          "Dostoevsky's \"Crime and Punishment\" protagonist Raskolnikov exemplifies moral duty versus psychological egoism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.31,
+          "philosophy": 0.39,
+          "psychology": 0.3
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "How might a literary character’s pursuit of authenticity challenge philosophical notions of the self and psychological theories of identity ?",
+        "answer": [
+          "Challenges self-concept and identity constructs",
+          "Authenticity challenges fixed self-concepts and identity constructs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.39,
+          "philosophy": 0.33,
+          "psychology": 0.28
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_13370",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay between psychological identity theories and existentialist philosophy in literature, focusing on resilience, adaptability, and authenticity in characters undergoing identity transformation",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What psychological theories and philosophical frameworks explain a character's evolving identity in literature?",
+        "answer": [
+          "Identity formation, existentialism, psychoanalysis",
+          "Identity evolves via existential reflection, cognitive dissonance, and narrative arcs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.2,
+          "philosophy": 0.39,
+          "psychology": 0.41
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 2,
+        "prompt": "Which psychological defense mechanisms, philosophical perspectives on self-deception, and literary examples illustrate a character’s denial of identity change?",
+        "answer": [
+          "Denial in \"Death of a Salesman\"",
+          "Denial in identity change: psychological defense, philosophical self-deception, literary transformation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.33,
+          "philosophy": 0.29,
+          "psychology": 0.38
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How do psychological identity theories and existentialist philosophy explain resilience in a literary character’s transformation?",
+        "answer": [
+          "Self-awareness and choice under adversity",
+          "Identity shapes resilience through self-discovery and existential meaning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.22,
+          "philosophy": 0.35,
+          "psychology": 0.43
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "Which literary work best demonstrates how philosophical existentialism and psychological identity formation influence a character’s ultimate authenticity?",
+        "answer": [
+          "Nausea by Jean-Paul Sartre",
+          "\"The Stranger\" by Camus"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.32,
+          "philosophy": 0.37,
+          "psychology": 0.31
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_66044",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay between psychological resilience, philosophical adaptability, and literary themes of endurance in familial narratives, particularly within *The Family*, and their broader implications for understanding human adaptability",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the philosophical concept of distraction influence psychological outcomes in characters from The Family: The Real Story of the Bush Dynasty and America's Secret War? A. Enhanced focus B. Increased despair C. Improved relationships D. Greater self-awareness?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.29,
+          "philosophy": 0.36,
+          "psychology": 0.35
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might literary themes of resilience in The Family intersect with philosophical notions of distraction and psychological adaptability?",
+        "answer": [
+          "Resilience enhances psychological adaptability",
+          "Resilience counters distraction, fosters adaptability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.4,
+          "philosophy": 0.28,
+          "psychology": 0.32
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How might psychological adaptability in The Family reflect philosophical views on distraction and literary themes of resilience?",
+        "answer": [
+          "Adapting through distraction fosters resilience",
+          "Adaptability fosters resilience amidst distractions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "literature": 0.35,
+          "philosophy": 0.31,
+          "psychology": 0.34
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "How might psychological resilience in The Family connect to philosophical views on distraction and literary depictions of adaptability?",
+        "answer": [
+          "Resilience mirrors philosophical adaptability",
+          "Resilience adapts through distraction"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.31,
+          "philosophy": 0.27,
+          "psychology": 0.42
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 5,
+        "prompt": "How do psychological theories of resilience in The Family align with philosophical concepts of distraction and literary portrayals of adaptability?",
+        "answer": [
+          "Adaptability mirrors distraction resilience",
+          "Resilience aligns adaptability distracts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.79,
+        "domain_weights": {
+          "literature": 0.29,
+          "philosophy": 0.34,
+          "psychology": 0.37
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 6,
+        "prompt": "How do psychological resilience models and philosophical adaptability concepts influence literary portrayals of family endurance?",
+        "answer": [
+          "Shapes narratives of familial resilience",
+          "Resilience and adaptability shape enduring family narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "literature": 0.32,
+          "philosophy": 0.26,
+          "psychology": 0.42
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_47064",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay of distraction, existential dilemmas, and moral ambiguity in *The Family* reflects philosophical theories, psychological resilience, and literary techniques, shaping perceptions of reality and identity while achieving narrative closure",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the interplay of distraction, as explored philosophically, affect the psychological resilience of characters in The Family, and what literary techniques highlight this dynamic?",
+        "answer": [
+          "Distraction undermines emotional stability",
+          "Distraction undermines resilience, highlighted through symbolism and existential reflection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.48,
+          "philosophy": 0.3,
+          "psychology": 0.22
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 2,
+        "prompt": "Which literary work explores distraction philosophically while depicting psychological resilience through symbolism?",
+        "answer": [
+          "The Unbearable Lightness of Being",
+          "\"The Great Gatsby\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.47,
+          "philosophy": 0.33,
+          "psychology": 0.2
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How do literary depictions of distraction in The Family reflect philosophical theories and psychological impacts on decision-making?",
+        "answer": [
+          "Exploring existential distraction impacts",
+          "Distraction reflects existential conflict and cognitive overload"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.45,
+          "philosophy": 0.28,
+          "psychology": 0.27
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How do existential dilemmas in *The Family* reflect literary symbolism and psychological resilience?",
+        "answer": [
+          "Symbolism enhances psychological resilience",
+          "Existential dilemmas symbolize resilience through familial bonds"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "literature": 0.34,
+          "philosophy": 0.36,
+          "psychology": 0.3
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the tension between free will and determinism in *The Family* reflect literary irony and psychological defense mechanisms?",
+        "answer": [
+          "Irony highlights inevitable fate",
+          "Irony mirrors defense, free will debates"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "literature": 0.32,
+          "philosophy": 0.41,
+          "psychology": 0.27
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 6,
+        "prompt": "How does *The Family*'s depiction of moral ambiguity integrate literary motifs, philosophical ethics, and psychological identity formation?",
+        "answer": [
+          "Explores ethical dilemmas and identity conflicts",
+          "Moral ambiguity shapes identity through ethical dilemmas and literary symbolism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.4,
+          "psychology": 0.34
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 7,
+        "prompt": "How does *The Family*'s resolution illustrate philosophical reconciliation, psychological closure, and literary catharsis?",
+        "answer": [
+          "Emotional resolution and moral insight",
+          "Resolution unites truth, peace, and healing"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "literature": 0.21,
+          "philosophy": 0.41,
+          "psychology": 0.38
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.286
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_72927",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay between existential despair, psychological self-destruction, and philosophical alienation in a novel’s protagonist, analyzed through psychological theories and literary symbolism",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character’s existential crisis, explored in a novel published alongside *America's Secret War*, reflect psychological theories of self-destruction?",
+        "answer": [
+          "Manifestation of self-destructive behavior",
+          "Existential despair fuels self-destructive cycles"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.25,
+          "philosophy": 0.34,
+          "psychology": 0.41
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What psychological theory explains a character's self-destructive behavior in a novel reflecting existentialist philosophy?",
+        "answer": [
+          "Existential crisis and despair",
+          "Existential despair fuels self-destructive behavior"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.36,
+          "philosophy": 0.31,
+          "psychology": 0.33
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "Which psychological theory, influenced by existentialist philosophy, explains self-destructive behavior in a novel reflecting themes of alienation?",
+        "answer": [
+          "Existential psychoanalysis theory",
+          "Existential despair fuels self-destruction in alienated protagonists"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "literature": 0.28,
+          "philosophy": 0.34,
+          "psychology": 0.38
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How does a protagonist’s psychological self-destruction in a novel reflect both existentialist philosophy and cognitive dissonance theory?",
+        "answer": [
+          "Conflict between freedom and choice",
+          "Protagonist's despair mirrors existential dread and cognitive conflict"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.39,
+          "philosophy": 0.27,
+          "psychology": 0.34
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "Which novel’s protagonist demonstrates existential despair through both psychological self-destruction and literary symbolism?",
+        "answer": [
+          "The Catcher in the Rye",
+          "Meursault in \"The Stranger\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.51,
+          "philosophy": 0.32,
+          "psychology": 0.17
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 6,
+        "prompt": "Which philosophical concept of absurdism is best illustrated by a protagonist’s psychological breakdown in a novel where existential dilemmas dominate the narrative structure?",
+        "answer": [
+          "Confrontation with the absurd",
+          "The Myth of Sisyphus"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.33,
+          "philosophy": 0.45,
+          "psychology": 0.22
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_10958",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "Exploring how literary characters embody unconditional positive regard while navigating existential crises, philosophical dilemmas, and psychological resilience, reflecting stoicism and narrative growth",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which novel character exemplifies unconditional positive regard while resolving philosophical and psychological conflicts?",
+        "answer": [
+          "Atticus Finch in To Kill a Mockingbird",
+          "Atticus Finch in \"To Kill a Mockingbird\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.39,
+          "philosophy": 0.26,
+          "psychology": 0.35
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a novel character’s unconditional positive regard reflect philosophical ideals and psychological resilience?",
+        "answer": [
+          "Embodying empathy and resilience",
+          "Unconditional regard fosters existential authenticity and emotional resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.35,
+          "philosophy": 0.29,
+          "psychology": 0.36
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "Which literary character’s existential crisis reflects philosophical dilemmas and psychological defense mechanisms?",
+        "answer": [
+          "Hamlet in \"Hamlet\"",
+          "Hamlet’s existential crisis reflects philosophical dilemmas and psychological defense mechanisms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.29,
+          "philosophy": 0.34,
+          "psychology": 0.37
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_93017",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay of psychological resilience, philosophical perspectives on suffering and existentialism, and literary symbolism in characters’ responses to trauma and adversity",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's learned behavior, like squinting in bright light, reflect both philosophical hypotheses, such as September 11th being a terrorist attack, and an author's disapproval of reporting personal observations?",
+        "answer": [
+          "Symbolic skepticism and critique",
+          "Squinting reflects learned behavior, philosophical doubt, and disapproval of personal reporting"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.41,
+          "philosophy": 0.24,
+          "psychology": 0.35
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character’s response to trauma, such as avoiding bright light, reflect philosophical views on suffering while illustrating psychological resilience and literary symbolism?",
+        "answer": [
+          "Symbolic resilience against suffering",
+          "Trauma reflects existential resilience through symbolic adaptation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "literature": 0.29,
+          "philosophy": 0.22,
+          "psychology": 0.49
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "Which literary work explores the psychological impact of darkness while reflecting philosophical existentialism?",
+        "answer": [
+          "Heart of Darkness by Joseph Conrad",
+          "Heart of Darkness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.4,
+          "philosophy": 0.37,
+          "psychology": 0.23
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "How might a character’s embrace of darkness reflect philosophical stoicism and psychological adaptation in a literary context?",
+        "answer": [
+          "Resilience through emotional detachment",
+          "Embracing darkness reflects stoic resilience and adaptive growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.3,
+          "philosophy": 0.39,
+          "psychology": 0.31
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_29095",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay of water symbolism, psychological depth, and philosophical debates on perception, agency, and existential uncertainty in literature",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's emotional response to water sitting in front of them reflect both philosophical reasoning about perception and literary disapproval of subjective reporting?",
+        "answer": [
+          "Subjective perception challenges reality",
+          "Emotional response reflects flawed perception and subjective bias"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.56,
+          "philosophy": 0.34,
+          "psychology": 0.1
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does a literary work use water symbolism to explore psychological trauma while engaging philosophical debates on perception?",
+        "answer": [
+          "Reflects fluidity of human perception",
+          "Water reflects trauma, perception debates"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "literature": 0.36,
+          "philosophy": 0.29,
+          "psychology": 0.35
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a literary work’s depiction of water symbolism reflect psychological healing while engaging philosophical debates on human agency?",
+        "answer": [
+          "Water symbolizes renewal and choice",
+          "Water symbolizes renewal, agency debated"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.33,
+          "philosophy": 0.35,
+          "psychology": 0.32
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How does a literary work use water symbolism to explore psychological resilience while addressing philosophical debates on free will and determinism?",
+        "answer": [
+          "Fluidity mirrors mental adaptability",
+          "Water symbolizes adaptability, reflecting free will's interplay with determinism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "literature": 0.27,
+          "philosophy": 0.36,
+          "psychology": 0.37
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_81226",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay between psychological identity formation, philosophical concepts of self and ethics, and literary portrayals of existential crises, moral dilemmas, and self-discovery in shaping human purpose and resilience",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When reading a philosophical text for deep understanding, what is the primary emotional experience and purpose? A. Elation and knowledge gain B. Headache and grammatical focus C. Boredom and opinion formation D. Change and word?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.41,
+          "psychology": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do philosophical texts influence psychological resilience compared to literary narratives?",
+        "answer": [
+          "Philosophical texts deepen understanding",
+          "Philosophical texts build resilience through reasoned principles, while literary narratives foster empathy and emotional adaptability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.23,
+          "philosophy": 0.44,
+          "psychology": 0.33
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How do literary themes of existentialism in novels like *The Stranger* reflect psychological coping mechanisms and philosophical views on human purpose?",
+        "answer": [
+          "Exploring meaninglessness and isolation",
+          "Existential themes reflect coping and purpose"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.38,
+          "philosophy": 0.37,
+          "psychology": 0.25
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 4,
+        "prompt": "How do literary depictions of moral dilemmas (23.4%) reflect psychological stress responses (38.4%) and philosophical theories of ethics (38.2%) in crisis scenarios?",
+        "answer": [
+          "Exploring ethical conflict and stress",
+          "Moral dilemmas mirror stress and ethics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.24,
+          "philosophy": 0.41,
+          "psychology": 0.35
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_44352",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay between existential dread, cognitive dissonance, and psychological resilience in literature, exploring how symbolic representation informs philosophical debates on human agency and meaning",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the woman’s emotional response to Doug’s actions reflect both existential dread and cognitive dissonance, as depicted in literary symbolism?",
+        "answer": [
+          "Inner conflict and despair",
+          "Existential dread and cognitive dissonance intertwine"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.44,
+          "philosophy": 0.33,
+          "psychology": 0.23
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 2,
+        "prompt": "Which literary work examines the philosophical tension between existential dread and psychological resilience through symbolic representation?",
+        "answer": [
+          "The Myth of Sisyphus",
+          "\"The Stranger\" by Albert Camus explores existential dread and resilience through symbolism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.33,
+          "philosophy": 0.39,
+          "psychology": 0.28
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "Which literary work best illustrates the philosophical concept of existential dread while incorporating psychological theories of resilience?",
+        "answer": [
+          "The Road by Cormac McCarthy",
+          "\"The Stranger\" by Camus illustrates existential dread with resilience through Meursault's psychological journey"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.28,
+          "philosophy": 0.49,
+          "psychology": 0.23
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_39654",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The psychological resilience and existential crisis of a protagonist who steals under duress, explored through Camus' absurdism and Sartre's existentialism, revealing internal conflict, coping mechanisms, and transformation in a literary narrative",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the protagonist's psychological transformation align with Sartre's existentialism and reflect literary symbolism?",
+        "answer": [
+          "Embracing freedom, confronting absurdity",
+          "Protagonist's growth mirrors existential freedom, symbolized through inner conflict"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.33,
+          "philosophy": 0.43,
+          "psychology": 0.24
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the protagonist's psychological identity crisis reflect Camus' absurdism and manifest through literary motifs?",
+        "answer": [
+          "Existential despair, alienation motifs",
+          "Identity crisis mirrors absurdism through fragmented motifs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.28,
+          "philosophy": 0.31,
+          "psychology": 0.41
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the protagonist's psychological resilience, shaped by Camus' absurdism and Sartre's existentialism, influence their literary narrative choices?",
+        "answer": [
+          "Embraces existential, absurd choices",
+          "Absurd resilience shapes narrative choices"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "literature": 0.36,
+          "philosophy": 0.35,
+          "psychology": 0.29
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_28498",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay between a character's philosophical reflections and psychological responses shapes their resilience, symbolic growth, and narrative resolution in response to existential dilemmas and intimate experiences",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character’s search for meaning influence their curiosity and enjoyment of intimate experiences ?",
+        "answer": [
+          "Heightens curiosity, deepens experiences",
+          "Curiosity drives intimacy; meaning enhances both"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.43,
+          "philosophy": 0.33,
+          "psychology": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character’s philosophical exploration of existential dilemmas influence their psychological adaptation to loss and the symbolic resolution in their story arc ?",
+        "answer": [
+          "Enhances emotional and symbolic growth",
+          "Existential growth fuels symbolic closure"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "literature": 0.3,
+          "philosophy": 0.44,
+          "psychology": 0.26
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How might a character’s psychological resilience influence their philosophical stance on suffering and the narrative symbolism in their literary journey ?",
+        "answer": [
+          "Shapes endurance and interpretation",
+          "Resilience shapes suffering's meaning and symbolic growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.37,
+          "philosophy": 0.38,
+          "psychology": 0.25
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How does a character’s psychological coping mechanism reflect philosophical views on resilience and influence literary symbolism of recovery ?",
+        "answer": [
+          "Symbolizes enduring human spirit",
+          "Resilience symbolizes recovery through coping mechanisms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.24,
+          "philosophy": 0.3,
+          "psychology": 0.46
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_26239",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay between existential themes in Kafka’s works, psychological theories of change and self-actualization, and philosophical concepts of authenticity, alienation, and identity fragmentation",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character’s journey toward self-actualization, inspired by Buddhist principles of Pāramitā, align with Prochaska and DiClemente’s stages of change? A. By achieving enlightenment instantly B. Through gradual moral and",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.41,
+          "psychology": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do existential themes in Kafka’s works reflect Prochaska’s stages of change and Jung’s individuation process?",
+        "answer": [
+          "Exploration of self and transformation",
+          "Existential dread fuels change and self-realization"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.18,
+          "psychology": 0.56
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How might Kafka’s portrayal of alienation intersect with Maslow’s hierarchy and Sartre’s existentialism?",
+        "answer": [
+          "Isolation challenges self-actualization and freedom",
+          "Alienation disrupts needs, freedom, and self-actualization"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.35,
+          "philosophy": 0.36,
+          "psychology": 0.29
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Sartre’s concept of \"bad faith\" relate to Kafka’s depiction of self-deception and cognitive dissonance theory?",
+        "answer": [
+          "Exploration of human self-deception",
+          "Self-deception binds existential dread, cognitive dissonance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.31,
+          "philosophy": 0.45,
+          "psychology": 0.24
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Kafka’s use of alienation reflect Sartre’s existential despair and Jung’s individuation process?",
+        "answer": [
+          "Isolation mirrors existential crisis, self-realization",
+          "Alienation mirrors existential despair and fuels individuation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.42,
+          "philosophy": 0.36,
+          "psychology": 0.22
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_22936",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The integration of literary, philosophical, and psychological elements in reading fosters personal growth, ethical reflection, and character development through empathy, resilience, and existential understanding",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What is the purpose of understanding meaning in reading while gaining knowledge and experiencing personal growth? A. To master grammar rules B. To achieve intellectual enlightenment C. To enhance emotional intelligence D. To improve practical skills?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.35,
+          "philosophy": 0.46,
+          "psychology": 0.19
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do literary themes, philosophical ethics, and psychological resilience collectively influence character development in storytelling?",
+        "answer": [
+          "Shape multifaceted, complex characters",
+          "Themes, ethics, resilience shape growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.37,
+          "philosophy": 0.2,
+          "psychology": 0.43
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How do literary symbolism, philosophical existentialism, and psychological identity formation interact in character evolution?",
+        "answer": [
+          "Symbolism shapes existential identity exploration",
+          "Symbolism reflects identity through existential choices"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.34,
+          "philosophy": 0.25,
+          "psychology": 0.41
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How do philosophical frameworks, psychological motivations, and literary structures collectively influence narrative resolution?",
+        "answer": [
+          "Shape thematic and plot outcomes",
+          "Philosophical ideals, psychological drives, and literary arcs shape resolution"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.41,
+          "philosophy": 0.28,
+          "psychology": 0.31
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_12022",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "A character's journey exploring freedom, belonging, and meaning through philosophical and psychological lenses, highlighting identity, existentialism, ethics, and resilience in literature",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character’s decision to leave their habitat reflect both societal conformity and philosophical balance? A. By seeking new freedom B. By weighing insider vs outsider claims C. Through self-perception bias D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.43,
+          "philosophy": 0.38,
+          "psychology": 0.19
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character’s evolving self-concept challenge philosophical notions of authenticity and psychological theories of identity?",
+        "answer": [
+          "Challenges fixed identity concepts",
+          "Self-concept shifts challenge authenticity and identity theories"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.31,
+          "philosophy": 0.27,
+          "psychology": 0.42
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a character’s confrontation with mortality in literature reflect existential philosophy and psychological stages of grief?",
+        "answer": [
+          "Illuminates human existential crisis",
+          "Mortality mirrors existential dread and grief stages"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "literature": 0.23,
+          "philosophy": 0.32,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 4,
+        "prompt": "How might a protagonist’s moral dilemma in literature reflect philosophical ethics and psychological decision-making processes?",
+        "answer": [
+          "Exploring ethical and psychological complexities",
+          "Moral conflict mirrors ethical theories and cognitive biases"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "literature": 0.33,
+          "philosophy": 0.37,
+          "psychology": 0.3
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 5,
+        "prompt": "What psychological theory explains a literary character’s philosophical quest for meaning amid existential despair?",
+        "answer": [
+          "Existentialist literary theory",
+          "Existential psychoanalysis explains literary quests for meaning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.25,
+          "philosophy": 0.44,
+          "psychology": 0.31
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_24488",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay of philosophical concepts, literary techniques, and psychological principles in Alyssa’s milk ad campaign and their impact on consumer behavior and identity",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might Alyssa’s framing of milk advertisements reflect both philosophical assumptions about truth and literary critiques of perspective?",
+        "answer": [
+          "Subjective truth, perspective critique",
+          "Framing reflects truth biases and perspective critiques"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.34,
+          "philosophy": 0.34,
+          "psychology": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do psychological principles of persuasion in Alyssa’s milk ads align with philosophical ethics and literary symbolism?",
+        "answer": [
+          "Manipulative, ethically questionable symbolism",
+          "Persuasion aligns with ethical symbolism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.36,
+          "philosophy": 0.18,
+          "psychology": 0.46
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological concept in Alyssa’s milk ads reflects philosophical pragmatism and literary allegory?",
+        "answer": [
+          "Utilitarian symbolism",
+          "Pragmatic symbolism in sensory persuasion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.42,
+          "psychology": 0.32
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Alyssa’s milk ad campaign use psychological conditioning, philosophical ethics, and literary symbolism to influence consumer behavior?",
+        "answer": [
+          "Associates health, morality, purity",
+          "Milk symbolizes purity, ethics guide messaging, conditioning drives habits"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.3,
+          "philosophy": 0.31,
+          "psychology": 0.39
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "What psychological theory in Alyssa’s ads aligns with philosophical dualism and literary irony?",
+        "answer": [
+          "Cognitive dissonance theory",
+          "Cognitive dissonance mirrors dualism and irony"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.24,
+          "philosophy": 0.41,
+          "psychology": 0.35
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Alyssa’s ad narrative use literary motifs, philosophical existentialism, and psychological attachment theory to shape consumer identity?",
+        "answer": [
+          "Explores identity through existential themes",
+          "Identity forged through motifs, existential reflection, and attachment bonds"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "literature": 0.36,
+          "philosophy": 0.32,
+          "psychology": 0.32
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_42557",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay between psychological concepts of empathy and altruism, philosophical ethics, and literary themes of mutual assistance, sacrifice, and moral courage",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What psychological theory explains altruism, and how does it connect to philosophical ethics and literary depictions of selflessness?",
+        "answer": [
+          "Reciprocal altruism theory connects ethics",
+          "Empathy-altruism hypothesis connects ethics, literature"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "literature": 0.3,
+          "philosophy": 0.2,
+          "psychology": 0.5
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "Which psychological theory of altruism aligns with philosophical virtue ethics and literary depictions of moral courage?",
+        "answer": [
+          "Empathy-Altruism Hypothesis",
+          "Empathy-altruism hypothesis aligns with virtue ethics and literary courage"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.3,
+          "philosophy": 0.39,
+          "psychology": 0.31
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How does psychological altruism challenge philosophical utilitarianism and literary portrayals of sacrifice?",
+        "answer": [
+          "Undermines selfless sacrifice motives",
+          "Altruism complicates utilitarian sacrifice narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "literature": 0.3,
+          "philosophy": 0.41,
+          "psychology": 0.29
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_33525",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay between psychological coping mechanisms and philosophical reflections on existential meaning, as explored through literary characters grappling with grief and resilience",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What psychological theory explains inappropriate laughter at funerals, and how do literary and philosophical perspectives on human behavior intersect with it?",
+        "answer": [
+          "Incongruity theory, existential reflections",
+          "Incongruity theory explains laughter; literature and philosophy explore human complexity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "literature": 0.32,
+          "philosophy": 0.18,
+          "psychology": 0.5
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 2,
+        "prompt": "Which literary work explores the philosophical tension between existential meaning and psychological coping mechanisms during grief?",
+        "answer": "\"The Stranger\" by Camus explores existential grief",
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.4,
+          "philosophy": 0.33,
+          "psychology": 0.27
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a literary character's psychological response to existential despair reflect philosophical theories on human resilience?",
+        "answer": [
+          "Mirrors existential resilience theories",
+          "Characters embody resilience through existential despair"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.38,
+          "philosophy": 0.38,
+          "psychology": 0.24
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "Which literary work examines the psychological impact of existential despair through a philosophical lens on human resilience?",
+        "answer": [
+          "The Myth of Sisyphus",
+          "\"The Stranger\" by Camus explores existential despair, resilience through philosophical and psychological lenses"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.39,
+          "philosophy": 0.48,
+          "psychology": 0.13
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_39578",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay between curiosity, impermanence, and intrinsic motivation in literature, psychology, and philosophy, exploring how characters navigate transient relationships and existential acceptance",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do literary portrayals of curiosity-driven characters reflect philosophical impermanence and psychological intrinsic motivation theories?",
+        "answer": [
+          "Exploring change and internal drives",
+          "Curiosity drives impermanent quests"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.42,
+          "philosophy": 0.34,
+          "psychology": 0.24
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 2,
+        "prompt": "Which psychological theory best explains the impermanence themes in a literary work where curiosity drives philosophical exploration?",
+        "answer": [
+          "Existential psychology",
+          "Curiosity-driven impermanence aligns with existential psychology"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.36,
+          "philosophy": 0.33,
+          "psychology": 0.31
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a literary character's psychological response to impermanence reflect philosophical theories on curiosity?",
+        "answer": [
+          "Exploration of existential curiosity",
+          "Character's impermanence response mirrors curiosity's philosophical roots"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "literature": 0.34,
+          "philosophy": 0.42,
+          "psychology": 0.24
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "Which psychological theory explains a literary character's philosophical acceptance of impermanence?",
+        "answer": [
+          "Buddhist philosophy of impermanence",
+          "Acceptance of impermanence explained by existential psychology in literature's philosophical characters"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.33,
+          "philosophy": 0.24,
+          "psychology": 0.43
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_37008",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay between psychological conditioning, resilience, and trauma in literature challenges philosophical concepts of free will, determinism, and existentialism",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character’s reaction to wind in literature reflect both psychological conditioning and philosophical determinism?",
+        "answer": [
+          "Symbolizes inevitability and influence",
+          "Wind symbolizes fate, shaped by past and mindset"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.4,
+          "philosophy": 0.24,
+          "psychology": 0.36
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 2,
+        "prompt": "What literary work explores how psychological trauma influences philosophical views on fate?",
+        "answer": [
+          "Sophie's Choice by William Styron",
+          "\"The Stranger\" by Camus explores trauma's impact on existential fate"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.4,
+          "philosophy": 0.37,
+          "psychology": 0.23
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 3,
+        "prompt": "Which literary work examines how psychological resilience shapes philosophical perspectives on free will?",
+        "answer": [
+          "Man's Search for Meaning",
+          "\"Man's Search for Meaning\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.34,
+          "philosophy": 0.52,
+          "psychology": 0.14
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_37352",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The integration of philosophical inquiry and psychological insight in literature to deepen empathy, inform character development, and explore moral dilemmas, resilience, and personal transformation",
+    "num_turns": 4,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does understanding meaning in literature relate to gaining knowledge and empathy?",
+        "answer": [
+          "Enhances knowledge, fosters empathy",
+          "Understanding meaning fosters empathy and knowledge"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.53,
+          "philosophy": 0.24,
+          "psychology": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can philosophical inquiry and psychological insight deepen literary empathy?",
+        "answer": [
+          "Enhancing understanding and connection",
+          "Philosophical inquiry and psychological insight deepen literary empathy by fostering critical self-reflection and emotional resonance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.54,
+          "philosophy": 0.23,
+          "psychology": 0.23
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How do philosophical perspectives and psychological theories inform literary character development?",
+        "answer": [
+          "Exploring motivations and behaviors",
+          "Philosophical and psychological insights shape literary characters' depth, motivations, and growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.49,
+          "philosophy": 0.3,
+          "psychology": 0.21
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "How do philosophical existentialism and psychological resilience influence a literary protagonist's response to adversity?",
+        "answer": [
+          "Enhances resilience and introspection",
+          "Existential resilience shapes protagonists' adaptive responses"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "literature": 0.25,
+          "philosophy": 0.33,
+          "psychology": 0.42
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_83790",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The psychological and philosophical exploration of water symbolism in literature, examining dual perceptions of life and illusion, existential tension, and alignment with traditions of perception and nihilism",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "A character perceives water as a symbol of life or illusion. What does this reveal about their psychological state, philosophical worldview, and the literary tradition influencing them?",
+        "answer": [
+          "Reflective, existential, symbolist influence",
+          "Symbolic duality reflects existential tension"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.47,
+          "philosophy": 0.31,
+          "psychology": 0.22
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 2,
+        "prompt": "How does a character's interpretation of water as life or illusion reveal their psychological motivations, philosophical beliefs, and alignment with literary symbolism traditions?",
+        "answer": [
+          "Reflects inner fears, desires, beliefs",
+          "Water symbolizes life or illusion, reflecting subconscious desires and existential beliefs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.45,
+          "philosophy": 0.26,
+          "psychology": 0.29
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interplay of hope and despair in a literary character’s psychological journey reflect philosophical existentialism through water symbolism?",
+        "answer": [
+          "Fluidity mirrors existential uncertainty",
+          "Hope and despair flow like water, reflecting existential freedom"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.22,
+          "philosophy": 0.49,
+          "psychology": 0.29
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_91409",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay of psychological resilience, philosophical ethics, and literary themes in shaping a protagonist's moral identity and decision-making during humanitarian crises",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which title best reflects the humanitarian spirit and therapeutic approach emphasized in the passage? A. People in Need of Help B. Safety and Protection C. The International Red Cross D. Forming an Organization to Help People?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.49,
+          "philosophy": 0.31,
+          "psychology": 0.2
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might philosophical ethics and psychological coping mechanisms, as depicted in literature, shape a protagonist's response to humanitarian crises?",
+        "answer": [
+          "Influences moral decisions, resilience",
+          "Moral dilemmas drive psychological resilience in crises"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.28,
+          "philosophy": 0.3,
+          "psychology": 0.42
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How might a protagonist’s psychological resilience, shaped by philosophical ideals and literary themes, influence their decision-making in a humanitarian crisis?",
+        "answer": [
+          "Guides ethical, compassionate choices",
+          "Resilience guides ethical, empathetic choices"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.32,
+          "philosophy": 0.28,
+          "psychology": 0.4
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_84598",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "The interplay between psychological resilience, identity, and existentialist philosophy in *The Family* and *America's Secret War*, as explored through literary analysis and philosophical theories of adaptability",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the philosophical concept of \"ear changes\" influence psychological resilience as depicted in literature comparing *The Family: The Real Story of the Bush Dynasty* and *America's Secret War*?",
+        "answer": [
+          "Enhances adaptability and perspective",
+          "Adaptability fosters resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "literature": 0.47,
+          "philosophy": 0.32,
+          "psychology": 0.21
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological impact of \"ear changes\" in *The Family* and *America's Secret War* reflect philosophical views on identity?",
+        "answer": [
+          "Identity fluidity and transformation",
+          "Identity flux reflects self-perception shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.38,
+          "philosophy": 0.32,
+          "psychology": 0.3
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How might psychological resilience in *The Family* and *America's Secret War* challenge philosophical notions of identity, according to literary analysis?",
+        "answer": [
+          "Challenges static identity concepts",
+          "Resilience redefines identity through adversity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.43,
+          "philosophy": 0.22,
+          "psychology": 0.35
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the psychological concept of resilience in *The Family* intersect with existentialist philosophy and literary themes of identity adaptation?",
+        "answer": [
+          "Resilience shapes existential identity adaptation",
+          "Resilience fosters identity adaptation amidst existential uncertainty"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.31,
+          "philosophy": 0.38,
+          "psychology": 0.31
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How does psychological resilience in *The Family* reflect existentialist philosophy and literary identity themes?",
+        "answer": [
+          "Emphasizes individual choice and authenticity",
+          "Resilience embodies existential choice and literary self-discovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.35,
+          "philosophy": 0.26,
+          "psychology": 0.39
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the literary portrayal of resilience in *The Family* reflect psychological theories and existentialist views on human adaptation?",
+        "answer": [
+          "Emphasizes existential resilience",
+          "Resilience mirrors existential adaptation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.46,
+          "philosophy": 0.3,
+          "psychology": 0.24
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 7,
+        "prompt": "How does psychological resilience in *The Family* challenge existentialist notions of identity, as explored in literature?",
+        "answer": [
+          "Resilience redefines existential self-construction",
+          "Resilience redefines existential identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "literature": 0.28,
+          "philosophy": 0.35,
+          "psychology": 0.37
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_literature_philosophy_psychology_70711",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13
+    ],
+    "topic_description": "A character's evolving identity in \"The Family\" reflects existential dilemmas, psychological resilience, and philosophical theories, exploring themes of despair, transformation, and self-actualization amidst absurdity and existential dread",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's shifting identity in \"The Family\" reflect ear changes and lead to psychological consequences? A. scars B. being born C. sorrow D. misery E. kill yourself?",
+        "answer": "E",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.36,
+          "philosophy": 0.18,
+          "psychology": 0.46
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character's evolving identity in \"The Family\" intersect with existential philosophy and psychological resilience? A. scars B. being born C. sorrow D. misery E. kill yourself?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.35,
+          "philosophy": 0.27,
+          "psychology": 0.38
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "How might a character's evolving identity in \"The Family\" reflect existential dilemmas and psychological adaptation? A. scars B. resilience C. sorrow D. transformation E. despair?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "literature": 0.37,
+          "philosophy": 0.22,
+          "psychology": 0.41
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How might a character's identity crisis in \"The Family\" reflect Camus' absurdism and psychological defense mechanisms? A. denial B. resilience C. transformation D. despair?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "literature": 0.45,
+          "philosophy": 0.28,
+          "psychology": 0.27
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How might a character's transformation in \"The Family\" reflect Nietzsche's Übermensch and psychological identity integration? A. resilience B. denial C. self-actualization D. despair?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.43,
+          "philosophy": 0.24,
+          "psychology": 0.33
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How might a character's existential resilience in \"The Family\" reflect Jung's individuation and Sartre's bad faith? A. denial B. transformation C. self-actualization D. despair?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.34,
+          "philosophy": 0.46,
+          "psychology": 0.2
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 7,
+        "prompt": "How might a character's despair in \"The Family\" reflect Freud's death drive, Kierkegaard's existential dread, and Kafka's literary absurdity? A. denial B. resilience C. transformation D. despair?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.33,
+          "philosophy": 0.34,
+          "psychology": 0.33
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 8,
+        "prompt": "How might a character's self-actualization in \"The Family\" reflect Camus' absurdism, Jung's shadow integration, and Maslow's hierarchy? A. resilience B. denial C. transformation D. despair?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.25,
+          "philosophy": 0.34,
+          "psychology": 0.41
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

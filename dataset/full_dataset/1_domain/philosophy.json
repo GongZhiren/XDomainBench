@@ -1,0 +1,3334 @@
+[
+  {
+    "scenario_id": "philosophy_37747",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The ethical and moral complexities of justifying killing through concepts like punishment, justice, revenge, and self-defense, exploring when and why taking a life might be deemed acceptable or necessary",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Why might someone think killing is justified? A. pleasure B. punishment C. pleasure D. dies E. investigation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When might someone argue that punishment justifies killing? A. self-defense B. revenge C. justice D. accident?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When might punishment be considered a moral justification for killing? A. self-defense B. revenge C. justice D. accident?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When might someone argue that justice is more important than mercy? A. self-defense B. revenge C. punishment D. forgiveness?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.71,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "In which scenario is the concept of justice most challenged? A. self-defense B. revenge C. punishment D. forgiveness?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_36660",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The pursuit of truth prioritizing intellectual integrity, enlightenment, and wisdom over personal comfort, gain, or societal approval",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When seeking truth, what might the man prioritize over personal comfort? A. Enlightenment B. Satisfaction C. Happiness D. Hurt E. Shock?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When seeking truth, what might the man value more than personal gain? A. Knowledge B. Wealth C. Power D. Fame?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When seeking truth, what might the man sacrifice to maintain intellectual integrity? A. Comfort B. Wealth C. Power D. Fame?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When seeking truth, what might the man prioritize over societal approval? A. Authenticity B. Conformity C. Recognition D. Acceptance?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When seeking truth, what might the man ultimately seek beyond knowledge itself? A. Wisdom B. Certainty C. Power D. Fame?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_76327",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "This scenario explores railway trivia and examines various ethical theories, focusing on their principles, priorities, and roles in decision-making and moral philosophy",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country has the longest straight stretch of railway line?",
+        "answer": [
+          "Australia, Trans-Australian Railway",
+          "This is an empirical question",
+          "Australia"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When evaluating railway decisions, which concept emphasizes duty over consequences? A. Utilitarianism B. Existentialism C. Deontology D. Pragmatism?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which ethical theory focuses on the inherent goodness of actions? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which ethical theory prioritizes character over rules or consequences? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which theory values individual freedom above moral laws? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which ethical theory emphasizes the role of existential choice in defining moral values? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_19258",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "This scenario explores philosophical concepts and figures, focusing on existentialism, ethics, and metaphysics, while also touching on the literary setting of Neville Shute's novels",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country was the setting for the novels of Neville Shute?",
+        "answer": [
+          "Australia and England",
+          "England and Australia",
+          "Australia"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which philosopher argued that existence precedes essence? A. Aristotle B. Sartre C. Kant D. Plato?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which philosopher is known for the concept of the \"categorical imperative\"? A. Aristotle B. Sartre C. Kant D. Plato?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which philosopher is associated with the phrase \"God is dead\"? A. Nietzsche B. Sartre C. Kant D. Plato?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.73,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which philosopher is most associated with the idea of the \"will to power\"? A. Nietzsche B. Sartre C. Kant D. Plato?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.65,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which philosopher emphasized the importance of \"authenticity\" in human existence? A. Aristotle B. Sartre C. Kant D. Plato?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.68,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which philosopher is known for the concept of \"existential dread\"? A. Nietzsche B. Sartre C. Kant D. Plato?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.63,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which philosopher is known for the idea of \"eternal recurrence\"? A. Nietzsche B. Sartre C. Kant D. Plato?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.75,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "Which philosopher is associated with the concept of \"bad faith\"? A. Aristotle B. Sartre C. Kant D. Plato?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.63,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies",
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_60892",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The process and implications of forgiveness, exploring its emotional, relational, and transformative effects on individuals and their interactions",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "If I have a forgiving attitude toward someone, what do they receive? A. redemption B. isolation C. absolution D. great relief E. feel better?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When someone forgives another, what moral quality might they demonstrate? A. justice B. compassion C. indifference D. resentment?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When someone forgives another, what might they feel toward them? A. anger B. resentment C. compassion D. indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.19,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When someone forgives another, what might they hope to achieve? A. Revenge B. Reconciliation C. Indifference D. Isolation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When someone forgives another, what might they risk losing? A. Trust B. Respect C. Closure D. Understanding?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "When someone forgives another, what might they seek to restore? A. Justice B. Trust C. Revenge D. Indifference?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "When someone forgives another, what might they ultimately seek to transform? A. Themselves B. The C. The past D. The future?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "When someone forgives another, what might they hope to achieve? A. Peace B. Revenge C. Conflict D. Indifference?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.19,
+        "theme_consistency_score": 0.59,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "When forgiveness is granted, what might the forgiver ultimately hope to reconcile? A. Relationships B. Justice C. Emotions D. Actions?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory",
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_69201",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "An exploration of Kemalism's six principles, focusing on their roles in shaping modern Turkey's socio-political framework, including secularism, nationalism, populism, and state intervention",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Kemalism, modern Turkey's foundational six-principled socio-political philosophy, is also called the Six?",
+        "answer": [
+          "Six Arrows",
+          "The Six Arrows"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which principle of Kemalism emphasizes secularism and limits religious influence in governance? A. Republicanism B. Secularism C. Populism D. Nationalism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which principle of Kemalism prioritizes rationality and scientific thinking over traditional beliefs? A. Reformism B. Secularism C. Statism D. Revolutionism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which principle of Kemalism promotes equality and opposes class distinctions? A. Populism B. Secularism C. Nationalism D. Statism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which principle of Kemalism emphasizes the importance of a nation's cultural and historical identity? A. Nationalism B. Populism C. Secularism D. Statism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which principle of Kemalism could justify state intervention in economic affairs? A. Populism B. Statism C. Secularism D. Nationalism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.78,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which principle of Kemalism could be seen as a response to external cultural influences? A. Nationalism B. Secularism C. Populism D. Revolutionism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which principle of Kemalism might conflict with individual freedoms in a democratic society? A. Nationalism B. Secularism C. Populism D. Statism?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.78,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "Which principle of Kemalism could challenge traditional religious institutions? A. Secularism B. Populism C. Nationalism D. Statism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.89,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies",
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_27498",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The scenario explores the characteristics, values, and decision-making traits of individuals who embody rationality, logic, and philosophical virtues, focusing on their approach to truth, morality, and reasoning",
+    "num_turns": 5,
+    "difficulty_pattern": "spike",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When someone isn't ridiculous at all they are what? A. straightforward B. serious C. sad D. somber E. solemn?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.24,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When someone isn't ridiculous at all, what trait do they exhibit most? A. Rationality B. Humor C. Emotion D. Creativity E. Spontaneity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.23,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When someone isn't ridiculous at all, what do they prioritize in decision-making? A. Emotion B. Logic C. Tradition D. Creativity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "theme_consistency_score": 0.58,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When someone isn't ridiculous at all, what guides their understanding of truth? A. Perception B. Emotion C. Logic D. Tradition?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "theme_consistency_score": 0.59,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When evaluating moral actions, what do non-ridiculous people value most? A. Consequences B. Intentions C. Rules D. Emotions?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies",
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_86405",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "Sam's philosophical debates explore his likely defense of existentialism, alignment with absolutism, rejection of relativism, challenge against nihilism, and ease in defending pragmatism",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When Sam debates with his roommate, which philosophical stance does he most likely defend? A. Existentialism B. Conservatism C. Nihilism D. Liberalism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When Sam debates, which view aligns with his orthodox beliefs? A. Relativism B. Absolutism C. Pragmatism D. Skepticism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When Sam debates, which approach is he likely to reject? A. Relativism B. Absolutism C. Pragmatism D. Skepticism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When Sam debates, which perspective might he find most challenging to argue against? A. Existentialism B. Conservatism C. Nihilism D. Liberalism?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When Sam debates, which concept might he find easiest to defend? A. Relativism B. Absolutism C. Nihilism D. Pragmatism?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_90599",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The role of curiosity, personal growth, and internal drive in motivating learning, compared to external rewards, obligation, and pressure",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What is generally a person's main goal when they spend time learning about a subject? A. change B. gain knowledge C. elation D. headache E. boredom?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.13,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Why do people generally seek knowledge when learning about a subject? A. curiosity B. obligation C. boredom D. competition?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.2,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When seeking knowledge, what motivates people more: personal growth or external rewards? A. personal growth B. external rewards C. both equally D. neither?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When seeking knowledge, what role does curiosity play compared to obligation? A. more important B. less important C. equally important D. not important?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When learning, what drives people more: curiosity or external pressure? A. curiosity B. external pressure C. both equally D. neither?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "When learning, what matters more: internal drive or external rewards? A. internal drive B. external rewards C. both equally D. neither?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "When learning, what motivates people more: curiosity or obligation? A. curiosity B. obligation C. both equally D. neither?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "When learning, what role does curiosity play compared to external rewards? A. more important B. less important C. equally important D. not important?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "When learning, what is more essential: understanding or memorization? A. understanding B. memorization C. both equally D. neither?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_70472",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "Exploring the characteristics and priorities of individuals who embody seriousness, solemnity, or straightforwardness, focusing on traits that contrast with being ridiculous or sad",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When someone isn't ridiculous at all they are what? A. straightforward B. serious C. sad D. somber E. solemn?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.24,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When someone is neither ridiculous nor sad, what might they exemplify? A. seriousness B. solemnity C. straightforwardness D. indifference?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When someone is neither ridiculous nor sad, what might they demonstrate? A. seriousness B. solemnity C. straightforwardness D. indifference?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When someone is neither ridiculous nor sad, what might they prioritize? A. seriousness B. solemnity C. straightforwardness D. indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When someone is neither ridiculous nor sad, what might they ultimately seek? A. seriousness B. solemnity C. straightforwardness D. indifference?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_55403",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "Joe's exploration of the nature, consistency, and practicality of \"good\" leads him to question its universality, application, and role in human understanding",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Why does Joe's ability to apply his thoughts lead to questioning the nature of good? A. skepticism B. certainty C. indifference D. confusion?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When Joe questions the nature of good, what might he seek to understand about it? A. its origins B. its purpose C. its consistency D. its limits?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When Joe questions the consistency of good, what might he doubt about it? A. its universality B. its relevance C. its definition D. its application?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When Joe doubts the application of good, what might he question about it? A. its practicality B. its morality C. its origin D. its consistency?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When Joe reflects on the practicality of good, what might he reconsider about its role? A. necessity B. definition C. origin D. consistency?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.59,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies",
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_65732",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "A flower's introspection on its beauty, purpose, and existential significance reveals the interplay between attraction, questioning, and detachment in shaping its understanding of survival and fulfillment",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What might a flower consider its purpose to be if it reflects on its role in nature? A. beauty B. survival C. reproduction D. growth?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Why might a flower see its beauty as essential to its purpose? A. attraction B. survival C. growth D. reflection?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Why might a flower's reflection on its beauty lead to questioning its existence? A. vanity B. purpose C. survival D. growth?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.89,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How might a flower's questioning of its beauty influence its understanding of purpose? A. clarity B. confusion C. fulfillment D. detachment?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How might a flower's detachment from its beauty affect its perception of purpose? A. clarity B. confusion C. fulfillment D. indifference?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_35588",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The meaningful stages of life, exploring which phases philosophers associate with wisdom, fulfillment, and significance, while contrasting childhood, adolescence, adulthood, and old age",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which stage of life is often considered the most meaningful? A. Childhood B. Adolescence C. Adulthood D. Old age?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Why is the stage of life often considered most meaningful by philosophers? A. Childhood B. Adolescence C. Adulthood D. Old age",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.55,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which stage of life do philosophers often associate with the pursuit of wisdom? A. Childhood B. Adolescence C. Adulthood D. Old age?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.82,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which stage of life do philosophers often link to achieving personal fulfillment? A. Childhood B. Adolescence C. Adulthood D. Old age?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.88,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_55256",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The scenario explores ethical theories in sports, focusing on their application to fairness, outcomes, character traits, duty, personal choice, and growth across different philosophical frameworks",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country hosted the 2000 Summer Olympic Games?",
+        "answer": [
+          "Australia hosted the 2000 Olympics",
+          "Sydney, Australia",
+          "Australia"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.15,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which ethical theory might judge actions in sports based on their outcomes? A. Deontology B. Virtue Ethics C. Utilitarianism D. Existentialism?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which ethical theory might focus on character traits in sports? A. Deontology B. Virtue Ethics C. Utilitarianism D. Existentialism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which theory might consider fairness in sports as a universal rule? A. Utilitarianism B. Deontology C. Virtue Ethics D. Existentialism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.9,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When evaluating fairness in sports, which theory emphasizes duty over consequences? A. Utilitarianism B. Deontology C. Virtue Ethics D. Existentialism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which theory might prioritize personal choice in sports ethics? A. Deontology B. Virtue Ethics C. Utilitarianism D. Existentialism?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.82,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which theory might suggest personal growth through sports? A. Utilitarianism B. Deontology C. Virtue Ethics D. Existentialism?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.88,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which theory might consider fairness in sports as a personal choice? A. Deontology B. Virtue Ethics C. Utilitarianism D. Existentialism?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_67000",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The scenario explores the concept of freedom by examining states that reflect a lack of autonomy, choice, and overall liberty, focusing on conditions like enslavement and imprisonment",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "If I'm not free, what am I? A. paid for B. enslaved C. expensive D. imprisoned E. locked up?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When considering freedom, what state implies a lack of autonomy? A. enslaved B. expensive C. imprisoned D. locked up E. paid for?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.23,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When considering autonomy, which state most directly opposes the concept of freedom? A. enslaved B. expensive C. imprisoned D. locked up E. paid for?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When considering freedom, which state reflects the absence of choice? A. enslaved B. expensive C. imprisoned D. locked up E. paid for?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.94,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When considering freedom, which state implies both a lack of autonomy and choice? A. enslaved B. expensive C. imprisoned D. locked up E. paid for?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.96,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "When considering autonomy, which state most directly reflects a lack of freedom? A. enslaved B. expensive C. imprisoned D. locked up E. paid for?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.92,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "When considering autonomy, which state implies both a lack of freedom and choice? A. enslaved B. expensive C. imprisoned D. locked up E. paid for?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_52897",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The scenario explores Zoroastrianism, focusing on Ahura Mazda as the supreme deity, his role as Creator, the opposition he faces from Ahriman, and the ethical goals of his followers, including spreading goodness and achieving enlightenment",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "In which religion is there one god called Ahura Mazda?",
+        "answer": [
+          "Zoroastrianism",
+          "In Zoroastrianism"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.25,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "In which religion is Ahura Mazda considered the supreme deity? A. Zoroastrianism B. Christianity C. Islam D. Hinduism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "In Zoroastrianism, what role does Ahura Mazda play? A. Creator B. Destroyer C. Messenger D. Warrior?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "In Zoroastrianism, what is the primary force opposing Ahura Mazda? A. Ahriman B. Zeus C. Shiva D. Lucifer?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "In Zoroastrianism, what is the ultimate goal for followers of Ahura Mazda? A. Eternal happiness B. Reincarnation C. Enlightenment D. World domination?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "theme_consistency_score": 0.62,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What do followers of Ahura Mazda seek to achieve in their daily lives? A. Wealth B. Power C. Good thoughts D. Fame?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What do followers of Ahura Mazda aim to spread in the world? A. Chaos B. Goodness C. Wealth D. Power?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.23,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What role does happiness play in the daily life of Zoroastrian followers? A. Central focus B. Secondary goal C. Unimportant D. Temporary state?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "What is the ultimate goal of followers of Ahura Mazda? A. Wealth B. Power C. Enlightenment D. Fame?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_94099",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The scenario explores Zoroastrianism, focusing on its association with fire as a sacred symbol of purity and divine light, and its role in rituals and fire temples",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which ancient religion do Parsees follow that emphasizes fire as a symbol of divine light? A. Buddhism B. Zoroastrianism C. Hinduism D. Jainism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which religion do Parsees follow that considers fire a sacred symbol of purity? A. Buddhism B. Zoroastrianism C. Hinduism D. Jainism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does fire play in Zoroastrian rituals? A. Purification B. Destruction C. Illumination D. Warmth?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the primary purpose of fire temples in Zoroastrianism? A. Worship B. Education C. Shelter D. Trade?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_25660",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The scenario explores the trade-offs and priorities in a man's pursuit of truth, focusing on enlightenment, personal well-being, emotional challenges, and acceptance",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When seeking truth, what might the man prioritize over personal happiness? A. Enlightenment B. Satisfaction C. Hurt D. Shock?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When seeking truth, what might the man value more than personal satisfaction? A. Enlightenment B. Happiness C. Shock D. Hurt?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.83,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When seeking truth, what might the man consider less important than enlightenment? A. Happiness B. Satisfaction C. Hurt D. Shock?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When seeking truth, what might the man accept alongside enlightenment? A. Happiness B. Satisfaction C. Hurt D. Shock?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When seeking truth, what might the man prioritize over shock? A. Enlightenment B. Happiness C. Satisfaction D. Hurt?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "When seeking truth, what might the man value more than satisfaction? A. Enlightenment B. Happiness C. Hurt D. Shock?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.95,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "When seeking truth, what might the man ultimately accept as part of his journey? A. Enlightenment B. Happiness C. Hurt D. Satisfaction?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_38034",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The scenario explores the contrasts between the living and the dead, focusing on what the living seek, value, fear, and cherish, while the dead no longer experience or need",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What do the living seek that the dead no longer pursue? A. knowledge B. purpose C. rest D. warmth?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What do the living value that the dead no longer cherish? A. time B. wealth C. relationships D. silence?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What do the living often fear that the dead no longer experience? A. pain B. joy C. time D. silence?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.63,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What do the living often seek that the dead no longer desire? A. love B. silence C. time D. rest?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What do the living often take for granted that the dead can no longer enjoy? A. time B. silence C. rest D. relationships?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "theme_consistency_score": 0.82,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What do the living often wish for that the dead no longer need? A. peace B. time C. rest D. silence?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.79,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What do the living often cherish that the dead can no longer value? A. memories B. silence C. time D. rest?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What might the living envy about the dead regarding their state of rest? A. peace B. time C. silence D. freedom?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_91723",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "Joe's engagement with music reflects a deep philosophical and emotional journey aimed at achieving inner harmony, personal growth, and reconciliation of dualities such as emotion and reason, self and society",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When Joe listens to music, what does he primarily seek to enhance? A. relaxation B. creativity C. focus D. emotional connection?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When Joe listens to music, what philosophical concept does he aim to deepen? A. Empathy B. Rationality C. Mindfulness D. Skepticism?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When Joe listens to music, what does he hope to achieve philosophically? A. Inner peace B. Intellectual growth C. Emotional balance D. Social connection?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When Joe listens to music, what does he hope to cultivate most? A. Patience B. Curiosity C. Gratitude D. Resilience?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When Joe listens to music, what philosophical state does he aim to transcend? A. Ignorance B. Indifference C. Suffering D. Confusion?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "When Joe listens to music, what does he hope to overcome most? A. Fear B. Anger C. Doubt D. Loneliness?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "When Joe listens to music, what does he seek to harmonize most? A. Mind and body B. Emotion and reason C. Past and future D. Self and society?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "When Joe listens to music, what does he primarily seek to achieve? A. Inner peace B. External validation C. Intellectual growth D. Social connection?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "When Joe listens to music, what does he ultimately seek to reconcile? A. Heart and mind B. Reality and dreams C. Solitude and connection D. Past and present?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies",
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory",
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_85491",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The scenario explores Paley's argument for design in nature, focusing on how complexity, functionality, and purpose in objects like a watch imply the existence of a designer",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Paley says that every indication of contrivance and design that exists in the watch exists in _____. A. God B. infinity C. the works of nature D. time",
+        "answer": "C",
+        "task_type": "factual",
+        "difficulty": 0.31,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When considering Paley's analogy, what primarily supports the argument for design in nature? A. Complexity B. Simplicity C. Randomness D. Infinity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When evaluating Paley's analogy, what primarily distinguishes the watch from random objects? A. Complexity B. Simplicity C. Functionality D. Infinity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What primarily leads one to infer a designer's existence in Paley's analogy? A. Randomness B. Functionality C. Simplicity D. Infinity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When evaluating Paley's analogy, what primarily implies purpose in the watch's design? A. Complexity B. Simplicity C. Functionality D. Randomness?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_60240",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The interplay between doing good, personal growth, and community responses, exploring how emotions like jealousy, misunderstanding, and acknowledgment influence one's quality of life and ability to help others",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Why might a person who does good to others still face criticism in their community? A. jealousy B. misunderstanding C. ingratitude D. indifference?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When does doing good to others lead to a loss of personal quality? A. jealousy B. misunderstanding C. ingratitude D. indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When does doing good to others enhance one's own quality of life? A. admiration B. relaxation C. acknowledgment D. indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When does admiration from others lead to personal growth? A. jealousy B. misunderstanding C. acknowledgment D. indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.24,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When does personal growth lead to a greater ability to do good for others? A. jealousy B. misunderstanding C. acknowledgment D. indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.7,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "When does acknowledgment from others lead to sustained personal growth? A. jealousy B. misunderstanding C. admiration D. indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.26,
+        "theme_consistency_score": 0.75,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_30916",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "Key concepts in Hindu philosophy, including Dharma, Karma, Moksha, Rta, and their interconnections, explored through Sanskrit terms and their roles in cosmic order, duty, and liberation",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "The oldest Sanskrit literature and Hindu scriptures are called what, meaning 'knowledge' in Sanskrit?",
+        "answer": [
+          "Vedas",
+          "The Vedas"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.28,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the Sanskrit term for the concept of 'duty' or 'moral responsibility' in Hindu philosophy? A. Dharma B. Karma C. Moksha?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "In Hindu philosophy, which term refers to the eternal law or cosmic order that upholds the universe? A. Dharma B. Karma C. Rta D. Moksha?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "In Hindu philosophy, which term signifies the ultimate liberation or release from the cycle of rebirth? A. Dharma B. Karma C. Moksha D. Rta?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.82,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "In Hindu philosophy, which concept explains the moral consequences of actions affecting future rebirths? A. Dharma B. Karma C. Moksha D. Rta?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.73,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "In Hindu philosophy, which concept is essential for achieving Moksha but requires understanding both Dharma and Karma? A. Rta B. Samsara C. Atman D. Maya?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_80382",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "Exploration of philosophical and ethical theories in fantasy worlds, focusing on individual freedom, moral rules, consequences, personal choice, growth, character development, and meaning",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Name the fantasy flat world on which the 2015 posthumously published novel The Shepherd's Crown is set?",
+        "answer": [
+          "Discworld",
+          "The Discworld"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.37,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which philosophical view emphasizes individual freedom in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which moral theory focuses on consequences in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which theory values moral rules over consequences in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.83,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which theory emphasizes personal choice over universal laws in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which theory aligns with personal growth in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.75,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which theory focuses on character development in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.84,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which theory values individual freedom most in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "Which theory emphasizes personal meaning in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.98,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_33526",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The scenario explores the role of a radio telescope in broadcasting moon landing images and examines philosophical perspectives on the nature, reliability, and interpretation of transmitted visual experiences",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "In which country was the radio telescope situated that transmitted pictures all over the world of Neil Armstrong walking on the moon in 1969?",
+        "answer": [
+          "Australia",
+          "The country was Australia"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which philosophical concept questions the reality of transmitted images, like those from the moon? A. Existentialism B. Skepticism C. Realism D. Idealism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which philosophical view questions whether transmitted images truly represent reality? A. Existentialism B. Skepticism C. Realism D. Idealism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which philosophical theory questions the reliability of sensory experiences like transmitted images? A. Existentialism B. Skepticism C. Realism D. Idealism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.82,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which philosophical perspective emphasizes doubt about the reliability of transmitted images? A. Existentialism B. Skepticism C. Realism D. Idealism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which philosophical stance argues that transmitted images construct rather than reflect reality? A. Existentialism B. Skepticism C. Realism D. Idealism?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.75,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_25103",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The scenario explores how various ethical theories address moral injury, conflicting duties, dilemmas, rule exceptions, and the role of intuition in resolving complex moral situations",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which idea aligns moral injury with conflicting duties? A. Natural law B. Rossian prima facie duties C. Utilitarianism D. Kantian dignity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which ethical theory prioritizes duty over consequences in moral injury? A. Natural law B. Rossian duties C. Utilitarianism D. Kantian ethics?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which ethical theory is most challenged by the concept of moral injury? A. Natural law B. Rossian duties C. Utilitarianism D. Kantian ethics?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.99,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which ethical theory struggles most with moral dilemmas involving conflicting duties? A. Natural law B. Rossian duties C. Utilitarianism D. Kantian ethics?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which ethical theory allows for exceptions to moral rules in complex situations? A. Natural law B. Rossian duties C. Utilitarianism D. Kantian ethics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.95,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which ethical theory emphasizes moral intuition in resolving dilemmas? A. Natural law B. Rossian duties C. Utilitarianism D. Kantian ethics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.92,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_81269",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The scenario explores distinctions between software philosophies, focusing on concepts of freedom, ethics, collaboration, and community-driven development in contrast to proprietary and profit-oriented models",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What term describes computer software or its code which is free to use and adapt, based on a philosophy of improvement through sharing and collaboration?",
+        "answer": [
+          "Open-source software",
+          "Open source software"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.25,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When considering software freedom, which term emphasizes user rights to run, study, and modify code? A. Proprietary B. Open-source C. Freeware D. Shareware?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When evaluating software philosophy, which term emphasizes ethical use over unrestricted freedom? A. Open-source B. Free software C. Proprietary D. Freeware?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When evaluating software philosophy, which term emphasizes user freedom over profit? A. Open-source B. Free software C. Proprietary D. Freeware?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which term emphasizes community-driven development over individual control? A. Open-source B. Free software C. Proprietary D. Freeware?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which term prioritizes collaborative innovation over individual ownership? A. Open-source B. Free software C. Proprietary D. Freeware?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.62,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which term emphasizes ethical responsibility over technical functionality? A. Open-source B. Free software C. Proprietary D. Freeware?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.79,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which term highlights shared ethical values over individual profit? A. Open-source B. Free software C. Proprietary D. Freeware?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.9,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_83566",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The chariot metaphor in the Upanishads explores the interplay of intellect, desire, and self-awareness in achieving spiritual purity, balance, and enlightenment through harmonious control of mind and body",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What does the chariot metaphor in the Upanishads suggest about achieving spiritual purity?",
+        "answer": [
+          "Control senses, achieve spiritual purity",
+          "Intellect must control the senses",
+          "A balanced chariot ride suggests spiritual purity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does the charioteer represent in achieving spiritual purity? A. Emotion B. Intellect C. Desire D. Faith?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What does the chariot metaphor imply about the relationship between the mind and the body? A. Control B. Conflict C. Harmony D. Separation?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What does the chariot metaphor imply about achieving balance between intellect and desire? A. Suppression B. Harmony C. Conflict D. Indifference?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "In the chariot metaphor, what does the path to enlightenment require?",
+        "answer": [
+          "Control of mind and desires",
+          "Reason controlling the passions",
+          "Balance and control"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "In the chariot metaphor, what role does self-awareness play in achieving balance? A. Guidance B. Resistance C. Distraction D. Indifference?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "In the chariot metaphor, what ultimately guides the chariot toward enlightenment? A. Desire B. Intellect C. Balance D. External forces?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "In the chariot metaphor, what ensures the chariot remains on its path to enlightenment? A. Desire B. Intellect C. External forces D. Balance?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "philosophy_33897",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "Exploring the essence of being alive by analyzing which actions—breathing, thinking, existing, or moving—are most essential, fundamental, and reflective of survival, self-awareness, purpose, and freedom",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When considering the living and the dead, which action is most uniquely tied to being alive? A. breathing B. thinking C. existing D. moving?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When considering the essence of being alive, which action is most essential? A. breathing B. thinking C. existing D. moving?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When considering the essence of being alive, which action is most fundamental? A. breathing B. thinking C. existing D. moving?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When considering the essence of being, which action is most basic? A. breathing B. thinking C. existing D. moving?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When considering the essence of being, which action is most essential for understanding existence? A. breathing B. thinking C. existing D. moving?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.98,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "When considering the essence of being, which action reflects self-awareness most clearly? A. breathing B. thinking C. existing D. moving?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.92,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "When considering the essence of being, which action is most fundamental for survival? A. breathing B. thinking C. existing D. moving?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.93,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "When considering the essence of being, which action best represents freedom? A. breathing B. thinking C. existing D. moving?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "When considering the essence of being, which action reflects purpose most clearly? A. breathing B. thinking C. existing D. moving?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.96,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "philosophy"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  }
+]

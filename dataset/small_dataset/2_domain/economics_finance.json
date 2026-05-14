@@ -1,0 +1,3097 @@
+[
+  {
+    "scenario_id": "cross_economics_finance_17812",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between central bank policies, inflation targeting, and their effects on economic growth, asset pricing, and macroeconomic stability across various financial markets and policy environments",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does inflation targeting by central banks affect long-term GDP growth?",
+        "answer": [
+          "Promotes stable growth",
+          "No significant long-run effect",
+          "Stable inflation boosts investment, supporting long-term GDP growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "economics": 0.63,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do central banks' inflation targeting policies impact bond yields and long-term GDP growth?",
+        "answer": [
+          "Lower yields, stable growth",
+          "Lowers yields, promotes growth",
+          "Inflation targeting lowers bond yields, stabilizing long-term GDP growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.56,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the effect of central banks' inflation targeting on real interest rates and economic growth potential?",
+        "answer": [
+          "Lowers real interest rates",
+          "No long-run effect",
+          "Inflation targeting lowers real interest rates, boosting growth potential"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "economics": 0.59,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.71,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.46 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How does inflation targeting influence equity market valuations and economic stability?",
+        "answer": [
+          "Reduces volatility, boosts confidence",
+          "Enhances stability, supports valuations",
+          "Inflation targeting stabilizes economic growth and equity valuations by anchoring expectations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "How do inflation expectations affect bond duration strategies and economic output forecasts?",
+        "answer": [
+          "Adjusts risk, forecasts variability",
+          "Shortens duration, lowers output",
+          "Higher inflation expectations shorten bond duration and reduce economic output forecasts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 6,
+        "prompt": "How do changes in monetary policy rules impact both economic growth forecasts and asset pricing models?",
+        "answer": [
+          "Affects forecasts and valuations",
+          "Changes expectations and discount rates",
+          "Monetary policy rule changes alter growth forecasts and asset pricing through interest rate effects"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 7,
+        "prompt": "How do central bank liquidity injections affect equity risk premiums and macroeconomic stability forecasts?",
+        "answer": [
+          "Decreases risk, enhances stability",
+          "Decreases premiums, improves stability",
+          "Liquidity injections lower equity risk premiums and stabilize forecasts by easing financial conditions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.54,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      },
+      {
+        "turn": 8,
+        "prompt": "How do nonlinear fiscal policy multipliers interact with intertemporal portfolio rebalancing during a zero-lower-bound liquidity trap?",
+        "answer": [
+          "Amplifies portfolio adjustments",
+          "Rebalancing amplifies fiscal multipliers",
+          "Nonlinear fiscal multipliers amplify portfolio rebalancing, boosting asset shifts during liquidity traps"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "economics": 0.59,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.52
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 8,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_finance_49857",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interaction between fiscal and monetary policy, bond yields, yield curve dynamics, risk premiums, and inflation expectations during economic expansion",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does fiscal policy impact bond yields in a growing economy?",
+        "answer": [
+          "Increases bond yields",
+          "Expansionary fiscal policy raises bond yields amid economic growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do changes in fiscal policy affect the yield curve's shape during economic expansion?",
+        "answer": [
+          "Steepens or flattens curve",
+          "Flattens the yield curve",
+          "Expansionary fiscal policy steepens the yield curve by increasing short-term rates and boosting long-term growth expectations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.55,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How do fiscal policy changes influence the yield curve's shape during economic expansion?",
+        "answer": [
+          "Steepens or flattens curve",
+          "Steepens the yield curve",
+          "Fiscal policy shifts alter yield curve steepness by influencing growth and inflation expectations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.55,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 4,
+        "prompt": "How do fiscal policy adjustments alter the risk premium in sovereign bond markets during economic expansion?",
+        "answer": [
+          "Decreases risk premium",
+          "Consolidation lowers; stimulus raises",
+          "Fiscal policy adjustments during expansion can lower risk premiums by signaling stability and reducing default risk"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does an increase in government spending during expansion impact bond yields and inflation expectations?",
+        "answer": [
+          "Higher yields, increased inflation",
+          "Increases yields and inflation",
+          "Higher yields, rising inflation expectations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.53,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How does monetary policy tightening affect sovereign bond duration and economic growth forecasts?",
+        "answer": [
+          "Increases duration, slows growth",
+          "Shortens duration, lowers growth",
+          "Tightening monetary policy increases sovereign bond duration and slows economic growth forecasts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_economics_finance_22867",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between central bank policies, interest rates, bond yields, currency values, and trade deficits in influencing forex markets and economic stability",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does a country's trade deficit impact its currency value in forex markets?",
+        "answer": [
+          "Depreciates currency value",
+          "Causes currency depreciation",
+          "Trade deficit weakens currency; forex markets reflect economic imbalance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do interest rate changes impact bond prices and currency strength?",
+        "answer": [
+          "Rates up, bond prices down",
+          "Inverse bond prices, direct currency strength",
+          "Higher interest rates decrease bond prices and strengthen currency"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How do interest rate changes by central banks impact bond yields?",
+        "answer": [
+          "Increase or decrease yields",
+          "Yields move in same direction",
+          "Higher interest rates increase bond yields as borrowing costs rise and demand shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How do central banks influence bond yields and currency values?",
+        "answer": [
+          "Interest rates and market operations",
+          "Through monetary policy actions",
+          "Central banks adjust interest rates and conduct open market operations to influence bond yields and currency values"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "How do central banks affect bond yields?",
+        "answer": [
+          "Setting interest rates",
+          "Through policy rates, asset purchases",
+          "Central banks influence bond yields through monetary policy and interest rate adjustments"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 6,
+        "prompt": "What happens to bond yields when central banks change inflation policies?",
+        "answer": [
+          "Bond yields typically adjust",
+          "Yields move with expected rates",
+          "Bond yields rise with tighter inflation policies and fall with looser ones"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 7,
+        "prompt": "What happens to bond yields when a central bank changes its policy?",
+        "answer": [
+          "Bond yields fluctuate",
+          "Yields follow policy rates",
+          "Bond yields adjust as central banks alter monetary policy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 8,
+        "prompt": "How do interest rate changes affect bond yields?",
+        "answer": [
+          "Increase or decrease yields",
+          "They move in same direction",
+          "Higher interest rates decrease bond yields as prices fall"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.29,
+        "domain_weights": {
+          "economics": 0.31,
+          "finance": 0.69
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 8,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_finance_22043",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between trade deficits, central bank policies, interest rates, inflation expectations, and bond dynamics in influencing currency values and investment attractiveness",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does a country's trade deficit impact its currency value and investment attractiveness?",
+        "answer": [
+          "Depreciates currency, deters investors",
+          "Depreciates currency, attracts capital",
+          "Trade deficit weakens currency, reducing investment attractiveness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "economics": 0.53,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do central bank interest rate changes impact currency value and bond yields?",
+        "answer": [
+          "Increase value, raise yields",
+          "Direct positive correlation",
+          "Higher rates strengthen currency, raise bond yields; lower rates weaken currency, reduce yields"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How do higher interest rates impact exchange rates and bond prices?",
+        "answer": [
+          "Appreciates exchange, depresses bonds",
+          "Appreciates currency, lowers bond prices",
+          "Higher interest rates strengthen exchange rates and lower bond prices"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How do expectations of inflation affect bond yields and currency value?",
+        "answer": [
+          "Increase yields, decrease value",
+          "Raises yields, lowers currency",
+          "Higher inflation expectations increase bond yields and weaken currency value"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How do inflation and bond length affect currency risk?",
+        "answer": [
+          "Increase currency volatility",
+          "They increase currency risk",
+          "Higher inflation increases currency risk; longer bond length amplifies sensitivity to interest rate changes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "economics": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "cross_economics_finance_73087",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between Boston's economic conditions and the Celtics' financial strategies, including valuation, cost of capital, investment decisions, and long-term sustainability",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Boston's economic growth impact the Celtics' financial valuation?",
+        "answer": [
+          "Increases franchise value",
+          "Boosts revenue and valuation",
+          "Boston's economic growth boosts the Celtics' financial valuation through increased market potential and revenue opportunities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "economics": 0.43,
+          "finance": 0.57
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Boston's economic elasticity affect the Celtics' cost of capital and investment decisions?",
+        "answer": [
+          "Increases borrowing costs",
+          "Lowers capital cost, encourages investment",
+          "Boston's economic elasticity lowers the Celtics' cost of capital, enabling strategic investments"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "economics": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Boston's economic elasticity, including labor market dynamics and fiscal policy, affect the Celtics' weighted average cost of capital?",
+        "answer": [
+          "Indirect, minimal impact",
+          "Minimal impact on systematic risk",
+          "Boston's labor elasticity and fiscal policy influence the Celtics' WACC through wage flexibility and tax impacts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Boston's fiscal policy, including tax incentives and public spending, influence the Celtics' equity valuation, capital structure optimization, and long-term financial sustainability?",
+        "answer": [
+          "Enhances financial stability",
+          "Reduces costs, increases valuation",
+          "Boston's fiscal policy boosts Celtics' valuation and sustainability through tax incentives and optimized public spending"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "economics": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Boston's inflation rate influence the Celtics' debt refinancing strategies, capital budgeting decisions, and long-term financial sustainability?",
+        "answer": [
+          "Increases refinancing costs",
+          "Increases costs and financial uncertainty",
+          "Inflation impacts refinancing costs and budgeting, affecting sustainability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "economics": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_finance_17666",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between fiscal and monetary policies, their effects on bond yields, asset pricing, and investor behavior across various economic conditions, including expansions, contractions, and recovery phases",
+    "num_turns": 10,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does fiscal policy influence bond yields and investor behavior during economic expansions?",
+        "answer": [
+          "Increases yields, shifts investments",
+          "Increases yields, crowds out investment",
+          "Expansionary fiscal policy raises bond yields, attracting investors seeking higher returns"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "economics": 0.37,
+          "finance": 0.63
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do changes in fiscal policy impact bond yields and investor behavior during economic expansions?",
+        "answer": [
+          "Increase bond yields, cautious investing",
+          "Increases yields, crowds out investment",
+          "Expansionary fiscal policy raises bond yields, prompting investors to rebalance portfolios"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "economics": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 3,
+        "prompt": "How do fiscal policy changes affect bond yields and investor behavior during economic expansions?",
+        "answer": [
+          "Increase yields, influences investments",
+          "Raises yields, alters behavior",
+          "Expansionary fiscal policy raises bond yields, prompting investors to rebalance portfolios"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "economics": 0.45,
+          "finance": 0.55
+        },
+        "theme_consistency_score": 0.92
+      },
+      {
+        "turn": 4,
+        "prompt": "How do monetary policy shifts alter the yield curve and influence portfolio allocation decisions during economic expansions?",
+        "answer": [
+          "Shifts flatten or steepen curve",
+          "Flattens curve, favoring fixed income",
+          "Monetary policy shifts steepen or flatten the yield curve, prompting reallocation toward equities or bonds based on growth and rate expectations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "economics": 0.48,
+          "finance": 0.52
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How do supply-side economic policies influence asset pricing models during periods of monetary tightening?",
+        "answer": [
+          "Increase asset price volatility",
+          "Mitigates discount rate impact",
+          "Supply-side policies boost growth, affecting asset pricing during monetary tightening"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "economics": 0.42,
+          "finance": 0.58
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the impact of a central bank's quantitative easing on equity valuation models during economic expansions?",
+        "answer": [
+          "Increases equity valuations",
+          "Lowers discount rates, increases valuations",
+          "Boosts equity valuations via liquidity and lower discount rates"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "economics": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 7,
+        "prompt": "How does fiscal policy uncertainty affect bond duration strategies during economic contractions?",
+        "answer": [
+          "Favors shorter durations",
+          "Favors shorter duration",
+          "Increases demand for longer-duration bonds as investors seek safety"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "economics": 0.45,
+          "finance": 0.55
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 8,
+        "prompt": "How does inflation targeting by central banks alter portfolio optimization strategies during stagflation?",
+        "answer": [
+          "Increase risk-averse investments",
+          "Prioritizes inflation-resistant assets",
+          "Shifts focus to inflation-resistant assets and stable-income securities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "economics": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 9,
+        "prompt": "How does a central bank's adjustment of reserve requirements influence asset pricing models during liquidity crises?",
+        "answer": [
+          "Increases asset prices stability",
+          "Reduces liquidity risk premium",
+          "Adjusting reserve requirements impacts liquidity, altering asset pricing dynamics during crises"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.38,
+          "finance": 0.62
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 10,
+        "prompt": "What is the impact of a central bank's quantitative easing on the yield curve and investment behavior during recovery phases?",
+        "answer": [
+          "Flattens yield curve, boosts investment",
+          "Lowers yields, encourages risk-taking",
+          "Quantitative easing flattens the yield curve, encouraging risk-taking and boosting investment during recovery"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "economics": 0.45,
+          "finance": 0.55
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 9,
+    "open_world_ratio": 0.9
+  },
+  {
+    "scenario_id": "cross_economics_finance_58836",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between fiscal policy, monetary tools, and market dynamics in influencing bond yields, inflation expectations, liquidity preferences, and economic recovery during recessions and liquidity traps",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does fiscal policy influence bond yields and investor behavior during economic recessions?",
+        "answer": [
+          "Lowers yields, alters investments",
+          "Raises yields, attracting investors",
+          "Fiscal policy lowers bond yields, boosting investor demand during recessions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do inflation expectations, fiscal stimulus, and liquidity preferences interact to influence long-term bond yields?",
+        "answer": [
+          "Increase long-term bond yields",
+          "Shifting bond supply and demand",
+          "Inflation expectations, fiscal stimulus, and liquidity preferences collectively drive long-term bond yields by influencing demand, risk premiums, and monetary policy projections"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does fiscal policy play in shaping inflation expectations and liquidity preferences during periods of rising bond yields?",
+        "answer": [
+          "Stabilizes economic expectations",
+          "An anchoring and signaling role",
+          "Fiscal policy influences inflation expectations and liquidity preferences by adjusting government spending and taxation, impacting bond yields"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "economics": 0.56,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How do central bank policies and fiscal multipliers jointly affect bond market liquidity during economic recoveries?",
+        "answer": [
+          "Increases market stability",
+          "Offsetting pressures on liquidity",
+          "Central bank easing and fiscal stimulus boost liquidity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How do nonlinear interactions between quantitative easing, forward guidance, and fiscal multipliers affect output gaps in liquidity trap scenarios with persistent zero-bound interest rates?",
+        "answer": [
+          "Potentially reduces output gaps",
+          "Amplified stimulus reduces gap",
+          "Nonlinear interactions amplify output gaps via liquidity trap persistence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "economics": 0.69,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_finance_18960",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between GDP growth, monetary and fiscal policies, and their effects on stock valuations, bond yields, interest rates, and investment decisions in varying economic conditions",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does a country's GDP growth rate influence its stock market returns?",
+        "answer": [
+          "Generally boosts returns",
+          "Weak positive correlation",
+          "Higher GDP growth often boosts stock market returns through improved economic prospects and investor confidence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does GDP growth impact stock valuations using discounted cash flows?",
+        "answer": [
+          "Increases stock values",
+          "Increases expected cash flows",
+          "GDP growth boosts stock valuations by increasing future cash flows"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "economics": 0.36,
+          "finance": 0.64
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How do higher interest rates affect stock prices during GDP growth?",
+        "answer": [
+          "Generally decrease stock prices",
+          "Typically lowers stock prices",
+          "Higher interest rates typically pressure stock prices despite GDP growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How do GDP growth expectations affect bond yields?",
+        "answer": [
+          "Increase bond yields",
+          "Increases bond yields",
+          "Higher GDP growth expectations typically lead to higher bond yields due to anticipated inflation and interest rate hikes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How does inflation's impact on GDP growth influence stock valuation through discounted cash flows?",
+        "answer": [
+          "Increases discount rates",
+          "Reduces expected cash flows",
+          "Inflation reduces GDP growth, lowering future cash flows and stock valuations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "economics": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.58,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.25 > 0.25"
+        ]
+      },
+      {
+        "turn": 6,
+        "prompt": "How do lower interest rates affect business borrowing during economic slowdowns?",
+        "answer": [
+          "Increases business borrowing",
+          "Encourages borrowing and investment",
+          "Lower interest rates boost business borrowing by reducing costs and stimulating investment"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "economics": 0.53,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the effect of monetary policy on inflation?",
+        "answer": [
+          "Controls or influences inflation rates",
+          "Controls inflation",
+          "Monetary policy adjusts interest rates and money supply, directly influencing inflation by controlling demand and price stability"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "economics": 0.75,
+          "finance": 0.25
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 8,
+        "prompt": "How does expansionary fiscal policy affect bond yields and investment decisions during economic recovery? A. Bond yields rise, discouraging investment B. Bond yields fall, encouraging investment C. Bond yields rise, encouraging investment D. Bond yields fall?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "economics": 0.53,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 0.5,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.34 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross_economics_finance_52403",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interaction between fiscal and monetary policies during recessions, focusing on their impact on bond markets, investor behavior, fiscal multipliers, and the effectiveness of central bank interventions",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does fiscal policy influence bond yields and investor behavior during economic recessions?",
+        "answer": [
+          "Lowers yields, alters investments",
+          "Increases yields, crowds out investment",
+          "Fiscal policy lowers bond yields, boosting investor demand during recessions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does monetary policy play in shaping fiscal multipliers during recessions?",
+        "answer": [
+          "Influences effectiveness and size",
+          "Accommodation increases the multiplier",
+          "Monetary policy amplifies fiscal multipliers by lowering interest rates and boosting liquidity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "economics": 0.72,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How do changes in sovereign credit ratings impact fiscal multipliers and bond portfolio allocation during recessions?",
+        "answer": [
+          "Decreases multipliers, shifts allocation",
+          "Lowers multipliers, reallocates portfolios",
+          "Downgrades reduce multipliers, shift portfolios to safer assets"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 4,
+        "prompt": "How do central bank interest rate adjustments influence sovereign bond yields and fiscal policy effectiveness during recessions?",
+        "answer": [
+          "Lowers yields, boosts effectiveness",
+          "Lowers yields, enhances effectiveness",
+          "Central bank rate cuts lower bond yields, boosting fiscal stimulus impact during recessions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "economics": 0.56,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How do central bank liquidity injections alter corporate bond spreads and fiscal stimulus effectiveness during recessions?",
+        "answer": [
+          "Narrow spreads, increased effectiveness",
+          "Reduce spreads, enhance stimulus",
+          "Liquidity injections lower bond spreads, enhancing fiscal stimulus impact during recessions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "cross_economics_finance_98521",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between a country's trade balance, currency value, bond yields, inflation, and market liquidity in forex and bond markets",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does a country's trade balance impact its currency value in forex markets?",
+        "answer": [
+          "Improves or weakens currency value",
+          "Surplus appreciates, deficit depreciates",
+          "Trade surplus boosts currency; deficit weakens it"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does a trade surplus or deficit affect a country's bond yields?",
+        "answer": [
+          "Influences bond yield direction",
+          "Deficits raise yields, surpluses lower",
+          "A trade surplus can lower bond yields by increasing demand for domestic currency and bonds, while a trade deficit may raise yields due to currency depreciation and reduced investor confidence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "How do trade surpluses or deficits affect a country's currency value and investor interest?",
+        "answer": [
+          "Affects currency value, investment interest",
+          "Surpluses strengthen currency, attract investors",
+          "Trade surpluses strengthen currency, boost investor interest; deficits weaken currency, reduce interest"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "What happens to inflation when a country has a trade deficit?",
+        "answer": [
+          "Potentially increases inflation",
+          "Can increase or decrease inflation",
+          "Inflation may rise as currency weakens due to trade deficit"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "economics": 0.75,
+          "finance": 0.25
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "What happens to bond market liquidity when there is a trade deficit?",
+        "answer": [
+          "No direct correlation",
+          "Liquidity generally increases",
+          "Bond market liquidity decreases as trade deficits increase"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_finance_76969",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The impact of inflation targeting by central banks on currency valuation, exchange rate volatility, capital flows, trade balances, and bond yields in international markets",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does inflation targeting by central banks affect currency valuation in international trade?",
+        "answer": [
+          "Stabilizes exchange rates",
+          "Increases currency stability and value",
+          "Inflation targeting strengthens currency valuation, boosting trade competitiveness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.53,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does inflation targeting influence exchange rate volatility and its impact on international portfolio diversification?",
+        "answer": [
+          "Reduces exchange rate volatility",
+          "Increases volatility, enhances diversification",
+          "Inflation targeting reduces exchange rate volatility, enhancing portfolio diversification benefits"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How does inflation targeting affect exchange rate volatility and its impact on international portfolio diversification?",
+        "answer": [
+          "Reduces exchange rate volatility",
+          "Increases volatility, reducing diversification",
+          "Inflation targeting reduces exchange rate volatility, enhancing international portfolio diversification"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 4,
+        "prompt": "How does inflation targeting influence capital flows and trade balance adjustments in open economies?",
+        "answer": [
+          "Stabilizes capital, adjusts trade",
+          "Stabilizes flows, complicates adjustments",
+          "Inflation targeting stabilizes capital flows and aids trade balance adjustments by anchoring expectations and reducing exchange rate volatility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.59,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "How do inflation-targeting policies affect bond yields and currency stability in emerging markets?",
+        "answer": [
+          "Reduce yields, enhance stability",
+          "Lowers yields, stabilizes currency",
+          "Inflation-targeting policies generally lower bond yields and enhance currency stability in emerging markets by anchoring inflation expectations and reducing risk premiums"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_finance_54450",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The impact of Boston's economic growth on the Celtics' financial valuation, capital structure, investment strategies, risk management, and dividend policy",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Boston's economic growth impact the Celtics' financial valuation?",
+        "answer": [
+          "Increases franchise value",
+          "Increases financial valuation",
+          "Boston's economic growth boosts the Celtics' financial valuation through increased market potential and revenue opportunities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Boston's economic growth affect the Celtics' cost of capital and investment decisions?",
+        "answer": [
+          "Lowers cost, boosts investment",
+          "Lowers capital cost, encourages investment",
+          "Boston's economic growth lowers the Celtics' cost of capital, enabling more strategic investments"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "economics": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Boston's economic growth influence the Celtics' cost of capital and optimal investment strategies?",
+        "answer": [
+          "Lowers cost, boosts investments",
+          "Reduces risk, encourages investment",
+          "Boston's economic growth lowers the Celtics' cost of capital, enabling more aggressive investment strategies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "economics": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Boston's economic growth affect the Celtics' capital structure and risk management strategies?",
+        "answer": [
+          "Increases financial flexibility",
+          "Lowers risk, increases leverage",
+          "Boston's economic growth boosts the Celtics' revenue, allowing for increased investment in player acquisitions and reducing financial risk through diversified income streams"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Boston's economic growth impact the Celtics' dividend policy and shareholder value in finance terms?",
+        "answer": [
+          "Increases shareholder value",
+          "Celtics are not publicly traded",
+          "Boston's economic growth boosts Celtics' revenue, enabling higher dividends and increasing shareholder value through improved financial performance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "economics": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_finance_24488",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between fiscal and monetary policies during recessions and recoveries, focusing on their effects on bond yields, fiscal multipliers, investor behavior, market liquidity, and equity valuations",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does fiscal policy impact bond yields and investor behavior during economic recessions?",
+        "answer": [
+          "Lowers yields, alters investments",
+          "Increases yields, crowds out investment",
+          "Expansionary fiscal policy lowers bond yields, boosting investor risk appetite during recessions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does monetary policy play in influencing fiscal multipliers during recessions?",
+        "answer": [
+          "Accommodative policy increases multipliers",
+          "Monetary policy amplifies fiscal multipliers by lowering interest rates and boosting liquidity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.72,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How do central banks' open market operations affect fiscal multipliers and investor expectations during recessions?",
+        "answer": [
+          "Boosts spending, stabilizes expectations",
+          "Increases multipliers, improves expectations",
+          "Open market operations amplify fiscal multipliers and stabilize investor expectations during recessions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "economics": 0.56,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How do fiscal stimulus packages interact with bond market liquidity to influence recession recovery speeds?",
+        "answer": [
+          "Boosts liquidity, speeds recovery",
+          "Liquidity determines stimulus effectiveness",
+          "Fiscal stimulus boosts recovery by increasing demand, while bond liquidity supports investment and stabilizes markets"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "How do changes in central bank interest rates impact both fiscal multipliers and bond yield spreads during economic recoveries?",
+        "answer": [
+          "Increase multipliers, widen spreads",
+          "Reduces multipliers, widens spreads",
+          "Higher rates reduce fiscal multipliers and widen bond yield spreads"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "How do monetary policy shifts influence fiscal multiplier effects and equity market valuations during late-stage recoveries?",
+        "answer": [
+          "Reduces multiplier, boosts valuations",
+          "Reduces multipliers and valuations",
+          "Monetary policy shifts reduce fiscal multipliers and equity valuations in late recoveries"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_economics_finance_17990",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between Boston's macroeconomic factors and the Celtics' financial performance, including valuation, cost of capital, investment decisions, and stock price dynamics",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Boston's economic growth impact the Celtics' financial valuation?",
+        "answer": [
+          "Increases team's market value",
+          "Increases corporate and fan spending",
+          "Boston's economic growth boosts the Celtics' financial valuation through increased market potential and revenue opportunities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Boston's GDP growth rate affect the Celtics' equity valuation through economic and financial channels?",
+        "answer": [
+          "Boosts team revenue potential",
+          "Increases revenue and valuation",
+          "Boston's GDP growth boosts Celtics' valuation via income effects and market confidence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "economics": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Boston's inflation rate impact the Celtics' debt financing costs and investment returns?",
+        "answer": [
+          "Increases costs, reduces returns",
+          "Higher inflation raises financing costs and lowers real returns"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.36,
+          "finance": 0.64
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Boston's interest rate policy impact the Celtics' cost of equity and debt financing?",
+        "answer": [
+          "Increases financing costs",
+          "No such policy exists",
+          "Boston's interest rate policy influences the Celtics' cost of equity and debt financing through monetary policy effects on market rates and investor expectations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "economics": 0.31,
+          "finance": 0.69
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Boston's unemployment rate affect the Celtics' stock price through economic and financial channels?",
+        "answer": [
+          "Decreases consumer spending power",
+          "The Celtics are not publicly traded",
+          "Higher unemployment reduces consumer spending, lowering Celtics' stock demand"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Boston's GDP growth rate influence the Celtics' dividend payout ratio, cost of equity, and weighted average cost of capital?",
+        "answer": [
+          "No direct influence",
+          "Reduces risk and capital cost",
+          "Boston's GDP growth boosts Celtics' financials, lowering cost of equity and WACC while stabilizing dividend payout"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.28,
+          "finance": 0.72
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.833
+  },
+  {
+    "scenario_id": "cross_economics_finance_51026",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between Boston's macroeconomic factors and the Celtics' financial performance, including market valuation, revenue streams, cost of capital, and pricing strategies",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Boston's economic growth impact the financial valuation of the Celtics?",
+        "answer": [
+          "Increases team's market value",
+          "Increases franchise valuation",
+          "Boston's economic growth boosts the Celtics' financial valuation through increased market potential and revenue opportunities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Boston's unemployment rate influence the Celtics' revenue streams and market valuation?",
+        "answer": [
+          "Reduces ticket sales revenue",
+          "Inversely impacts revenue, valuation",
+          "Higher unemployment reduces disposable income, lowering ticket sales and sponsorships, thus impacting revenue and valuation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a marginal change in Boston's unemployment rate influence the elasticity of demand for Celtics' tickets and their stock valuation?",
+        "answer": [
+          "Decreases demand, affects valuation",
+          "Direct elasticity, inverse valuation",
+          "A marginal rise in Boston's unemployment decreases ticket demand elasticity and lowers Celtics' stock valuation due to reduced consumer spending"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.53,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How does a change in Boston's GDP growth rate affect the Celtics' cost of capital and investment decisions?",
+        "answer": [
+          "Increases borrowing costs",
+          "Impacts risk and investment",
+          "Boston's GDP growth impacts Celtics' cost of capital and investment via market confidence and revenue expectations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "economics": 0.36,
+          "finance": 0.64
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Boston's monetary policy, through interest rate adjustments and inflation targeting, influence the Celtics' dividend payout ratio elasticity and dynamic ticket pricing strategies?",
+        "answer": [
+          "No direct influence",
+          "No such policy exists",
+          "Interest rate adjustments and inflation targeting influence ticket pricing elasticity and dividend payout ratios through consumer spending shifts and cost of capital changes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "economics": 0.56,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Boston's fiscal policy impact the Celtics' beta coefficient and optimal hedging strategies?",
+        "answer": [
+          "No direct impact",
+          "No significant impact",
+          "Boston's fiscal policy indirectly affects the Celtics' beta and hedging through economic conditions and market risk assessments"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "economics": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_finance_50032",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The impact of Otto von Bismarck's economic, trade, and fiscal policies on Germany's financial markets, trade balance, economic growth, and stability post-unification",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Otto von Bismarck's economic policies influence Germany's financial markets post-unification?",
+        "answer": [
+          "Strengthened industrial growth",
+          "Unified and stabilized national markets",
+          "Bismarck's protectionist policies stabilized markets, boosting industrial growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's tariff policies impact Germany's trade balance and investor confidence post-unification?",
+        "answer": [
+          "Improved trade, boosted confidence",
+          "Improved trade balance, increased confidence",
+          "Improved trade balance, boosted investor confidence through protectionism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "economics": 0.72,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck's trade policies alter Germany's economic growth and equity market performance post-unification?",
+        "answer": [
+          "Boosted growth, improved markets",
+          "Protectionism spurred industrial growth",
+          "Boosted industrial growth, diversified equity markets post-unification"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "economics": 0.48,
+          "finance": 0.52
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "What was the impact of Bismarck's fiscal policies on Germany's bond yields and economic stability post-unification?",
+        "answer": [
+          "Reduced bond yields, increased stability",
+          "Lowered yields, increased stability",
+          "Bismarck's fiscal policies lowered bond yields, boosting economic stability through prudent debt management and industrial growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "economics": 0.43,
+          "finance": 0.57
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "What was the effect of Bismarck’s tariff reforms on Germany’s trade balance and equity market valuation post-unification?",
+        "answer": [
+          "Improved trade balance, higher valuations",
+          "Improved trade balance, increased equity",
+          "Improved trade balance, boosted equity valuations post-unification"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "economics": 0.56,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Bismarck’s fiscal policies affect Germany’s sovereign credit risk and equity market beta post-unification?",
+        "answer": [
+          "Reduced credit risk, stabilized markets",
+          "Decreased risk, increased beta",
+          "Reduced credit risk, increased equity beta post-unification"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "economics": 0.42,
+          "finance": 0.58
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 7,
+        "prompt": "How did Bismarck’s policies on capital mobility and interest rate adjustments impact Germany’s equity risk premium and trade balance post-unification?",
+        "answer": [
+          "Increased stability, improved balance",
+          "Lowered risk, stabilized payments",
+          "Bismarck’s policies reduced equity risk premium and improved trade balance through stable capital flows and controlled interest rates"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "economics": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.571
+  },
+  {
+    "scenario_id": "cross_economics_finance_69865",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between inflation, exchange rates, monetary policy, and their collective impact on Burma's trade balance, foreign investment, debt servicing, and currency value",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does inflation in Burma impact its trade balance with China and Thailand?",
+        "answer": [
+          "Worsens trade deficit",
+          "Worsens its trade balance",
+          "Inflation in Burma weakens its trade balance with China and Thailand"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.75,
+          "finance": 0.25
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Burma's inflation-adjusted exchange rate affect its foreign debt servicing costs and trade competitiveness?",
+        "answer": [
+          "Increases costs, reduces competitiveness",
+          "Worsens debt, improves competitiveness",
+          "A weaker exchange rate increases debt servicing costs and boosts trade competitiveness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Burma's exchange rate affect foreign investment and trade deficits?",
+        "answer": [
+          "Discourages investment, widens deficits",
+          "Affects capital flows, competitiveness",
+          "A weaker exchange rate boosts exports, attracting foreign investment and reducing trade deficits"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "economics": 0.56,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Burma's inflation impact its cost of capital and foreign direct investment decisions?",
+        "answer": [
+          "Increases costs, deters investment",
+          "Increases capital cost, deters FDI",
+          "High inflation raises cost of capital, deterring foreign direct investment"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How does inflation affect bond yields in Burma?",
+        "answer": [
+          "Increases bond yields",
+          "Inflation increases bond yields",
+          "Inflation in Burma raises bond yields as investors demand higher returns"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Burma's monetary policy affect its trade balance?",
+        "answer": [
+          "Influences export-import prices",
+          "Affects currency value, trade",
+          "Burma's monetary policy impacts trade balance by influencing exchange rates and inflation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.72,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 7,
+        "prompt": "What effect does inflation have on Burma's currency value?",
+        "answer": [
+          "Decreases currency value",
+          "Reduces currency value",
+          "Inflation decreases Burma's currency value by reducing purchasing power and investor confidence"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "economics": 0.59,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 0.857
+  },
+  {
+    "scenario_id": "cross_economics_finance_76205",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between trade balances, inflation, monetary and fiscal policies, interest rates, bond yields, and central bank actions in influencing currency values and market dynamics",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does a country's trade balance impact its currency value in forex markets?",
+        "answer": [
+          "Affects currency strength",
+          "Surplus appreciates, deficit depreciates",
+          "Trade surplus strengthens currency; deficit weakens it"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What happens to inflation and bond yields during a trade deficit?",
+        "answer": [
+          "Inflation rises, yields vary",
+          "Inflation and yields rise",
+          "Inflation rises, bond yields increase due to currency depreciation and higher interest rates"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.53,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 3,
+        "prompt": "What happens to prices and interest rates when a country imports more than it exports?",
+        "answer": [
+          "Prices increase, interest rates rise",
+          "Prices and interest rates rise",
+          "Prices rise, currency weakens, interest rates may increase to stabilize economy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "economics": 0.59,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How does monetary policy impact forex markets?",
+        "answer": [
+          "Influences exchange rates",
+          "Alters interest rates, currency value",
+          "Monetary policy influences forex markets by altering interest rates and currency supply"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 5,
+        "prompt": "How does fiscal policy affect exchange rates?",
+        "answer": [
+          "Influences currency value",
+          "Alters interest rates, currency demand",
+          "Fiscal policy impacts exchange rates by influencing trade balances and capital flows"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.68,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 6,
+        "prompt": "How do interest rate changes affect bond yields?",
+        "answer": [
+          "Interest rates inversely affect yields",
+          "Yields follow interest rates",
+          "Higher interest rates decrease bond yields as prices fall"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.31,
+          "finance": 0.69
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 7,
+        "prompt": "How do central banks influence prices and markets?",
+        "answer": [
+          "Setting interest rates, market operations",
+          "Adjusting interest rates and money supply",
+          "Central banks influence prices and markets by adjusting interest rates and conducting open market operations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "economics": 0.53,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 0.47
+      },
+      {
+        "turn": 8,
+        "prompt": "How does inflation impact bond prices?",
+        "answer": [
+          "Inflation decreases bond prices",
+          "Reduces bond prices",
+          "Inflation decreases bond prices as yields rise to match inflation expectations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "economics": 0.36,
+          "finance": 0.64
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 7,
+    "open_world_ratio": 0.875
+  },
+  {
+    "scenario_id": "cross_economics_finance_58729",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between fiscal and monetary policies during economic cycles, focusing on their effects on market liquidity, bond yields, equity valuation, inflation expectations, wealth inequality, and systemic risks",
+    "num_turns": 8,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does fiscal policy influence market liquidity during economic recessions?",
+        "answer": [
+          "Boosts investment and spending",
+          "Increases liquidity through stimulus",
+          "Fiscal policy boosts market liquidity by increasing government spending and cutting taxes during recessions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.5,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do changes in fiscal policy impact bond yields and economic growth during recessions?",
+        "answer": [
+          "Lower yields, stimulates growth",
+          "Increases yields and growth",
+          "Expansionary fiscal policy lowers bond yields and boosts growth during recessions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "economics": 0.4,
+          "finance": 0.6
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How do fiscal policy adjustments affect bond yields and economic growth during recessions?",
+        "answer": [
+          "Lower yields, stimulate growth",
+          "Raises yields, stimulates growth",
+          "Fiscal policy adjustments lower bond yields and stimulate growth during recessions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.74,
+        "domain_weights": {
+          "economics": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the effect of expansionary fiscal policy on inflation expectations and equity market valuation during a recession?",
+        "answer": [
+          "Increases inflation, boosts stocks",
+          "Increases inflation and equities",
+          "Boosts inflation expectations, supports equity valuations during recession"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "economics": 0.44,
+          "finance": 0.56
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How does expansionary fiscal policy affect equity risk premiums and bond market liquidity during a recession?",
+        "answer": [
+          "Decreases premiums, increases liquidity",
+          "Reduces equity risk premiums, improves bond market liquidity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "economics": 0.48,
+          "finance": 0.52
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How does contractionary monetary policy influence fiscal multipliers and corporate bond spreads during economic recovery?",
+        "answer": [
+          "Reduces multipliers, widens spreads",
+          "Contractionary monetary policy reduces fiscal multipliers and widens corporate bond spreads during recovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 7,
+        "prompt": "How does a rising inflation target alter the trade-off between sovereign debt sustainability and equity market volatility during economic stabilization?",
+        "answer": [
+          "Increases debt risk, boosts volatility",
+          "Improves the trade-off",
+          "Higher inflation target eases debt sustainability but may increase equity volatility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "economics": 0.45,
+          "finance": 0.55
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 8,
+        "prompt": "How does prolonged quantitative easing, involving large-scale asset purchases and low interest rates, impact long-term economic growth, wealth inequality, and systemic risks like asset bubbles?",
+        "answer": [
+          "Boosts growth, increases inequality, risks bubbles",
+          "Exacerbates inequality, inflates asset bubbles",
+          "Boosts short-term growth, worsens wealth inequality, increases asset bubble risks"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "economics": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.52
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.625
+  },
+  {
+    "scenario_id": "cross_economics_finance_54365",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The impact of Burma's trade policy on its economy, including financial markets, GDP growth, inflation, stock market valuation, and currency value",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do Burma's trade policy changes affect its GDP growth and stock market valuation simultaneously?",
+        "answer": [
+          "Boosts GDP, raises stocks",
+          "Positively impacts growth, valuations",
+          "Trade policy changes boost GDP growth and stock valuations simultaneously"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.69,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.26 > 0.25"
+        ]
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Burma's trade policy impact its inflation?",
+        "answer": [
+          "Increases import costs",
+          "Increases inflationary pressures",
+          "Trade restrictions increase import costs, raising inflation via supply constraints"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "economics": 0.72,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Burma's trade policy impact its GDP growth?",
+        "answer": [
+          "Restricts economic expansion",
+          "Restrictions limit economic growth",
+          "Burma's trade policy boosts GDP growth by attracting foreign investment and stabilizing currency flows"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "economics": 0.75,
+          "finance": 0.25
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Burma's trade policy impact its economy?",
+        "answer": [
+          "Restricts economic growth",
+          "Restricts trade, hinders growth",
+          "Burma's trade policy boosts exports but limits financial diversification"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "economics": 0.66,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Burma's trade policy impact its currency value?",
+        "answer": [
+          "Affects exchange rate stability",
+          "Causes currency depreciation",
+          "Trade restrictions weaken Burma's currency value"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "economics": 0.56,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.79
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_finance_60008",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between trade balance, central bank policies, interest rates, exchange rates, corporate investments, bond yields, and equity valuations in global financial markets",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does a country's trade balance impact its currency valuation in forex markets?",
+        "answer": [
+          "Affects currency strength",
+          "Surplus appreciates, deficit depreciates",
+          "Trade surplus boosts currency; deficit weakens it via forex demand"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do central bank policies on interest rates affect forex markets through trade balance adjustments?",
+        "answer": [
+          "Influences currency values",
+          "Trade flows counter capital flows",
+          "Higher interest rates strengthen currency, reducing trade deficits"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "economics": 0.53,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 0.63,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.28 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How do central bank interest rate adjustments influence trade balance and forex market dynamics?",
+        "answer": [
+          "Affects currency value, trade costs",
+          "Changes exchange rates, trade balance",
+          "Interest rate adjustments impact trade balance by altering export competitiveness and forex dynamics through capital flow shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "economics": 0.56,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How do changes in trade balance impact corporate investment decisions?",
+        "answer": [
+          "Influences investment strategies",
+          "Finances or crowds out investment",
+          "Trade balance shifts influence corporate investment by altering currency strength and capital flows"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "How do trade balance changes affect corporate investments and equity valuations?",
+        "answer": [
+          "Can increase or decrease",
+          "Affects profits and investment costs",
+          "Trade balance shifts influence corporate investments and equity valuations through currency fluctuations and capital flow adjustments"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 6,
+        "prompt": "How do changes in exchange rates affect business borrowing and growth predictions?",
+        "answer": [
+          "Increases borrowing costs",
+          "Alters debt burden, competitiveness",
+          "Exchange rate changes impact borrowing costs and growth forecasts through currency risk and capital flow adjustments"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "economics": 0.52,
+          "finance": 0.48
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 7,
+        "prompt": "How does monetary policy affect exchange rates and corporate borrowing?",
+        "answer": [
+          "Influences rates and costs",
+          "Changes borrowing costs, currency value",
+          "Monetary policy influences exchange rates through interest rate adjustments and impacts corporate borrowing by altering credit availability and cost"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "economics": 0.55,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 8,
+        "prompt": "How do interest rate changes affect bond yields?",
+        "answer": [
+          "Interest rates inversely affect yields",
+          "Yields follow interest rates",
+          "Higher interest rates decrease bond yields as prices fall"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "economics": 0.31,
+          "finance": 0.69
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 9,
+        "prompt": "How do central banks influence bond prices?",
+        "answer": [
+          "Adjusting interest rates",
+          "Through interest rates, asset purchases",
+          "Central banks influence bond prices by adjusting interest rates and conducting open market operations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 9,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_finance_74660",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The impact of Burma's trade policy on its economic stability, including financial markets, GDP growth, inflation, currency, stock market, and bond yields",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Burma's trade policy impact its financial markets' stability?",
+        "answer": [
+          "Increases market volatility",
+          "Increases financial market volatility",
+          "Burma's trade policy impacts financial markets by influencing currency stability and investor confidence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Burma's trade policy affect its GDP growth and stock market valuation simultaneously?",
+        "answer": [
+          "Potentially boosts both",
+          "Openness drives growth, investment",
+          "Burma's trade policy boosts GDP growth and stock valuation through export-driven economic expansion and investor confidence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.53,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 0.69,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.25 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Burma's trade policy influence its GDP growth rate and equity market valuation simultaneously?",
+        "answer": [
+          "Boosts GDP, attracts investment",
+          "Boosts FDI and exports",
+          "Burma's trade policy boosts GDP growth and equity valuation through export-driven economic expansion and investor confidence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Burma's trade policy impact its inflation?",
+        "answer": [
+          "Increases import costs",
+          "Raises import costs, fueling inflation",
+          "Trade restrictions increase costs, raising inflation via supply constraints"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "economics": 0.72,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Burma's trade policy affect its currency and stock market?",
+        "answer": [
+          "Influences stability and growth",
+          "Weakens currency, suppresses market",
+          "Trade restrictions weaken currency, reduce liquidity, and depress stock market performance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "economics": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Burma's trade policy affect its bond yields?",
+        "answer": [
+          "Increases risk perception",
+          "Influences country risk premium",
+          "Burma's trade policy impacts bond yields by influencing economic stability and investor confidence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "economics": 0.53,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How does Burma's trade policy affect its GDP growth?",
+        "answer": [
+          "Restricts economic growth",
+          "Limits economic growth",
+          "Burma's trade policy boosts GDP growth by attracting foreign investment and stabilizing currency flows"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "economics": 0.78,
+          "finance": 0.22
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 7,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_finance_35090",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between economic principles and financial decision-making, focusing on opportunity cost, utility, risk management, and monetary policy's impact on asset pricing and capital structure optimization",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of opportunity cost in economics influence investment decisions in finance?",
+        "answer": [
+          "Guides alternative investment choices",
+          "Comparing alternative investment returns",
+          "Opportunity cost guides investors to choose optimal returns by evaluating trade-offs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.5,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interplay between marginal utility in economics and risk-adjusted returns in finance affect portfolio optimization?",
+        "answer": [
+          "Enhances risk management",
+          "Maximizes investor utility",
+          "Balancing diminishing satisfaction and risk-adjusted returns optimizes asset allocation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.34,
+          "finance": 0.66
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does the concept of diminishing marginal utility in economics play in determining the risk premium required by investors in finance?",
+        "answer": [
+          "Justifies higher returns",
+          "Explains investor risk aversion",
+          "Diminishing marginal utility explains why investors demand higher risk premiums for additional risk"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "economics": 0.55,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How do non-linear elasticity dynamics, stochastic volatility, and jump-diffusion processes interact to affect the pricing and hedging of exotic financial derivatives?",
+        "answer": [
+          "Increases pricing complexity",
+          "Introduces interacting higher-order risks",
+          "Non-linear elasticity, stochastic volatility, and jump-diffusion increase pricing complexity and hedging uncertainty"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "economics": 0.27,
+          "finance": 0.73
+        },
+        "theme_consistency_score": 0.48
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interaction between economic elasticity and financial leverage influence optimal capital structure decisions under uncertainty?",
+        "answer": [
+          "Increases risk management complexity",
+          "Elasticity constrains financial leverage",
+          "Balancing elasticity and leverage optimizes capital structure under uncertainty"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "economics": 0.3,
+          "finance": 0.7
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the impact of monetary policy on asset pricing models? A. Increases volatility B. Decreases liquidity C. Alters discount rates D. Eliminates arbitrage opportunities?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "economics": 0.31,
+          "finance": 0.69
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.833
+  },
+  {
+    "scenario_id": "cross_economics_finance_60033",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "finance"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between monetary and fiscal policy, trade dynamics, and supply chain disruptions in shaping inflation, economic growth, asset valuations, and consumer behavior across various financial markets",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does monetary policy influence both inflation rates and stock market returns simultaneously?",
+        "answer": [
+          "Adjusts interest rates, influences demand",
+          "Through interest rates, money supply",
+          "Monetary policy adjusts interest rates, influencing inflation and stock returns simultaneously"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "economics": 0.38,
+          "finance": 0.62
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do changes in monetary policy impact both consumer spending behavior and bond yields simultaneously?",
+        "answer": [
+          "Increases spending, raises yields",
+          "Inversely, through interest rates",
+          "Tighter monetary policy reduces spending and raises bond yields"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "economics": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How do monetary policy shifts impact both economic growth forecasts and equity valuation models simultaneously?",
+        "answer": [
+          "Affects forecasts and valuations",
+          "Changes discount rates, growth outlook",
+          "Monetary policy shifts alter growth forecasts and discount rates, impacting equity valuations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How do monetary policy shifts influence both inflation expectations and risk premium adjustments in asset pricing?",
+        "answer": [
+          "Adjusts expectations, alters premiums",
+          "Anchors inflation, adjusts risk premia",
+          "Monetary policy shifts alter inflation expectations and adjust risk premiums by influencing economic growth and interest rate outlooks"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "economics": 0.48,
+          "finance": 0.52
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How do changes in fiscal policy impact both GDP growth forecasts and the valuation of government bonds?",
+        "answer": [
+          "Affects growth, bond prices",
+          "Directly, inversely respectively",
+          "Expansionary fiscal policy boosts GDP growth but raises bond yields, reducing bond valuations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "economics": 0.43,
+          "finance": 0.57
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How do trade policy changes impact economic growth and exchange rates?",
+        "answer": [
+          "Affects growth, alters rates",
+          "Alters output and exchange rates",
+          "Trade policy changes can boost or slow economic growth and alter exchange rates through shifts in trade balances and capital flows"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "economics": 0.74,
+          "finance": 0.26
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 7,
+        "prompt": "How do supply chain disruptions affect inflation dynamics and alter portfolio risk assessments?",
+        "answer": [
+          "Increases inflation, heightens risk",
+          "Increase inflation and portfolio risk",
+          "Supply chain disruptions increase inflation by raising costs, altering portfolio risk via heightened economic uncertainty"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "economics": 0.47,
+          "finance": 0.53
+        },
+        "theme_consistency_score": 0.48
+      },
+      {
+        "turn": 8,
+        "prompt": "How does monetary policy tightening affect both inflation expectations and equity market valuations? A. Increases inflation expectations, decreases equity valuations B. Decreases inflation expectations, increases equity valuations C. Decreases both inflation expectations and equity valuations?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "economics": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.56,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.25 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 7,
+    "open_world_ratio": 0.875
+  }
+]

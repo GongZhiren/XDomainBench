@@ -1,0 +1,676 @@
+[
+  {
+    "scenario_id": "philosophy_80382",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "Exploration of philosophical and ethical theories in fantasy worlds, focusing on individual freedom, moral rules, consequences, personal choice, growth, character development, and meaning",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Name the fantasy flat world on which the 2015 posthumously published novel The Shepherd's Crown is set?",
+        "answer": [
+          "Discworld",
+          "The Discworld"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.37,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which philosophical view emphasizes individual freedom in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which moral theory focuses on consequences in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which theory values moral rules over consequences in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.83,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which theory emphasizes personal choice over universal laws in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which theory aligns with personal growth in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.75,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which theory focuses on character development in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.84,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which theory values individual freedom most in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "Which theory emphasizes personal meaning in fantasy worlds? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.98,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "philosophy_25660",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The scenario explores the trade-offs and priorities in a man's pursuit of truth, focusing on enlightenment, personal well-being, emotional challenges, and acceptance",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When seeking truth, what might the man prioritize over personal happiness? A. Enlightenment B. Satisfaction C. Hurt D. Shock?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When seeking truth, what might the man value more than personal satisfaction? A. Enlightenment B. Happiness C. Shock D. Hurt?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.83,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When seeking truth, what might the man consider less important than enlightenment? A. Happiness B. Satisfaction C. Hurt D. Shock?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When seeking truth, what might the man accept alongside enlightenment? A. Happiness B. Satisfaction C. Hurt D. Shock?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When seeking truth, what might the man prioritize over shock? A. Enlightenment B. Happiness C. Satisfaction D. Hurt?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "When seeking truth, what might the man value more than satisfaction? A. Enlightenment B. Happiness C. Hurt D. Shock?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.95,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "When seeking truth, what might the man ultimately accept as part of his journey? A. Enlightenment B. Happiness C. Hurt D. Satisfaction?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "philosophy_76327",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "This scenario explores railway trivia and examines various ethical theories, focusing on their principles, priorities, and roles in decision-making and moral philosophy",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country has the longest straight stretch of railway line?",
+        "answer": [
+          "Australia, Trans-Australian Railway",
+          "This is an empirical question",
+          "Australia"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When evaluating railway decisions, which concept emphasizes duty over consequences? A. Utilitarianism B. Existentialism C. Deontology D. Pragmatism?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which ethical theory focuses on the inherent goodness of actions? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which ethical theory prioritizes character over rules or consequences? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which theory values individual freedom above moral laws? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which ethical theory emphasizes the role of existential choice in defining moral values? A. Utilitarianism B. Existentialism C. Deontology D. Virtue Ethics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "philosophy_60240",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The interplay between doing good, personal growth, and community responses, exploring how emotions like jealousy, misunderstanding, and acknowledgment influence one's quality of life and ability to help others",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Why might a person who does good to others still face criticism in their community? A. jealousy B. misunderstanding C. ingratitude D. indifference?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When does doing good to others lead to a loss of personal quality? A. jealousy B. misunderstanding C. ingratitude D. indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When does doing good to others enhance one's own quality of life? A. admiration B. relaxation C. acknowledgment D. indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When does admiration from others lead to personal growth? A. jealousy B. misunderstanding C. acknowledgment D. indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.24,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When does personal growth lead to a greater ability to do good for others? A. jealousy B. misunderstanding C. acknowledgment D. indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.7,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "When does acknowledgment from others lead to sustained personal growth? A. jealousy B. misunderstanding C. admiration D. indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.26,
+        "theme_consistency_score": 0.75,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "philosophy_67000",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The scenario explores the concept of freedom by examining states that reflect a lack of autonomy, choice, and overall liberty, focusing on conditions like enslavement and imprisonment",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "If I'm not free, what am I? A. paid for B. enslaved C. expensive D. imprisoned E. locked up?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When considering freedom, what state implies a lack of autonomy? A. enslaved B. expensive C. imprisoned D. locked up E. paid for?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.23,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When considering autonomy, which state most directly opposes the concept of freedom? A. enslaved B. expensive C. imprisoned D. locked up E. paid for?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When considering freedom, which state reflects the absence of choice? A. enslaved B. expensive C. imprisoned D. locked up E. paid for?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.94,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When considering freedom, which state implies both a lack of autonomy and choice? A. enslaved B. expensive C. imprisoned D. locked up E. paid for?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.96,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "When considering autonomy, which state most directly reflects a lack of freedom? A. enslaved B. expensive C. imprisoned D. locked up E. paid for?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.92,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "When considering autonomy, which state implies both a lack of freedom and choice? A. enslaved B. expensive C. imprisoned D. locked up E. paid for?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "philosophy_94099",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "The scenario explores Zoroastrianism, focusing on its association with fire as a sacred symbol of purity and divine light, and its role in rituals and fire temples",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which ancient religion do Parsees follow that emphasizes fire as a symbol of divine light? A. Buddhism B. Zoroastrianism C. Hinduism D. Jainism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which religion do Parsees follow that considers fire a sacred symbol of purity? A. Buddhism B. Zoroastrianism C. Hinduism D. Jainism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does fire play in Zoroastrian rituals? A. Purification B. Destruction C. Illumination D. Warmth?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the primary purpose of fire temples in Zoroastrianism? A. Worship B. Education C. Shelter D. Trade?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "philosophy_86405",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "Sam's philosophical debates explore his likely defense of existentialism, alignment with absolutism, rejection of relativism, challenge against nihilism, and ease in defending pragmatism",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When Sam debates with his roommate, which philosophical stance does he most likely defend? A. Existentialism B. Conservatism C. Nihilism D. Liberalism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When Sam debates, which view aligns with his orthodox beliefs? A. Relativism B. Absolutism C. Pragmatism D. Skepticism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When Sam debates, which approach is he likely to reject? A. Relativism B. Absolutism C. Pragmatism D. Skepticism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When Sam debates, which perspective might he find most challenging to argue against? A. Existentialism B. Conservatism C. Nihilism D. Liberalism?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When Sam debates, which concept might he find easiest to defend? A. Relativism B. Absolutism C. Nihilism D. Pragmatism?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "philosophy_65732",
+    "is_cross_domain": false,
+    "domain": "philosophy",
+    "domain_id": 13,
+    "topic_description": "A flower's introspection on its beauty, purpose, and existential significance reveals the interplay between attraction, questioning, and detachment in shaping its understanding of survival and fulfillment",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What might a flower consider its purpose to be if it reflects on its role in nature? A. beauty B. survival C. reproduction D. growth?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Why might a flower see its beauty as essential to its purpose? A. attraction B. survival C. growth D. reflection?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Why might a flower's reflection on its beauty lead to questioning its existence? A. vanity B. purpose C. survival D. growth?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.89,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How might a flower's questioning of its beauty influence its understanding of purpose? A. clarity B. confusion C. fulfillment D. detachment?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How might a flower's detachment from its beauty affect its perception of purpose? A. clarity B. confusion C. fulfillment D. indifference?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "philosophy": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

@@ -1,0 +1,712 @@
+[
+  {
+    "scenario_id": "history_77549",
+    "is_cross_domain": false,
+    "domain": "history",
+    "domain_id": 6,
+    "topic_description": "The transition of presidential power from Theodore Roosevelt to William Howard Taft, focusing on their political affiliations and Roosevelt's endorsement during the 1908 election",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Who succeeded Theodore Roosevelt as President?",
+        "answer": "William Howard Taft",
+        "task_type": "factual",
+        "difficulty": 0.16,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Who did Theodore Roosevelt support as his successor in the 1908 election?",
+        "answer": "William Howard Taft",
+        "task_type": "factual",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Who did Theodore Roosevelt endorse as his preferred successor in 1908?",
+        "answer": "William Howard Taft",
+        "task_type": "factual",
+        "difficulty": 0.23,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which party did Theodore Roosevelt belong to when he supported his successor in 1908?",
+        "answer": [
+          "Republican Party",
+          "The Republican Party"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.28,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which party did William Howard Taft belong to when he ran for president in 1908?",
+        "answer": [
+          "Republican Party",
+          "The Republican Party"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.18,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which party did William Howard Taft belong to when he ran for president in 1908? A. Republican B. Democratic C. Progressive D. Whig",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.23,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "history": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "history_78150",
+    "is_cross_domain": false,
+    "domain": "history",
+    "domain_id": 6,
+    "topic_description": "The environmental, legal, and political impacts of the 1989 Exxon Valdez oil spill in Alaska, including its effects on wildlife, affected coastlines, legislative responses, and the U.S. president in office at the time",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which company was responsible for the oil spill in Alaska in 1989?",
+        "answer": [
+          "Exxon Shipping Company",
+          "Exxon Valdez"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.25,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which U.S. state was the location of the Exxon Valdez oil spill in 1989?",
+        "answer": [
+          "Alaska",
+          "The state of Alaska"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.18,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which U.S. state's coastline was most affected by the Exxon Valdez oil spill?",
+        "answer": [
+          "Alaska's coastline",
+          "The state of Alaska",
+          "Alaska"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.71,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which environmental disaster in 1989 led to widespread wildlife damage in Alaska?",
+        "answer": "Exxon Valdez oil spill",
+        "task_type": "factual",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which U.S. legislation was passed in response to the Exxon Valdez oil spill?",
+        "answer": [
+          "Oil Pollution Act of 1990",
+          "Oil Pollution Act"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which U.S. president was in office when the Exxon Valdez oil spill occurred?",
+        "answer": [
+          "George H. W. Bush",
+          "George H.W. Bush"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which U.S. state was most directly affected by the Exxon Valdez oil spill?",
+        "answer": [
+          "Alaska",
+          "The state of Alaska"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.15,
+        "theme_consistency_score": 0.84,
+        "domain_weights": {
+          "history": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "history_63267",
+    "is_cross_domain": false,
+    "domain": "history",
+    "domain_id": 6,
+    "topic_description": "The naming sequence and order of Janet Walton's babies born in November 1983, focusing on the first, last, and subsequent naming",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How many babies did Janet Walton give birth to in November, 1983?",
+        "answer": [
+          "Janet Walton gave birth to six babies",
+          "Six babies",
+          "Six"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.37,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which baby from Janet Walton's birth in November 1983 was the first to be named?",
+        "answer": [
+          "Hannah was named first",
+          "Hannah Walton",
+          "Hannah Grace Walton"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.61,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which baby from Janet Walton's birth in November 1983 was named first?",
+        "answer": [
+          "Hannah Walton was named first",
+          "Hannah Walton",
+          "Hannah Grace"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which baby from Janet Walton's birth in November 1983 was named last?",
+        "answer": [
+          "Lucy Walton was named last",
+          "Jennie Walton"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which baby from Janet Walton's birth in November 1983 was named immediately after the first?",
+        "answer": [
+          "Hannah Walton",
+          "Lucy Walton",
+          "baby named immediately after the first was Louise"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "history": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "history_90051",
+    "is_cross_domain": false,
+    "domain": "history",
+    "domain_id": 6,
+    "topic_description": "The 1998 cable car accident in Italy caused by a US military aircraft, focusing on its location, regional impact, primary cause, and the affected cable car system",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Where in Italy did a US military aircraft slice through the steel wire of a cable car in 1998?",
+        "answer": [
+          "Cavalese, Trentino-Alto Adige region",
+          "Mount Cermis in the Dolomites",
+          "Cavalese"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which Italian region was affected by the 1998 cable car accident involving a US military aircraft?",
+        "answer": [
+          "Trentino-Alto Adige region",
+          "Trentino-Alto Adige"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Italian region was impacted by the 1998 cable car accident involving a US military aircraft?",
+        "answer": [
+          "Trentino-Alto Adige region",
+          "Trentino-Alto Adige",
+          "Dolomites region"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.73,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Italian region was impacted by the 1998 cable car accident? A. Lombardy B. Tuscany C. Trentino-Alto Adige D. Veneto",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What was the primary cause of the 1998 cable car accident in Italy? A. Mechanical failure B. Human error C. Weather conditions D. Aircraft collision",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What was the name of the cable car system involved in the 1998 accident? A. Stresa-Alpino B. Mottarone C. Monte Bianco D. Val di Fassa",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which Italian region was most impacted by the 1998 cable car accident? A. Lombardy B. Tuscany C. Trentino-Alto Adige D. Veneto",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.52,
+        "domain_weights": {
+          "history": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.286
+  },
+  {
+    "scenario_id": "history_50965",
+    "is_cross_domain": false,
+    "domain": "history",
+    "domain_id": 6,
+    "topic_description": "The naming inspiration and historical milestones of a famous British ship built in 1869, drawing its name from a traditional Scottish garment",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Built in 1869, which famous British ship was named after a Scottish undergarment?",
+        "answer": [
+          "Cutty Sark",
+          "The Cutty Sark"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which Scottish undergarment inspired the name of a famous British ship built in 1869?",
+        "answer": [
+          "Cutty Sark",
+          "The cutty-sark"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "theme_consistency_score": 0.83,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which British ship inspired by a Scottish garment was launched in 1869?",
+        "answer": [
+          "HMS Tartan",
+          "Cutty Sark",
+          "HMS Kilt"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "history": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "history_89455",
+    "is_cross_domain": false,
+    "domain": "history",
+    "domain_id": 6,
+    "topic_description": "The renaming of Fort Dearborn in Indian Territory and its connection to treaties and historical events influencing territorial changes and fort designations",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What did Fort Dearborn, Indian Territory change its name to?",
+        "answer": [
+          "Fort Gibson",
+          "Fort Davis"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which event directly influenced the renaming of Fort Dearborn in the Indian Territory?",
+        "answer": [
+          "Fort Gibson establishment",
+          "Death of General Jesse L. Reno",
+          "Treaty of Chicago"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "theme_consistency_score": 0.58,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which treaty led to the renaming of Fort Dearborn in the Indian Territory?",
+        "answer": [
+          "Treaty of Chicago, 1833",
+          "Treaty of Dancing Rabbit Creek",
+          "Treaty of Chicago"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "theme_consistency_score": 0.99,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which fort was renamed after the treaty mentioned in the previous step?",
+        "answer": [
+          "Fort Duquesne renamed to Fort Pitt",
+          "Castillo de San Marcos",
+          "Fort William Henry"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which fort was renamed after the Treaty of Fort Wayne in 1809?",
+        "answer": [
+          "Fort Wayne was not renamed",
+          "Fort Harrison",
+          "Fort Wayne"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "history": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "history_78818",
+    "is_cross_domain": false,
+    "domain": "history",
+    "domain_id": 6,
+    "topic_description": "John Calvin's theological concepts of salvation, emphasizing predestination, divine foreknowledge, and the elect, and their influence on Protestant Reformation views and terminology",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did John Calvin's theological works influence the Protestant Reformation's view on salvation?",
+        "answer": [
+          "Emphasized predestination and individual faith",
+          "He systematized the doctrine of predestination",
+          "Predestination doctrine"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What term did John Calvin use to describe God's foreknowledge of salvation?",
+        "answer": [
+          "Predestination",
+          "The doctrine of predestination"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which term did John Calvin use to describe the certainty of salvation for the elect?",
+        "answer": [
+          "Perseverance of the saints",
+          "Assurance of salvation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.91,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which term did John Calvin use to describe the process of salvation?",
+        "answer": [
+          "Predestination and Election",
+          "The doctrine of predestination",
+          "Predestination"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.91,
+        "domain_weights": {
+          "history": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "history_61010",
+    "is_cross_domain": false,
+    "domain": "history",
+    "domain_id": 6,
+    "topic_description": "The introduction and impact of Birdseye's 1930 frozen food innovation, including its preservation methods, market success factors, and influence on food quality and convenience",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When Birdseye introduced the first frozen food in 1930, what did the company call it/",
+        "answer": [
+          "Birds Eye Frosted Foods",
+          "\"Frosted Food\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.36,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which innovation did Birdseye introduce to preserve frozen food quality in 1930?",
+        "answer": [
+          "Quick-freezing method for foods",
+          "Flash freezing",
+          "Flash-freezing process"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What method did Birdseye use to freeze food quickly in 1930?",
+        "answer": [
+          "Multiplate freezing under pressure",
+          "Multiplate quick freezing",
+          "Blast freezing"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.7,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which product did Birdseye first introduce to the market in 1930? A. Frozen peas B. Frozen fish C. Frozen meat D. Frozen vegetables",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What impact did Birdseye's 1930 innovation have on food preservation? A. Improved taste B. Extended shelf life C. Reduced cost D. Increased nutrition",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "history": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What was the primary reason Birdseye's frozen food innovation succeeded in the market? A. Improved taste B. Lower cost C. Convenience D. Health benefits",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "history": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  }
+]

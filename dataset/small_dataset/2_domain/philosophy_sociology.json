@@ -1,0 +1,2063 @@
+[
+  {
+    "scenario_id": "cross_philosophy_sociology_74740",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The interplay between Zoroastrianism's ethical dualism and its sociological impacts on hierarchies, power dynamics, group identity, moral accountability, and communal rituals in modern social structures",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sociological impact of Zoroastrianism's ethical dualism influence modern social structures?",
+        "answer": [
+          "Promotes ethical responsibility, accountability",
+          "Ethical dualism shapes social order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "philosophy": 0.29,
+          "sociology": 0.71
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Zoroastrian dualism philosophically justify sociological hierarchies in ethical decision-making?",
+        "answer": [
+          "Cosmic order versus chaos",
+          "Dualism legitimizes hierarchies through cosmic order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.66,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Zoroastrian dualism philosophically influence sociological power dynamics in ethical hierarchies?",
+        "answer": [
+          "Promotes ethical leadership, accountability",
+          "Dualism shapes ethical hierarchies through conflict and balance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "philosophy": 0.66,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Zoroastrian dualism sociologically shape group identity while philosophically addressing moral accountability?",
+        "answer": [
+          "Promotes moral responsibility, group cohesion",
+          "Dualism fosters moral accountability and group cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "philosophy": 0.48,
+          "sociology": 0.52
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_27146",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The philosophical influence of Zoroastrian dualism on sociological structures, including hierarchies, justice, conflict resolution, inequality, power dynamics, and social solidarity",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sociological impact of Zoroastrianism's dualistic philosophy shape societal structures?",
+        "answer": [
+          "Promotes moral and ethical order",
+          "Dualism fosters moral order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.48,
+          "sociology": 0.52
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Zoroastrian dualism philosophically justify sociological hierarchies?",
+        "answer": [
+          "Cosmic order versus chaos narrative",
+          "Dualism structures hierarchy through cosmic order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.78,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Zoroastrian dualism philosophically influence sociological concepts of justice?",
+        "answer": [
+          "Promotes moral balance in justice",
+          "Dualism shapes justice as balance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "philosophy": 0.66,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Zoroastrian dualism philosophically influence sociological strategies for conflict resolution in diverse societies?",
+        "answer": [
+          "Promotes reconciliation and balance",
+          "Balances opposing forces through dialogue and mutual understanding"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.66,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_63621",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The influence of Zoroastrian ethical dualism, rooted in Ahura Mazda's principles, on sociological theories of justice, equality, free will, systemic inequality, power dynamics, and social mobility",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of Ahura Mazda in Zoroastrianism influence societal structures and ethical philosophies?",
+        "answer": [
+          "Promotes justice, truth, order",
+          "Ahura Mazda inspires ethical dualism and social order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.68,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Zoroastrian dualistic principles, emphasizing moral choice, inform sociological debates on free will versus determinism in societal structures?",
+        "answer": [
+          "Supports individual moral agency",
+          "Moral choice informs free will debates"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How do Zoroastrian ethical dualisms (philosophy) influence sociological studies on power dynamics in hierarchical societies?",
+        "answer": [
+          "Highlights ethical power struggles",
+          "Dualistic ethics shape power structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "philosophy": 0.77,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How do Zoroastrian ethical principles (philosophy) influence sociological theories on social mobility and moral accountability?",
+        "answer": [
+          "Promotes ethical leadership, accountability",
+          "Zoroastrian ethics inspire merit-based mobility and accountability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "philosophy": 0.41,
+          "sociology": 0.59
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_39627",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The influence of Zoroastrian dualism on modern sociological theories, legal systems, and analyses of justice, moral accountability, conflict resolution, power dynamics, systemic inequality, and collective behavior",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sociological impact of Zoroastrianism's ethical dualism influence modern social structures?",
+        "answer": [
+          "Promotes moral and ethical choices",
+          "Ethical dualism shapes moral frameworks"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "philosophy": 0.31,
+          "sociology": 0.69
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Zoroastrian dualism's philosophical ethics influence sociological theories of moral accountability in legal systems?",
+        "answer": [
+          "Emphasizes inherent moral opposition",
+          "Dualism shapes moral accountability frameworks"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.73,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Zoroastrian dualism philosophically shape sociological analyses of systemic inequality in legal frameworks?",
+        "answer": [
+          "Highlights moral conflict in laws",
+          "Dualism frames systemic inequality as moral conflict"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.45,
+          "sociology": 0.55
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_75221",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The influence of Zoroastrian principles, particularly Ahura Mazda, asha, and dualism, on modern moral frameworks, social order, individual ethics, and community identity through philosophical and sociological lenses",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the Zoroastrian concept of Ahura Mazda influence societal moral frameworks?",
+        "answer": [
+          "Promotes ethical dualism and morality",
+          "Ahura Mazda inspires moral dualism and societal order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "philosophy": 0.66,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the Zoroastrian principle of asha shape social order and individual ethics in modern societies?",
+        "answer": [
+          "Promotes justice and moral righteousness",
+          "Asha fosters ethical order and social harmony through truth and justice"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "philosophy": 0.54,
+          "sociology": 0.46
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the Zoroastrian principle of asha influence modern social order through philosophical ethics and sociological structures?",
+        "answer": [
+          "Promoting justice and moral order",
+          "Asha inspires ethical order and social harmony"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "philosophy": 0.61,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_40259",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal influence, ethical theories (Kantian ethics, utilitarianism, Rawls' justice), and their application to moral evaluations of theft and resistance in addressing social inequality",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does societal influence on moral standards (sociology) affect the ethical evaluation of stealing from harassers (philosophy)?",
+        "answer": [
+          "Complicates ethical judgments",
+          "Societal norms shape moral judgments, but stealing remains ethically wrong"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "philosophy": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does society affect the use of Kantian ethics in justice systems?",
+        "answer": [
+          "Shapes interpretation and application",
+          "Society shapes Kantian ethics' application in justice through cultural norms and collective values"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "philosophy": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Rawls' theory of justice help reduce inequality in society?",
+        "answer": [
+          "Promotes fair distribution of resources",
+          "Fair distribution reduces societal inequality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.68,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_13631",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The influence of Zoroastrian concepts like Ahura Mazda, Asha, and dualism on moral frameworks, social order, ethical systems, and collective meaning in modern societies",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the Zoroastrian concept of Ahura Mazda influence societal moral frameworks?",
+        "answer": [
+          "Promotes ethical dualism and justice",
+          "Ahura Mazda inspires moral dualism and societal order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "philosophy": 0.69,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the Zoroastrian principle of Asha shape social order and ethical norms in modern societies?",
+        "answer": [
+          "Promotes justice, truth, and order",
+          "Asha fosters ethical order, guiding societal harmony through truth and justice"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.48,
+          "sociology": 0.52
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How do sociological studies of community rituals reflect philosophical theories on the nature of collective meaning?",
+        "answer": [
+          "Manifesting shared symbolic meanings",
+          "Collective rituals embody shared meaning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "philosophy": 0.53,
+          "sociology": 0.47
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_59381",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The influence of the Zoroastrian principle of asha on sociological theories and models related to social order, justice, ethical pluralism, and equity in multicultural societies",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the Zoroastrian concept of Ahura Mazda influence societal moral frameworks?",
+        "answer": [
+          "Promotes ethical dualism and morality",
+          "Ahura Mazda inspires moral dualism and societal order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "philosophy": 0.64,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the Zoroastrian principle of asha relate to sociological theories on social order and justice in multicultural societies?",
+        "answer": [
+          "Promotes universal justice and order",
+          "Asha aligns with justice and order in diverse societies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.44,
+          "sociology": 0.56
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the Zoroastrian principle of asha inform sociological studies on cultural assimilation and ethical pluralism in diverse societies?",
+        "answer": [
+          "Promotes ethical integration and diversity",
+          "Asha guides ethical integration in pluralistic societies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "philosophy": 0.65,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_46784",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The interplay between philosophical theories of justice and sociological analyses of Hezbollah's societal roles and influence on community norms, legitimacy, and perceptions of justice in Lebanon",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do sociological structures in Lebanon interact with philosophical notions of justice to shape public perceptions of Hezbollah’s legitimacy?",
+        "answer": [
+          "Conflicts shape contested legitimacy",
+          "Sectarian dynamics and justice perceptions shape Hezbollah's legitimacy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.59,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How do sociological studies of Hezbollah’s community roles reflect philosophical debates on justice and legitimacy?",
+        "answer": [
+          "Highlighting contested legitimacy and justice",
+          "Hezbollah's roles reflect justice debates through community legitimacy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "philosophy": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "What is justice, and how does Hezbollah practice it in communities?",
+        "answer": [
+          "Social services, community support",
+          "Justice is fairness; Hezbollah enforces it through community courts and social services"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "philosophy": 0.47,
+          "sociology": 0.53
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_37049",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The intersection of philosophical theories and sociological analyses in examining cricket's role in shaping Australian social structures, cultural identity, and collective values",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do philosophical concepts of equity inform sociological studies on cricket's influence in Australian class mobility?",
+        "answer": [
+          "Analyzing fairness in social mobility opportunities",
+          "Equity concepts guide sociological analysis of cricket's role in class mobility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.47,
+          "sociology": 0.53
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 2,
+        "prompt": "How do philosophical notions of meritocracy intersect with sociological perspectives on cricket's role in Australian social mobility?",
+        "answer": [
+          "Cricket reinforces existing hierarchies",
+          "Meritocratic ideals shape cricket's role in mobility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.47,
+          "sociology": 0.53
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How do Rawlsian principles of justice as fairness intersect with Bourdieusian sociological analyses of cricket's role in stratifying Australian social capital?",
+        "answer": [
+          "Analyzing social inequities in cricket",
+          "Fairness principles critique social capital stratification in cricket"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.32,
+          "sociology": 0.68
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Habermas's theory of communicative action inform sociological analyses of cricket’s role in fostering Australian community cohesion?",
+        "answer": [
+          "Promotes mutual understanding, solidarity",
+          "Cricket fosters dialogue, builds shared understanding"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "philosophy": 0.5,
+          "sociology": 0.5
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_90229",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The interplay between Zoroastrian dualism, moral philosophy, and sociological theories on ethics, deviance, social order, and progress in shaping societal norms and accountability",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the Zoroastrian concept of Ahura Mazda influence societal moral frameworks?",
+        "answer": [
+          "Promotes ethical dualism and justice",
+          "Ahura Mazda inspires moral dualism and societal order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "philosophy": 0.64,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the Zoroastrian concept of Ahura Mazda interact with sociological theories of moral consensus in shaping societal norms?",
+        "answer": [
+          "Influences moral consensus development",
+          "Ahura Mazda inspires moral consensus, shaping norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.78,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Zoroastrian dualism’s ontological framework challenge sociological moral relativism through its ethical teleology?",
+        "answer": [
+          "Asserts absolute moral truths",
+          "Dualism’s absolute ethics counters relativism’s societal constructs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.84,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "What sociological implications arise from Zoroastrian dualism’s philosophical emphasis on free will in moral decision-making?",
+        "answer": [
+          "Enhanced individual moral responsibility",
+          "Moral autonomy fosters social accountability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "philosophy": 0.71,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "What sociological mechanisms reinforce Zoroastrian dualism’s philosophical emphasis on moral accountability in modern societies?",
+        "answer": [
+          "Legal systems and ethical education",
+          "Social norms and legal systems reinforce dualism’s moral accountability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "philosophy": 0.63,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 6,
+        "prompt": "What sociological structures reflect Zoroastrian dualism’s philosophical balance of good and evil in contemporary ethical systems?",
+        "answer": [
+          "Legal and ethical frameworks",
+          "Dualistic legal and moral frameworks"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "philosophy": 0.7,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_46904",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The interplay between philosophical concepts and sociological theories in shaping moral accountability, social structures, identity formation, and systemic critiques across various cultural and ethical frameworks",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of Ahura Mazda in Zoroastrianism influence societal structures and ethical systems?",
+        "answer": [
+          "Promotes justice and moral order",
+          "Ahura Mazda inspires ethical dualism and social order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "philosophy": 0.68,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Zoroastrian dualism influence sociological hierarchies?",
+        "answer": [
+          "Promotes moral and social order",
+          "Dualism shapes social stratification through moral dichotomy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.73,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the philosophical concept of free will intersect with sociological theories of social determinism in shaping individual moral responsibility?",
+        "answer": [
+          "Free will complicates moral accountability",
+          "Free will and social determinism jointly shape moral responsibility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.61,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the philosophical concept of justice, particularly in Zoroastrianism, influence sociological theories on equality and social order?",
+        "answer": [
+          "Promotes ethical social structures",
+          "Zoroastrian justice inspires egalitarian social order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.53,
+          "sociology": 0.47
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the philosophical concept of utilitarianism influence sociological approaches to social welfare policies?",
+        "answer": [
+          "Promotes maximizing collective happiness",
+          "Utilitarianism guides welfare policies by maximizing societal well-being"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.62,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the philosophical concept of virtue ethics inform sociological critiques of systemic inequality?",
+        "answer": [
+          "Promotes moral reflection on inequality",
+          "Virtue ethics critiques inequality by emphasizing moral character and systemic justice"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "philosophy": 0.65,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_74280",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The influence of Zoroastrian dualism on ethical philosophies, social structures, justice, conflict resolution, moral accountability, social order, power dynamics, and sociological frameworks centered around \"asha",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of Ahura Mazda in Zoroastrianism influence societal structures and ethical philosophies?",
+        "answer": [
+          "Promotes justice, order, and morality",
+          "Ahura Mazda inspires ethical dualism and societal order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.62,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the dualism in Zoroastrian ethics (philosophy) shape social hierarchies and group behaviors (sociology)?",
+        "answer": [
+          "Promotes moral and social order",
+          "Dualism fosters structured hierarchies and moral group behaviors"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "philosophy": 0.63,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Zoroastrian dualism philosophically influence sociological mechanisms of conflict resolution?",
+        "answer": [
+          "Promotes ethical conflict resolution principles",
+          "Dualism fosters balanced conflict resolution"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "philosophy": 0.71,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How do Zoroastrian dualism's philosophical ethics influence sociological models of social order and cohesion?",
+        "answer": [
+          "Promotes moral order and unity",
+          "Dualism fosters order through moral cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.63,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_63540",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The influence of Zoroastrian moral dualism on sociological theories, including power dynamics, social stratification, conflict resolution, and systemic inequality",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of Ahura Mazda in Zoroastrianism influence societal norms and ethical philosophies?",
+        "answer": [
+          "Promotes ethical monotheism, justice",
+          "Ahura Mazda inspires ethical dualism and societal order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "philosophy": 0.65,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the Zoroastrian dualism of moral agency influence sociological theories on power dynamics?",
+        "answer": [
+          "Emphasizes ethical power struggles",
+          "Dualism shapes power dynamics through moral conflict"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.68,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the Zoroastrian concept of moral choice (philosophy) intersect with sociological theories on collective behavior in shaping societal norms?",
+        "answer": [
+          "Influencing ethical collective behaviors",
+          "Moral choice guides collective norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "philosophy": 0.61,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Zoroastrian moral dualism influence sociological models of conflict resolution?",
+        "answer": [
+          "Promotes ethical conflict resolution",
+          "Dualistic ethics shape conflict norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "philosophy": 0.66,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Zoroastrian moral dualism (philosophy) influence sociological interpretations of systemic inequality?",
+        "answer": [
+          "Frames good and evil as societal forces",
+          "Dualism frames inequality as cosmic conflict"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.61,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Zoroastrian moral dualism philosophically justify sociological models of restorative justice?",
+        "answer": [
+          "Emphasizing balance and reconciliation",
+          "Balance and restoration align justice"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "philosophy": 0.78,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_83621",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The intersection of philosophical theories of justice, competition, and recognition with sociological analyses of cricket's role in shaping Australian social structures, class dynamics, and fan identity formation",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do Rawls’ principles of justice apply to sociological studies of cricket’s influence on Australian class structures?",
+        "answer": [
+          "Fairness in resource distribution",
+          "Fairness principles analyze cricket's class impact"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "philosophy": 0.4,
+          "sociology": 0.6
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Habermas’ concept of communicative action (philosophy) help explain sociological patterns of fan behavior in Australian cricket?",
+        "answer": [
+          "Facilitates understanding collective norms",
+          "Communicative action explains fan engagement through shared norms and dialogue"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "philosophy": 0.76,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the Hegelian dialectic of \"recognition\" intersect with sociological theories to shape Australian cricket fan identity formation through mediated cultural narratives?",
+        "answer": [
+          "Mutual recognition shapes fan narratives",
+          "Recognition shapes identity through mediated narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.68,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_13321",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The philosophical and sociological influence of Zoroastrian dualism on ethical decision-making, power dynamics, group identity, moral accountability, and conflict resolution in modern societal structures",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sociological impact of Zoroastrianism's ethical dualism influence modern societal structures?",
+        "answer": [
+          "Promotes moral responsibility, accountability",
+          "Ethical dualism shapes moral frameworks"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "philosophy": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What sociological phenomenon reflects Zoroastrian dualism's philosophical emphasis on free will in ethical decision-making?",
+        "answer": [
+          "Individual moral responsibility",
+          "Moral agency in social structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "philosophy": 0.68,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Zoroastrian dualism philosophically inform sociological analyses of moral accountability in collective action?",
+        "answer": [
+          "Emphasizes inherent moral oppositions",
+          "Dualism informs moral accountability in collective action"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "philosophy": 0.69,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_61262",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The philosophical and sociological implications of Zoroastrian dualism on societal structures, hierarchies, deviance, justice, social order, moral responsibility, legal systems, and free will in modern contexts",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sociological impact of Zoroastrianism's dualistic philosophy influence societal structures?",
+        "answer": [
+          "Promotes moral and ethical order",
+          "Dualism shapes moral order, societal hierarchy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "philosophy": 0.39,
+          "sociology": 0.61
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Zoroastrian dualism philosophically justify sociological hierarchies?",
+        "answer": [
+          "Cosmic order versus chaos",
+          "Dualism structures hierarchy through cosmic order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.81,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Zoroastrian dualism philosophically influence sociological norms regarding justice?",
+        "answer": [
+          "Promotes ethical and moral justice",
+          "Dualism shapes justice norms through cosmic balance and societal order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.69,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Zoroastrian dualism sociologically shape the philosophical understanding of justice in modern legal systems?",
+        "answer": [
+          "Influences concepts of moral balance",
+          "Dualism influences justice through moral balance and societal order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "philosophy": 0.7,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Zoroastrian dualism sociologically influence philosophical debates on free will in modern societies?",
+        "answer": [
+          "Promotes moral responsibility debates",
+          "Dualism shapes free will debates through societal norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "philosophy": 0.71,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_80285",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The interplay between philosophical concepts of justice, fairness, and virtue ethics, and sociological factors like cultural norms, power structures, and societal influence in shaping moral judgments and responses to systemic inequality and civil disobedience",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does societal influence (sociology) affect the moral judgment (philosophy) of an individual who commits an act of civil disobedience? A. It justifies the act B. It condemns the act C. It?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "philosophy": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the philosophical concept of virtue ethics interact with sociological norms when evaluating civil disobedience?",
+        "answer": [
+          "Virtue ethics emphasizes moral character",
+          "Virtue ethics challenges norms in civil disobedience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "philosophy": 0.66,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How does virtue ethics (philosophy) evaluate societal norms (sociology) influencing civil disobedience?",
+        "answer": [
+          "Focuses on character, not norms",
+          "Virtue ethics judges societal norms by character, not rules"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "philosophy": 0.8,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the philosophical concept of justice (philosophy) interact with sociological power structures when addressing systemic inequality?",
+        "answer": [
+          "Justice challenges and reshapes power structures",
+          "Justice challenges power structures to address systemic inequality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.74,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "What philosophical theory of justice (52.2%) best explains sociological resistance to systemic inequality (47.8%)?",
+        "answer": [
+          "Critical theory of justice",
+          "Rawlsian justice explains resistance to systemic inequality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "philosophy": 0.57,
+          "sociology": 0.43
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "How do power structures affect equality in group settings?",
+        "answer": [
+          "Reinforce or undermine equality",
+          "Power structures shape equality through norms and ethics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "philosophy": 0.22,
+          "sociology": 0.78
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 7,
+        "prompt": "How does society affect the idea of fairness in groups?",
+        "answer": [
+          "Shapes norms and expectations",
+          "Society shapes fairness through norms and power structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.3,
+          "sociology": 0.7
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the role of justice in understanding group inequality?",
+        "answer": [
+          "Identifying and addressing disparities",
+          "Justice identifies and addresses systemic inequality"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "philosophy": 0.36,
+          "sociology": 0.64
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_69285",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The intersection of philosophical theories and sociological analyses in examining competition, fairness, social cohesion, justice, power dynamics, and trust within Australian cricket’s community engagement and societal impact",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the role of community in Australian cricket align with philosophical theories of social cohesion?",
+        "answer": [
+          "Fosters collective identity and unity",
+          "Community fosters unity and shared identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "philosophy": 0.47,
+          "sociology": 0.53
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Habermas’s concept of communicative action (philosophy) intersect with sociological analyses of power dynamics in Australian cricket’s community decision-making processes?",
+        "answer": [
+          "Analyzing power through dialogue",
+          "Consensus-building balances power in cricket decisions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "philosophy": 0.53,
+          "sociology": 0.47
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Foucault’s notion of biopower intersect with disciplinary power to critique sociocultural norms in Australian cricket’s community engagement?",
+        "answer": [
+          "Regulating norms, controlling participation",
+          "Biopower disciplines norms in cricket engagement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "philosophy": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the philosophical concept of social contract theory (38.9%) intersect with sociological studies of trust-building (61.1%) in Australian cricket’s community engagement frameworks?",
+        "answer": [
+          "Fostering cooperative community relations",
+          "Trust aligns social contracts in community engagement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "philosophy": 0.47,
+          "sociology": 0.53
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Rawls’ lexical priority of primary goods intersect with critiques of distributive equity in Australian cricket’s resource allocation under non-ideal conditions?",
+        "answer": [
+          "Challenges equitable resource distribution",
+          "Fairness prioritizes basic needs over equity in resource allocation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.6,
+          "sociology": 0.4
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 6,
+        "prompt": "What role does Habermas’ concept of communicative action (30%) play in addressing social cohesion challenges (70%) within Australian cricket’s multicultural fan engagement strategies?",
+        "answer": [
+          "Facilitates inclusive dialogue",
+          "Fosters inclusive dialogue for multicultural unity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.36,
+          "sociology": 0.64
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_83128",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The philosophical and sociological examination of cricket's role in shaping Australian national identity, social integration, equity, and multiculturalism through diverse theoretical frameworks",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a philosopher view the societal impact of cricket as a unifying cultural force in Australia?",
+        "answer": [
+          "Promotes national identity and unity",
+          "Cricket fosters unity, reflecting collective identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "philosophy": 0.54,
+          "sociology": 0.46
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a philosopher evaluate the role of social norms in shaping cricket's unifying cultural impact in Australia?",
+        "answer": [
+          "Social norms foster national unity",
+          "Social norms guide cricket's cultural unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "philosophy": 0.42,
+          "sociology": 0.58
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the Hegelian dialectic inform the sociological interpretation of cricket's role in constructing Australian national identity?",
+        "answer": [
+          "Synthesis of conflict and unity",
+          "Cricket embodies Australian identity through Hegelian synthesis of tradition and progress"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "philosophy": 0.61,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How might Habermas’ concept of communicative action (philosophy) intersect with sociological theories of social integration to explain cricket’s role in Australian multiculturalism?",
+        "answer": [
+          "Cricket fosters societal dialogue",
+          "Cricket fosters dialogue and shared identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "philosophy": 0.44,
+          "sociology": 0.56
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Rawls’ theory of justice as fairness (philosophy) inform sociological analyses of equity in Australian cricket team selections?",
+        "answer": [
+          "Promoting equitable opportunity principles",
+          "Fairness principles guide equitable team selections"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.69,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "How do Habermas’ communicative action theory (philosophy) and Durkheim’s concept of social solidarity (sociology) jointly explain fan behavior in Australian cricket?",
+        "answer": [
+          "Shared norms, collective identity",
+          "Shared norms and dialogue drive fan unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.48,
+          "sociology": 0.52
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_88091",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The intersection of Rawlsian justice, sociological analyses of fairness, and critiques of meritocracy in Australian cricket, focusing on competition, inequality, and distributive principles",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Rawlsian distributive justice intersect with sociological analyses of fairness in competitive Australian cricket?",
+        "answer": [
+          "Equity in resource allocation",
+          "Fairness principles guide cricket equity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "philosophy": 0.69,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Rawls’ difference principle apply to sociological studies of inequality in Australian cricket?",
+        "answer": [
+          "Justifying equitable resource distribution",
+          "Fairness guides resource distribution in cricket"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "philosophy": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the concept of meritocracy in Australian cricket align with Rawls’ theory of justice while addressing sociological critiques of systemic inequality?",
+        "answer": [
+          "Partially aligns, critiques remain",
+          "Meritocracy aligns with Rawls’ justice but sociological critiques highlight systemic inequality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.71,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_88625",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The philosophical and sociological examination of cricket's influence on Australian society, exploring competition, fairness, class mobility, social cohesion, power dynamics, civic engagement, social equity, and collective norms through various theoretical lenses",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Foucault’s concept of disciplinary power intersect with sociological analyses of cricket’s role in shaping Australian social hierarchies?",
+        "answer": [
+          "Normalization of cricket's social control",
+          "Disciplinary power shapes cricket’s social hierarchies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "philosophy": 0.54,
+          "sociology": 0.46
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Arendt’s phenomenological interpretation of the public sphere intersect with Habermasian communicative action in analyzing cricket’s role in shaping Australian civic engagement?",
+        "answer": [
+          "Public discourse fosters civic participation",
+          "Public discourse fosters civic identity through shared experience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.72,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Durkheim’s concept of collective consciousness relate to Nietzsche’s critique of herd morality in the context of cricket’s influence on Australian societal norms?",
+        "answer": [
+          "Collective conformity versus individualism",
+          "Collective consciousness shapes norms, herd morality critiques conformity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "philosophy": 0.71,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_40489",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The interplay of philosophical and sociological perspectives on fairness, identity, power, and ethics in Australian cricket's societal impact and fandom dynamics",
+    "num_turns": 3,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do sociological theories on group identity (50.3%) intersect with philosophical concepts of individualism (49.7%) in shaping Australian cricket fandom?",
+        "answer": [
+          "Balancing individualism with group loyalty",
+          "Group identity fosters unity while individualism promotes personal expression in fandom"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.5,
+          "sociology": 0.5
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 2,
+        "prompt": "How do philosophical notions of justice (55%) interact with sociological analyses of power dynamics (45%) in resolving disputes within Australian cricket fandom?",
+        "answer": [
+          "Balancing fairness and influence",
+          "Fairness guides power-balanced resolutions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.66,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How do epistemological frameworks and sociocultural dynamics interact to shape the ethical evaluation of sportsmanship in Australian cricket?",
+        "answer": [
+          "Influencing norms and ethical judgments",
+          "Ethical norms and cultural values intertwine"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "philosophy": 0.65,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_philosophy_sociology_48920",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal norms, personal ethics, and justice in shaping moral choices and perceptions of fairness in everyday life and society",
+    "num_turns": 5,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Is it morally wrong to prioritize societal norms over personal ethics when facing a moral dilemma? A. Wrong, Wrong B. Wrong, Not wrong C. Not wrong, Wrong D. Not wrong, Not wrong?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "philosophy": 0.84,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do social rules affect personal moral choices in everyday situations?",
+        "answer": [
+          "Guide and constrain decisions",
+          "Social norms guide moral decisions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "philosophy": 0.39,
+          "sociology": 0.61
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How do societal norms affect personal moral choices?",
+        "answer": [
+          "Shape and influence decisions",
+          "Societal norms shape moral choices through internalized values and social pressures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "philosophy": 0.5,
+          "sociology": 0.5
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How does justice help societies stay morally ordered?",
+        "answer": [
+          "Ensures fairness and order",
+          "Upholds moral order through fairness and social cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "philosophy": 0.59,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 5,
+        "prompt": "How do social rules shape what is seen as fair in daily life?",
+        "answer": [
+          "Define societal fairness norms",
+          "Social norms define fairness philosophically and sociologically"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.28,
+          "sociology": 0.72
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  }
+]

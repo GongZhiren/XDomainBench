@@ -1,0 +1,2458 @@
+[
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_48300",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "A character in a dystopian novel balances psychological resilience and societal pressures to use technology, such as AI or encryption, in preserving cultural heritage amidst external threats and shifting values",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character in a dystopian novel, feeling societal pressure and technological dependency, react when their community's small-town values are threatened by an external force? A. Anxiety and rebellion B. Acceptance and conformity C. Indifference and isolation D. Creativity and adaptation",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.19,
+          "technology": 0.19,
+          "psychology": 0.36,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character in a dystopian novel, shaped by psychological resilience and societal expectations, navigate their emotional response to losing access to a technology that symbolizes their community's values?",
+        "answer": [
+          "Adapting through emotional resilience",
+          "Adapts through resilience, societal norms, and redefined values"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.16,
+          "technology": 0.15,
+          "psychology": 0.41,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "In a dystopian novel, how might societal norms and psychological resilience influence a character’s choice to use advanced AI algorithms for curating and protecting cultural narratives?",
+        "answer": [
+          "Preserving identity and resilience through AI",
+          "Societal norms and psychological resilience guide a character's use of AI to preserve cultural narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.25,
+          "technology": 0.18,
+          "psychology": 0.27,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "In a dystopian novel, what psychological and sociological factors might lead a character to trust AI-curated digital archives over human-curated ones for preserving cultural heritage?",
+        "answer": [
+          "Perceived accuracy, impartiality, and consistency",
+          "Trust in AI archives may stem from perceived objectivity, societal disillusionment, technological precision, and dystopian narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.17,
+          "technology": 0.23,
+          "psychology": 0.27,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_21416",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "A novelist's exploration of a recluse using advanced technology to observe societal unrest, highlighting psychological isolation, sociological alienation, and literary symbolism",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a novelist's portrayal of a recluse using technology to observe societal unrest reflect psychological confusion and literary disruption? A. By showing isolation as empowering B. Through fragmented narratives mirroring turmoil C. By highlighting technological dependency D. With characters seeking enlightenment",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.36,
+          "technology": 0.17,
+          "psychology": 0.26,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a novelist’s depiction of a recluse employing technology to monitor societal unrest reveal insights into psychological isolation, sociological alienation, technological dependency, and literary symbolism in character development? A. Psychological fragmentation B. Societal disconnection C. Technological entrapment D. Literary allegory?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.32,
+          "technology": 0.18,
+          "psychology": 0.28,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "What literary techniques might a novelist use to depict a recluse’s psychological response to societal unrest while employing advanced surveillance technology, and how do these techniques reflect broader sociological implications?",
+        "answer": [
+          "Stream of consciousness, internal monologue",
+          "Stream-of-consciousness reveals the recluse's paranoia, shaped by societal distrust and invasive tech"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.3,
+          "technology": 0.2,
+          "psychology": 0.26,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_54993",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between psychological alienation and sociological theories in a novelist's depiction of characters grappling with social isolation caused by technological dependency",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a novelist's portrayal of a character experiencing social isolation due to technological dependency align with psychological theories of alienation, sociological perspectives on community fragmentation, and literary themes of existential crisis?",
+        "answer": [
+          "Reflects disconnection and existential angst",
+          "Technological dependency alienates, fragments community, and mirrors existential literary themes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.18,
+          "technology": 0.23,
+          "psychology": 0.33,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 2,
+        "prompt": "Which psychological theory of alienation, influenced by sociological perspectives on technology's impact on human relationships, is most likely reflected in a novelist's depiction of a character isolated due to excessive reliance on digital communication?",
+        "answer": [
+          "Sherry Turkle's theory of connectivity",
+          "Marx's alienation theory, shaped by tech-driven isolation, mirrors literary portrayals"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.19,
+          "technology": 0.27,
+          "psychology": 0.33,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How might a novelist use symbolic interactionism to portray a character’s psychological alienation, exacerbated by technological dependence, while reflecting sociological theories of human relationships?",
+        "answer": [
+          "Symbolic interactions through digital avatars",
+          "A novelist might depict a character’s alienation through symbolic interactions fragmented by technology, reflecting societal disconnection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "literature": 0.16,
+          "technology": 0.12,
+          "psychology": 0.18,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "What sociological theory could a novelist use to depict how a character’s psychological resilience is shaped by their alienation in a technologically advanced society, while drawing parallels to themes of isolation in classic literature?",
+        "answer": [
+          "Marxist alienation theory",
+          "Symbolic interactionism highlights alienation's role in resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.2,
+          "technology": 0.22,
+          "psychology": 0.2,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_82484",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "A character in a Munro-inspired short story uses advanced AI on a space shuttle to explore psychological resilience, societal inequities, and literary themes amid isolation and conflict",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character in a short story, inspired by Munro's devotion to the form, use high-tech computers on a space shuttle to address societal inequality while maintaining their psychological well-being? A. By developing advanced algorithms to redistribute resources B. By documenting human experiences to inspire empathy C. By isolating themselves from societal pressures D. By focusing solely on technological innovation",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.25,
+          "technology": 0.23,
+          "psychology": 0.3,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character in a short story, inspired by Munro’s devotion to exploring human psychology, use advanced AI on a space shuttle to analyze societal inequities while reflecting on literary themes of isolation and identity?",
+        "answer": [
+          "Analyzing disparities through AI simulations",
+          "Analyzing societal inequities, the character reflects on isolation and identity using AI’s psychological insights"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.18,
+          "technology": 0.33,
+          "psychology": 0.29,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "In a Munro-inspired short story, what specific literary technique could a character use to explore the psychological impact of societal norms while employing advanced AI on a space shuttle to analyze human behavior?",
+        "answer": [
+          "Stream of consciousness narration",
+          "Stream-of-consciousness AI analyzes societal norms in space"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.44,
+          "technology": 0.24,
+          "psychology": 0.15,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_24230",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "A novelist explores how a protagonist uses psychological resilience, sociological insights from social movements, and digital tools to inspire societal change and overcome systemic adversity",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a protagonist in a novel utilize psychological resilience and sociological understanding of social movements to effectively employ digital platforms for crafting a narrative that inspires collective action?",
+        "answer": [
+          "Leverage storytelling for social engagement",
+          "Leverage inner strength, societal insights, digital tools, and storytelling to inspire unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "literature": 0.2,
+          "technology": 0.25,
+          "psychology": 0.28,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 2,
+        "prompt": "What psychological resilience traits, sociological dynamics of social movements, and technological advancements are essential for a novelist to depict when crafting a protagonist who influences societal change in a digital age?",
+        "answer": [
+          "Adaptability, empathy, digital literacy",
+          "Resilience, collective identity, digital tools, and narrative arcs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.31,
+          "technology": 0.16,
+          "psychology": 0.32,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How might a novelist integrate psychological resilience, sociological insights on social movements, and advancements in digital technology to craft a protagonist who inspires societal change?",
+        "answer": [
+          "Create resilient, tech-savvy activist protagonist",
+          "A resilient protagonist uses tech and social insights to inspire change"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "literature": 0.22,
+          "technology": 0.13,
+          "psychology": 0.3,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_67224",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The psychological impact of societal expectations and technology-induced stress on individuals in small towns, reflecting themes of alienation and entrapment found in modernist literature",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a small town's social dynamics (sociology) influence a man’s irritation (psychology) when interrupted during lunch by a radio announcement (technology) about a mythical giant threatening the community (literature)? A. Increased camaraderie B. Heightened stress C. Improved mood D. Indifference",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.11,
+          "technology": 0.2,
+          "psychology": 0.35,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological irritation of a man in a small town, shaped by societal expectations and amplified by intrusive notifications from his smartphone, parallel the internal conflict faced by a literary character struggling with external pressures and technological distractions?",
+        "answer": [
+          "Both experience societal and technological conflict",
+          "A man's psyche fractures under societal and tech-driven strains, echoing a literary hero's turmoil"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "literature": 0.31,
+          "technology": 0.19,
+          "psychology": 0.25,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological impact of societal expectations on a man in a small town, exacerbated by constant smartphone notifications, parallel themes of alienation depicted in 19th-century literature?",
+        "answer": [
+          "Isolation and heightened societal pressure",
+          "Societal pressures and tech overload echo 19th-century alienation themes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.22,
+          "technology": 0.22,
+          "psychology": 0.25,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the psychological concept of learned helplessness, influenced by societal norms in a small town and reinforced by constant smartphone interruptions, mirror the protagonist's journey in a literary work where technology exacerbates feelings of isolation?",
+        "answer": [
+          "Protagonist embodies technological alienation",
+          "Learned helplessness grows as societal norms and smartphone distractions deepen isolation, echoing a protagonist's tech-driven alienation in literature"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.23,
+          "technology": 0.26,
+          "psychology": 0.34,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the psychological concept of learned helplessness in a small town man, shaped by societal norms and amplified by smartphone dependency, parallel themes of alienation found in modernist literature?",
+        "answer": [
+          "Isolation through societal and technological forces",
+          "Learned helplessness, societal norms, smartphone dependency, and alienation mirror modernist themes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.21,
+          "technology": 0.24,
+          "psychology": 0.23,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_99115",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "A character in a novel uses smart home technology, psychological resilience, and sociological insights to balance personal privacy, autonomy, and solitude while navigating societal pressures and engaging with social movements",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character in a novel use social movements, psychological resilience, and smart home technology to protect their privacy while avoiding societal judgment?",
+        "answer": [
+          "Leveraging activism, resilience, and privacy settings",
+          "A resilient character uses smart tech and social movements to shield privacy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.18,
+          "technology": 0.21,
+          "psychology": 0.28,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character in a novel leverage smart home technology, such as adaptive lighting or voice assistants, to navigate the psychological tension between personal introspection and societal expectations while reflecting on themes of alienation explored in classic literature?",
+        "answer": [
+          "Using adaptive lighting for mood reflection",
+          "Adaptive lighting and voice assistants mirror alienation, balancing introspection with societal norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "literature": 0.26,
+          "technology": 0.27,
+          "psychology": 0.27,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "In a novel, how might a character’s use of adaptive smart home technology, such as mood-altering lighting or voice assistants, reflect their psychological need for autonomy while addressing societal expectations?",
+        "answer": [
+          "Balancing independence and social norms",
+          "Smart home tech mirrors autonomy, societal norms, and inner conflict"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "literature": 0.18,
+          "technology": 0.19,
+          "psychology": 0.37,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_71955",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The psychological, sociological, and technological analysis of Hezbollah's digital propaganda, contextualized through existential literary themes and its global perceptual influence",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a sociopolitical movement like Hezbollah use digital platforms to influence global perceptions, while drawing parallels to themes of existential despair in literature?",
+        "answer": [
+          "Propaganda amplifies existential narratives",
+          "Hezbollah uses digital platforms to amplify existential despair, mirroring themes in literature"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.07,
+          "technology": 0.21,
+          "psychology": 0.45,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological impact of digital propaganda used by a sociopolitical movement like Hezbollah be analyzed through the lens of existential themes in literature?",
+        "answer": [
+          "Exploring existential crisis and manipulation",
+          "Digital propaganda induces existential anxiety, shaping identity and resistance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "literature": 0.21,
+          "technology": 0.14,
+          "psychology": 0.38,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How can the psychological resilience of individuals exposed to Hezbollah's digital propaganda be sociologically contextualized, technologically analyzed through platform algorithms, and compared to themes of existential struggle in dystopian literature?",
+        "answer": [
+          "Multidisciplinary resilience analysis and comparison",
+          "Resilience thrives amid sociopolitical chaos, algorithmic manipulation, and dystopian echoes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "literature": 0.15,
+          "technology": 0.29,
+          "psychology": 0.21,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_67951",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The psychological and sociological implications of characters in a novel using AI-driven digital technologies to cope with loneliness, seek validation, and navigate identity, explored through literary themes and devices",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character in a novel use technology to overcome loneliness, while considering both psychological needs for connection and sociological impacts of digital interaction?",
+        "answer": [
+          "Virtual reality social interactions",
+          "A character might use social media to forge meaningful friendships, balancing psychological needs for connection with sociological impacts of digital interaction"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.25,
+          "technology": 0.24,
+          "psychology": 0.25,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "In a novel, what psychological theory explains a character’s preference for AI-driven social platforms to cope with loneliness, and how does this choice reflect sociological concerns about digital identity while highlighting the role of technology in reshaping human connection?",
+        "answer": [
+          "Uses of Technology Attachment Theory",
+          "Attachment theory explains AI preference, reflecting digital identity concerns and technology's role in reshaping connection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "literature": 0.22,
+          "technology": 0.24,
+          "psychology": 0.28,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "In a novel, what sociological phenomenon explains how a character’s psychological dependence on AI-driven social platforms influences their literary interactions and societal roles?",
+        "answer": [
+          "Technological dependency shaping identity",
+          "Digital dependency reshapes identity and relationships in societal contexts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.19,
+          "technology": 0.15,
+          "psychology": 0.41,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "In a novel, what literary theme explores the psychological impact of a character’s sociological alienation caused by over-reliance on AI-driven social platforms?",
+        "answer": [
+          "Technological isolation and alienation",
+          "Isolation amid digital connection explores alienation's psychological toll"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.19,
+          "technology": 0.19,
+          "psychology": 0.16,
+          "sociology": 0.46
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_43734",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between dystopian literature's portrayal of AI, societal trust in technology, and its psychological impact on astronauts' resilience and perceptions of advanced space shuttle systems",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a space shuttle's advanced computing systems (technology) influence an astronaut's psychological resilience (psychology) while reflecting societal values of meritocracy (sociology) and echoing themes of human perseverance found in Munro's short stories (literature)?",
+        "answer": [
+          "Enhances resilience, reflects perseverance values",
+          "Advanced systems bolster resilience, reflect meritocracy, echo perseverance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.22,
+          "technology": 0.34,
+          "psychology": 0.22,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the portrayal of artificial intelligence in dystopian literature (literature) influence societal perceptions (sociology) of a space shuttle's advanced computing systems (technology) and their impact on an astronaut's psychological resilience (psychology)?",
+        "answer": [
+          "Increases distrust and anxiety",
+          "Dystopian AI narratives may amplify societal fears, affecting astronauts' trust in shuttle tech and psychological resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.2,
+          "technology": 0.27,
+          "psychology": 0.22,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the depiction of artificial intelligence in dystopian literature (literature) shape societal trust (sociology) in advanced space shuttle systems (technology), while affecting astronauts' psychological preparedness (psychology)?",
+        "answer": [
+          "Reduces trust, increases anxiety",
+          "Dystopian AI narratives may erode trust in tech, impacting astronauts' psyche"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.38,
+          "technology": 0.17,
+          "psychology": 0.3,
+          "sociology": 0.15
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the use of artificial intelligence in dystopian literature (literature) influence an astronaut's psychological resilience (psychology) and societal trust (sociology) in advanced space missions, as shaped by technological advancements (technology)?",
+        "answer": [
+          "Enhances resilience, reduces trust",
+          "Dystopian AI narratives may erode trust and resilience in space missions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.51,
+          "technology": 0.15,
+          "psychology": 0.15,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the depiction of artificial intelligence in dystopian literature (literature) influence societal perceptions (sociology) and impact an astronaut's psychological preparedness (psychology) when relying on AI technology (technology) during space missions?",
+        "answer": [
+          "Increases anxiety and distrust in AI",
+          "AI in dystopian tales shapes societal fears, affecting astronauts' trust and mental readiness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.3,
+          "technology": 0.17,
+          "psychology": 0.34,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 6,
+        "prompt": "In dystopian literature, how does the portrayal of AI (literature) affect societal trust in technology (sociology), influence an astronaut's psychological resilience (psychology), and shape perceptions of human-machine collaboration?",
+        "answer": [
+          "Increases skepticism and resilience concerns",
+          "Dystopian AI narratives erode trust, challenge resilience, and redefine collaboration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.32,
+          "technology": 0.16,
+          "psychology": 0.23,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.81
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.833
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_43024",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "A character in a novel uses wearable technology to manage fatigue, exploring the psychological and societal tensions between self-care and productivity expectations, analyzed through literary techniques and psychological theories",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character in a novel (literature) use technology to cope with fatigue (psychology) while navigating societal expectations of the sick role (sociology)? A. By creating an app to monitor rest B. By isolating themselves online C. By writing a blog on illness D. By ignoring societal norms entirely?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.29,
+          "technology": 0.23,
+          "psychology": 0.22,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What psychological benefits might a character in a novel experience by using wearable technology to track fatigue, and how could this challenge societal norms around productivity while reflecting literary themes of self-discovery?",
+        "answer": [
+          "Enhanced self-awareness, challenges productivity norms",
+          "Wearable tech fosters self-awareness, challenges productivity norms, and mirrors literary self-discovery themes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.28,
+          "technology": 0.21,
+          "psychology": 0.27,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological theory explains a character’s reliance on wearable technology to navigate societal expectations of productivity in a novel where fatigue symbolizes resistance to conformity?",
+        "answer": [
+          "Technological Determinism Theory",
+          "Self-Determination Theory explains reliance on wearables"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.3,
+          "technology": 0.14,
+          "psychology": 0.3,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "In a novel where a character uses wearable technology to track fatigue, which literary device best illustrates the psychological conflict between personal well-being and societal productivity expectations? A. Metaphor B. Irony C. Foreshadowing D. Symbolism?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.43,
+          "technology": 0.12,
+          "psychology": 0.21,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_20105",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay of technology, psychology, and sociology in how a couple shares literary works, explores themes like dystopia and isolation, and shapes their communication, identity, and relationships with friends",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a couple use a computer network to share literary works with friends while maintaining effective communication?",
+        "answer": [
+          "Create and share a digital library",
+          "Share literary works via a computer network while communicating effectively"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.31,
+          "technology": 0.36,
+          "psychology": 0.15,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What psychological and sociological factors influence how a couple selects literary works to share over a computer network, and how does technology shape their communication with friends in this process?",
+        "answer": [
+          "Shared interests, communication ease, peer influence",
+          "Shared interests and social norms guide choices, tech enables sharing, literature fosters connection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.22,
+          "technology": 0.29,
+          "psychology": 0.21,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does technology play in shaping the psychological satisfaction and sociological identity of a couple who selects literary works to share with friends over a computer network?",
+        "answer": [
+          "Enhances shared experiences and identity",
+          "Tech fosters shared literary exploration, enhancing psychological bonds and sociological identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "literature": 0.23,
+          "technology": 0.24,
+          "psychology": 0.25,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the psychological satisfaction and sociological identity of a couple be influenced by the literary themes they choose to share over a computer network, and what role does technology play in enhancing or hindering this shared experience?",
+        "answer": [
+          "Enhances connection, identity; technology facilitates interaction",
+          "Shared literary themes foster psychological satisfaction and sociological identity, enhanced by technology's connectivity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.28,
+          "technology": 0.16,
+          "psychology": 0.3,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.81
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_85912",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "A novelist explores a character's psychological resilience and adaptation to societal alienation caused by algorithm-driven social media, examining the interplay between digital dependency, identity formation, and communication's role in relationships",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character in a novel use a computer network to share files with a friend while reflecting on the importance of communication in relationships and dealing with social anxiety?",
+        "answer": [
+          "Sharing files, reflecting on communication needs",
+          "A socially anxious character might use a computer network to share files with a friend, valuing communication in relationships"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.07,
+          "technology": 0.26,
+          "psychology": 0.35,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character in a novel leverage social networking technology to strengthen friendships, while considering the psychological effects of digital communication and the societal implications of reduced face-to-face interactions?",
+        "answer": [
+          "Frequent, meaningful online interactions",
+          "A character could use social media to nurture friendships, balancing digital engagement with psychological needs for connection while acknowledging societal shifts toward mediated interactions and literary themes of human vulnerability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "literature": 0.19,
+          "technology": 0.28,
+          "psychology": 0.19,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How might a character in a novel use social networking technology to examine the psychological effects of digital communication on societal norms, while drawing parallels to themes of isolation in classic literature?",
+        "answer": [
+          "Exploring isolation through digital interactions",
+          "A character might explore isolation's digital echoes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "literature": 0.28,
+          "technology": 0.22,
+          "psychology": 0.19,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How might a novelist depict a character’s psychological adaptation to societal alienation caused by algorithm-driven social media, while exploring the interplay between digital dependency and literary themes of identity?",
+        "answer": [
+          "Character explores identity through digital isolation",
+          "A character's psyche fractures under algorithmic isolation, reflecting digital dependency's erosion of self"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.24,
+          "technology": 0.23,
+          "psychology": 0.22,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How might a novelist use psychological resilience theories and sociological frameworks to explore a character’s adaptation to societal alienation caused by algorithm-driven social media?",
+        "answer": [
+          "Character development through resilience and isolation themes",
+          "A novelist might depict resilience through alienation, blending sociological frameworks and algorithm-driven isolation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "literature": 0.13,
+          "technology": 0.25,
+          "psychology": 0.24,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.8
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_90578",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "A novelist explores the psychological and sociological impacts of digital addiction on marginalized communities, emphasizing resilience, technological tools like digital detox apps, and literary techniques to highlight empowerment and transformation",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a novelist writing about the psychological impact of digital addiction on marginalized communities incorporate themes of resilience, as seen in works by the same publisher of *The Family: The Real Story of the Bush Dynasty*? A. By focusing on recovery B. Through societal rebellion C. Using technological metaphors D. Highlighting generational trauma",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.37,
+          "technology": 0.17,
+          "psychology": 0.29,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a novelist explore the sociological implications of digital addiction on marginalized communities while integrating psychological theories of resilience, technological metaphors from dystopian literature, and the influence of social structures on individual agency?",
+        "answer": [
+          "Crafting a dystopian resilience narrative",
+          "\"Digital chains bind minds, yet resilience reshapes dystopian echoes.\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "literature": 0.18,
+          "technology": 0.16,
+          "psychology": 0.28,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological theory could a novelist use to explain how digital detox apps empower marginalized communities, while also addressing sociological factors and technological limitations in literature?",
+        "answer": [
+          "Social Cognitive Theory and Digital Divide",
+          "Empowerment through self-determination theory, addressing digital divides and narrative agency"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.23,
+          "technology": 0.26,
+          "psychology": 0.28,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "What psychological concept, sociological factor, and technological tool could a novelist use to illustrate the transformation of a marginalized community through digital detox, while drawing parallels to a literary work exploring resilience?",
+        "answer": [
+          "Social learning theory, community empowerment, digital storytelling",
+          "Cognitive dissonance, social solidarity, digital detox apps, echoing \"Unbroken.\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "literature": 0.44,
+          "technology": 0.12,
+          "psychology": 0.22,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "What psychological resilience model, sociological community support structure, and technological innovation could a novelist depict to highlight the empowerment of marginalized groups through digital detox tools?",
+        "answer": [
+          "Resilience Theory, Community Centers, Smartphone Apps",
+          "Resilience model, community circles, AI detox apps, empowering narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "literature": 0.19,
+          "technology": 0.21,
+          "psychology": 0.34,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How might a novelist use psychological resilience theory, sociological community dynamics, and digital detox apps to craft a narrative where literature highlights empowerment?",
+        "answer": [
+          "Exploring resilience through community and disconnection",
+          "A novelist could depict a protagonist using digital detox apps to rebuild psychological resilience and strengthen community bonds, showcasing empowerment through literature"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.31,
+          "technology": 0.24,
+          "psychology": 0.29,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "What literary techniques could a novelist use to depict the interplay between psychological resilience, sociological shifts in community trust, advancements in artificial intelligence, and the influence of dystopian literature on societal fears?",
+        "answer": [
+          "Symbolism, allegory, and foreshadowing",
+          "Allegory and foreshadowing intertwine resilience, AI, trust shifts, dystopia"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.4,
+          "technology": 0.32,
+          "psychology": 0.15,
+          "sociology": 0.13
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_59369",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "A novelist explores a protagonist's emotional struggle with societal expectations amid technological success, using psychological and sociological theories to depict internal conflict and resilience in a changing cultural landscape",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What psychological theories could a novelist use to depict a protagonist’s internal conflict when societal pressures clash with their technological achievements, as seen in dystopian literature?",
+        "answer": [
+          "Cognitive dissonance theory",
+          "Cognitive dissonance fuels dystopian protagonists"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "literature": 0.25,
+          "technology": 0.19,
+          "psychology": 0.28,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 2,
+        "prompt": "How can a novelist integrate psychological theories of identity, sociological analyses of cultural norms, and the influence of digital technology to craft a narrative where the protagonist’s literary journey reflects their internal conflict and societal transformation?",
+        "answer": [
+          "Explore identity through digital self-expression",
+          "Protagonist's digital self shapes identity, mirrors societal norms, fuels literary growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.29,
+          "technology": 0.19,
+          "psychology": 0.22,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How can a novelist use psychological theories of resilience, sociological perspectives on cultural change, and the impact of digital communication technologies to craft a protagonist who overcomes identity struggles in a fragmented society?",
+        "answer": [
+          "Integrate resilience, cultural dynamics, digital influences",
+          "A resilient protagonist embraces digital tools, reshapes cultural identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "literature": 0.32,
+          "technology": 0.13,
+          "psychology": 0.31,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_14353",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "A novelist explores a character’s rejection of societal norms and conformity through psychological theories, sociological insights, and virtual reality therapy as both a coping mechanism and narrative device",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a novelist portray a character who, feeling societal pressure to conform to the sick role while struggling with stress-induced arguments at home, turns to an AI-driven app for mental health support? A. As a symbol of modern alienation B. As a critique of technological dependency C. As an exploration of human resilience D. As a commentary on societal norms?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.13,
+          "technology": 0.28,
+          "psychology": 0.33,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a novelist use psychological insights and sociological theories to portray a character who, while grappling with societal expectations to conform to the sick role, leverages technology to manage stress-induced conflicts in their relationships?",
+        "answer": [
+          "Character uses tech for stress and conformity",
+          "A novelist might depict a character using psychological resilience and sociological awareness to navigate societal pressures, leveraging technology for stress management while crafting layered, relatable literary relationships"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "literature": 0.22,
+          "technology": 0.18,
+          "psychology": 0.29,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How might a novelist depict a character who uses virtual reality therapy (technology) to cope with societal expectations (sociology) while exploring their internal conflicts (psychology) through a narrative style reminiscent of Kafka’s works (literature)?",
+        "answer": [
+          "Escaping reality through virtual introspection",
+          "A Kafkaesque protagonist trapped in virtual reality therapy, wrestling with societal norms and inner turmoil"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.25,
+          "technology": 0.17,
+          "psychology": 0.3,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "What psychological theory could a novelist use to explain a character's reliance on virtual reality therapy (technology) as a response to societal pressures (sociology) while drawing parallels to themes of escapism in classic literature?",
+        "answer": [
+          "Uses and Gratifications Theory",
+          "Escapism via VR therapy reflects societal strain and psychological coping, echoing literary themes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "literature": 0.26,
+          "technology": 0.21,
+          "psychology": 0.22,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How might a novelist use psychological theories (e.g., cognitive dissonance) to explain a character’s rejection of societal norms while utilizing virtual reality technology as a narrative device?",
+        "answer": [
+          "Exploring cognitive dissonance through escapism",
+          "A novelist might depict cognitive dissonance driving a character to reject societal norms, explored through immersive virtual reality experiences that challenge their perceptions and redefine identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.19,
+          "technology": 0.29,
+          "psychology": 0.27,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How might a novelist portray a character who leverages cognitive dissonance (psychology) to reject societal norms (sociology) while using virtual reality therapy (technology) as both a coping mechanism and a narrative device to explore existential themes in literature?",
+        "answer": [
+          "Character uses VR to defy norms",
+          "A character rejects norms, reconciles dissonance via VR therapy, exploring existentialism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.32,
+          "technology": 0.2,
+          "psychology": 0.25,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_94690",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between ethical exclusion of professionals with misconduct charges, societal trust, digital platforms' influence, and literary portrayals of technology's impact on social dynamics",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a psychologist’s recommendation to exclude a professional with unresolved misconduct charges intersect with societal trust (sociology), the role of digital platforms in amplifying reputational damage (technology), and themes of redemption explored in modern literature?",
+        "answer": [
+          "Erodes trust, amplifies stigma, challenges redemption",
+          "Exclusion may restore trust, amplify reputations, and echo redemption themes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "literature": 0.17,
+          "technology": 0.2,
+          "psychology": 0.35,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a psychologist’s recommendation to exclude a professional with unresolved misconduct charges influence societal trust (sociology), be portrayed in dystopian literature (literature), and be amplified or mitigated by digital communication platforms (technology)?",
+        "answer": [
+          "Erodes trust, dystopian control, digital magnification",
+          "Exclusion may erode trust, echo in dystopian themes, and spread rapidly online"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.27,
+          "technology": 0.31,
+          "psychology": 0.16,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 3,
+        "prompt": "How might literature portray the societal implications of a psychologist’s recommendation to exclude a professional with unresolved misconduct charges, as influenced by technological advancements in communication and public opinion formation?",
+        "answer": [
+          "Increased scrutiny and public distrust",
+          "Public shaming amplifies exclusion, reshaping identity and trust"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "literature": 0.21,
+          "technology": 0.22,
+          "psychology": 0.3,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_66245",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The integration of functionalist sociology and semantic encoding in AI-driven technology to design adaptive literary narratives, character development, and thematic storytelling",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the functionalist perspective on societal roles (sociology) and semantic encoding (psychology) shape the narrative structure of a sci-fi novel (literature) centered around advanced AI systems (technology)?",
+        "answer": [
+          "Exploring AI's societal roles and memory",
+          "AI systems embody societal roles, shaping narratives through semantic encoding"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.11,
+          "technology": 0.34,
+          "psychology": 0.25,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the functionalist perspective on societal roles (sociology) and semantic encoding (psychology) inform the creation of AI-driven literary characters in a dystopian novel where technology reshapes human identity?",
+        "answer": [
+          "AI characters embodying adaptive societal roles",
+          "AI characters embody societal roles, encode identity semantics, and reflect dystopian tech-literature intersections"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.11,
+          "technology": 0.26,
+          "psychology": 0.28,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the functionalist perspective on societal roles (sociology) and semantic encoding (psychology) influence the use of AI algorithms (technology) in analyzing character development within dystopian literature?",
+        "answer": [
+          "Enhances nuanced character analysis",
+          "AI algorithms may reflect societal roles and cognitive encoding in dystopian character arcs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.22,
+          "technology": 0.21,
+          "psychology": 0.33,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the functionalist perspective on societal roles (sociology) and semantic encoding (psychology) inform the creation of AI-driven narratives (technology) that resonate with universal literary themes (literature)?",
+        "answer": [
+          "Enhancing AI narrative relatability and depth",
+          "AI narratives blend societal roles, semantic encoding, and universal themes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.09,
+          "technology": 0.39,
+          "psychology": 0.26,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_51536",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay of literature, technology, psychology, and sociology in exploring how a character copes with societal isolation through virtual interactions, reflecting theories of alienation, identity formation, and psychological resilience",
+    "num_turns": 7,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "A character in a novel symbolizing societal isolation (literature) prefers online interactions via social media platforms (technology). Which psychological theory (psychology) best explains this preference while considering the influence of societal norms (sociology)? A. Social Identity Theory B. Attachment Theory C. Uses and Gratifications Theory D. Cognitive Dissonance Theory?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.16,
+          "technology": 0.16,
+          "psychology": 0.35,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a sociological analysis of online communities (sociology) explain the psychological motivations (psychology) of a character in a novel (literature) who uses advanced algorithms on social media platforms (technology) to combat societal isolation?",
+        "answer": [
+          "Seeking connection and social engagement",
+          "A character's algorithmic engagement reflects societal belonging and psychological resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "literature": 0.24,
+          "technology": 0.19,
+          "psychology": 0.28,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "A character in a novel (literature) experiencing societal isolation joins an online community (technology). Which sociological concept best explains how this community shapes their psychological identity? A. Social Facilitation B. Group Polarization C. Symbolic Interactionism D. Cognitive Dissonance?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "literature": 0.24,
+          "technology": 0.21,
+          "psychology": 0.18,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How might a character in a novel (literature) who uses virtual reality (technology) to escape societal isolation exemplify a sociological theory of alienation while reflecting psychological coping mechanisms?",
+        "answer": [
+          "Virtual reality as escapism and adaptation",
+          "A character escaping isolation via virtual reality embodies alienation theory through psychological coping"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.36,
+          "technology": 0.13,
+          "psychology": 0.23,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "What psychological theory (psychology) explains a character's reliance on virtual reality (technology) to cope with societal isolation, and how does this reflect a sociological concept of alienation (sociology) often explored in dystopian literature (literature)?",
+        "answer": [
+          "Escape Theory, sociological alienation",
+          "Escapism via VR reflects alienation in dystopian narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.76,
+        "domain_weights": {
+          "literature": 0.33,
+          "technology": 0.2,
+          "psychology": 0.3,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 6,
+        "prompt": "A character in a novel uses virtual reality to overcome societal isolation. Which psychological theory explains their emotional adaptation, and how does this relate to sociological concepts of community? A. Cognitive Dissonance B. Social Identity Theory C. Maslow's Hierarchy D. Behaviorism?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.18,
+          "technology": 0.15,
+          "psychology": 0.3,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How might a character in a novel (literature) using virtual reality (technology) to escape societal isolation reflect both psychological resilience (psychology) and sociological concepts of identity formation within digital communities (sociology)?",
+        "answer": [
+          "Adaptive coping, digital identity exploration",
+          "A character's virtual escape reflects resilience, digital identity, and societal reconnection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.22,
+          "technology": 0.33,
+          "psychology": 0.2,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.429
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_59980",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "A character's use of technology, particularly social media, to navigate societal pressures while battling addiction highlights themes of isolation, redemption, and rebellion, supported by psychological theories like cognitive dissonance and sociological concepts of norm resistance",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character in a novel use technology to cope with societal expectations while struggling with addiction, and what literary theme could this illustrate? A. Isolation B. Redemption C. Rebellion D. Adaptation?",
+        "answer": "D",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.25,
+          "technology": 0.17,
+          "psychology": 0.32,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character’s use of social media to navigate societal pressures while battling addiction reflect psychological coping mechanisms, and what literary theme could this intersection of technology and identity highlight?",
+        "answer": [
+          "Escapism through digital identity",
+          "A character’s social media use may reflect psychological coping mechanisms like displacement or sublimation, highlighting societal pressures and identity struggles in a digital age, echoing themes of alienation and self-discovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.15,
+          "technology": 0.2,
+          "psychology": 0.33,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "What sociological concept explains how a character in a novel might use technology to resist societal norms while dealing with addiction, and which psychological theory supports this behavior?",
+        "answer": [
+          "Technological deviance, Cognitive Dissonance Theory",
+          "Deviance amplification via digital tools, supported by cognitive dissonance theory"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.19,
+          "technology": 0.28,
+          "psychology": 0.26,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How might a character in a novel use social media to challenge societal norms while managing addiction, and which psychological theory best explains this behavior? A. Cognitive Dissonance Theory B. Social Learning Theory C. Maslow’s Hierarchy of Needs D. Freud’s Psychoanalytic Theory?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.15,
+          "technology": 0.29,
+          "psychology": 0.22,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_31887",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "Characters in dystopian novels using psychological resilience and technology to defy societal norms, exploring themes of empowerment, rebellion, and individualism through literary devices and sociological theories",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character in a novel use psychological resilience to overcome societal pressures while leveraging technological tools to resolve a conflict, as seen in which literary work? A. *1984* B. *Brave New World* C. *The Circle* D. *Fahrenheit 451*?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "literature": 0.27,
+          "technology": 0.18,
+          "psychology": 0.29,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What literary work exemplifies a character using psychological resilience to defy societal norms through technological innovation, while reflecting sociological theories of conformity and individualism?",
+        "answer": [
+          "Frankenstein by Mary Shelley",
+          "\"Frankenstein’s monster defies norms, embodying resilience and innovation.\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.32,
+          "technology": 0.2,
+          "psychology": 0.24,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How might Offred’s psychological resilience in \"The Handmaid's Tale\" be interpreted as a form of societal defiance amplified by her use of subtle technological subversion, and what literary devices does Atwood employ to highlight this interplay?",
+        "answer": [
+          "Narrative resilience through covert defiance",
+          "Offred’s resilience, a psychological defiance, sociologically challenges norms through subtle tech subversion, amplified by Atwood’s symbolism and irony"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.44,
+          "technology": 0.11,
+          "psychology": 0.23,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How might Katniss Everdeen’s use of psychological resilience and subtle technological tools in \"The Hunger Games\" compare to Offred’s defiance in \"The Handmaid’s Tale,\" and what literary devices highlight their societal resistance? A. Symbolism B. Foreshadowing C. Irony D. Allegory?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.41,
+          "technology": 0.15,
+          "psychology": 0.23,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_28663",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "Virginia Woolf’s use of stream-of-consciousness techniques to explore psychological identity and sociological shifts, and its potential adaptation into modern AI-driven narrative formats",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a protagonist's psychological struggle with identity in a novel by Virginia Woolf reflect broader sociological movements of her era, while also mirroring the fragmented narrative structure akin to modern web design? A. By emphasizing individualism over collectivism B. Through themes of alienation and societal change C. By using technology as a metaphor for consciousness D. Through allegories of industrial revolution impacts",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.31,
+          "technology": 0.18,
+          "psychology": 0.23,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might Virginia Woolf’s portrayal of a protagonist’s psychological identity crisis in her novels illuminate sociological shifts of her time, and how could modern technology, such as AI-driven text analysis, enhance our understanding of these literary themes?",
+        "answer": [
+          "Reveals evolving gender roles, enhances thematic analysis",
+          "Woolf’s identity crises reflect societal shifts; AI analysis reveals hidden patterns"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "literature": 0.19,
+          "technology": 0.22,
+          "psychology": 0.3,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Virginia Woolf’s use of stream-of-consciousness technology in her novels reflect psychological theories of identity, mirror sociological changes in gender roles, and influence modernist literary techniques?",
+        "answer": [
+          "Explored identity, gender roles, literary innovation",
+          "Woolf's stream-of-consciousness mirrored identity fluidity, shifting gender norms, and modernist innovation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "literature": 0.35,
+          "technology": 0.13,
+          "psychology": 0.28,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How might Virginia Woolf’s integration of psychological introspection and sociological observation in her novels, enhanced by stream-of-consciousness as a narrative technology, influence modern literary portrayals of identity?",
+        "answer": [
+          "Deepened exploration of personal identity",
+          "Woolf’s introspective, observational stream-of-consciousness reshapes identity narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "literature": 0.42,
+          "technology": 0.13,
+          "psychology": 0.25,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Virginia Woolf’s use of stream-of-consciousness techniques in her novels reflect psychological theories of identity, sociological shifts in gender roles, and advancements in printing technology while influencing modernist literature?",
+        "answer": [
+          "Explored identity and societal transformations",
+          "Woolf’s stream-of-consciousness mirrored identity fluidity, shifting gender norms, print tech advances, and modernist innovation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "literature": 0.37,
+          "technology": 0.16,
+          "psychology": 0.3,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 6,
+        "prompt": "How might Virginia Woolf’s use of stream-of-consciousness techniques in her novels reflect psychological theories of self-awareness, sociological shifts in gender roles, and advancements in narrative technology?",
+        "answer": [
+          "Exploring evolving self and societal norms",
+          "Woolf’s stream-of-consciousness mirrors self-awareness, gender shifts, and narrative innovation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.16,
+          "technology": 0.3,
+          "psychology": 0.19,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 7,
+        "prompt": "How might Virginia Woolf’s stream-of-consciousness technique, influenced by psychological theories of self-awareness and sociological shifts, be adapted into a modern AI-driven narrative format?",
+        "answer": [
+          "Interactive, personalized AI storytelling",
+          "AI mirrors Woolf's introspective flow, shaped by societal change"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.19,
+          "technology": 0.26,
+          "psychology": 0.27,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.571
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_91632",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The psychological and societal implications of a character's response to technological failure in a novel, explored through themes of resilience, dependency, and symbolism",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character’s reliance on technology in a novel, when disrupted by failure, reveal psychological coping mechanisms shaped by societal expectations about resilience and illness, while drawing parallels to themes of human fragility in literary works?",
+        "answer": [
+          "Exposes adaptive psychological responses",
+          "Tech failure exposes fragile coping, resilience ideals, and echoes literary fragility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "literature": 0.29,
+          "technology": 0.27,
+          "psychology": 0.3,
+          "sociology": 0.14
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character’s psychological resilience in coping with technological failure, as depicted in a novel, reflect societal expectations of independence while drawing parallels to themes of isolation explored in classic literature?",
+        "answer": [
+          "Resilience mirrors societal autonomy themes",
+          "Resilience mirrors societal ideals, echoing literary isolation themes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.35,
+          "technology": 0.12,
+          "psychology": 0.17,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How might a character’s internal conflict during technological failure in a novel illustrate societal pressures, psychological adaptation, and literary symbolism?",
+        "answer": [
+          "Reflects societal stress and adaptation",
+          "A character's struggle with tech failure symbolizes societal expectations, psychological resilience, and literary themes of human fragility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.39,
+          "technology": 0.15,
+          "psychology": 0.24,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "In a novel, how does a character’s psychological response to technological disruption reflect societal values, and what literary techniques are used to convey this? A. Internal monologue and symbolism B. Foreshadowing and irony C. Dialogue and imagery D. Allegory and hyperbole?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.35,
+          "technology": 0.17,
+          "psychology": 0.19,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How might a novelist use literary symbolism to explore the psychological toll of technological disruption on a character, while also reflecting broader societal anxieties about dependency and resilience?",
+        "answer": [
+          "Symbolic representations of technological alienation",
+          "A novelist might use a shattered mirror to symbolize fragmented identity, exploring psychological distress from technological upheaval while reflecting societal fears of over-reliance and lost resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.35,
+          "technology": 0.2,
+          "psychology": 0.29,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_50117",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The integration of B.F. Skinner's reinforcement principles and functionalist social incentives in Munro's short stories, analyzed through AI-driven behavioral models, reveals societal values and psychological motivations within a technological context",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might B. F. Skinner's concept of reinforcement apply to the functionalist view of social incentives, as depicted in a short story by Munro where characters interact with advanced technology? A. By showing how rewards shape behavior in hierarchical societies B. By illustrating innate psychological traits C. By rejecting societal structures D. By focusing solely on technological advancements",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "literature": 0.19,
+          "technology": 0.21,
+          "psychology": 0.34,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the integration of B. F. Skinner's reinforcement principles and functionalist social incentives, as portrayed in Munro's short story, inform the design of a technological system that adapts to user behavior while reflecting societal norms?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.29,
+          "technology": 0.2,
+          "psychology": 0.3,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the depiction of reinforcement principles in Munro's short story, analyzed through AI-driven behavioral models, reflect societal incentives and psychological motivations within a technologically advanced community?",
+        "answer": [
+          "Reflects adaptive behavior and societal norms",
+          "Reinforcement principles in Munro's story, analyzed via AI, reveal societal incentives and psychological motivations shaped by technology"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.23,
+          "technology": 0.24,
+          "psychology": 0.35,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How might an AI-driven analysis of reinforcement principles in Munro's short story reveal societal incentives, and what psychological theory best explains this phenomenon? A. Operant Conditioning B. Social Learning Theory C. Cognitive Dissonance D. Structural Functionalism?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.09,
+          "technology": 0.29,
+          "psychology": 0.35,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How might an AI-driven analysis of reinforcement principles in Munro's short stories reflect societal values, and which psychological theory best explains this phenomenon? A. Behaviorism B. Psychoanalysis C. Humanism D. Cognitive Theory?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.32,
+          "technology": 0.15,
+          "psychology": 0.32,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_literature_21002",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "literature"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay of small-town social dynamics, gaming habits, and dystopian narratives in shaping a man’s psychological responses and technological choices, particularly his shift toward immersive experiences",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a small town's social dynamics (sociology) and a man’s habit of gaming to relax (psychology) influence his decision to turn on a radio (technology) while imagining a story about a giant threatening a girl (literature)? A. Strengthen community bonds B. Increase personal stress C. Enhance immersive storytelling D. Encourage technological disinterest?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.28,
+          "technology": 0.28,
+          "psychology": 0.23,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What psychological effects might a dystopian radio adaptation have on a man who games to relax, given the influence of small-town social dynamics and the role of technology in delivering such narratives?",
+        "answer": [
+          "Increased anxiety, altered social perceptions",
+          "Heightened anxiety, influenced by social conformity, tech immersion, and dystopian themes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.07,
+          "technology": 0.17,
+          "psychology": 0.33,
+          "sociology": 0.43
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological effects of a dystopian radio adaptation, combined with small-town social dynamics and gaming habits, influence a man’s choice of technology use? A. He may seek more immersive gaming experiences to escape reality. B. He could reduce gaming to focus on real-world social connections. C. He might switch to literature-based games reflecting dystopian themes. D. He may abandon technology entirely in favor of traditional hobbies.",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.24,
+          "technology": 0.32,
+          "psychology": 0.27,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.82
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

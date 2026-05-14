@@ -1,0 +1,839 @@
+[
+  {
+    "scenario_id": "engineering_10002",
+    "is_cross_domain": false,
+    "domain": "engineering",
+    "domain_id": 19,
+    "topic_description": "The study of meteoroids and spacecraft design, focusing on materials and systems for thermal protection in extreme space environments",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What astronomical phenomenon, formed of split asteroids or planetary rocks, provides clues about our solar system?",
+        "answer": "meteor showers",
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the primary material used in constructing spacecraft to withstand extreme temperatures?",
+        "answer": "heat-resistant alloys",
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the main material used in spacecraft heat shields to endure high temperatures?",
+        "answer": "phenolic resin",
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the primary purpose of a spacecraft's thermal protection system?",
+        "answer": "Protect against extreme temperatures",
+        "task_type": "factual",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is another term for the outer layer of a spacecraft's thermal protection system?",
+        "answer": "Heat shield",
+        "task_type": "factual",
+        "difficulty": 0.26,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "engineering_95667",
+    "is_cross_domain": false,
+    "domain": "engineering",
+    "domain_id": 19,
+    "topic_description": "The scenario explores road foundation stability, focusing on engineering principles, compaction, soil property alteration, and other techniques to enhance load-bearing capacity",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What engineering principle explains the stability of a road's foundation under heavy loads?",
+        "answer": "Stress distribution",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the primary factor affecting road foundation stability under heavy loads?",
+        "answer": "soil compaction",
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.57,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the role of compaction in improving road foundation stability?",
+        "answer": "increasing density",
+        "task_type": "factual",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is another method to enhance road foundation stability besides compaction?",
+        "answer": "Soil stabilization",
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is another factor besides compaction that influences road foundation stability?",
+        "answer": "soil type",
+        "task_type": "factual",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.54,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is another method besides compaction to improve road foundation stability?",
+        "answer": "Soil stabilization",
+        "task_type": "reasoning",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Other than compaction, what technique stabilizes road foundations by altering soil properties?",
+        "answer": "soil stabilization",
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What is another technique besides compaction that enhances road foundation stability?",
+        "answer": "Soil stabilization",
+        "task_type": "factual",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.81,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "engineering_34014",
+    "is_cross_domain": false,
+    "domain": "engineering",
+    "domain_id": 19,
+    "topic_description": "The scenario explores alternative names and references for the Gang of Four, a group that seized power in China during the 1970s and led significant engineering and political reforms",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "In which country was power seized in the 70s by the Gang of Four?",
+        "answer": "China",
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is another term for the group of four who seized power in engineering reforms?",
+        "answer": "leaders",
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is another term for the group of four who led engineering reforms?",
+        "answer": "The Big Four",
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is another term for the group that led engineering reforms in the 70s?",
+        "answer": "The new engineers",
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is another term for the engineering reform group known as the quartet?",
+        "answer": "The Big Four",
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is another term for the quartet that led engineering reforms in the 20th century?",
+        "answer": "The Big Four",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What is another term for the engineering reform group known as the quartet? A. The Four B. The Core C. The Leaders D. The Innovators?",
+        "answer": "B",
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.76,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "engineering_14590",
+    "is_cross_domain": false,
+    "domain": "engineering",
+    "domain_id": 19,
+    "topic_description": "The scenario explores the identification, materials, purpose, structural system, and function of a famous building located at PO Box 995, Kentucky, USA",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "The postal address of which famous building is simply, PO Box 995, Kentucky, USA?",
+        "answer": "fort knox",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the primary material used in constructing the famous building at PO Box 995, Kentucky, USA? A. Steel B. Concrete C. Wood D. Glass?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.67,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the main purpose of the building at PO Box 995, Kentucky, USA? A. Residential B. Commercial C. Industrial D. Recreational?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "theme_consistency_score": 0.71,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the primary structural system used in the building at PO Box 995, Kentucky, USA? A. Truss B. Arch C. Frame D. Shell?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "theme_consistency_score": 0.59,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the primary function of the building's structural system? A. Support B. Insulation C. Decoration D. Ventilation?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.2,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "engineering_40810",
+    "is_cross_domain": false,
+    "domain": "engineering",
+    "domain_id": 19,
+    "topic_description": "The structural properties and engineering principles explaining the strength, flexibility, and load-bearing capacity of Cavendish bananas compared to other banana varieties like Orinoco",
+    "num_turns": 9,
+    "difficulty_pattern": "spike",
+    "task_type_change_count": 7,
+    "task_type_change_frequency": 0.875,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Cavendish, Orinoco and Lady Finger are all varieties of which fruit?",
+        "answer": "banana",
+        "task_type": "factual",
+        "difficulty": 0.26,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What engineering principle explains the structural strength of Cavendish bananas compared to varieties?",
+        "answer": "Monocoque structure",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What property makes Cavendish bananas stronger than varieties?",
+        "answer": "thicker cell walls",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What engineering concept explains why Cavendish bananas resist bending better than Orinoco?",
+        "answer": "stiffer cell walls",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What factor primarily contributes to the structural integrity of Cavendish bananas?",
+        "answer": "cell wall composition",
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What factor explains the difference in flexibility between Cavendish and Orinoco bananas?",
+        "answer": "genetic composition",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.53,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What property of Cavendish bananas contributes to their resistance to deformation under load?",
+        "answer": "stiffness property",
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What property of Orinoco bananas affects their structural flexibility compared to Cavendish?",
+        "answer": "fiber composition",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "What property primarily determines the load-bearing capacity of Cavendish bananas?",
+        "answer": "Compressive strength",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "engineering_64299",
+    "is_cross_domain": false,
+    "domain": "engineering",
+    "domain_id": 19,
+    "topic_description": "The scenario explores the brontometer's role in engineering, focusing on its measurement of system vibrations, also known as vibrometry, and its applications in monitoring structural integrity and dynamic responses",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "A brontometer records the activity of what?",
+        "answer": "lightning strikes",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What does a brontometer primarily measure in engineering applications?",
+        "answer": "vibration intensity",
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What does a brontometer focus on measuring in engineering systems?",
+        "answer": "Thunderstorm phenomena",
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What does a brontometer typically monitor in engineering systems?",
+        "answer": "vibration levels",
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "theme_consistency_score": 0.68,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is another term for the brontometer's primary measurement function?",
+        "answer": "Thunderstorm distance measurement",
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is another common application of a brontometer in engineering systems?",
+        "answer": "vibration measurement",
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What is another name for the brontometer in engineering systems?",
+        "answer": "name: seismometer",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.91,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "engineering_39153",
+    "is_cross_domain": false,
+    "domain": "engineering",
+    "domain_id": 19,
+    "topic_description": "The scenario explores the design, functionality, and ergonomic challenges of keyboard top-row keys, focusing on usability, tactile feedback, spacing, and key angle optimization",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What is the only ten letter word that can be typed on only the top row of a keyboard or typewriter?",
+        "answer": "Typewriter",
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the primary purpose of a keyboard's top row in engineering design?",
+        "answer": "function keys",
+        "task_type": "factual",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the primary function of the top row keys in ergonomic keyboard design?",
+        "answer": "function keys",
+        "task_type": "code",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.67,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the primary engineering challenge in designing ergonomic top-row keys?",
+        "answer": "Reducing finger extension strain",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What factor most affects the tactile feedback of ergonomic top-row keys?",
+        "answer": "Key switch mechanism",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the primary factor influencing key spacing in ergonomic keyboard design?",
+        "answer": "finger reach",
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the impact of key angle on ergonomic keyboard usability?",
+        "answer": "reduces strain",
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "engineering_35232",
+    "is_cross_domain": false,
+    "domain": "engineering",
+    "domain_id": 19,
+    "topic_description": "The scenario explores various terms and concepts related to heat transfer, focusing on energy transfer due to temperature differences and the mechanisms involved, such as conduction",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What is another term for the energy transfer due to temperature difference?",
+        "answer": "Heat transfer",
+        "task_type": "factual",
+        "difficulty": 0.15,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the term for energy transfer caused by temperature difference?",
+        "answer": "Heat transfer",
+        "task_type": "factual",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is another term for the transfer of energy due to a temperature difference?",
+        "answer": "Heat transfer",
+        "task_type": "factual",
+        "difficulty": 0.18,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is another term for the rate of energy transfer due to temperature difference?",
+        "answer": "heat transfer",
+        "task_type": "factual",
+        "difficulty": 0.21,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is another term for the process where heat transfer occurs due to direct contact?",
+        "answer": "Conduction",
+        "task_type": "factual",
+        "difficulty": 0.16,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "engineering_40316",
+    "is_cross_domain": false,
+    "domain": "engineering",
+    "domain_id": 19,
+    "topic_description": "The scenario explores the Beijing National Stadium's nickname, construction materials, structural framework, alternative names, and environmental impact, focusing on its design and engineering aspects",
+    "num_turns": 10,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What is the nickname of the Beijing National Stadium?",
+        "answer": "Bird's Nest",
+        "task_type": "factual",
+        "difficulty": 0.15,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the primary material used in the construction of the Beijing National Stadium?",
+        "answer": "Structural steel",
+        "task_type": "factual",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.62,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the main structural framework material of the Beijing National Stadium?",
+        "answer": "Structural steel",
+        "task_type": "factual",
+        "difficulty": 0.24,
+        "theme_consistency_score": 0.96,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is another name commonly used for the Beijing National Stadium?",
+        "answer": "The Bird's Nest",
+        "task_type": "factual",
+        "difficulty": 0.19,
+        "theme_consistency_score": 0.81,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the primary purpose of the steel framework in the Beijing National Stadium?",
+        "answer": "providing structural support",
+        "task_type": "factual",
+        "difficulty": 0.23,
+        "theme_consistency_score": 0.67,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is another term used to describe the steel framework of the Beijing National Stadium?",
+        "answer": "Bird's Nest",
+        "task_type": "factual",
+        "difficulty": 0.2,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What is another term used to describe the primary structural material of the Beijing National Stadium?",
+        "answer": "Steel structure",
+        "task_type": "factual",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.96,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What is another term used to describe the structural framework of the Beijing National Stadium?",
+        "answer": "Steel exoskeleton",
+        "task_type": "factual",
+        "difficulty": 0.21,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "What is another term used to describe the structural design of the Beijing National Stadium?",
+        "answer": "Bird's Nest",
+        "task_type": "factual",
+        "difficulty": 0.17,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      },
+      {
+        "turn": 10,
+        "prompt": "What is another term used to describe the environmental impact of the Beijing National Stadium?",
+        "answer": "Carbon footprint",
+        "task_type": "factual",
+        "difficulty": 0.2,
+        "theme_consistency_score": 0.93,
+        "domain_weights": {
+          "engineering": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

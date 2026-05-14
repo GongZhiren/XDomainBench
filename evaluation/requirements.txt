@@ -1,0 +1,4 @@
+# Evaluator: run_evaluation.py + scoring.py
+# Python 3.10+ (PEP 604 type syntax in run_evaluation.py)
+litellm
+tqdm

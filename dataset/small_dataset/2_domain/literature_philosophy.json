@@ -1,0 +1,1641 @@
+[
+  {
+    "scenario_id": "cross_literature_philosophy_52454",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The penguin's journey explores existential themes of displacement, identity, and alienation, drawing parallels to Kafka’s *The Metamorphosis* through its transformation and struggles with confusion and selfhood",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What does the penguin's struggle in Paragraph 3 show about confusion?",
+        "answer": [
+          "Confusion leads to vulnerability",
+          "Confusion reflects existential uncertainty"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.65,
+          "philosophy": 0.35
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the penguin's struggle in Paragraph 4 relate to themes of alienation?",
+        "answer": [
+          "Isolation in harsh environment",
+          "Reflects existential isolation, literary alienation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.74,
+          "philosophy": 0.26
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the penguin's struggle relate to themes in Kafka's *The Metamorphosis*?",
+        "answer": [
+          "Isolation and identity transformation",
+          "Alienation and existential struggle unite both"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.74,
+          "philosophy": 0.26
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_10710",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The scenario explores existential themes of displacement, identity, and alienation in Kafka’s *The Metamorphosis* through philosophical lenses like Camus’ absurdity, Sartre’s \"bad faith,\" and Nietzsche’s eternal recurrence",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the penguin’s transformation in Paragraph 3 parallel Gregor’s alienation in *The Metamorphosis* while reflecting Sartre’s notion of \"bad faith\"?",
+        "answer": [
+          "Isolation through self-deception",
+          "Penguin’s change mirrors Gregor’s isolation, embodying Sartre’s \"bad faith.\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.55,
+          "philosophy": 0.45
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 2,
+        "prompt": "What literary device in Kafka’s *The Metamorphosis* parallels Nietzsche’s concept of eternal recurrence?",
+        "answer": [
+          "Gregor's repetitive daily routine",
+          "Gregor's repetitive suffering mirrors eternal recurrence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.55,
+          "philosophy": 0.45
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Kafka’s use of absurdity in *The Metamorphosis* reflect Camus’ philosophy of the absurd while exploring themes of identity and alienation?",
+        "answer": [
+          "Isolation highlights existential absurdity",
+          "Absurdity underscores identity crisis"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.61,
+          "philosophy": 0.39
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 4,
+        "prompt": "Which philosopher’s concept of the \"will to power\" aligns with Kafka’s portrayal of Gregor Samsa’s existential struggle in *The Metamorphosis*? A. Immanuel Kant B. Friedrich Nietzsche C. Jean?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "literature": 0.49,
+          "philosophy": 0.51
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_70019",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "An exploration of Kafka’s penguin as a symbol of existential absurdity, displacement, and identity, analyzed through philosophical lenses including Camus’ absurdism, Nietzsche’s eternal recurrence, Kierkegaard’s dread, and Sartre’s radical freedom",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the penguin’s journey in Paragraph 1 reflect both Kafka’s literary themes and Camus’ concept of the absurd?",
+        "answer": [
+          "Existential struggle, alienation, absurdity",
+          "Reflects existential struggle and absurdity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "literature": 0.55,
+          "philosophy": 0.45
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Kafka’s depiction of the penguin’s transformation parallel Sartre’s notion of radical freedom and existential choice?",
+        "answer": [
+          "Kafka wrote no penguin transformation",
+          "Penguin’s transformation mirrors radical freedom through existential choice"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "literature": 0.55,
+          "philosophy": 0.45
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "What philosophical concept does Kafka’s penguin embody when viewed through Nietzsche’s idea of eternal recurrence?",
+        "answer": [
+          "Acceptance of inevitable repetition",
+          "The absurdity of eternal recurrence embodied"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "literature": 0.34,
+          "philosophy": 0.66
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_54806",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The penguin's journey explores existential themes of displacement, freedom, and authenticity through lenses of Sartrean radical freedom, Camus' absurdism, Kafkaesque alienation, Kierkegaard’s subjective truth, Wittgenstein’s language limits, and tragic inevitability",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the penguin's reluctance to embrace freedom in Paragraph 1 reflect Sartre's existential notion of \"bad faith\" as a denial of radical freedom?",
+        "answer": [
+          "Penguin exemplifies existential denial",
+          "Penguin's refusal mirrors Sartre's \"bad faith.\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.43,
+          "philosophy": 0.57
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the penguin's internal conflict in Paragraph 1 illustrate Sartre's concept of \"bad faith\"?",
+        "answer": [
+          "Denial of authentic desires",
+          "Penguin's denial reflects Sartre's \"bad faith.\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.39,
+          "philosophy": 0.61
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the penguin's departure in Paragraph 2 reflect Sartrean existentialism, particularly the interplay between radical freedom and authenticity?",
+        "answer": [
+          "Embracing existential freedom",
+          "Penguin's departure embodies radical freedom and authenticity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.4,
+          "philosophy": 0.6
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the penguin’s journey in Paragraph 3 parallel Camus’ philosophy of the absurd while reflecting Kafka’s literary themes of alienation?",
+        "answer": [
+          "Struggle against existential isolation",
+          "Absurd alienation mirrors existential plight"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.61,
+          "philosophy": 0.39
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "In Paragraph 8, how does the penguin’s acceptance of its fate reflect Sartre’s existentialism while paralleling Sophocles’ portrayal of tragic inevitability?",
+        "answer": [
+          "Embracing inevitable existential despair",
+          "Tragic inevitability mirrors existential acceptance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "literature": 0.55,
+          "philosophy": 0.45
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_43770",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The scenario explores existential themes of identity, freedom, and alienation in a penguin's journey and Kafka’s *The Metamorphosis*, drawing parallels with philosophical concepts from Sartre, Camus, and Nietzsche",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which philosophical concept of identity is reflected in the penguin's journey, and how does it parallel a theme in Kafka’s *The Metamorphosis*? A. Existentialism B. Dualism C. Absurdism D. Nihil?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.53,
+          "philosophy": 0.47
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 2,
+        "prompt": "Which philosophical perspective on identity in Kafka’s *The Metamorphosis* parallels the penguin’s journey? A. Existentialism B. Dualism C. Absurdism D. Nihilism?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.49,
+          "philosophy": 0.51
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "Which literary device in Kafka’s *The Metamorphosis* aligns with Camus’ concept of the absurd, and how does it reflect Gregor’s existential struggle? A. Symbolism B. Irony C. Allegory D.",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "literature": 0.57,
+          "philosophy": 0.43
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Kafka’s use of alienation in *The Metamorphosis* reflect Sartre’s notion of \"bad faith\" in existentialism?",
+        "answer": [
+          "Gregor's self-deception and denial",
+          "Gregor’s denial reflects bad faith"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.55,
+          "philosophy": 0.45
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_74585",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The exploration of existential themes such as alienation, absurdity, and displacement in Kafka’s *The Metamorphosis* through Gregor Samsa’s transformation, analyzed alongside philosophical concepts from Camus and Heidegger",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "In Kafka’s *The Metamorphosis*, how does Gregor Samsa’s transformation reflect both existential philosophy and literary symbolism?",
+        "answer": [
+          "Alienation and loss of identity",
+          "Gregor’s transformation symbolizes existential alienation and literary absurdity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.61,
+          "philosophy": 0.39
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Kafka’s *The Metamorphosis* utilize Gregor’s entomological transformation to allegorize existential alienation and its intersection with Sartrean notions of absurdity and freedom?",
+        "answer": [
+          "Transformation symbolizes existential isolation",
+          "Gregor’s transformation allegorizes existential alienation and absurd freedom"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.49,
+          "philosophy": 0.51
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "Which philosophical concept from Camus’ *The Myth of Sisyphus* aligns with Kafka’s use of absurdity in Gregor’s existential struggle?",
+        "answer": [
+          "Absurdity of human existence",
+          "Absurdity of existential struggle aligns with Camus’ concept of rebellion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.42,
+          "philosophy": 0.58
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Kafka’s portrayal of Gregor’s isolation in *The Metamorphosis* reflect Heidegger’s concept of \"thrownness\" and its literary symbolism?",
+        "answer": [
+          "Alienation embodies existential abandonment",
+          "Gregor’s isolation mirrors thrownness, symbolizing existential disconnection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.55,
+          "philosophy": 0.45
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_19349",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The penguin’s journey in literature as a lens for exploring existential and philosophical dilemmas, including freedom, absurdism, alienation, subjective truth, and connections to works by Camus, Kafka, Nietzsche, Sartre, Kierkegaard, Melville, and Dostoevsky",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "In literature, how does the penguin’s journey symbolize existential dilemmas about freedom?",
+        "answer": [
+          "Exploring constraints of freedom",
+          "Penguin’s journey reflects constrained freedom, echoing existential dilemmas"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.61,
+          "philosophy": 0.39
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the penguin’s journey in literature embody Camus’ philosophy of the absurd while synthesizing existential isolation and metaphorical alienation?",
+        "answer": [
+          "Embraces existential struggle and isolation",
+          "Penguin’s journey mirrors absurdity, blending existential isolation and metaphorical alienation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.61,
+          "philosophy": 0.39
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "In literature, how does the penguin’s journey reflect Kierkegaard’s concept of subjective truth?",
+        "answer": [
+          "Personal existential exploration",
+          "Penguin’s journey embodies personal truth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "literature": 0.46,
+          "philosophy": 0.54
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the penguin’s journey illustrate Nietzsche’s concept of eternal recurrence while echoing themes from Kafka’s *The Metamorphosis*?",
+        "answer": [
+          "Endless struggle, existential transformation",
+          "Penguin’s cyclic struggle mirrors eternal recurrence, evokes Kafka’s alienation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.49,
+          "philosophy": 0.51
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "Which literary work uses the penguin’s journey to explore Kierkegaard’s leap of faith while paralleling themes from Dostoevsky’s *The Brothers Karamazov*?",
+        "answer": [
+          "Mr. Popper's Penguins",
+          "*The Penguin’s Dostoevsky*"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "literature": 0.61,
+          "philosophy": 0.39
+        },
+        "theme_consistency_score": 0.59,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.38 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_20245",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The interplay of existential themes, freedom, and alienation in Kafka’s *The Metamorphosis*, analyzed through philosophical lenses and paralleled with the penguin’s journey, exploring human connection, absurdity, and acceptance of fate",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which philosophical concept of freedom is most reflected in the penguin's journey, and how does it parallel themes in Kafka’s *The Metamorphosis*?",
+        "answer": [
+          "Existential freedom, alienation parallels",
+          "Existential freedom parallels Gregor's isolation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "literature": 0.49,
+          "philosophy": 0.51
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Kafka’s *The Metamorphosis* reflect Marxist alienation theory through Gregor Samsa’s transformation and societal role?",
+        "answer": [
+          "Dehumanization through economic exploitation",
+          "Gregor’s dehumanization mirrors alienated labor"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.49,
+          "philosophy": 0.51
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "Which philosophical concept of alienation is most directly challenged by the ending of Kafka’s *The Metamorphosis*, and how does this relate to existentialist views on human connection?",
+        "answer": [
+          "Marxist alienation, existential isolation",
+          "Alienation from humanity challenged; existentialist connection emphasized"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.49,
+          "philosophy": 0.51
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "Which philosophical concept of freedom is most directly challenged by Gregor Samsa’s inability to communicate in Kafka’s *The Metamorphosis*, and how does this relate to Camus’ notion of absurdity?",
+        "answer": [
+          "Existential freedom, existential absurdity",
+          "Existential freedom undermined; absurdity highlighted"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.39,
+          "philosophy": 0.61
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "Which philosophical theory best explains Gregor’s ultimate acceptance of his fate in *The Metamorphosis*? A. Utilitarianism B. Existentialism C. Stoicism D. Nihilism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "literature": 0.39,
+          "philosophy": 0.61
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_51750",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The interplay of ambition, power, and morality in *The Family: The Real Story of the Bush Dynasty* is examined through philosophical lenses, including distraction, Nietzsche's \"will to power,\" Sartre's \"bad faith,\" and absurdism",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of distraction in philosophy relate to the narrative focus in The Family: The Real Story of the Bush Dynasty?",
+        "answer": [
+          "Distraction undermines narrative clarity",
+          "Distraction undermines focus in both philosophy and The Family's narrative"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.52,
+          "philosophy": 0.48
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does The Family show the desire for power?",
+        "answer": [
+          "Manipulation and strategic alliances",
+          "Power corrupts through ambition and control"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.62,
+          "philosophy": 0.38
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interplay of ambition and morality in *The Family* reflect Nietzsche's concept of the \"will to power\"?",
+        "answer": [
+          "Ambition justifies unethical actions",
+          "Ambition drives power, morality restrains it"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "literature": 0.42,
+          "philosophy": 0.58
+        },
+        "theme_consistency_score": 0.68,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.30 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_54397",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The penguin's journey explores existential themes of identity, alienation, and freedom, synthesizing dualist theories with philosophical concepts from Kierkegaard, Sartre, Camus, and Kafka to examine displacement, defiance, and paradoxical choices",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What philosophical concept of identity is illustrated by the penguin's evolving self-perception in Paragraph 1, and how does this connect to dualist theories?",
+        "answer": [
+          "Personal identity evolution, mind-body dualism",
+          "Identity flux aligns with dualist mind-body split"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "literature": 0.31,
+          "philosophy": 0.69
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the penguin’s journey in Paragraph 1 reflect Kierkegaard’s concept of existential despair while paralleling themes in Kafka’s *The Metamorphosis*?",
+        "answer": [
+          "Isolation and identity crisis",
+          "Penguin’s journey mirrors existential despair and alienation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "literature": 0.49,
+          "philosophy": 0.51
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the penguin’s existential awakening align with Sartre’s notion of radical freedom while reflecting Kafka’s critique of societal alienation?",
+        "answer": [
+          "Embraces freedom, critiques isolation",
+          "Penguin’s awakening mirrors Sartre’s freedom and Kafka’s alienation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.48,
+          "philosophy": 0.52
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_28925",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The moral and philosophical development of the protagonist in *The Family: The Real Story of the Bush Dynasty*, shaped by distractions, societal expectations, and self-discovery",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of distraction in philosophy influence the narrative structure of The Family: The Real Story of the Bush Dynasty?",
+        "answer": [
+          "Distraction shapes thematic exploration",
+          "Distraction shapes narrative focus"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.58,
+          "philosophy": 0.42
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the protagonist in The Family discover themselves?",
+        "answer": [
+          "Through personal and family challenges",
+          "Through introspection and existential questioning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "literature": 0.62,
+          "philosophy": 0.38
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "What moral challenges does the protagonist face in The Family?",
+        "answer": [
+          "Loyalty, betrayal, survival challenges",
+          "Moral dilemmas of loyalty and justice"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.55,
+          "philosophy": 0.45
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "What does the protagonist in *The Family* do when faced with a moral dilemma?",
+        "answer": [
+          "Chooses family over ethics",
+          "Chooses duty over personal desire"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.68,
+          "philosophy": 0.32
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_90446",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The penguin’s journey and Gregor Samsa’s transformation explore perseverance, absurdism, existential despair, and alienation, reflecting philosophical and literary themes of identity, challenge, and the human condition",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the penguin’s persistence reflect ideas about overcoming challenges?",
+        "answer": [
+          "Symbolizes resilience and determination",
+          "Perseverance embodies hope and existential resolve"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.5,
+          "philosophy": 0.5
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the penguin’s journey illustrate Kierkegaard’s concept of existential despair in literature?",
+        "answer": [
+          "Struggle against existential isolation",
+          "Penguin’s journey mirrors existential despair through isolation and purposelessness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.49,
+          "philosophy": 0.51
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the penguin’s journey reflect Sartre’s existentialism in literature?",
+        "answer": [
+          "Emphasizes freedom and isolation",
+          "Penguin’s journey embodies existential freedom"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.61,
+          "philosophy": 0.39
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "In Kafka’s *The Metamorphosis*, how does Gregor Samsa’s transformation reflect both existential alienation and the literary theme of identity crisis?",
+        "answer": [
+          "Isolation exacerbates identity confusion",
+          "Gregor’s transformation embodies existential alienation and identity crisis"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.64,
+          "philosophy": 0.36
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_86721",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The interplay of existential themes, such as alienation, absurdism, and identity, across literary works by Kafka, Camus, Sartre, Nietzsche, and Dostoevsky, analyzed through philosophical lenses like empiricism, utilitarianism, and deontology",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the penguin's evolving self-perception in Paragraph 1 reflect a synthesis of existential dualism and empiricist identity theory?",
+        "answer": [
+          "Identity conflict through experience",
+          "Identity evolves through lived experience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.37,
+          "philosophy": 0.63
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the penguin's struggle in Paragraph 1 illustrate Camus' absurdism while echoing Kafka's literary themes?",
+        "answer": [
+          "Existential futility, alienation themes",
+          "Absurd struggle reflects existential despair"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.61,
+          "philosophy": 0.39
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the protagonist's internal conflict in *Crime and Punishment* reflect a synthesis of existentialist and utilitarian ideologies?",
+        "answer": [
+          "Struggle between moral guilt and rationalization",
+          "Moral guilt meets rational justification"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.55,
+          "philosophy": 0.45
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_62889",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The protagonist in *The Family: The Real Story of the Bush Dynasty* grapples with existential dread, absurdism, rebellion, and themes of truth, fate, and despair, drawing parallels to Camus, Kafka, Nietzsche, Sartre, Dostoevsky, and Shakespeare",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the theme of existential dread in *The Family: The Real Story of the Bush Dynasty* reflect philosophical notions of absurdism?",
+        "answer": [
+          "No existential dread explored",
+          "Existential dread mirrors absurdism's tension"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.52,
+          "philosophy": 0.48
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "In *The Family: The Real Story of the Bush Dynasty*, how does the protagonist's existential dread parallel Camus' concept of the absurd?",
+        "answer": [
+          "No existential dread depicted",
+          "Protagonist's dread mirrors absurdity through legacy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.46,
+          "philosophy": 0.54
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "In *The Family: The Real Story of the Bush Dynasty*, how does the protagonist’s existential rebellion reflect both Kafka’s literary themes and Nietzsche’s concept of the Übermensch?",
+        "answer": [
+          "No existential rebellion depicted",
+          "Protagonist’s rebellion mirrors Kafka’s absurdity and Nietzsche’s self-overcoming"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "literature": 0.55,
+          "philosophy": 0.45
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the protagonist in *The Family* face challenges similar to Dostoevsky’s themes of suffering?",
+        "answer": [
+          "Internal struggle and redemption",
+          "Endures suffering, seeking redemption through moral conflict"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.68,
+          "philosophy": 0.32
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "What does the main character’s struggle in *The Family* reveal about truth and fate?",
+        "answer": [
+          "Truth is inescapable, fate is predetermined",
+          "Truth resists fate's inevitability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.49,
+          "philosophy": 0.51
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the main character in *The Family* solve their crisis?",
+        "answer": [
+          "Family reconciliation and support",
+          "Through self-awareness and moral reasoning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.91,
+          "philosophy": 0.09
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_53881",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The exploration of distraction, subjective truth, and existential crisis in *The Family: The Real Story of the Bush Dynasty*, focusing on the protagonist's internal conflict, isolation, and search for meaning",
+    "num_turns": 4,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of distraction in philosophy influence the narrative structure of a novel like *The Family: The Real Story of the Bush Dynasty*?",
+        "answer": [
+          "Distraction shapes thematic explorations",
+          "Distraction shapes narrative focus"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "literature": 0.57,
+          "philosophy": 0.43
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the main character in *The Family* show subjective truth?",
+        "answer": [
+          "Narrative through personal perspective",
+          "Through personal bias and moral dilemmas"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.68,
+          "philosophy": 0.32
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the protagonist’s existential crisis in *The Family* reflect Kierkegaard’s concept of subjective truth?",
+        "answer": [
+          "Personal struggle mirrors subjective reality",
+          "Protagonist's crisis mirrors Kierkegaard's subjective truth through personal despair and faith"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "literature": 0.39,
+          "philosophy": 0.61
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the main character in *The Family* feel alone?",
+        "answer": [
+          "Isolated from family connections",
+          "Isolated by duty, yearning for connection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "literature": 0.81,
+          "philosophy": 0.19
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_55816",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The exploration of identity, morality, and existential ideas in *The Family: The Real Story of the Bush Dynasty* through its narrative structure and philosophical influences",
+    "num_turns": 3,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does *The Family: The Real Story of the Bush Dynasty* use narrative techniques to explore identity?",
+        "answer": [
+          "Biographical storytelling and characterization",
+          "Explores identity through interwoven narratives and philosophical introspection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.78,
+          "philosophy": 0.22
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 2,
+        "prompt": "How does *The Family* explore identity and morality?",
+        "answer": [
+          "Examines through familial interactions, ethical dilemmas",
+          "Identity and morality intertwine through familial bonds"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.52,
+          "philosophy": 0.48
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "What existential ideas do characters in *The Family* show?",
+        "answer": [
+          "Isolation, identity, and purpose",
+          "Characters in *The Family* explore existential dread and moral ambiguity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.61,
+          "philosophy": 0.39
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_12898",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The philosophical concept of distraction and its impact on narrative structure, character development, moral dilemmas, symbolism, and the protagonist's struggles in \"The Family: The Real Story of the Bush Dynasty",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the philosophical concept of distraction relate to the narrative structure in \"The Family: The Real Story of the Bush Dynasty\"?",
+        "answer": [
+          "Distraction undermines narrative coherence",
+          "Distraction shapes Bush dynasty's fragmented narrative"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.53,
+          "philosophy": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the philosophical idea of distraction influence character development in \"The Family: The Real Story of the Bush Dynasty\"?",
+        "answer": [
+          "Distraction undermines personal growth",
+          "Distraction shapes Bush family dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.58,
+          "philosophy": 0.42
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the philosophical concept of distraction shape the protagonist's moral dilemmas in \"The Family: The Real Story of the Bush Dynasty\"?",
+        "answer": [
+          "Distraction undermines ethical clarity",
+          "Distraction drives moral conflict in Bush dynasty"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.46,
+          "philosophy": 0.54
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "What symbols in \"The Family: The Real Story of the Bush Dynasty\" show the main character's search for meaning?",
+        "answer": [
+          "Political power, family legacy",
+          "Legacy and duty symbolize his quest"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.71,
+          "philosophy": 0.29
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the protagonist in \"The Family: The Real Story of the Bush Dynasty\" handle moral ambiguity?",
+        "answer": [
+          "Navigates with pragmatic decisions",
+          "Navigates moral ambiguity with pragmatic idealism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.58,
+          "philosophy": 0.42
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_10833",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "An exploration of existentialist themes in \"The Family: The Real Story of the Bush Dynasty,\" focusing on identity, authenticity, societal expectations, and moral dilemmas through philosophical lenses like Sartre's \"bad faith\" and Kierkegaard's despair and leap of faith",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the theme of distraction in \"The Family: The Real Story of the Bush Dynasty\" relate to philosophical concepts of focus and attention?",
+        "answer": [
+          "Distraction undermines focused attention",
+          "Distraction undermines focus in dynastic narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.55,
+          "philosophy": 0.45
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What philosophical concept of identity is reflected in the portrayal of family legacy in \"The Family: The Real Story of the Bush Dynasty\"?",
+        "answer": [
+          "Intergenerational identity continuity",
+          "Narrative identity through familial legacy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.41,
+          "philosophy": 0.59
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How does \"The Family\" show tension between being true to oneself and meeting society's expectations?",
+        "answer": [
+          "Individual desires conflict societal norms",
+          "Individuals struggle balancing authenticity with societal norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.65,
+          "philosophy": 0.35
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Kierkegaard's concept of despair in \"The Family\" reflect existentialist themes and influence character development?",
+        "answer": [
+          "Despair drives existential self-examination",
+          "Despair drives existential growth in \"The Family.\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "literature": 0.45,
+          "philosophy": 0.55
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_13076",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "Caren’s allegorical penguin narrative explores existential despair, freedom, and alienation through Kierkegaardian, Nietzschean, Camusian, Sartrean, and Kafkaesque lenses, synthesizing philosophical theories with literary techniques like allegory and intertextuality",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the penguin's journey illustrate Kierkegaard's concept of existential despair while reflecting Caren's narrative style?",
+        "answer": [
+          "Isolation mirrors existential crisis",
+          "Penguin's journey mirrors Kierkegaard's despair, styled narratively"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.74,
+        "domain_weights": {
+          "literature": 0.55,
+          "philosophy": 0.45
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Caren’s use of allegory and intertextuality reflect Kierkegaard’s aesthetic, ethical, and religious stages through the penguin’s existential despair?",
+        "answer": [
+          "Symbolizes existential progression stages",
+          "Penguin’s despair mirrors Kierkegaard’s stages through allegory"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.55,
+          "philosophy": 0.45
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Caren's allegorical penguin transformation embody Nietzschean Übermensch theory through the interplay of existential freedom, moral relativism, and will to power?",
+        "answer": [
+          "Embracing existential liberation through power",
+          "Penguin transformation embodies Übermensch through existential freedom and will to power"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.34,
+          "philosophy": 0.66
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "Which literary work by Caren best exemplifies Sartre’s existentialism through its protagonist’s rejection of societal norms and embrace of radical freedom?",
+        "answer": [
+          "No known work by Caren",
+          "\"The Stranger\" by Camus"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "literature": 0.58,
+          "philosophy": 0.42
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_literature_philosophy_47488",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      13
+    ],
+    "topic_description": "The penguin's journey explores existential themes of displacement, identity, and belonging through philosophical lenses like absurdism, \"bad faith,\" eternal recurrence, and free will, using literary symbolism to reflect struggles with societal norms and individual freedom",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the penguin's struggle for belonging in Paragraph 1 relate to Sartre’s concept of \"bad faith\"? A. It mirrors self-deception to avoid existential freedom B. It reflects societal pressure to conform C. It?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.34,
+          "philosophy": 0.66
+        },
+        "theme_consistency_score": 0.6,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.26 > 0.25"
+        ]
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the penguin’s rejection of societal norms in Paragraph 1 align with Camus’ philosophy of absurdism while reflecting literary symbolism?",
+        "answer": [
+          "Embraces existential rebellion, symbolizes defiance",
+          "Penguin’s rebellion mirrors absurdism through symbolic defiance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.61,
+          "philosophy": 0.39
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the penguin’s final act in Paragraph 6 reflect Dostoevsky’s exploration of free will while embodying Kafka’s literary absurdism?",
+        "answer": [
+          "Illiberal choice, existential absurdity",
+          "Free will meets absurdity in final act"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.64,
+          "philosophy": 0.36
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

@@ -1,0 +1,2030 @@
+[
+  {
+    "scenario_id": "cross_biology_physics_79162",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The scenario explores energy conversion and transfer in biological and physical systems, focusing on photosynthesis, mechanical systems, neural processes, and their governing principles",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do the light-dependent reactions in photosynthesis relate to the nuclear reactions in stars in terms of energy conversion? A. Both produce thermal energy as the main output B. Both convert one form of energy into chemical energy C. Photosynthesis uses nuclear reactions to generate light D. Stars use photosynthesis to sustain their energy output?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "physics": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the energy transfer in photosynthesis compare to energy transfer in a pendulum, considering both biological and physical principles? A. Both rely on kinetic energy conversion B. Photosynthesis uses potential energy, pendulum uses kinetic C. Both convert light energy into mechanical energy D. Photosynthesis stores energy chemically, pendulum conserves energy mechanically?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the efficiency of energy conversion in chloroplasts compare to the efficiency of energy transfer in a spring-mass system, considering biological and physical principles?",
+        "answer": "Chloroplasts convert light to chemical energy at ~3-6% efficiency, while spring-mass systems transfer mechanical energy with near 100% efficiency under ideal conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the diffusion of ions across a neuron's membrane relate to electrical capacitance, and what biological mechanism primarily governs this process? A. Ion channels and membrane potential B. Enzyme activity and resistance C. Protein synthesis and inductance D. Lipid bilayer rigidity and conductance?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "physics": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.48
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the propagation speed of an action potential in a myelinated neuron depend on both the capacitance of the axonal membrane and the ionic current flow governed by Ohm’s law? A. Capacitance decreases speed; current increases speed B. Capacitance increases speed; current decreases speed C. Both capacitance and current decrease speed D. Both capacitance and current increase speed",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "physics": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_36620",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The scenario explores energy transfer and conversion efficiency in biological systems like photosynthesis and cellular respiration, drawing parallels to physical systems such as stars, photovoltaic cells, heat engines, and hydroelectric turbines",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do the light-dependent reactions in photosynthesis rely on the principles of energy transfer similar to those in a star’s nuclear reactions? A. Both involve thermal energy conversion B. Both convert light energy into chemical energy C. Both use nuclear fusion to produce energy D. Both depend on carbon dioxide for energy production?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the energy transfer in chlorophyll during photosynthesis compare to the photoelectric effect in physics? A. Both involve photon absorption B. Both release thermal energy C. Both depend on nuclear reactions D. Both require oxygen?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "Chlorophyll absorbs light best at specific wavelengths. Which option explains this? A. Longer wavelengths increase absorption B. Shorter wavelengths decrease absorption C. Absorption depends on a constant D. Wavelength does not affect absorption?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "physics": 0.44,
+          "biology": 0.56
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "Chloroplasts and photovoltaic cells both convert light into energy. Which one is more efficient at this process?",
+        "answer": "Photovoltaic cells are more efficient, typically converting 15-20% of light to energy, while chloroplasts convert about 3-6%",
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "physics": 0.57,
+          "biology": 0.43
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "ATP synthase in mitochondria converts energy efficiently. How does its efficiency compare to a simple heat engine?",
+        "answer": "ATP synthase is more efficient than a simple heat engine, converting energy at up to 90% efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 6,
+        "prompt": "The proton gradient in mitochondria stores energy for ATP synthesis; compare this to how a compressed spring stores energy?",
+        "answer": "Both store potential energy for later conversion into work",
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 7,
+        "prompt": "ATP synthase converts energy with high efficiency. How does its performance compare to an ideal heat engine?",
+        "answer": "ATP synthase operates near 90% efficiency, surpassing typical heat engines limited by Carnot efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "physics": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the efficiency of ATP synthase in converting proton gradient energy compare to the efficiency of a hydroelectric turbine converting water pressure into electricity?",
+        "answer": "ATP synthase is more efficient, with an efficiency approaching 100%",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_10878",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The interplay between quantum mechanics, thermodynamics, and biological processes in photosynthesis, electron transport, ATP synthesis, and molecular diffusion",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the light energy captured during photosynthesis relate to the nuclear reactions powering the sun?",
+        "answer": "Sun's nuclear reactions produce light energy used in photosynthesis",
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "physics": 0.61,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Chlorophyll absorbs light energy during photosynthesis. How does this energy absorption occur?",
+        "answer": "Chlorophyll absorbs light energy through its pigment molecules",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the energy transfer in chlorophyll's excited electrons relate to principles of quantum mechanics and biological electron transport chains? A. Quantum tunneling dominates electron movement in both systems B. Electron excitation follows classical physics, independent of quantum effects C. Chlorophyll's electron transport relies solely on thermal energy D. Quantum superposition enhances efficiency in both processes?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the wavelength of light absorbed by chlorophyll affect the kinetic energy of emitted electrons, considering both quantum mechanics and photosynthetic efficiency?",
+        "answer": "Wavelength does not affect electron kinetic energy; excess energy is lost as heat",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "physics": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the efficiency of ATP synthesis in chloroplasts depend on both the quantum yield of photosynthesis and the thermodynamic principles governing proton gradients? A. Quantum yield determines electron flow, while proton gradients follow classical thermodynamics B. Both processes rely solely on quantum mechanical effects C. Thermodynamics dominates, with quantum yield being negligible D. ATP synthesis is independent of both quantum yield and thermodynamics?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between proton tunneling in ATP synthase and the thermodynamic efficiency of energy conversion reflect principles from both quantum biology and classical physics?",
+        "answer": "Proton tunneling enhances ATP synthase efficiency, blending quantum mechanics and thermodynamics",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the diffusion of oxygen molecules across a cell membrane depend on both the kinetic theory of gases and the selective permeability of biological membranes?",
+        "answer": "Oxygen diffuses by kinetic energy through selectively permeable membranes",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "physics": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.48
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_22366",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The interplay between physics and biology in photosynthesis, focusing on light energy conversion, chlorophyll's molecular properties, and physical principles governing energy transfer and efficiency in plants",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do animals primarily use electromagnetic radiation from the sun as an indirect energy source?",
+        "answer": "By consuming organisms that store the sun's energy via photosynthesis",
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "physics": 0.34,
+          "biology": 0.66
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the process of photosynthesis in plants (biology) depend on the wavelength and energy of light (physics) to efficiently convert solar energy into chemical energy?",
+        "answer": "Chlorophyll absorbs specific light wavelengths, optimizing energy conversion during photosynthesis",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the efficiency of photosynthesis (biology) vary with changes in light intensity and wavelength (physics), and what physical principle explains this relationship?",
+        "answer": "Efficiency peaks in red/blue light, saturates with intensity, explained by quantum mechanics of photon absorption",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the role of chlorophyll's molecular structure (biology) in determining the specific wavelengths of light absorbed, and how does this relate to energy transfer efficiency (physics)?",
+        "answer": "Chlorophyll absorbs specific light wavelengths, optimizing photosynthesis and energy conversion efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the rate of ATP synthesis in chloroplasts (biology) depend on the proton gradient across membranes (physics), and what physical principles govern this energy conversion process?",
+        "answer": "ATP synthesis increases with stronger proton gradients, driven by chemiosmosis",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the role of photon momentum (physics) in the orientation of chloroplasts within plant cells (biology), and how does this affect light absorption efficiency?",
+        "answer": "Photon momentum triggers chloroplast movement, optimizing light capture and photosynthesis efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the refractive index of chloroplast membranes (physics) influence the efficiency of light capture for photosynthesis (biology), and what role does membrane fluidity play in this process?",
+        "answer": "Refractive index scatters light, enhancing absorption; fluidity enables dynamic photosystem optimization",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "physics": 0.38,
+          "biology": 0.62
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_94597",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The interplay of light absorption, energy transfer, and environmental factors in optimizing photosynthesis efficiency and quantum yield in plants",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the electromagnetic radiation emitted by the sun enable plants to perform photosynthesis?",
+        "answer": "Sunlight's photons excite electrons in chlorophyll, providing energy for chemical reactions",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the wavelength of light absorbed by chlorophyll affect the energy transfer and electron excitation in photosynthesis?",
+        "answer": "Shorter wavelengths carry more energy, exciting electrons to a higher energy state",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the energy difference between chlorophyll's excited and ground states, determined by absorbed light wavelength, influence ATP production in photosynthesis?",
+        "answer": "It determines if excitation occurs, but not the amount of ATP produced per photon",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "physics": 0.44,
+          "biology": 0.56
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the quantum efficiency of chlorophyll in photosynthesis relate to the photon energy and wavelength dependence of light absorption?",
+        "answer": "Chlorophyll's quantum efficiency depends on photon energy and wavelength, peaking at ~400-500 nm and ~600-700 nm due to electronic excitation matching",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the refractive index of a plant cell's vacuole affect the path of light and subsequent efficiency of photosynthesis?",
+        "answer": "The vacuole's refractive index focuses light onto chloroplasts, enhancing photosynthesis",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "physics": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the angle of incident sunlight, governed by Snell's law at the leaf surface, affect the rate of photosynthesis and energy conversion efficiency in chloroplasts?",
+        "answer": "Higher angles reduce light penetration, decreasing photosynthesis efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "physics": 0.44,
+          "biology": 0.56
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the diffusion rate of carbon dioxide into a leaf, influenced by stomatal density and partial pressure differences, affect the light-dependent reactions' efficiency in photosynthesis under varying light intensities?",
+        "answer": "Higher CO2 diffusion increases photosynthesis efficiency, enhancing light reactions at optimal light levels",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "physics": 0.35,
+          "biology": 0.65
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the quantum yield of photosynthesis in chloroplasts change when light intensity is adjusted, considering both photon absorption efficiency and energy transfer dynamics? A. Increases linearly with light intensity B. Decreases due to saturation effects C. Remains constant until a threshold intensity D. Fluctuates unpredictably with intensity changes?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 9,
+        "prompt": "Explain how the quantum yield of photosynthesis in chlorophyll molecules correlates with photon energy, wavelength-dependent absorption spectra, and the interplay of light-harvesting complexes in optimizing energy transfer efficiency under varying spectral conditions?",
+        "answer": "LHCs maintain a constant quantum yield by dissipating excess energy from higher-energy photons",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_54151",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The integration of quantum mechanics, thermodynamics, and photon behavior in understanding energy transfer, electron excitation, and efficiency in photosynthesis",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do the light-dependent reactions in photosynthesis rely on the principles of energy transfer found in both biological systems and physics?",
+        "answer": "Light-dependent reactions convert solar energy into chemical energy via electron transfer",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "physics": 0.44,
+          "biology": 0.56
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the absorption spectrum of chlorophyll in photosynthesis relate to the principles of wave-particle duality and energy quantization in light?",
+        "answer": "Chlorophyll absorbs photons whose quantized energy, set by wavelength, matches its electron energy levels",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "physics": 0.61,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the relationship between the energy levels of electrons in chlorophyll molecules and the quantized nature of light absorption during photosynthesis?",
+        "answer": "Electrons absorb light energy in discrete packets, matching chlorophyll's energy level transitions",
+        "task_type": "factual",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the efficiency of energy conversion in chloroplasts during photosynthesis depend on both quantum mechanics and thermodynamic principles?",
+        "answer": "Quantum mechanics governs light absorption; thermodynamics dictates energy conversion efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "physics": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the diffusion of photons in leaf tissue, governed by scattering principles, affect the quantum efficiency of photosynthesis under varying light intensities?",
+        "answer": "Increased scattering at high light intensities reduces quantum efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between photon momentum transfer and cellular membrane dynamics influence the efficiency of light energy conversion in photosynthetic organisms?",
+        "answer": "Photon momentum enhances membrane fluidity, increasing photosynthetic light energy conversion efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_47258",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The interplay between energy transformation, enzyme kinetics, mechanical principles, and electrochemical gradients in ATP synthase function during cellular respiration",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy transformation during glycolysis relate to the conservation of energy in physical systems?",
+        "answer": "Glycolysis converts chemical energy into ATP, adhering to energy conservation principles",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the role of ATP synthase in cellular respiration demonstrate principles of both enzyme kinetics and mechanical energy conversion?",
+        "answer": "ATP synthase catalyzes ATP formation, converting proton motive force into chemical energy",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 0.53,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.28 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the relationship between the diffusion rate of protons across a mitochondrial membrane and the electrical potential difference in oxidative phosphorylation?",
+        "answer": "Higher electrical potential difference increases the proton diffusion rate",
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "physics": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the torque generated by ATP synthase during proton translocation relate to both the enzyme's biological efficiency and the physical principles of rotational motion?",
+        "answer": "Torque converts proton motive force into ATP, optimizing energy efficiency and rotational dynamics",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the angular momentum of ATP synthase's rotor affect proton flow efficiency, considering both biological ion transport and physical conservation laws?",
+        "answer": "Due to viscosity, angular momentum is negligible; efficiency depends on mechanochemical coupling",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "ATP synthase uses a rotor to produce torque. How does the electrochemical gradient help this process?",
+        "answer": "The gradient drives proton flow through the synthase, spinning the rotor",
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "physics": 0.38,
+          "biology": 0.62
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_27495",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The interplay of energy transformations, enzyme kinetics, diffusion principles, and fluid dynamics in biological systems, analyzed through physics and thermodynamics",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy transformation during glycolysis relate to the principles of thermodynamics?",
+        "answer": "Chemical energy in glucose is converted to ATP and heat, increasing entropy",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "physics": 0.44,
+          "biology": 0.56
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the role of enzymes in lowering activation energy during glycolysis relate to the concept of work and energy conservation in physics?",
+        "answer": "Enzymes reduce energy expenditure, optimizing energy use like physical systems",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "physics": 0.44,
+          "biology": 0.56
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the kinetic energy of substrate molecules in glycolysis relate to enzyme efficiency and temperature-dependent reaction rates?",
+        "answer": "Higher kinetic energy increases enzyme-substrate collisions, enhancing reaction rates with temperature",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the relationship between the diffusion rate of oxygen in lung alveoli and the partial pressure gradient, considering Fick's law and respiratory membrane biology?",
+        "answer": "Diffusion rate increases with higher oxygen partial pressure gradient",
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "physics": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.4
+      },
+      {
+        "turn": 5,
+        "prompt": "Blood flows slower in capillaries, allowing more time for oxygen to diffuse across their walls. How does this relate to lower blood pressure?",
+        "answer": "Slower capillary flow reduces pressure, enhancing efficient oxygen exchange",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "physics": 0.38,
+          "biology": 0.62
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_73721",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The interplay between biological structures and physical principles in energy transfer, gradient formation, and ATP synthesis within chloroplasts and mitochondria",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do the light-dependent reactions in photosynthesis rely on the principles of energy transfer studied in physics?",
+        "answer": "Light-dependent reactions convert solar energy into chemical energy via electron transfer",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the efficiency of ATP synthesis in chloroplasts depend on both the biological structure of thylakoid membranes and the physical principles of proton gradient formation?",
+        "answer": "Thylakoid membrane structure facilitates proton gradient creation, optimizing ATP synthesis",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the thylakoid membrane's selective permeability, combined with the activity of ATP synthase and proton pumps, establish and sustain the electrochemical gradient necessary for efficient ATP synthesis during photophosphorylation?",
+        "answer": "Proton pumps create a proton gradient; ATP synthase uses it to produce ATP",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "physics": 0.28,
+          "biology": 0.72
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the diffusion of protons across the thylakoid membrane, driven by electrochemical gradients, demonstrate principles of both osmosis (biology) and electrical potential energy (physics)?",
+        "answer": "Proton diffusion shows osmosis in solute movement and physics in energy conversion",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the energy conversion efficiency in chloroplasts depend on both the biological arrangement of photosystems and the physical principles of light absorption and electron excitation?",
+        "answer": "Spatial arrangement maximizes light capture and electron transfer efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the wavelength of light absorbed by chlorophyll (biology) affect the kinetic energy of emitted electrons (physics)?",
+        "answer": "Shorter wavelengths increase the kinetic energy of emitted electrons",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "physics": 0.61,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the rate of ATP synthesis in mitochondria depend on both the biological structure of the ATP synthase enzyme and the physical principles of proton flow and torque generation?",
+        "answer": "Proton gradient drives ATP synthase rotation, synthesizing ATP efficiently",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the viscosity of the mitochondrial matrix (biology) affect the rotational speed of ATP synthase (physics) during oxidative phosphorylation?",
+        "answer": "Higher viscosity slows ATP synthase's rotational speed",
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "physics": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the elasticity of the mitochondrial membrane (biology) influence the resonant frequency of proton movement (physics) during ATP synthesis?",
+        "answer": "Elasticity affects membrane vibration, potentially altering proton flow speed and frequency",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 10,
+        "prompt": "How does the diffusion rate of protons (biology) through the mitochondrial membrane affect the electromagnetic field strength (physics) generated during ATP synthesis?",
+        "answer": "Proton diffusion does not directly affect electromagnetic field strength",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_52391",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The scenario explores the interconnected principles of energy transfer and transformation in biological and physical systems, focusing on photosynthesis, cellular respiration, muscle function, and atomic energy transitions",
+    "num_turns": 6,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do the light-dependent reactions in photosynthesis relate to the nuclear reactions in stars that produce light energy? A. Both involve chemical bonds breaking B. Both convert mass into energy C. Both use thermal energy for reactions D. Both emit photons as a result?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "physics": 0.61,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the energy transfer in chlorophyll during photosynthesis compare to the energy levels of electrons in a hydrogen atom? A. Both involve quantized energy levels B. Both release gamma radiation C. Both depend on thermal conductivity D. Both require external magnetic fields?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "physics": 0.57,
+          "biology": 0.43
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the wavelength of light absorbed by chlorophyll compare to the energy transitions in a hydrogen atom's electron orbitals? A. Both depend on Planck’s constant B. Both involve visible light only C. Both are determined by thermal expansion D. Both require gravitational force?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "physics": 0.69,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.62,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.35 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the role of ATP synthase in cellular respiration relate to the principles of electromagnetism? A. Both involve proton gradients B. Both rely on photon emission C. Both require magnetic field alignment D. Both depend on thermal radiation?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "physics": 0.41,
+          "biology": 0.59
+        },
+        "theme_consistency_score": 0.47
+      },
+      {
+        "turn": 5,
+        "prompt": "Muscle contraction depends on the sliding filament theory and ATP hydrolysis. Which option explains this relationship? A. Both involve elastic energy B. Both use action potentials C. Both require ATP D. Both follow Newton’s laws?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "physics": 0.27,
+          "biology": 0.73
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the conservation of energy principle apply to ATP usage in muscle contractions? A. ATP converts thermal energy B. ATP stores kinetic energy C. ATP releases chemical energy D. ATP generates electromagnetic energy?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "physics": 0.41,
+          "biology": 0.59
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_35836",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The scenario explores the biological and physical processes linking sunlight energy, photosynthesis, light absorption, quantum mechanics, nutrient transport, gas exchange, and ATP synthesis in plants",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy from sunlight, emitted as electromagnetic radiation, ultimately become usable by animals through biological processes?",
+        "answer": "Photosynthesis converts light to chemical energy, obtained by animals through consumption",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "physics": 0.37,
+          "biology": 0.63
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the wavelength of light affect the rate of photosynthesis in plants, and what physical principles determine light absorption by chlorophyll?",
+        "answer": "Blue and red light maximize photosynthesis; chlorophyll absorption peaks determine light utilization",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the energy transfer from photons to electrons in chlorophyll during photosynthesis depend on light wavelength, and what role do quantum mechanics and biochemical pathways play in optimizing this process?",
+        "answer": "Specific wavelengths excite electrons; quantum mechanics and biochemical pathways optimize energy capture and transfer",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "Analyzing the interplay between thermal dynamics and biological transport, how does increased kinetic energy of water molecules in xylem vessels influence nutrient translocation via changes in viscosity, hydrogen bond stability, and capillary action efficiency?",
+        "answer": "Higher kinetic energy reduces viscosity and weakens hydrogen bonds, enhancing nutrient translocation",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "physics": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.47
+      },
+      {
+        "turn": 5,
+        "prompt": "Explain how the interplay between the partial pressure gradient driving gas diffusion and the biochemical demand for CO₂ during the Calvin cycle influences stomatal conductance under varying environmental conditions such as light intensity and humidity levels?",
+        "answer": "Stomata balance photosynthetic CO₂ demand with water loss, responding to light and humidity",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "physics": 0.32,
+          "biology": 0.68
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between photon energy absorption in chlorophyll and the quantum yield of photosynthesis influence the rate of ATP synthesis under varying light wavelengths and intensities? A. Increases linearly with photon energy B. Decreases due to saturation effects C. Depends on wavelength-specific excitation D. Remains constant regardless of light conditions?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "physics": 0.41,
+          "biology": 0.59
+        },
+        "theme_consistency_score": 0.49
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_49687",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The interplay between light absorption, electron excitation, and energy transfer in photosynthesis, analyzed through quantum mechanics, thermodynamics, and biological efficiency",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy from sunlight, emitted as electromagnetic radiation, ultimately become usable by animals through biological processes?",
+        "answer": "Sunlight drives photosynthesis, producing glucose that animals consume for energy",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "physics": 0.37,
+          "biology": 0.63
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the absorption of light by chlorophyll in photosynthesis relate to the principles of wave-particle duality in electromagnetic radiation?",
+        "answer": "Chlorophyll absorbs light photons, demonstrating light's particle-like properties",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "physics": 0.61,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the relationship between the wavelength of light absorbed by chlorophyll and the energy levels of electrons, based on quantum mechanics principles?",
+        "answer": "The wavelength's energy must match the discrete energy jump of an electron",
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "physics": 0.64,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.64,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.26 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the energy transfer from photons to electrons in chlorophyll affect the kinetic energy of molecules during photosynthesis?",
+        "answer": "Photons excite electrons, increasing potential energy, not kinetic energy",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the efficiency of ATP production in chloroplasts relate to the conservation of energy as described by the laws of thermodynamics?",
+        "answer": "ATP production in chloroplasts exemplifies the second law of thermodynamics",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "physics": 0.44,
+          "biology": 0.56
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the refractive index of chloroplast membranes affect the efficiency of light absorption and subsequent electron excitation during photosynthesis?",
+        "answer": "It scatters light, increasing the photon's path length and absorption probability",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "physics": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the quantum mechanical behavior of electrons in chlorophyll molecules influence the rate of photosynthesis under varying light intensities and wavelengths?",
+        "answer": "Electron excitation optimizes absorption, enhancing photosynthesis efficiency with suitable light wavelengths",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_75663",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The scenario explores how sunlight's properties, including angle, intensity, refraction, and spectral shifts, influence photosynthesis efficiency in plants, focusing on chlorophyll absorption and environmental interactions",
+    "num_turns": 5,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do animals primarily use electromagnetic radiation emitted by the sun for energy?",
+        "answer": "They consume organisms that captured solar energy through photosynthesis",
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "physics": 0.41,
+          "biology": 0.59
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the angle of sunlight affect photosynthesis efficiency in plants, considering both light intensity and leaf physiology?",
+        "answer": "Optimal angles increase light capture, enhancing photosynthesis efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "physics": 0.35,
+          "biology": 0.65
+        },
+        "theme_consistency_score": 0.48
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the angle of sunlight alter the rate of photosynthesis in plants, considering both the biological efficiency of chlorophyll absorption and the physical principles of light intensity and wavelength distribution?",
+        "answer": "Higher angles increase light intensity, boosting photosynthesis efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between light refraction in water and chlorophyll absorption spectra affect photosynthesis efficiency at varying depths?",
+        "answer": "Light refraction reduces light intensity and alters wavelengths, decreasing photosynthesis with depth",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "physics": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the Doppler effect alter the perceived light spectrum for chlorophyll absorption in moving aquatic plants, and what biological impact does this have on photosynthesis efficiency?",
+        "answer": "The Doppler effect is negligible and has no impact on photosynthesis",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "physics": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_14448",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The scenario explores ATP movement across cell membranes, examining energy transformations, electrochemical gradients, membrane permeability, and the impact of temperature on molecular transport",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy transformation during glycolysis relate to the principles of thermodynamics?",
+        "answer": "Glycolysis converts chemical energy to ATP, releasing free energy and increasing entropy",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does ATP move across a cell membrane?",
+        "answer": "Via specific protein channels and transporters",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "physics": 0.24,
+          "biology": 0.76
+        },
+        "theme_consistency_score": 0.44
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does the electrochemical gradient play in moving ATP across a cell membrane?",
+        "answer": "It powers the export of ATP from the mitochondrial matrix in exchange for ADP",
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "physics": 0.28,
+          "biology": 0.72
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does ATP move through a membrane based on molecule energy and the membrane's ability to control passage?",
+        "answer": "ATP requires transport proteins to cross membranes",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "physics": 0.44,
+          "biology": 0.56
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does increasing temperature affect the movement of ATP across a membrane?",
+        "answer": "The rate of transport increases due to higher kinetic energy",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "physics": 0.32,
+          "biology": 0.68
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How does temperature affect the movement of ATP across a cell membrane?",
+        "answer": "Higher temperatures increase the rate of protein-mediated ATP transport",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "physics": 0.32,
+          "biology": 0.68
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 7,
+        "prompt": "How does temperature affect the movement of ATP molecules across a cell membrane?",
+        "answer": "Higher temperatures increase membrane fluidity, enhancing ATP transport",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "physics": 0.32,
+          "biology": 0.68
+        },
+        "theme_consistency_score": 0.93
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_74297",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The interplay of energy conversion, transfer, and utilization in biological systems, connecting photosynthesis, respiration, molecular kinetics, thermodynamics, fluid dynamics, enzyme activity, and mechanical work",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do the light-dependent reactions in photosynthesis demonstrate the principle of energy conversion, and what role does nuclear fusion in stars play in providing the necessary energy? A. Photosynthesis converts thermal energy; nuclear fusion generates light B. Photosynthesis converts chemical energy; nuclear fusion generates heat C. Photosynthesis converts light energy into chemical energy; nuclear fusion produces light energy D. Photosynthesis converts light energy into thermal energy; nuclear fusion?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the efficiency of energy transfer in chlorophyll's electron transport chain relate to the quantized energy levels of photons, and what biological adaptations maximize this process? A. Chlorophyll uses thermal energy; no biological adaptations exist B. Chlorophyll absorbs continuous energy; adaptations include reduced pigment density C. Chlorophyll absorbs quantized energy; adaptations include optimized pigment arrangement D. Chlorophyll reflects all energy; adaptations focus on heat dissipation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the diffusion of gases in the alveoli during respiration depend on both partial pressure gradients and molecular kinetic energy?",
+        "answer": "Gases diffuse from higher to lower partial pressures, driven by kinetic energy",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.41
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the rate of ATP synthesis in mitochondria depend on both the proton gradient's potential energy and the principles of thermodynamics governing energy conversion?",
+        "answer": "ATP synthesis increases with stronger proton gradient and efficient energy conversion",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the viscosity of blood affect the rate of oxygen diffusion across capillary walls, considering both hemoglobin's affinity for oxygen and fluid dynamics principles?",
+        "answer": "Higher viscosity slows oxygen diffusion, reducing hemoglobin oxygen saturation",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "physics": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 6,
+        "prompt": "How does temperature affect enzyme activity in muscle cells?",
+        "answer": "Higher temperatures increase activity to an optimum, then cause denaturation",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "physics": 0.28,
+          "biology": 0.72
+        },
+        "theme_consistency_score": 0.48
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the kinetic energy of a contracting muscle fiber depend on both the elasticity of the sarcomere's protein structures and the principles of mechanical work?",
+        "answer": "Elasticity allows efficient force transmission and energy storage during work",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.52
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_91002",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The interplay between biological processes and physical principles, focusing on energy transformations, ion movement, and electrical signal transmission in cellular systems",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy transformation in glycolysis relate to the principles of thermodynamics?",
+        "answer": "Chemical energy in glucose is converted to ATP and heat, increasing entropy",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "physics": 0.44,
+          "biology": 0.56
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the role of enzymes in lowering activation energy during glycolysis relate to the concept of work and energy conservation in physics? A. Enzymes increase thermal energy, violating energy conservation B. Enzymes reduce required energy input, aligning with energy efficiency principles C. Enzymes convert kinetic energy into potential energy directly D. Enzymes store energy as mass according to E=mc²?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the diffusion of ions through a cell membrane illustrate both the biological principle of homeostasis and the physical concept of electrochemical gradients driving current flow?",
+        "answer": "Ion diffusion maintains internal balance and drives electrical signals across membranes",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the relationship between the capacitance of a cell membrane and the rate of ion transport during an action potential, considering both the physical properties of the membrane and the biological role of ion channels?",
+        "answer": "Higher capacitance slows the rate of membrane potential change caused by ion transport",
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does the refractory period play in slowing down electrical signal transmission in neurons?",
+        "answer": "It prevents immediate reactivation, ensuring controlled signal propagation",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "physics": 0.28,
+          "biology": 0.72
+        },
+        "theme_consistency_score": 0.52
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_57275",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The scenario explores the integration of biological processes with physical principles, focusing on energy transformations, molecular mechanisms, and physiological functions in cellular and systemic contexts",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy transformation during glycolysis relate to the principles of thermodynamics?",
+        "answer": "Glycolysis converts chemical energy into ATP and heat, increasing entropy",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the proton gradient across the mitochondrial membrane demonstrate both biological ion transport and principles of electrical potential energy? A. It reflects active transport only B. It involves diffusion and kinetic energy C. It combines ion transport with electrical potential energy conversion D. It relies solely on enzyme activity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "physics": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the diffusion of oxygen across alveolar membranes demonstrate both biological gas exchange principles and Fick's law of diffusion? A. It relies solely on partial pressure differences B. It involves membrane permeability and molecular diffusion rates C. It depends only on enzyme activity D. It is unrelated to surface area?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "physics": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 4,
+        "prompt": "Myosin helps muscles contract by using energy from ATP and acting like a molecular motor. Which option best describes this? A. Only ATP hydrolysis B. Molecular motor activity C. Only calcium ions D. No mechanical stress",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "domain_weights": {
+          "physics": 0.31,
+          "biology": 0.69
+        },
+        "theme_consistency_score": 0.48
+      },
+      {
+        "turn": 5,
+        "prompt": "What role do ATP and calcium ions play in muscle contraction? A. ATP only B. Calcium ions only C. Both ATP and calcium ions D. Neither is involved?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "physics": 0.13,
+          "biology": 0.87
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "What role does a neuron's membrane resistance play in how fast an action potential travels?",
+        "answer": "Higher membrane resistance increases action potential propagation speed",
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "physics": 0.38,
+          "biology": 0.62
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 7,
+        "prompt": "When a muscle contracts, what happens to the total energy according to the conservation of energy principle?",
+        "answer": "Energy is converted from chemical to mechanical and heat",
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "physics": 0.61,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 0.48
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_83921",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The interplay between quantum mechanics and energy transfer efficiency in photosynthesis, compared to stellar nuclear reactions, focusing on electron excitation, photon interactions, and biological optimization",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do the light-dependent reactions in photosynthesis relate to the nuclear reactions in stars in terms of energy conversion?",
+        "answer": "Photosynthesis converts light energy from stellar nuclear fusion into chemical energy",
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "physics": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the energy transfer efficiency in chloroplasts during photosynthesis compare to energy transfer in a star's fusion reactions, and what biological structures optimize this process?",
+        "answer": "Energy transfer in chloroplasts is highly efficient (up to 95%) due to optimized structures like thylakoids and light-harvesting complexes, while stellar fusion efficiency is lower (~0.7%) as it depends on quantum tunneling and temperature-pressure conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "physics": 0.44,
+          "biology": 0.56
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How do the quantum mechanical properties of electrons in chlorophyll molecules enhance energy transfer efficiency compared to photon interactions in stellar fusion processes?",
+        "answer": "Electrons in chlorophyll utilize quantum coherence for more efficient energy transfer",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "physics": 0.71,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the role of photon momentum in the excitation of chlorophyll electrons, and how does this compare to momentum transfer in Compton scattering?",
+        "answer": "Photon momentum is negligible for chlorophyll excitation but significant for Compton scattering",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "physics": 0.72,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the relationship between the energy transfer efficiency in chlorophyll's electron transport chain and the principles of quantum superposition and resonance energy transfer?",
+        "answer": "Quantum superposition and resonance enhance chlorophyll's energy transfer efficiency",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "physics": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between quantum decoherence in chlorophyll's excited states (physics) and enzymatic regulation of electron flow in photosynthesis (biology) affect the overall efficiency of light-to-chemical energy conversion?",
+        "answer": "Quantum decoherence reduces efficiency; enzymatic control optimizes electron transfer",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "physics": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_41058",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The relationship between ATP energy storage and release in muscle contraction, connecting biological processes to physical principles like thermodynamics and elasticity",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "ATP molecules store energy used in glycolysis similar to how a spring stores energy when compressed?",
+        "answer": "Yes, the high-energy phosphate bonds store potential energy",
+        "task_type": "factual",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "physics": 0.37,
+          "biology": 0.63
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 2,
+        "prompt": "ATP hydrolysis in muscle contraction releases energy. Which is true? A. It converts stored energy into motion B. It releases energy as light C. It stores more energy than a spring D. It breaks energy conservation laws?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "domain_weights": {
+          "physics": 0.41,
+          "biology": 0.59
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the elasticity of muscle fibers during contraction relate to the storage and release of energy in both biological and physical systems?",
+        "answer": "Muscle elasticity allows energy storage during stretching and release during contraction",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.61,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.36 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the energy stored in ATP during muscle contraction (biology) relate to the principles of thermodynamics (physics) when considering heat production and force generation?",
+        "answer": "ATP's inefficient conversion to mechanical force generates heat, following thermodynamic laws",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.71,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.30 > 0.25"
+        ]
+      },
+      {
+        "turn": 5,
+        "prompt": "Muscle fibers use ATP to produce energy during exercise. How does this process help muscles work efficiently?",
+        "answer": "ATP provides the direct energy for muscle contraction and relaxation",
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "physics": 0.23,
+          "biology": 0.77
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_physics_96731",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      11
+    ],
+    "topic_description": "The interplay between light energy, chlorophyll properties, and photosynthetic efficiency, exploring photon absorption, energy transfer, and biological processes in carbon fixation",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do the light-dependent reactions in photosynthesis rely on the principles of energy transfer found in both electromagnetic radiation and chemical bonds?",
+        "answer": "Light-dependent reactions convert solar energy into chemical energy via ATP and NADPH",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "physics": 0.44,
+          "biology": 0.56
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the absorption spectrum of chlorophyll illustrate the interplay between photon energy (physics) and the efficiency of photosynthetic electron transport (biology)?",
+        "answer": "Chlorophyll absorbs specific photon energies, optimizing photosynthetic electron transport efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How does light intensity affect the rate of carbon fixation in photosynthesis?",
+        "answer": "Carbon fixation rate increases with light intensity to a saturation point",
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "physics": 0.25,
+          "biology": 0.75
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the energy transfer from photons to chlorophyll molecules depend on the wavelength and intensity of light, and what role does quantum efficiency play in this process? A. Quantum efficiency decreases with longer wavelengths B. Intensity overrides wavelength effects C. Optimal wavelength maximizes energy transfer D. Wavelength and intensity are independent factors?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "physics": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the refractive index of chloroplast membranes influence photon energy transfer efficiency during photosynthesis?",
+        "answer": "Higher refractive index enhances light capture, improving energy transfer efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "physics": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

@@ -1,0 +1,856 @@
+[
+  {
+    "scenario_id": "physics_44875",
+    "is_cross_domain": false,
+    "domain": "physics",
+    "domain_id": 11,
+    "topic_description": "The scenario explores the immense density of neutron stars, focusing on factors like gravitational collapse, neutron degeneracy pressure, and their role in determining stability, mass limits, and resistance to collapse",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.222,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which celestial object listed below has the greatest density? A. a planet B. a comet C. a nebula D. a neutron star?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the primary factor that determines the density of a neutron star compared to celestial objects?",
+        "answer": "Neutron degeneracy pressure",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What primarily determines the density of a neutron star compared to celestial objects? A. its mass B. its temperature C. its size D. its composition?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What primarily causes the immense density of a neutron star compared to celestial objects? A. gravitational collapse B. nuclear fusion C. electromagnetic force D. thermal expansion?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What primarily determines the stability of a neutron star's density under extreme gravitational forces? A. neutron degeneracy pressure B. thermal radiation C. magnetic field strength D. rotational velocity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.53,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What primarily prevents a neutron star from collapsing further under its own gravity? A. neutron degeneracy pressure B. thermal radiation C. magnetic field strength D. rotational velocity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What primarily limits the maximum mass of a stable neutron star? A. gravitational collapse B. neutron degeneracy pressure C. magnetic field strength D. rotational velocity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What primarily determines the minimum mass of a neutron star? A. gravitational collapse B. neutron degeneracy pressure C. magnetic field strength D. rotational velocity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.53,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "What primarily determines the stability of a neutron star against gravitational collapse? A. neutron degeneracy pressure B. thermal radiation C. magnetic field strength D. rotational velocity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.79,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 10,
+        "prompt": "What primarily determines the upper limit of a neutron star's mass? A. gravitational collapse B. neutron degeneracy pressure C. magnetic field strength D. rotational velocity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "physics_10972",
+    "is_cross_domain": false,
+    "domain": "physics",
+    "domain_id": 11,
+    "topic_description": "Conservation of momentum and other quantities in perfectly inelastic collisions, focusing on what remains constant despite reductions in kinetic energy",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "A perfectly inelastic collision reduces internal kinetic energy to the minimum it can have while still conserving what?",
+        "answer": "momentum",
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What quantity is conserved in a perfectly inelastic collision despite the reduction in kinetic energy?",
+        "answer": "momentum",
+        "task_type": "factual",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What quantity remains unchanged in a perfectly inelastic collision despite kinetic energy reduction?",
+        "answer": "momentum",
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.81,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What quantity is still conserved in a system after a perfectly inelastic collision?",
+        "answer": "momentum",
+        "task_type": "factual",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What quantity, besides momentum, is conserved in a system undergoing a perfectly inelastic collision?",
+        "answer": "Total energy",
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.52,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What quantity, than momentum, is still conserved in a system undergoing reduction of kinetic energy?",
+        "answer": "Total energy",
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.67,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What quantity remains constant when kinetic energy is reduced in an inelastic collision?",
+        "answer": "momentum",
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What quantity, than momentum, is still conserved when kinetic energy decreases in an inelastic collision?",
+        "answer": "Total energy",
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.75,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "What quantity remains constant when energy is reduced in a closed system?",
+        "answer": "total energy",
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "physics_18717",
+    "is_cross_domain": false,
+    "domain": "physics",
+    "domain_id": 11,
+    "topic_description": "The relationship between wave energy and amplitude squared, including its description, proportionality, and expression in simple terms and units",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "For most waves, energy is proportional to what, a term that describes the height of the wave?",
+        "answer": "amplitude",
+        "task_type": "factual",
+        "difficulty": 0.22,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What term describes the energy transfer in waves proportional to amplitude squared?",
+        "answer": "intensity",
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.52,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What term describes the relationship between wave energy and amplitude squared?",
+        "answer": "Directly proportional",
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What term describes the proportional relationship between wave energy and amplitude squared?",
+        "answer": "energy proportionality",
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.97,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What term describes the proportional relationship between wave energy and amplitude squared in simpler terms?",
+        "answer": "energy proportionality",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What term describes the effect of amplitude on wave energy in simple terms?",
+        "answer": "amplitude-energy relationship",
+        "task_type": "factual",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.55,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What term describes the proportional relationship between wave energy and amplitude squared in terms of units?",
+        "answer": "Wave intensity",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "physics_81332",
+    "is_cross_domain": false,
+    "domain": "physics",
+    "domain_id": 11,
+    "topic_description": "The scenario explores the relationships between mass, velocity, momentum, force, energy, and stopping dynamics in moving objects, focusing on how these factors interrelate to determine stopping requirements",
+    "num_turns": 10,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which of the following has the least momentum? A. a 0.5 kg mass with a 1000 m/s velocity B. a 1 kg mass with a 100 m/s velocity C. a 10 kg mass with an 11 m/s velocity D. a 100 kg mass with a 2 m/s velocity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which object would require the least force to stop, given their momentum values? A. a 0.5 kg mass with a 1000 m/s velocity B. a 1 kg mass with a 100 m/s velocity C. a 10 kg mass with an 11 m/s velocity D. a 100 kg mass with a 2 m/s velocity?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the relationship between an object's mass and the force required to stop it? A. directly proportional B. inversely proportional C. no relation D. depends on velocity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the effect of an object's velocity on the force required to stop it? A. increases force B. decreases force C. no effect D. depends on mass?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.63,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the least force required to stop an object with a given mass and velocity? A. depends on mass only B. depends on velocity only C. depends on both D. independent of both?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What factor primarily determines the stopping distance of an object? A. mass B. velocity C. friction D. gravity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What primarily affects the time required to stop a moving object? A. mass B. velocity C. friction D. gravity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What primarily determines the least force needed to stop a moving object? A. mass only B. velocity only C. both mass and velocity D. neither mass nor velocity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.52,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "What primarily determines the energy required to stop a moving object? A. mass B. velocity C. friction D. gravity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.75,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 10,
+        "prompt": "What primarily determines the least time required to stop a moving object? A. mass B. velocity C. friction D. gravity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "physics_56104",
+    "is_cross_domain": false,
+    "domain": "physics",
+    "domain_id": 11,
+    "topic_description": "The scenario explores fundamental physics concepts, focusing on gravity, mass, weight, density, and volume, and their interrelationships in describing object interactions and properties",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What is the term for the force that acts between every object and causes them to attract each ? A. weight B. magnetism C. pheromones D. gravity?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.19,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What term describes the attraction between objects with mass? A. weight B. magnetism C. pheromones D. gravity?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.15,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What term describes the force that acts between objects with mass and causes them to attract each ? A. weight B. magnetism C. pheromones D. gravity?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.16,
+        "theme_consistency_score": 0.95,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What term describes the effect of gravity on an object's weight? A. mass B. density C. volume D. force?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What term describes the measure of how much mass is contained in a given volume? A. weight B. density C. volume D. force?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What term describes the amount of space an object occupies? A. mass B. volume C. density D. weight?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.15,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "physics_94042",
+    "is_cross_domain": false,
+    "domain": "physics",
+    "domain_id": 11,
+    "topic_description": "This scenario explores the fundamental concepts and terminology of periodic motion, including key terms like period, frequency, amplitude, and equilibrium position",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Objects in motion that return to the same position after a fixed period of time are said to be in what type of motion?",
+        "answer": "Periodic motion",
+        "task_type": "factual",
+        "difficulty": 0.2,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What term describes the time it takes for an object in periodic motion to complete one full cycle?",
+        "answer": "Period",
+        "task_type": "factual",
+        "difficulty": 0.15,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What term describes the number of cycles an object in periodic motion completes in one second?",
+        "answer": "Frequency",
+        "task_type": "factual",
+        "difficulty": 0.16,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What term describes the maximum displacement of an object in periodic motion from its equilibrium position?",
+        "answer": "Amplitude",
+        "task_type": "factual",
+        "difficulty": 0.21,
+        "theme_consistency_score": 0.62,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What term describes the point where an object in periodic motion has zero displacement?",
+        "answer": "Equilibrium position",
+        "task_type": "factual",
+        "difficulty": 0.2,
+        "theme_consistency_score": 0.57,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What term describes the number of cycles an object in periodic motion completes per second?",
+        "answer": "Frequency",
+        "task_type": "factual",
+        "difficulty": 0.17,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What term describes the maximum displacement of an object in periodic motion?",
+        "answer": "Amplitude",
+        "task_type": "factual",
+        "difficulty": 0.19,
+        "theme_consistency_score": 0.57,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What term describes the time it takes for an object in periodic motion to return to its starting position?",
+        "answer": "Period",
+        "task_type": "factual",
+        "difficulty": 0.2,
+        "theme_consistency_score": 0.55,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "physics_21114",
+    "is_cross_domain": false,
+    "domain": "physics",
+    "domain_id": 11,
+    "topic_description": "Factors influencing a sailboat's motion, speed, and stability in varying wind, water current, and design conditions",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What is the primary reason the boat moves northeast instead of directly north? A. wind direction B. water resistance C. sail angle D. motor propulsion?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What primarily determines the boat's northeast motion despite the river flowing north? A. wind speed B. current strength C. sail orientation D. hull design?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What primarily affects the boat's speed while moving northeast? A. wind speed B. water current C. sail size D. hull shape?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What primarily influences the boat's direction when the sail is adjusted? A. wind speed B. water current C. sail angle D. hull design?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.26,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What primarily determines the boat's resistance to changing direction in flowing water? A. water viscosity B. hull shape C. wind speed D. sail tension?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What primarily determines the boat's speed when the wind speed decreases? A. water current B. sail size C. hull shape D. rudder angle?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What primarily affects the boat's stability when the water current changes direction? A. sail angle B. hull design C. rudder position D. wind speed?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.58,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What primarily determines the boat's turning ease in still water? A. rudder size B. hull shape C. wind speed D. water viscosity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "What primarily affects the boat's speed in still water? A. rudder angle B. sail size C. water viscosity D. hull shape?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.75,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "physics_99557",
+    "is_cross_domain": false,
+    "domain": "physics",
+    "domain_id": 11,
+    "topic_description": "A comparison of the properties and behaviors of x-ray waves and sound waves, focusing on their similarities in propagation, energy transfer, interference, refraction, and absorption",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which of the following is a similarity 20 between x-ray waves and sound waves?",
+        "answer": "both exhibit wave properties",
+        "task_type": "reasoning",
+        "difficulty": 0.35,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What property do x-ray waves and sound waves share regarding their ability to travel through a vacuum?",
+        "answer": "Neither can travel through a vacuum",
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What do x-ray waves and sound waves have in common regarding their need for a medium to propagate? A. Both require a medium B. Neither requires a medium C. Only sound waves require a medium D. Only x-ray waves require a medium?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.59,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What do x-ray waves and sound waves have in common regarding their ability to transfer energy?",
+        "answer": "both transfer energy through oscillations",
+        "task_type": "reasoning",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.73,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What do x-ray waves and sound waves have in common regarding their ability to exhibit interference patterns? A. Both exhibit interference B. Neither exhibits interference C. Only sound waves exhibit interference D. Only x-ray waves exhibit interference?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.92,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What do x-ray waves and sound waves have in common regarding their ability to be refracted? A. Both can be refracted B. Neither can be refracted C. Only sound waves can be refracted D. Only x-ray waves can be refracted?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What do x-ray waves and sound waves have in common regarding their ability to be absorbed? A. Both can be absorbed B. Neither can be absorbed C. Only sound waves can be absorbed D. Only x-ray waves can be absorbed?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "physics": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

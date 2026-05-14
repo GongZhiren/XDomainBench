@@ -1,0 +1,2891 @@
+[
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_53386",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The enduring impact of the Stamp Act on colonial trade, social structures, financial systems, and economic theories, and its legacy in shaping modern policies and societal dynamics",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the Stamp Act’s disruption of colonial economies (history) affect social mobility (sociology), financial institutions (finance), and long-term economic theories (economics)?",
+        "answer": [
+          "Stifled economic growth, hindered development of financial institutions",
+          "Colonial economic strain hindered social mobility, weakened financial systems, and shaped laissez-faire theories"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.24,
+          "economics": 0.2,
+          "finance": 0.26,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Stamp Act’s disruption of colonial trade (history) influence economic policies (economics), alter financial systems (finance), and reshape social class dynamics (sociology)?",
+        "answer": [
+          "Increased smuggling, hindered colonial businesses, and financial unrest",
+          "Colonial trade disruption reshaped policies, finances, and class dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "history": 0.31,
+          "economics": 0.25,
+          "finance": 0.26,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the Stamp Act’s economic impact (history) alter financial practices (finance), influence social structures (sociology), and reshape trade theories (economics)?",
+        "answer": [
+          "Increased taxation scrutiny, shifted investment strategies, and altered trade policies",
+          "Stamp Act spurred boycotts, shifted wealth, reshaped class dynamics, and redefined trade theories"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.18,
+          "economics": 0.23,
+          "finance": 0.35,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the Stamp Act’s disruption of colonial economies (history) influence social hierarchies (sociology), financial innovations (finance), and economic theories (economics)?",
+        "answer": [
+          "Increased reliance on local financial solutions and barter systems",
+          "Colonial unrest spurred financial tools, shifted hierarchies, and shaped economic thought"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "history": 0.34,
+          "economics": 0.16,
+          "finance": 0.24,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the Stamp Act’s legacy (history) influence modern financial systems (finance), economic theories (economics), and social class dynamics (sociology)?",
+        "answer": [
+          "Influenced tax resistance movements, shaping modern fiscal policies",
+          "Stamp Act's legacy shaped modern finance, economic theories, and class dynamics through historical tax resistance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "history": 0.31,
+          "economics": 0.28,
+          "finance": 0.15,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_83383",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The interplay between the 1929 stock market crash, societal trust, economic policies, and financial reforms in shaping long-term market resilience, stability, and evolution over historical decades",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did post-1929 economic reforms (economics) and shifting societal trust (sociology) influence financial market regulations (finance) over historical recovery periods (history)?",
+        "answer": [
+          "Increased regulations and oversight, driven by decreased public trust",
+          "Regulations strengthened as trust rebuilt economies historically"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "history": 0.27,
+          "economics": 0.29,
+          "finance": 0.3,
+          "sociology": 0.14
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 2,
+        "prompt": "How did post-1929 economic policies (economics) and societal trust shifts (sociology) influence financial market evolution (finance) over historical decades?",
+        "answer": [
+          "New Deal reforms stabilized markets; declining trust increased regulatory scrutiny",
+          "Trust shifts reshaped markets post-1929"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "history": 0.22,
+          "economics": 0.23,
+          "finance": 0.27,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 3,
+        "prompt": "What historical event post-1929 most significantly influenced financial reforms, societal trust shifts, and economic policies?",
+        "answer": [
+          "The 2008 Global Financial Crisis",
+          "The Great Depression spurred financial reforms, societal trust shifts, and economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "history": 0.35,
+          "economics": 0.25,
+          "finance": 0.19,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "What historical financial reform post-1929 most significantly impacted societal trust and economic stability?",
+        "answer": [
+          "Glass-Steagall Act of 1933 restored public confidence in banking",
+          "The Glass-Steagall Act restored trust and stabilized economies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.32,
+          "economics": 0.18,
+          "finance": 0.19,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_11117",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The impact of 1980s financial restrictions on Hezbollah, examining their influence on sociopolitical dynamics, economic strategies, and historical parallels to colonial legacies and resilience",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the economic sanctions imposed on Hezbollah in the 1980s reflect broader sociopolitical tensions and historical precedents of colonial taxation policies? A. By targeting internal taxes to suppress dissent B. By mirroring Britain's Stamp Act enforcement",
+        "answer": "B",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.2,
+          "economics": 0.14,
+          "finance": 0.33,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did financial restrictions on Hezbollah in the 1980s influence sociopolitical dynamics, economic policies, and historical colonial parallels?",
+        "answer": [
+          "Increased Hezbollah's reliance on alternative funding, heightened regional tensions, and influenced anti-Western sentiment",
+          "Financial restrictions on Hezbollah in the 1980s fueled sociopolitical resistance, altered economic strategies, and echoed colonial dynamics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "history": 0.17,
+          "economics": 0.16,
+          "finance": 0.35,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How did financial restrictions on Hezbollah in the 1980s reshape sociopolitical structures, economic strategies, and historical colonial parallels?",
+        "answer": [
+          "Financial restrictions forced Hezbollah to diversify funding and strengthen local support networks",
+          "Financial curbs on Hezbollah altered sociopolitical dynamics, economic resilience, and echoed colonial resistance patterns"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.15,
+          "economics": 0.17,
+          "finance": 0.37,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How did financial restrictions on Hezbollah in the 1980s influence sociopolitical dynamics, economic strategies, and historical colonial parallels?",
+        "answer": [
+          "Strengthened Hezbollah's local support, shifted funding strategies, highlighted anti-colonial sentiments",
+          "Financial restrictions on Hezbollah in the 1980s strengthened sociopolitical cohesion, diversified economic strategies, and echoed colonial resistance dynamics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.14,
+          "economics": 0.22,
+          "finance": 0.35,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.93
+      },
+      {
+        "turn": 5,
+        "prompt": "How did financial restrictions on Hezbollah in the 1980s alter sociopolitical structures, economic resilience, and historical colonial legacies?",
+        "answer": [
+          "Financial restrictions increased Hezbollah's reliance on local support and alternative funding sources",
+          "Financial restrictions reshaped Hezbollah's sociopolitical influence, economic adaptability, and historical resistance narratives"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "history": 0.17,
+          "economics": 0.23,
+          "finance": 0.25,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.82
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_14917",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The long-term impacts of the 1929 stock market crash on Mississippi small towns, focusing on trust, economic resilience, cultural shifts, and policy-driven transformations over decades",
+    "num_turns": 3,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1929 crash's financial reforms influence Mississippi small-town social trust and economic resilience over decades?",
+        "answer": [
+          "Enhanced trust and resilience through improved banking regulations and economic policies",
+          "New Deal reforms boosted trust, stabilized economies, and reshaped small-town resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.31,
+          "economics": 0.18,
+          "finance": 0.27,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 2,
+        "prompt": "How did financial reforms post-1929 impact Mississippi towns' economic resilience and social trust over decades?",
+        "answer": [
+          "Improved economic stability, but mixed effects on social trust",
+          "Financial reforms post-1929 fostered economic resilience and rebuilt social trust in Mississippi towns through regulated banking, communal recovery efforts, sustained agricultural support, and lessons from the Great Depression"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "history": 0.36,
+          "economics": 0.18,
+          "finance": 0.16,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "How did post-1929 financial policies shape Mississippi towns' economic resilience, social trust, and cultural norms over decades?",
+        "answer": [
+          "New Deal policies fostered economic stability and community cohesion",
+          "New Deal programs rebuilt trust, diversified economies, and reshaped cultural norms in Mississippi towns"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.28,
+          "economics": 0.16,
+          "finance": 0.26,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.81
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_30273",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The impact of 19th-century British financial strategies in the opium trade on China’s economic policies, social structures, and global trade dynamics, analyzed through historical and sociological perspectives",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 19th-century opium trade, regulated by British economic policies, influence social structures in China, as criticized by Helen Hunt Jackson, and relate to Benjamin Franklin's views on taxation without representation? A. It caused widespread addiction and",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.2,
+          "economics": 0.3,
+          "finance": 0.27,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did British financial strategies in the 19th-century opium trade alter China's economic systems and social hierarchies, as viewed through historical and sociological lenses?",
+        "answer": [
+          "British opium trade weakened China's economy and destabilized social structures",
+          "British financial strategies in the 19th-century opium trade disrupted China's economy and social structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "history": 0.32,
+          "economics": 0.16,
+          "finance": 0.35,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How did British financial strategies in the opium trade impact China’s economic systems and social hierarchies?",
+        "answer": [
+          "Weakened China's economy, disrupted social structures, increased foreign dependency",
+          "British opium trade destabilized China's economy and social order"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "history": 0.26,
+          "economics": 0.39,
+          "finance": 0.18,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How did British financial strategies in the 19th-century opium trade reshape China’s economic policies, social hierarchies, and historical trade relationships?",
+        "answer": [
+          "Forced China to adopt Western economic models, destabilized traditional social structures",
+          "British opium trade finances disrupted China's economy, altered social structures, and reshaped global trade dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.24,
+          "economics": 0.31,
+          "finance": 0.29,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 5,
+        "prompt": "How did British financial strategies in the 19th-century opium trade influence China’s economic policies, social structures, and historical global trade dynamics?",
+        "answer": [
+          "British opium trade weakened China's economy, disrupted social order, and altered global trade dynamics",
+          "British opium trade finances disrupted China's economy, altered social hierarchies, and reshaped global trade dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "history": 0.26,
+          "economics": 0.22,
+          "finance": 0.25,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.85
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_38123",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The Napoleonic Wars' impact on Europe's financial systems, social hierarchies, economic policies, and leadership dynamics, shaping historical hostilities and prosperity",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "A. Increased prosperity across Europe B. Caused economic turmoil and hostility among nations C. Unified Europe under French leadership D. Stre",
+        "answer": "B",
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "history": 0.48,
+          "economics": 0.15,
+          "finance": 0.12,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Napoleonic Wars reshape financial systems, social hierarchies, and economic policies while influencing historical leadership dynamics across Europe?",
+        "answer": [
+          "Napoleonic Wars centralized state finances, restructured social classes, and influenced leadership styles",
+          "Napoleonic Wars reshaped Europe's finance, society, and leadership"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "history": 0.32,
+          "economics": 0.24,
+          "finance": 0.27,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the Napoleonic Wars influence leadership dynamics by altering financial systems, social hierarchies, and economic policies across Europe?",
+        "answer": [
+          "Napoleonic Wars centralized state power, reformed tax systems, and disrupted traditional economies",
+          "Napoleonic Wars reshaped Europe's financial systems, social hierarchies, and economic policies through military expansion, revolutionary ideals, and post-war treaties"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "history": 0.35,
+          "economics": 0.22,
+          "finance": 0.26,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the financial innovations of the Napoleonic era influence social structures, economic theories, and historical power dynamics across Europe?",
+        "answer": [
+          "Strengthened centralized states, influenced capitalist structures, reshaped economic policies",
+          "Napoleonic financial innovations reshaped European social hierarchies, economic thought, and power balances through centralized banking and legal reforms"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.31,
+          "economics": 0.22,
+          "finance": 0.29,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_36399",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The East India Company's economic exploitation of India post-1757 reshaped British social hierarchies, economic policies, and trade dynamics, influencing parliamentary reforms and historical power structures",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the East India Company's economic policies in India contribute to social unrest and influence British parliamentary reforms after the Treaty of Paris? A. By promoting free trade B. By exploiting local resources C. By establishing educational institutions D. By reducing military presence",
+        "answer": "B",
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "history": 0.2,
+          "economics": 0.26,
+          "finance": 0.24,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the East India Company's financial exploitation of India reshape British social hierarchies and economic policies post-1757?",
+        "answer": [
+          "Wealth influx intensified class divisions and funded industrialization",
+          "Wealth from India elevated British elites, reshaping class structures and fueling industrial capitalism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "history": 0.27,
+          "economics": 0.2,
+          "finance": 0.24,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the East India Company's financial strategies in India alter British social structures and economic policies after 1757?",
+        "answer": [
+          "Increased wealth concentration, influenced British elite and policy-making",
+          "Wealth from India reshaped British class dynamics and trade policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.25,
+          "economics": 0.23,
+          "finance": 0.25,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the East India Company's financial dominance in India influence British social hierarchies and economic policies after 1757?",
+        "answer": [
+          "Strengthened British control, influenced colonial economic policies and social stratification",
+          "Wealth from India reshaped British class structures and trade laws"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "history": 0.25,
+          "economics": 0.35,
+          "finance": 0.24,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the East India Company's financial dominance post-1757 influence British social hierarchies, economic policies, and historical trade dynamics?",
+        "answer": [
+          "Strengthened British elite, influenced imperial policies, altered global trade structures",
+          "East India Company's wealth reshaped British hierarchies, policies, and global trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.25,
+          "economics": 0.22,
+          "finance": 0.29,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.86
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_31555",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "Boston's historical role in the American Revolution and its subsequent sociological, economic, and financial evolution, including innovations like mutual funds and policy impacts",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which city, historically significant for its role in the American Revolution and home to the Boston Celtics, is also associated with financial innovations like mutual funds and sociological studies on urban development? A. New York B. Boston C. Philadelphia D. Chicago?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "history": 0.17,
+          "economics": 0.17,
+          "finance": 0.36,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Boston's historical role in the American Revolution influence its sociological identity, economic development, and financial innovations?",
+        "answer": [
+          "Fostered a culture of innovation, economic resilience, and financial leadership",
+          "Boston's revolutionary legacy fostered civic pride, trade growth, and financial hubs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.11,
+          "economics": 0.16,
+          "finance": 0.42,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Boston’s role in the American Revolution shape its sociological identity, economic growth, and financial innovations?",
+        "answer": [
+          "Fostered a culture of innovation, financial independence, and economic resilience",
+          "Boston’s revolutionary role fostered sociological unity, economic trade expansion, financial institutions, and historical legacy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "history": 0.18,
+          "economics": 0.21,
+          "finance": 0.29,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Boston's historical influence post-Revolution shape its sociological identity, drive economic policies, and inspire financial innovations?",
+        "answer": [
+          "Boston's post-Revolution prominence fostered financial sector growth and innovation",
+          "Boston's post-Revolution legacy fostered innovation, unity, and growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.17,
+          "economics": 0.21,
+          "finance": 0.33,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Boston's historical post-Revolution economic policies influence its sociological identity and financial systems?",
+        "answer": [
+          "Fostered a culture of innovation and financial prudence",
+          "Boston's post-Revolution policies fostered a resilient, trade-driven identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.3,
+          "economics": 0.24,
+          "finance": 0.19,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.84
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_99185",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The long-term impacts of British colonial economic and financial policies in Burma on trade dynamics, social hierarchies, economic disparities, and post-colonial sociopolitical structures",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did British colonial economic policies in Burma, which exacerbated internal dissent and trade imbalances, shape long-term sociopolitical structures and financial systems?",
+        "answer": [
+          "Colonial policies entrenched ethnic divisions and centralized financial control",
+          "Colonial extraction entrenched inequality, fostering dissent and fragile financial systems"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "history": 0.29,
+          "economics": 0.11,
+          "finance": 0.27,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 2,
+        "prompt": "How did British colonial financial systems in Burma, which deepened economic disparities and social unrest, influence long-term trade policies and historical power structures?",
+        "answer": [
+          "Reinforced centralized control and protectionist trade barriers",
+          "Colonial finance systems entrenched disparities, shaping trade and power"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "history": 0.34,
+          "economics": 0.23,
+          "finance": 0.27,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "How did British colonial financial policies in Burma, which widened economic disparities and fueled social unrest, affect long-term trade dynamics?",
+        "answer": [
+          "Reduced trade competitiveness and increased economic isolation",
+          "Colonial policies entrenched inequality, disrupted trade, and fostered enduring economic instability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.27,
+          "economics": 0.26,
+          "finance": 0.3,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "How did British colonial financial reforms in Burma, which altered social hierarchies and economic policies, shape post-colonial trade and societal structures?",
+        "answer": [
+          "Colonial reforms centralized control, disrupted local economies, and shaped dependent trade structures",
+          "British colonial reforms reshaped trade and hierarchies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "history": 0.38,
+          "economics": 0.11,
+          "finance": 0.29,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How did British colonial financial policies in Burma influence social hierarchies and economic disparities, shaping long-term trade dynamics?",
+        "answer": [
+          "Colonial policies centralized wealth, exacerbated ethnic divisions, and skewed trade favorably towards Britain",
+          "Colonial taxes entrenched hierarchies, widened disparities, and reshaped trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "history": 0.28,
+          "economics": 0.2,
+          "finance": 0.25,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.81
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_71498",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The influence of 18th-century British colonial taxation on modern financial systems, sociological class structures, economic theories, and historical power dynamics",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did British colonial taxation in the 18th century shape modern financial systems, influence sociological class structures, and inform economic theories, while reflecting historical resistance movements?",
+        "answer": [
+          "British colonial taxation fostered capitalist structures, class divisions, and inspired economic resistance theories",
+          "Colonial taxes forged modern finance, class divides, economic thought, and resistance legacies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "history": 0.17,
+          "economics": 0.23,
+          "finance": 0.34,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 2,
+        "prompt": "How did 18th-century British colonial taxation policies influence modern financial systems, sociological class divisions, economic theories, and historical interpretations of societal change?",
+        "answer": [
+          "Influenced modern taxation principles, economic class structures, and fiscal theories",
+          "Colonial taxes shaped modern finance, class divides, economic thought, and historical narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "history": 0.32,
+          "economics": 0.26,
+          "finance": 0.19,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "What role did 18th-century British colonial taxation play in shaping modern financial systems, sociological class structures, economic theories, and historical trade policies?",
+        "answer": [
+          "Influenced development of modern fiscal policies and economic stratification",
+          "Colonial taxation fueled modern systems, class divides, trade policies, and economic thought"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.37,
+          "economics": 0.18,
+          "finance": 0.28,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 4,
+        "prompt": "How did British colonial taxation in the 18th century influence modern financial systems, sociological class dynamics, economic policies, and historical power structures?",
+        "answer": [
+          "Established foundations for modern taxation, class stratification, and economic control",
+          "Colonial taxation shaped modern finance, class divides, economic policies, and global power hierarchies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.33,
+          "economics": 0.34,
+          "finance": 0.16,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 5,
+        "prompt": "How did British colonial taxation in the 18th century influence modern financial systems, sociological class dynamics, economic policies, and historical narratives?",
+        "answer": [
+          "Shaped modern tax structures, class divisions, economic policies, and historical perceptions",
+          "Colonial taxation shaped modern finance, class structures, economic theories, and historical perspectives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.26,
+          "economics": 0.25,
+          "finance": 0.26,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the 18th-century British colonial taxation policies influence modern financial systems, sociological class structures, economic theories, and historical revolutions?",
+        "answer": [
+          "Influenced modern taxation principles, class distinctions, economic ideologies, and revolutionary movements",
+          "Colonial taxes reshaped finance, class, economics, and sparked revolutions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "history": 0.36,
+          "economics": 0.27,
+          "finance": 0.2,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.91
+      },
+      {
+        "turn": 7,
+        "prompt": "How did 18th-century British colonial taxation shape modern financial systems, sociological class structures, economic policies, and historical power dynamics?",
+        "answer": [
+          "Established foundations for modern fiscal policies and class divisions",
+          "Colonial taxes entrenched class divides, shaped global economic policies, and centralized financial systems"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.29,
+          "economics": 0.32,
+          "finance": 0.23,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.88
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_85025",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The impact of Napoleon's Continental System on England's economy and society, focusing on financial instability, societal resilience, and adaptive innovations during the blockade",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the Continental System aim to weaken England economically while reflecting societal turmoil and financial instability during Napoleon's reign?",
+        "answer": [
+          "Blocked British trade, causing economic isolation and domestic unrest",
+          "Economic blockade fueled societal unrest and financial strain during Napoleon's rule"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "history": 0.16,
+          "economics": 0.24,
+          "finance": 0.35,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did England's societal resilience during the Continental System reflect financial adaptability and economic restructuring amid historical pressures?",
+        "answer": [
+          "Shifted to domestic production and diversified trade networks",
+          "England's financial adaptability and societal cohesion during the Continental System showcased economic restructuring amid historical trade pressures"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.14,
+          "economics": 0.31,
+          "finance": 0.32,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How did England's financial innovations during the Continental System influence its societal structures and economic policies?",
+        "answer": [
+          "Boosted industrial growth and centralized economic control",
+          "England's financial innovations strengthened societal resilience and diversified economic policies during the Continental System"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.21,
+          "economics": 0.24,
+          "finance": 0.31,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "How did England's financial innovations during the Continental System influence its societal hierarchies and economic structures?",
+        "answer": [
+          "Boosted merchant wealth, intensified industrialization, and altered class dynamics",
+          "England's financial innovations during the Continental System strengthened its economic resilience, altered class dynamics by empowering industrialists, and reshaped societal hierarchies through trade dominance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "history": 0.22,
+          "economics": 0.23,
+          "finance": 0.31,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.87
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_42147",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The interplay between historical trade blockades, military spending, public trust, economic inflation, and societal unrest, focusing on their combined impact on poverty, stability, and structural changes during crises",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did increased military spending during historical trade blockades affect public trust, poverty-induced riots, and long-term economic stability?",
+        "answer": [
+          "Increased military spending often reduced public trust, exacerbated poverty, and destabilized economies long-term",
+          "Increased military spending during trade blockades historically strained public trust, fueled poverty-induced riots, and destabilized economies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "history": 0.25,
+          "economics": 0.27,
+          "finance": 0.23,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 2,
+        "prompt": "What historical trade blockade caused inflation, increased poverty, and weakened public trust in military spending?",
+        "answer": [
+          "The U.S. embargo on Cuba in the 1960s",
+          "The Continental System under Napoleon disrupted trade, causing inflation, poverty, and eroded trust in military expenditures"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "history": 0.22,
+          "economics": 0.26,
+          "finance": 0.26,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How did historical trade blockades influence societal trust, economic inflation, and financial poverty-induced unrest?",
+        "answer": [
+          "Trade blockades reduced trust, increased inflation, and escalated unrest",
+          "Trade blockades historically eroded trust, spiked inflation, and fueled unrest"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "history": 0.19,
+          "economics": 0.18,
+          "finance": 0.3,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How did historical trade blockades weaken public trust, inflate prices, and reshape societal structures during economic crises?",
+        "answer": [
+          "Trade blockades caused scarcity, price surges, and social unrest",
+          "Blockades historically eroded trust, spiked prices, and altered social hierarchies during crises"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.28,
+          "economics": 0.2,
+          "finance": 0.26,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_79676",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The interplay between historical financial policies, societal unrest, and economic systems reshaping European power dynamics and social structures across centuries",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1379 poll tax, societal unrest, economic treaties in Rome, and Napoleon's Continental System collectively influence European power dynamics? A. By fostering unity B. Through economic warfare C. By triggering revolutions D. Via cultural shifts",
+        "answer": "B",
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "history": 0.29,
+          "economics": 0.29,
+          "finance": 0.17,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the 1379 poll tax and societal unrest interact with Rome's economic treaties and Napoleon's Continental System to reshape European financial power structures?",
+        "answer": [
+          "No direct interaction; different eras and unrelated financial systems",
+          "Societal unrest and economic policies reshaped European financial power"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "history": 0.35,
+          "economics": 0.14,
+          "finance": 0.23,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the societal unrest from the 1379 poll tax and Rome's economic treaties influence financial systems under Napoleon's Continental System?",
+        "answer": [
+          "No direct historical influence on Napoleon's financial systems",
+          "Societal unrest and economic treaties reshaped financial systems"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "history": 0.2,
+          "economics": 0.28,
+          "finance": 0.3,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.88
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the financial strain from the 1379 poll tax and Rome's treaties influence societal unrest under Napoleon’s Continental System?",
+        "answer": [
+          "No direct historical link between 1379 poll tax, Rome's treaties, and Napoleon’s system",
+          "Financial strain and treaties fueled unrest under Napoleon"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "history": 0.3,
+          "economics": 0.19,
+          "finance": 0.25,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.96
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_83260",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The influence of historical trade policies, sociological trust dynamics, and financial systems post-Stamp Act on Burma's modern economic policies and their broader global implications",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did financial systems from the Stamp Act era influence modern trade policies in Burma?",
+        "answer": [
+          "No direct influence; Stamp Act era and Burma's trade policies are unrelated",
+          "Colonial taxes shaped trade norms, integrating finance and society"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "history": 0.16,
+          "economics": 0.29,
+          "finance": 0.32,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 2,
+        "prompt": "How did historical trade policies post-Stamp Act influence Burma's economic systems while reflecting sociological trust dynamics and financial debates?",
+        "answer": [
+          "Trade policies fostered economic isolation, reducing external trust and investment opportunities",
+          "Post-Stamp Act trade policies reshaped Burma's economy, reflecting trust dynamics and financial debates"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "history": 0.23,
+          "economics": 0.34,
+          "finance": 0.21,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 3,
+        "prompt": "How did sociological trust dynamics post-Stamp Act shape Burma's modern economic policies amid historical and financial shifts?",
+        "answer": [
+          "No direct connection between sociological trust dynamics post-Stamp Act and Burma's economic policies",
+          "Trust rebuilt through inclusive policies fueled Burma's economic resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.23,
+          "economics": 0.18,
+          "finance": 0.28,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.85
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_43682",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The impact of 19th-century British taxation in Burma on social structures, economic trade, financial systems, resistance movements, and colonial legacies",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did British taxation in 19th-century Burma shape social hierarchies, economic policies, financial trade deficits, and historical resistance movements?",
+        "answer": [
+          "British taxation deepened class divisions, influenced economic policies, exacerbated trade deficits, and fueled resistance movements",
+          "British taxation entrenched hierarchies, fueled deficits, spurred resistance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.34,
+          "economics": 0.17,
+          "finance": 0.25,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 2,
+        "prompt": "How did British taxation in 19th-century Burma influence social hierarchies, economic policies, financial deficits, and historical resistance movements?",
+        "answer": [
+          "Increased financial burdens, social stratification, economic disruption, and fueled resistance movements",
+          "British taxation in 19th-century Burma deepened social hierarchies, strained economic policies, worsened financial deficits, and fueled historical resistance movements"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "history": 0.33,
+          "economics": 0.19,
+          "finance": 0.19,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 3,
+        "prompt": "How did British taxation in 19th-century Burma affect social resistance, economic trade policies, financial deficits, and historical art valuations?",
+        "answer": [
+          "Increased resistance, influenced trade policies, exacerbated deficits, devalued historical art",
+          "British taxation fueled social unrest, disrupted trade, widened deficits, and devalued Burmese art"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "history": 0.1,
+          "economics": 0.27,
+          "finance": 0.29,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 4,
+        "prompt": "What role did British taxation in 19th-century Burma play in altering financial systems, social structures, economic trade balances, and historical power dynamics?",
+        "answer": [
+          "British taxation disrupted local economies, increased poverty, and shifted power to colonial rulers",
+          "British taxation reshaped Burmese finance, society, trade, and power"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.22,
+          "economics": 0.26,
+          "finance": 0.24,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "How did British taxation in 19th-century Burma impact social resistance, economic trade imbalances, financial reforms, and historical power dynamics?",
+        "answer": [
+          "Increased resistance, economic dependency, and altered power structures",
+          "British taxation fueled social unrest, worsened trade deficits, drove financial reforms, and reshaped colonial power structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.16,
+          "economics": 0.32,
+          "finance": 0.18,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 6,
+        "prompt": "What financial reforms in 19th-century Burma were influenced by British taxation, social unrest, economic trade shifts, and historical colonial policies?",
+        "answer": [
+          "Land revenue system overhaul, tax structure adjustments, trade regulation reforms",
+          "British tax reforms fueled unrest, shifting trade dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.31,
+          "economics": 0.24,
+          "finance": 0.26,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 7,
+        "prompt": "How did British taxation in 19th-century Burma influence financial policies, social hierarchies, economic trade routes, and historical colonial legacies?",
+        "answer": [
+          "British taxation disrupted local economies, intensified social stratification, and solidified colonial control",
+          "British taxation reshaped finance, stratified society, redirected trade, and entrenched colonial legacies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.11,
+          "economics": 0.29,
+          "finance": 0.32,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 8,
+        "prompt": "How did British taxation in 19th-century Burma alter financial systems, social structures, economic trade balances, and historical colonial relationships?",
+        "answer": [
+          "British taxation disrupted local economies, increased colonial control, and altered trade dynamics",
+          "British taxation reshaped Burmese finance, society, trade, and colonial dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "history": 0.16,
+          "economics": 0.32,
+          "finance": 0.28,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.8
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_22969",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The impact of Rhode Island's post-bicentenary financial reforms on its economic hierarchy, social stability, and historical recovery patterns, drawing parallels to post-war adjustments and long-term policy influence",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What role did Rhode Island's economic recovery play in reshaping its social hierarchy after the bicentenary, reflecting historical patterns of post-war adjustment and financial restructuring?",
+        "answer": [
+          "Economic recovery facilitated upward mobility and diversified the elite class",
+          "Rhode Island's recovery reshaped hierarchy through financial restructuring and historical post-war patterns"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "history": 0.31,
+          "economics": 0.21,
+          "finance": 0.23,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Rhode Island's post-bicentenary economic policies influence its social hierarchy, reflecting historical recovery patterns?",
+        "answer": [
+          "Policies broadened middle class, reduced upper-class dominance, mirrored historical economic resilience trends",
+          "Rhode Island's post-bicentenary policies diversified wealth, reshaping social hierarchies through economic recovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "history": 0.13,
+          "economics": 0.36,
+          "finance": 0.23,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "What financial policies post-bicentenary in Rhode Island historically reshaped its economic hierarchy and social stability?",
+        "answer": [
+          "Industrialization policies and banking reforms significantly transformed Rhode Island's economy and social structure",
+          "Post-bicentenary tax reforms bolstered Rhode Island's economic hierarchy and social stability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.29,
+          "economics": 0.31,
+          "finance": 0.28,
+          "sociology": 0.12
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Rhode Island's post-bicentenary financial reforms influence its economic hierarchy and social cohesion?",
+        "answer": [
+          "Improved economic stability, but increased wealth disparity and social tension",
+          "Rhode Island's reforms reshaped economic hierarchy, strengthened social bonds"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "history": 0.15,
+          "economics": 0.27,
+          "finance": 0.31,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 5,
+        "prompt": "What historical financial policy in Rhode Island post-bicentenary most significantly influenced its economic hierarchy and social cohesion?",
+        "answer": [
+          "Rhode Island's tax reforms in the early 1990s",
+          "Rhode Island's post-bicentenary banking reforms strengthened economic hierarchy and social cohesion through regulated credit access"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.18,
+          "economics": 0.24,
+          "finance": 0.33,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Rhode Island's historical financial reforms post-bicentenary affect its economic hierarchy, social cohesion, and long-term policy influence?",
+        "answer": [
+          "Improved social cohesion, stabilized economic hierarchy, influenced long-term fiscal policies",
+          "Rhode Island's post-bicentenary financial reforms strengthened economic hierarchy, improved social cohesion, and shaped long-term policy influence through progressive taxation and industrial diversification"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "history": 0.14,
+          "economics": 0.25,
+          "finance": 0.41,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 7,
+        "prompt": "What historical financial reform in Rhode Island most significantly altered its economic hierarchy and social cohesion post-bicentenary?",
+        "answer": [
+          "Rhode Island Banking Crisis reforms, 1991",
+          "Rhode Island's 1842 Dorr Rebellion reformed suffrage, reshaping economic power and social unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "history": 0.31,
+          "economics": 0.27,
+          "finance": 0.2,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.87
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.571
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_29577",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The 1963 sale of an Andy Warhol painting and its reflection of societal shifts, economic theories, financial speculation, and historical art market trends",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1963 sale of an Andy Warhol painting for $100 million reflect broader economic policies, societal movements like Hezbollah's influence, Burma's trade dynamics, and colonial taxation debates?",
+        "answer": [
+          "No direct connection between the sale and these factors",
+          "Warhol's $100M sale reflected global trade, Hezbollah's societal impact, Burma's commerce, and colonial tax debates"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "history": 0.1,
+          "economics": 0.23,
+          "finance": 0.44,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the 1963 Warhol painting sale reflect economic policies, societal shifts, and historical art valuation trends?",
+        "answer": [
+          "Highlighted consumerism, art commodification, and rising investment interest in contemporary art",
+          "Warhol's 1963 sale mirrored financial speculation, societal modernism, economic inflation, and historical art valuation shifts"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.11,
+          "economics": 0.26,
+          "finance": 0.3,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the 1963 Warhol painting sale reflect shifts in societal values, economic policies, and historical art markets?",
+        "answer": [
+          "Highlighted consumerism, pop culture value, and art market commercialization",
+          "Warhol's 1963 sale mirrored societal modernism, economic inflation, financial speculation, and art market evolution"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "history": 0.21,
+          "economics": 0.17,
+          "finance": 0.25,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the 1963 Warhol painting sale influence societal values, economic theories, financial markets, and historical art trends?",
+        "answer": [
+          "Elevated pop art's value, influenced modern art pricing trends",
+          "Warhol's 1963 sale reshaped art economics, societal norms, financial valuations, and historical trends"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.26,
+          "economics": 0.26,
+          "finance": 0.25,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 5,
+        "prompt": "How did financial speculation in Warhol's work during the 1960s reflect broader economic theories, societal values, and historical market trends?",
+        "answer": [
+          "Speculation mirrored consumerism, pop culture influence, and market volatility trends",
+          "Warhol's speculative art mirrored economic theories, societal shifts, and historical market trends"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.22,
+          "economics": 0.21,
+          "finance": 0.21,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Warhol’s 1963 painting sale reflect societal shifts, economic theories, financial speculation, and historical art market trends?",
+        "answer": [
+          "Highlighted consumerism, pop culture's economic impact, and art as investment",
+          "Warhol’s 1963 sale mirrored societal modernism, speculative finance, supply-demand economics, and art market evolution"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "history": 0.29,
+          "economics": 0.24,
+          "finance": 0.27,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.86
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_25046",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The integration of Milton Friedman’s monetarist principles with post-WWII European economic policies to address societal inequalities, historical contexts, and foster recovery while balancing social stability and economic equality",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did post-WWII European governments balance Milton Friedman’s monetarist ideals with historical societal inequalities while shaping economic policies?",
+        "answer": [
+          "Implemented mixed economic policies with social welfare focus",
+          "Rebuilt economies with Marshall Plan funds, addressing inequalities through social welfare policies while adopting monetarist principles to stabilize currencies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "history": 0.33,
+          "economics": 0.27,
+          "finance": 0.27,
+          "sociology": 0.13
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 2,
+        "prompt": "How did post-WWII European governments address societal inequality while implementing monetarist policies?",
+        "answer": [
+          "Implemented welfare states and progressive taxation",
+          "Balanced growth with welfare reforms and currency stabilization"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.28,
+          "economics": 0.21,
+          "finance": 0.23,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How did post-WWII European governments use monetarist policies to address historical societal inequalities?",
+        "answer": [
+          "Post-WWII European governments did not primarily use monetarist policies for this purpose",
+          "Post-WWII European governments used monetarist policies to stabilize economies, reduce inflation, and address societal inequalities rooted in historical class structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.23,
+          "economics": 0.31,
+          "finance": 0.24,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "How did post-WWII European governments balance historical societal structures with monetarist policies to foster economic recovery?",
+        "answer": [
+          "Implemented Marshall Plan aid, nationalized key industries, maintained social welfare systems",
+          "Marshall Plan funds rebuilt economies while respecting class traditions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "history": 0.27,
+          "economics": 0.21,
+          "finance": 0.24,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_94105",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The interplay of historical events, economic policies, and financial reforms in shaping social trust and global cooperation from the Great Depression to the post-World War II era",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "A. Increased global cooperation B. Strengthened laissez-faire economics C. Led to widespread distrust and the New Deal",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "history": 0.25,
+          "economics": 0.35,
+          "finance": 0.19,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the New Deal's financial reforms (finance) and economic restructuring (economics) reflect historical lessons (history) to rebuild social trust (sociology)?",
+        "answer": [
+          "Implemented banking regulations and economic programs inspired by past crises",
+          "New Deal reforms restored trust by learning from past crises"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "history": 0.38,
+          "economics": 0.15,
+          "finance": 0.29,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How did post-World War II economic policies (history) aim to rebuild social trust (sociology) while balancing free-market ideals (economics) and financial stability (finance)?",
+        "answer": [
+          "Implemented Marshall Plan, promoted democratic institutions, regulated financial markets",
+          "Marshall Plan rebuilt trust, stabilized markets, and fostered cooperation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "history": 0.36,
+          "economics": 0.2,
+          "finance": 0.25,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_37162",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The impact of French economic control and reforms in Italy on societal hierarchies, financial systems, trade networks, and historical power dynamics amid turmoil and long-term change",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "A. It unified Italy under French control B. It caused economic turmoil and societal unrest C. It led to immediate peace across Europe D. It strengthened England's",
+        "answer": "B",
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "history": 0.18,
+          "economics": 0.22,
+          "finance": 0.39,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the French control of Italy contribute to economic turmoil and societal unrest, influencing future financial policies and historical outcomes?",
+        "answer": [
+          "French control led to increased taxation, economic exploitation, and social discontent",
+          "French control disrupted trade, fueled unrest, shaped fiscal reforms"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.12,
+          "economics": 0.25,
+          "finance": 0.35,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How did French control of Italy’s economy influence societal structures and future financial policies amid historical unrest?",
+        "answer": [
+          "French control centralized wealth, influenced elite structures, and shaped protectionist policies",
+          "French economic control reshaped Italian societal hierarchies and fiscal policies during historical upheavals"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.13,
+          "economics": 0.3,
+          "finance": 0.36,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "How did French economic policies in Italy alter societal hierarchies, influence long-term financial systems, and reshape historical power dynamics?",
+        "answer": [
+          "Introduced centralized financial control, weakened local nobility, and shifted power to administrative elites",
+          "French policies disrupted hierarchies, reshaped finance, and altered power dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "history": 0.21,
+          "economics": 0.22,
+          "finance": 0.28,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How did French economic control in Italy reshape societal hierarchies, influence financial systems, and alter historical power dynamics amid long-term turmoil?",
+        "answer": [
+          "French control centralized banking, shifted elite power, and destabilized local governance",
+          "French economic control reshaped Italian hierarchies, financial systems, and power dynamics through historical turmoil"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "history": 0.24,
+          "economics": 0.23,
+          "finance": 0.29,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.88
+      },
+      {
+        "turn": 6,
+        "prompt": "How did French economic reforms in Italy impact societal structures, financial stability, and historical trade networks?",
+        "answer": [
+          "Reforms centralized control, disrupted local economies, altered traditional trade routes",
+          "French reforms reshaped Italian trade, finance, and society"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "history": 0.12,
+          "economics": 0.22,
+          "finance": 0.37,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 7,
+        "prompt": "How did French economic reforms in Italy influence societal hierarchies, financial systems, and historical trade dynamics?",
+        "answer": [
+          "Reforms centralized financial control, disrupted traditional trade, altered social classes",
+          "French reforms reshaped Italian hierarchies, finance, and trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.32,
+          "economics": 0.29,
+          "finance": 0.17,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 8,
+        "prompt": "How did French economic reforms in Italy affect societal hierarchies, financial systems, trade networks, and historical power shifts?",
+        "answer": [
+          "Reforms centralized control, disrupted traditional hierarchies, modernized finance, boosted trade",
+          "French reforms reshaped hierarchies, finances, trade, and power dynamics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.19,
+          "economics": 0.29,
+          "finance": 0.34,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 9,
+        "prompt": "How did French economic reforms in Italy alter societal hierarchies, financial systems, trade networks, and historical power dynamics?",
+        "answer": [
+          "Reforms centralized control, modernized finance, disrupted traditional power, enhanced trade efficiency",
+          "French reforms reshaped hierarchies, finances, trade, and power dynamics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.25,
+          "economics": 0.3,
+          "finance": 0.29,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.92
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.222
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_56076",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The interplay between historical economic events, sociological family dynamics, and financial systems in shaping labor markets, wealth distribution, and retirement planning across generations",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1929 stock market crash (history) influence supply and demand (economics) while affecting elderly isolation (sociology) and investment strategies (finance)? A. Increased social programs B. Reduced market liquidity C. Expanded",
+        "answer": "B",
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "history": 0.23,
+          "economics": 0.17,
+          "finance": 0.33,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Great Depression (history) alter pension systems (finance) while reshaping family structures (sociology) and impacting labor markets (economics)?",
+        "answer": [
+          "Great Depression spurred Social Security creation, reshaped family dependencies, and increased labor market instability",
+          "Great Depression spurred pension reforms, altered family roles, and shifted labor dynamics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "history": 0.11,
+          "economics": 0.25,
+          "finance": 0.37,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the post-Depression banking reforms (history) influence family wealth distribution (sociology), labor market recovery (economics), and retirement fund structures (finance)?",
+        "answer": [
+          "Stabilized banking confidence, improved wealth equality, supported labor markets, formalized retirement savings",
+          "Post-Depression reforms reshaped wealth, labor, and retirement systems"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "history": 0.13,
+          "economics": 0.3,
+          "finance": 0.33,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How did post-war economic policies (history) affect pension systems (finance), alter family dynamics (sociology), and reshape labor market structures (economics)?",
+        "answer": [
+          "Expanded social security, influenced family support roles, diversified job opportunities and sectors",
+          "Post-war policies expanded pensions, shifted family roles, and restructured labor markets"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.18,
+          "economics": 0.31,
+          "finance": 0.28,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How did post-war tax policies (history) influence family investment behaviors (sociology), labor market participation rates (economics), and retirement savings trends (finance)?",
+        "answer": [
+          "Increased family investments, higher labor participation, boosted retirement savings",
+          "Post-war tax policies boosted family investments, labor participation, and retirement savings"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.12,
+          "economics": 0.28,
+          "finance": 0.25,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the introduction of Social Security (history) alter family savings patterns (sociology), impact labor force participation (economics), and influence retirement planning strategies (finance)?",
+        "answer": [
+          "Reduced family savings, increased older worker retirement, shifted retirement planning focus",
+          "Social Security reshaped savings, labor, and retirement strategies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.2,
+          "economics": 0.3,
+          "finance": 0.27,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "How did historical shifts in tax policies (history) influence family wealth distribution (sociology), labor market efficiency (economics), and retirement planning strategies (finance)?",
+        "answer": [
+          "Tax policy shifts increased wealth inequality, influenced labor mobility, and diversified retirement strategies",
+          "Historical tax shifts reshaped wealth, labor, and retirement"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "history": 0.22,
+          "economics": 0.31,
+          "finance": 0.21,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_69926",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The interplay between functionalist views on inequality and Napoleon’s economic strategies during the Continental System, including their impact on financial policies, innovations, and historical economic transformations",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the functionalist view of inequality influence Napoleon’s economic strategies during the Continental System?",
+        "answer": [
+          "No direct influence; functionalism postdates Napoleon's era",
+          "Napoleon’s Continental System aimed to economically defeat England by restricting trade, reflecting functionalist views on rewarding skilled leadership and unifying Europe under French dominance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.19,
+          "economics": 0.21,
+          "finance": 0.35,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Napoleon’s use of inequality as a functionalist tool impact his financial strategies during the Continental System?",
+        "answer": [
+          "Exploited economic disparities to weaken British trade and finance",
+          "Napoleon leveraged social hierarchies to stabilize finances amidst economic blockades"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "history": 0.22,
+          "economics": 0.19,
+          "finance": 0.31,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Napoleon’s financial strategies during the Continental System reflect functionalist views on inequality?",
+        "answer": [
+          "Napoleon used economic warfare to enforce political hegemony, exacerbating regional inequalities",
+          "Napoleon's finance strategies reinforced inequality through systemic economic control"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.12,
+          "economics": 0.16,
+          "finance": 0.33,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 4,
+        "prompt": "How did functionalist perspectives on inequality shape the Continental System’s economic and financial strategies during Napoleon’s era?",
+        "answer": [
+          "Functionalism did not significantly influence the Continental System's strategies",
+          "Functionalism justified inequality, shaping Continental System's trade restrictions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.16,
+          "economics": 0.19,
+          "finance": 0.33,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 5,
+        "prompt": "How did financial and economic strategies under Napoleon’s Continental System reflect sociological perspectives on inequality, and what historical evidence supports this analysis?",
+        "answer": [
+          "Continental System aimed to weaken British economy, inadvertently increased European economic disparities",
+          "Napoleon's Continental System enforced economic blockades, reflecting sociological inequality through financial strain on lower classes, as historical records show widespread unrest and economic disparity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "history": 0.17,
+          "economics": 0.3,
+          "finance": 0.21,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 6,
+        "prompt": "How did financial innovations during the Continental System reflect sociological theories on inequality and reshape historical economic strategies?",
+        "answer": [
+          "Promoted economic self-sufficiency, challenging traditional trade dependencies and wealth distribution",
+          "Financial innovations during the Continental System highlighted inequality, reshaping economic strategies through sociological and historical lenses"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "history": 0.18,
+          "economics": 0.26,
+          "finance": 0.19,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 7,
+        "prompt": "How did financial innovations during the Continental System address sociological concerns about inequality while influencing economic policies and historical outcomes?",
+        "answer": [
+          "Promoted state-controlled economies, reducing trade inequalities, influencing protectionist policies",
+          "Financial innovations during the Continental System addressed inequality by redistributing wealth, influencing economic policies through trade restrictions, and shaping historical outcomes by weakening European monarchies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "history": 0.27,
+          "economics": 0.25,
+          "finance": 0.15,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 0.857
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_75152",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The influence of Spain's euro adoption on financial stability, social cohesion, economic policies, and historical trade dynamics, examining currency transitions and their broader impacts",
+    "num_turns": 6,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the transition from pesetas to euros in Spain influence social stability and economic treaties while reflecting historical patterns of currency shifts? A. Increased turmoil B. Strengthened unity C. Caused hostility D. Boosted destruction",
+        "answer": "B",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.14,
+          "economics": 0.22,
+          "finance": 0.36,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Spain's euro adoption impact social cohesion, economic policies, and historical currency trends while reshaping financial treaties?",
+        "answer": [
+          "Boosted economic integration, enhanced policy coordination, replaced peseta, strengthened EU financial unity",
+          "Euro adoption strengthened Spain's financial treaties, boosted economic policies, enhanced social cohesion, and aligned with historical currency trends"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.08,
+          "economics": 0.31,
+          "finance": 0.38,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Spain's euro adoption influence financial treaties, social structures, economic theories, and historical currency transitions?",
+        "answer": [
+          "Boosted financial integration, modernized social welfare, influenced economic policies, facilitated Peseta to Euro transition",
+          "Euro adoption reshaped treaties, unified social identities, validated economic theories, and echoed historical currency shifts"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.78,
+        "domain_weights": {
+          "history": 0.16,
+          "economics": 0.23,
+          "finance": 0.29,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Spain's euro adoption impact financial policies, social cohesion, economic theories, and historical trade relations?",
+        "answer": [
+          "Euro adoption streamlined financial policies, enhanced social cohesion, influenced economic theories, and strengthened historical trade ties",
+          "Strengthened policies, unified society, reshaped theories, revived trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "history": 0.15,
+          "economics": 0.28,
+          "finance": 0.32,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Spain's euro adoption influence financial stability, social structures, economic theories, and historical trade legacies?",
+        "answer": [
+          "Enhanced financial stability, modernized economic structures, and diversified trade relationships",
+          "Euro adoption stabilized finance, reshaped social structures, validated economic theories, and revived historical trade legacies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.16,
+          "economics": 0.3,
+          "finance": 0.28,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Spain's euro adoption impact social cohesion, economic resilience, financial integration, and historical trade relationships?",
+        "answer": [
+          "Boosted economic resilience, financial integration; strained some historical trade relationships",
+          "Strengthened ties, diversified trade, unified finance, bolstered resilience"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.18,
+          "economics": 0.33,
+          "finance": 0.23,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_37252",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The influence of Margaret Thatcher's economic and societal reforms during the Anglo-Irish Agreement era on modern financial systems, societal structures, and global economic policies",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the economic policies of Margaret Thatcher's Anglo-Irish Agreement influence societal structures and financial systems while paralleling Japan's technological adoption in the 1980s?",
+        "answer": [
+          "No direct correlation between Thatcher's policies and Japan's technological adoption",
+          "Thatcher's policies reshaped finance, society, and economics, mirroring Japan's tech rise"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "history": 0.24,
+          "economics": 0.27,
+          "finance": 0.24,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Thatcher's economic reforms in the Anglo-Irish Agreement impact societal structures, financial systems, and global economic policies?",
+        "answer": [
+          "Thatcher's reforms did not directly impact the Anglo-Irish Agreement",
+          "Thatcher's reforms reshaped finance, societal hierarchies, global trade norms, and historical Anglo-Irish ties"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "history": 0.18,
+          "economics": 0.24,
+          "finance": 0.25,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "What financial systems were influenced by Thatcher's Anglo-Irish Agreement and its societal impact during the 1980s?",
+        "answer": [
+          "No direct financial systems were specifically influenced by the Agreement",
+          "Thatcher's Anglo-Irish Agreement reshaped financial systems through societal and economic reforms amidst historical tensions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.31,
+          "economics": 0.19,
+          "finance": 0.34,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the Anglo-Irish Agreement's economic legacy under Thatcher shape modern financial systems, societal structures, and global trade policies while reflecting historical parallels with post-war Japan?",
+        "answer": [
+          "No significant impact on modern financial systems or global trade policies",
+          "Thatcher's reforms paralleled Japan's post-war recovery, shaping global trade and societal resilience through economic liberalization"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.37,
+          "economics": 0.15,
+          "finance": 0.16,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 5,
+        "prompt": "What financial reforms from Thatcher's era influenced modern societal structures and global economic policies?",
+        "answer": [
+          "Privatization, deregulation, and tax reforms shaped global markets and societal norms",
+          "Thatcher's deregulation reshaped global finance, societal norms, and economic policies through historical neoliberal shifts"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.28,
+          "economics": 0.25,
+          "finance": 0.29,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Thatcher's policies during the Anglo-Irish Agreement era influence modern societal structures, economic systems, and global financial agreements?",
+        "answer": [
+          "Promoted economic liberalization, influencing global trade and finance policies",
+          "Thatcher's policies reshaped global finance, societal norms, economic frameworks, and historical peace agreements"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.27,
+          "economics": 0.26,
+          "finance": 0.21,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 7,
+        "prompt": "How did Thatcher's financial and societal reforms during the Anglo-Irish Agreement era influence modern economic structures and historical global trade policies?",
+        "answer": [
+          "Thatcher's policies liberalized financial markets, influencing global economic deregulation",
+          "Thatcher's reforms reshaped trade, finance, and societal structures globally"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.25,
+          "economics": 0.28,
+          "finance": 0.28,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.87
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.286
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_history_81904",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The influence of historical taxation debates on modern financial systems, societal trust, economic policies, and global trade dynamics",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did societal trust evolve from historical taxation debates to shape modern financial systems and economic trade policies?",
+        "answer": [
+          "Historical taxation debates fostered transparency, leading to robust, trust-based financial systems and policies",
+          "Trust evolved through tax debates, shaping trade and finance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.12,
+          "economics": 0.28,
+          "finance": 0.34,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 2,
+        "prompt": "How did historical taxation debates influence modern financial systems?",
+        "answer": [
+          "Shaped progressive taxation, regulatory frameworks, and public finance systems",
+          "Historical tax debates shaped modern financial systems through sociopolitical and economic evolution"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "history": 0.35,
+          "economics": 0.22,
+          "finance": 0.29,
+          "sociology": 0.14
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How did historical debates on taxation without representation shape modern financial systems, societal trust, economic policies, and influence global trade dynamics?",
+        "answer": [
+          "Fostered democratic governance, transparency, and equitable tax policies globally",
+          "Taxation debates fostered trust, shaped policies, and drove global trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "history": 0.3,
+          "economics": 0.25,
+          "finance": 0.26,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 4,
+        "prompt": "How did historical taxation debates influence societal trust in modern financial systems?",
+        "answer": [
+          "Historical tax debates fostered skepticism and demands for transparency in financial systems",
+          "Historical tax debates shaped trust in financial systems through societal, economic, and historical lenses"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.24,
+          "economics": 0.23,
+          "finance": 0.28,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 5,
+        "prompt": "How did historical taxation debates influence modern financial systems and societal trust?",
+        "answer": [
+          "Shaped progressive tax systems, increased transparency, and public accountability",
+          "Historical tax debates shaped modern finance, societal trust, economic policies, and historical legacies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "history": 0.26,
+          "economics": 0.24,
+          "finance": 0.26,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.88
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  }
+]

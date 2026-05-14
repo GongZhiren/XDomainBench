@@ -1,0 +1,2020 @@
+[
+  {
+    "scenario_id": "cross_literature_psychology_60064",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The interplay between literary devices and psychological defense mechanisms in characters' responses to stress and uncertainty, revealing deeper symbolic and narrative connections",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's internal monologue in literature reflect both psychological repression and narrative style?",
+        "answer": [
+          "Subconscious thoughts shape narrative style",
+          "Repressed thoughts shape narrative voice"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.57,
+          "psychology": 0.43
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 2,
+        "prompt": "Which literary device in a character's soliloquy reflects both psychological projection and narrative voice?",
+        "answer": "Stream of consciousness",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.6,
+          "psychology": 0.4
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How might a character's use of stream-of-consciousness in literature reveal their psychological defense mechanisms under prolonged stress?",
+        "answer": [
+          "Exposes subconscious coping strategies",
+          "Reveals subconscious coping strategies under stress"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.52,
+          "psychology": 0.48
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_literature_psychology_76636",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "Doug’s curiosity embodies literary themes of self-discovery, defense mechanisms, and archetypal traits, illustrating how curiosity drives personal growth and reflects universal narratives in literature",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Doug’s curiosity show a common literary theme?",
+        "answer": [
+          "Exploration of human nature",
+          "Curiosity drives exploration and self-discovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.78,
+          "psychology": 0.22
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Doug’s curiosity show self-discovery in literature?",
+        "answer": [
+          "Unveils personal growth and understanding",
+          "Curiosity drives Doug’s introspection and growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.71,
+          "psychology": 0.29
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Doug’s curiosity show traits of literary archetypes?",
+        "answer": [
+          "Hero's journey exploration",
+          "Doug’s curiosity reflects the archetype of the seeker, driven by intrinsic motivation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.78,
+          "psychology": 0.22
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_literature_psychology_35297",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The interplay of psychological defense mechanisms, hidden emotions, and symbolic interpretation in shaping a character's growth, relationships, and narrative arc in a coming-of-age story",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's internal conflict, influenced by Freudian defense mechanisms, shape their narrative arc in a bildungsroman? A. By driving irreversible change B. By reinforcing static traits C. By resolving external conflicts D. By highlighting societal norms",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.61,
+          "psychology": 0.39
+        },
+        "theme_consistency_score": 0.49,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.29 > 0.25"
+        ]
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character's psychological projection alter their perception of a metaphor in a novel?",
+        "answer": [
+          "Distorts metaphor interpretation",
+          "Projection reshapes metaphor perception through emotional bias"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.5,
+          "psychology": 0.5
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a character's strength affect their use of symbols in a key scene?",
+        "answer": [
+          "Enhances symbolic expression",
+          "Strength amplifies symbolic impact through confidence and intent"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "literature": 0.68,
+          "psychology": 0.32
+        },
+        "theme_consistency_score": 0.51
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_literature_psychology_71171",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The interplay of literary devices, psychological concepts, and psychoanalytic theories in Doug's dialogue and soliloquy highlights narrative tension, emotional defense mechanisms, and internal conflict resolution",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which literary device in Doug's dialogue reflects both foreshadowing and a psychological defense mechanism? A. Metaphor B. Irony C. Repetition D. Allusion?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.6,
+          "psychology": 0.4
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 2,
+        "prompt": "Which psychological concept is mirrored in Doug's use of irony, reflecting both his emotional defense and narrative tension? A. Repression B. Projection C. Rationalization D. Sublimation?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.45,
+          "psychology": 0.55
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Doug's internal conflict, expressed through his soliloquy, illustrate both cognitive dissonance and a tragic flaw? A. Denial B. Hubris C. Regression D. Rationalization",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.6,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.31 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Doug's use of stream-of-consciousness mirror Jung's concept of the collective unconscious?",
+        "answer": [
+          "Reflects shared archetypal patterns",
+          "Doug's stream-of-consciousness reflects Jung's collective unconscious through shared archetypes and universal symbols"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.53
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_literature_psychology_94017",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "Doug's responses to external disturbances and internal conflicts symbolize psychological defense mechanisms, literary symbolism, and archetypal themes, revealing his hidden fears and resistance to change while advancing the narrative",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might Doug’s internal conflict, expressed through symbolism in the narrative, reflect both Freudian defense mechanisms and literary foreshadowing?",
+        "answer": [
+          "Symbolic repression and ominous hints",
+          "Symbolism reflects repression and future conflict"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "literature": 0.61,
+          "psychology": 0.39
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Doug’s interaction with the storm in the story reflect both literary symbolism and psychological transference?",
+        "answer": [
+          "Symbolizes internal emotional turmoil",
+          "Doug's storm interaction symbolizes inner turmoil and projects unresolved emotions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.57,
+          "psychology": 0.43
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "What literary device in Doug’s final scene mirrors his psychological resolution of fear?",
+        "answer": [
+          "Symbolic confrontation with fear",
+          "Symbolic imagery reflects Doug's resolved fear"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.58,
+          "psychology": 0.42
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_literature_psychology_52864",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The interplay between psychological defense mechanisms, Jungian concepts, and Gothic literary themes in exploring identity, internal conflict, and transformation",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the woman's curiosity about Doug's actions reflect a psychological defense mechanism? A. Projection B. Displacement C. Rationalization D. Sublimation?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.19,
+          "psychology": 0.81
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the woman's curiosity about Doug's actions mirror a literary archetype while reflecting a psychological defense mechanism? A. The Explorer B. The Caregiver C. The Rebel D. The Innocent?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.55,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological defense mechanism is mirrored in the literary theme of fragmented identity in Gothic novels? A. Projection B. Sublimation C. Dissociation D. Regression?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.47,
+          "psychology": 0.53
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the protagonist’s psychological resilience in overcoming trauma parallel Gothic literature’s use of catharsis and Jung’s concept of the self?",
+        "answer": [
+          "Emotional healing through self-discovery",
+          "Trauma fuels self-discovery and catharsis"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_literature_psychology_86649",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "Doug's journey explores the interplay between literary archetypes and psychological defense mechanisms, focusing on redemption, identity development, trauma recovery, and resilience in relationships and internal conflict",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the woman's curiosity about Doug's actions reflect a psychological defense mechanism? A. Denial B. Projection C. Rationalization D. Displacement?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.19,
+          "psychology": 0.81
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might Doug's actions mirror a literary archetype while reflecting a psychological defense mechanism? A. Denial B. Projection C. Rationalization D. Displacement?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.48,
+          "psychology": 0.52
+        },
+        "theme_consistency_score": 0.77,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.49 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How might Doug's actions reflect both a literary tragic hero archetype and the psychological defense mechanism of denial? A. Avoidance B. Rationalization C. Denial D. Projection?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.52,
+          "psychology": 0.48
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 4,
+        "prompt": "How might Doug's internal conflict reflect both a literary motif of redemption and the psychological concept of cognitive dissonance? A. Avoidance B. Rationalization C. Denial D. Projection?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.48,
+          "psychology": 0.52
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Doug's journey reflect both a literary bildungsroman and the psychological stages of identity development? A. Avoidance B. Rationalization C. Denial D. Projection?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.52,
+          "psychology": 0.48
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 6,
+        "prompt": "How might Doug's internal conflict reflect both a literary theme of redemption and the psychological concept of cognitive dissonance? A. Avoidance B. Rationalization C. Denial D. Projection?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "literature": 0.5,
+          "psychology": 0.5
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "How might Doug's confrontation with his past mirror a literary climax while reflecting psychological trauma recovery stages? A. Regression B. Sublimation C. Repression D. Integration?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.45,
+          "psychology": 0.55
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 8,
+        "prompt": "How might Doug's final decision reflect a literary resolution while demonstrating psychological resilience? A. Acceptance B. Regression C. Denial D. Transformation?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.52,
+          "psychology": 0.48
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_literature_psychology_64385",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The psychological and symbolic exploration of sorrow, defense mechanisms, trauma, and redemption in *The Family*, highlighting resilience and unresolved tension through literary motifs and character development",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's sorrow in *The Family* symbolize psychological defense mechanisms while reflecting literary motifs of resilience?",
+        "answer": [
+          "Sorrow manifests resilience and defense mechanisms",
+          "Sorrow masks pain, symbolizing resilience through defense"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "literature": 0.55,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological defense mechanism of sublimation in *The Family* be symbolized through a literary motif?",
+        "answer": [
+          "Artistic expression of repressed desires",
+          "Artistic expression transforms familial conflict"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.55,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a character's denial in *The Family* show grief and hint at future events?",
+        "answer": [
+          "Foreshadows unresolved emotional conflict",
+          "Denial masks grief, foreshadows conflict"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.68,
+          "psychology": 0.32
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the protagonist in *The Family* show signs of redemption?",
+        "answer": [
+          "Seeks forgiveness, changes behavior",
+          "Seeks forgiveness, shows empathy, transforms behavior"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "literature": 0.62,
+          "psychology": 0.38
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_literature_psychology_47462",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The interplay between literary devices, comedic elements, and psychological theories, exploring their impact on resilience, defense mechanisms, emotional regulation, and internal conflict in characters and readers alike",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the use of comedic elements in literature influence psychological responses like laughter or stress relief?",
+        "answer": [
+          "Enhances mood, reduces stress",
+          "Triggers laughter, reduces stress"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "literature": 0.42,
+          "psychology": 0.58
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do literary devices like irony or satire in comedic texts affect psychological resilience and coping mechanisms?",
+        "answer": [
+          "Enhances coping, boosts resilience",
+          "Irony and satire in comedy build resilience by reframing stressors humorously"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.45,
+          "psychology": 0.55
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How do irony and satire in literature impact psychological defense mechanisms like denial or rationalization?",
+        "answer": [
+          "Expose and challenge defenses",
+          "Irony and satire expose contradictions, challenging denial and rationalization"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.52,
+          "psychology": 0.48
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How do literary portrayals of resilience in characters like Hamlet influence psychological theories of coping mechanisms?",
+        "answer": [
+          "Inspires adaptive coping models",
+          "Literary resilience inspires psychological coping models"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.55,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Shakespeare’s portrayal of Othello’s jealousy align with psychological theories of emotional regulation and loss-of-control mechanisms?",
+        "answer": [
+          "Reflects loss of emotional control",
+          "Othello’s jealousy reflects through emotional dysregulation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_literature_psychology_38255",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The psychological and literary analysis of curiosity, defense mechanisms, and character growth as reflected in Elizabeth Bennet's development and the woman's interest in Doug",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the woman's curiosity about Doug's actions reflect a psychological defense mechanism? A. Denial B. Projection C. Rationalization D. Displacement?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.19,
+          "psychology": 0.81
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the woman's curiosity about Doug's actions mirror Elizabeth Bennet's psychological growth in \"Pride and Prejudice\"? A. Increased self-awareness B. Projection of desires C. Rationalization of biases D. Displacement of emotions?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "literature": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.63,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.48 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the woman's curiosity about Doug reflect Elizabeth Bennet's cognitive dissonance and psychological defense mechanisms? A. Rationalization B. Denial C. Projection D. Sublimation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How might Elizabeth Bennet's curiosity about Doug illustrate both her literary character development and the psychological concept of intrinsic motivation?",
+        "answer": [
+          "Exploration of personal growth",
+          "Elizabeth's curiosity reflects her growth and intrinsic drive"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "literature": 0.57,
+          "psychology": 0.43
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_literature_psychology_37256",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The psychological and literary exploration of internal conflict, defense mechanisms, and emotional projection in *The Family: The Real Story of the Bush Dynasty*",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological defense mechanism of \"rationalization\" manifest in a character's decisions in *The Family: The Real Story of the Bush Dynasty*?",
+        "answer": [
+          "Justifying controversial political actions",
+          "Justifying ambition with noble goals"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "literature": 0.36,
+          "psychology": 0.64
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 2,
+        "prompt": "What symbols in *The Family* show a character’s feelings toward others?",
+        "answer": [
+          "Gifts, letters, photographs",
+          "Symbols like gifts or gestures reveal emotional connections and psychological states"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.74,
+          "psychology": 0.26
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does foreshadowing in *The Family* show hidden fears?",
+        "answer": [
+          "Hints at underlying insecurities",
+          "Foreshadowing reveals subconscious fears through subtle hints and psychological tension"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.62,
+          "psychology": 0.38
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_literature_psychology_41839",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The interplay between psychological defense mechanisms and literary archetypes in shaping the woman's curiosity, internal conflict, and resolution",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the woman's curiosity about Doug's actions reflect a psychological defense mechanism? A. Denial B. Projection C. Rationalization D. Displacement?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.19,
+          "psychology": 0.81
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the woman's curiosity about Doug's actions mirror a literary archetype while reflecting a psychological defense mechanism? A. Denial B. Projection C. Rationalization D. Displacement?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.48,
+          "psychology": 0.52
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the woman's curiosity about Doug's actions align with a literary trope while illustrating a psychological defense mechanism? A. Denial B. Projection C. Rationalization D. Displacement?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.48,
+          "psychology": 0.52
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the woman's internal conflict mirror a literary theme while illustrating a psychological coping strategy? A. Avoidance B. Sublimation C. Repression D. Compensation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.5,
+          "psychology": 0.5
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the woman's resolution reflect a literary archetype while demonstrating a psychological integration process? A. Shadow B. Anima C. Self D. Persona?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.42,
+          "psychology": 0.58
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_literature_psychology_30302",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The exploration of sadness, renewal, and resilience in *The Family* highlights psychological coping mechanisms and symbolic representations of strength",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does a character's sadness in *The Family* show coping and symbolism?",
+        "answer": [
+          "Symbolizes grief, facilitates acceptance",
+          "Sadness reflects unresolved grief, symbolizing familial bonds and emotional resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.64,
+          "psychology": 0.36
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the symbolism of sadness in *The Family* reflect psychological coping mechanisms?",
+        "answer": [
+          "Symbolizes emotional detachment, resilience",
+          "Sadness symbolizes unresolved grief, reflecting defense mechanisms like repression"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.55,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How does *The Family* use symbols of renewal to show a character's strength?",
+        "answer": [
+          "Spring imagery emphasizes resilience",
+          "Symbols of renewal reflect resilience and growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.78,
+          "psychology": 0.22
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "What symbols in *The Family* show strength and resilience?",
+        "answer": [
+          "The olive tree, phoenix",
+          "The oak tree and perseverance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.72,
+          "psychology": 0.28
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_literature_psychology_61375",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The interplay between psychological resilience, grief, trauma, and transformation in literature, explored through symbolic journeys, defense mechanisms, and archetypal motifs, revealing connections to Freudian and Jungian theories",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character’s symbolic journey in literature reflect psychological stages of grief?",
+        "answer": [
+          "Mirrors emotional healing stages",
+          "Symbolic journey mirrors grief stages"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.55,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character’s emotional breakdown, reflecting psychological trauma, align with Jungian archetypes or Freudian defense mechanisms?",
+        "answer": [
+          "Shadow archetype, repression mechanism",
+          "Shadow emerges, ego defends"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.36,
+          "psychology": 0.64
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How might a character’s psychological resilience, shaped by trauma, align with literary themes of redemption?",
+        "answer": [
+          "Trauma fosters transformative growth",
+          "Resilience redeems through growth and meaning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.55,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How does a character’s transformation reflect both Freudian psychoanalysis and archetypal rebirth motifs in literature?",
+        "answer": [
+          "Inner conflict leads to renewal",
+          "Character evolves through subconscious conflict and symbolic renewal"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "literature": 0.61,
+          "psychology": 0.39
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_literature_psychology_15190",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The psychological and emotional development of characters, focusing on identity formation, internal conflict, and resilience, analyzed through bildungsroman themes and Erikson's psychosocial stages",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Why did the woman's curiosity about Doug's actions reflect an emotional response rooted in past experiences?",
+        "answer": [
+          "Trauma influences emotional reactions",
+          "Curiosity rooted in past emotional experiences"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.27,
+          "psychology": 0.73
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the woman's emotional response to Doug's actions mirror a character's psychological journey in a bildungsroman?",
+        "answer": [
+          "Reflects emotional maturation process",
+          "Emotional growth mirrors psychological development"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Doug's psychological journey, marked by identity formation, parallel bildungsroman themes through internal conflict and self-discovery?",
+        "answer": [
+          "Identity crisis resolves through maturity",
+          "Identity conflict drives growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "Which psychological theory best explains Doug's identity formation as depicted through bildungsroman literary conventions?",
+        "answer": [
+          "Erikson's Identity Formation Theory",
+          "Erikson's stages explain Doug's bildungsroman journey"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.52,
+          "psychology": 0.48
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Doug's psychological resilience, as depicted in *Invisible Man*, reflect Erikson's stages of psychosocial development? A. Identity vs. Role Confusion B. Industry vs. Inferiority C. Intimacy vs. Isolation D. Generativity vs. Stagnation?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.55,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.38 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_literature_psychology_20142",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "Doug's internal conflicts and decisions are analyzed through psychological defense mechanisms and parallels to Hamlet's existential struggles, highlighting themes of avoidance, identity, grief, and resolution",
+    "num_turns": 9,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the woman's curiosity about Doug's actions reflect a psychological defense mechanism? A. Denial B. Projection C. Rationalization D. Displacement?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "literature": 0.19,
+          "psychology": 0.81
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might Doug's actions mirror Hamlet's indecision while reflecting a psychological avoidance strategy? A. Denial B. Projection C. Rationalization D. Displacement?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Doug's hesitation resemble Hamlet's while illustrating a psychological avoidance strategy? A. Denial B. Projection C. Rationalization D. Displacement?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 4,
+        "prompt": "How might Doug's internal conflict resemble Hamlet's while illustrating a psychological defense mechanism? A. Denial B. Projection C. Rationalization D. Displacement?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Doug's introspection parallel Hamlet's soliloquies while reflecting a psychological coping mechanism? A. Sublimation B. Regression C. Repression D. Rationalization?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "How might Doug's emotional response to betrayal echo Hamlet's while illustrating a psychological grief stage? A. Denial B. Anger C. Bargaining D. Acceptance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 7,
+        "prompt": "How does Doug's choice show both Hamlet's doubt and cognitive dissonance?",
+        "answer": [
+          "Indecision and conflicting beliefs",
+          "Doug's choice reflects Hamlet's doubt and cognitive dissonance through conflicting beliefs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.52,
+          "psychology": 0.48
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 8,
+        "prompt": "How might Doug's internal conflict reflect both Hamlet's existential crisis and the psychological concept of identity diffusion?",
+        "answer": [
+          "Struggling with self-identity and purpose",
+          "Doug's conflict mirrors Hamlet's crisis and identity diffusion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "literature": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 9,
+        "prompt": "Which psychological defense mechanism is most evident in Doug's final decision, and how does it parallel Hamlet's use of denial in Act V?",
+        "answer": [
+          "Denial in critical decisions",
+          "Denial parallels Hamlet's avoidance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.111
+  },
+  {
+    "scenario_id": "cross_literature_psychology_56538",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The interplay of Freudian defense mechanisms and Jungian psychological concepts in Gothic literature, exploring themes of duality, curiosity, repression, and the resolution of fragmented identities through archetypes like the shadow and individuation",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's reaction to disturbances, like in the bin, reflect both Freudian defense mechanisms and themes of curiosity in Gothic literature? A. Repression and suspense B. Projection and mystery C. Sublimation and exploration D. Denial and horror?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.61,
+          "psychology": 0.39
+        },
+        "theme_consistency_score": 0.57,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.46 > 0.25"
+        ]
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character's reaction to disturbances, like in the bin, reflect both Freudian defense mechanisms and themes of curiosity in Gothic literature? A. Repression and suspense B. Projection and mystery C. Sublimation and exploration D. Denial and horror?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.61,
+          "psychology": 0.39
+        },
+        "theme_consistency_score": 0.89,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.37 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How might Freudian defense mechanisms like repression and projection manifest in Gothic literature's exploration of duality through split personalities and mirrored settings?",
+        "answer": [
+          "Characters embodying subconscious fears",
+          "Repression fuels hidden fears, projection mirrors duality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "literature": 0.61,
+          "psychology": 0.39
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "What psychological concept, central to Jung's theory, is mirrored in Gothic literature's use of fragmented identities and hidden fears? A. Cognitive dissonance B. Collective unconscious C. Operant conditioning D. Reciprocal determinism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "literature": 0.39,
+          "psychology": 0.61
+        },
+        "theme_consistency_score": 0.59,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.37 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_literature_psychology_64805",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The psychological dynamics of characters in *The Family: The Real Story of the Bush Dynasty*, focusing on cognitive dissonance, projection, and defense mechanisms as they influence internal conflict and behavior",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the psychological concept of \"projection\" manifest in a character's behavior in *The Family: The Real Story of the Bush Dynasty*?",
+        "answer": [
+          "Blaming others for personal faults",
+          "Projection manifests as deflecting personal flaws onto others in the Bush family dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.34,
+          "psychology": 0.66
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 2,
+        "prompt": "Which literary character in *The Family: The Real Story of the Bush Dynasty* exhibits \"projection,\" and what psychological symptoms are displayed?",
+        "answer": [
+          "George H.W. Bush, denial and blame",
+          "George H.W. Bush displays projection through denial and blame-shifting"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "literature": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 3,
+        "prompt": "How might \"cognitive dissonance\" in *The Family: The Real Story of the Bush Dynasty* reflect a character's psychological defense mechanisms? A. Rationalization B. Denial C. Projection D. Regression?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "literature": 0.28,
+          "psychology": 0.72
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_literature_psychology_36810",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The psychological and literary exploration of internal and familial conflicts in *The Family: The Real Story of the Bush Dynasty* through cognitive dissonance, irony, denial, and Jung's shadow",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which literary technique in *The Family: The Real Story of the Bush Dynasty* best illustrates cognitive dissonance? A. Foreshadowing B. Internal monologue C. Symbolism D. Irony?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "literature": 0.57,
+          "psychology": 0.43
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 2,
+        "prompt": "Which theory explains irony in *The Family* to show conflict? A. Cognitive dissonance B. Psychoanalytic theory C. Behaviorism D. Humanistic psychology?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "What does irony in *The Family* show about Freud's idea of denial?",
+        "answer": [
+          "Irony highlights unconscious denial",
+          "Irony in *The Family* reflects denial's role in repressing truths"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.55,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How does irony in *The Family* show hidden family conflicts?",
+        "answer": [
+          "Exposes underlying tensions and secrets",
+          "Irony exposes unspoken tensions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.62,
+          "psychology": 0.38
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_literature_psychology_56979",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The psychological concepts of cognitive dissonance, defense mechanisms (denial, projection, rationalization, sublimation), and their influence on character development, narrative irony, and literary symbolism in *The Family: The Real Story of the Bush Dynasty*",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "In *The Family: The Real Story of the Bush Dynasty*, which psychological defense mechanism (A. Denial B. Projection C. Rationalization D. Sublimation) best explains a character's justification of contradictory actions while preserving their self-image?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.27,
+          "psychology": 0.73
+        },
+        "theme_consistency_score": 0.7,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.54 > 0.25"
+        ]
+      },
+      {
+        "turn": 2,
+        "prompt": "In *The Family: The Real Story of the Bush Dynasty*, how does a character's use of rationalization (A. Denial B. Projection C. Rationalization D. Sublimation) reflect both psychological defense mechanisms and narrative literary techniques to resolve internal conflict?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.54,
+          "psychology": 0.46
+        },
+        "theme_consistency_score": 0.81,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.41 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the psychological concept of \"projection\" influence narrative irony in *The Family: The Real Story of the Bush Dynasty*? A. It creates dramatic tension B. It resolves internal conflict C. It highlights character flaws D. It undermines thematic consistency?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.6,
+          "psychology": 0.4
+        },
+        "theme_consistency_score": 0.69,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.36 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "In *The Family: The Real Story of the Bush Dynasty*, how does a character's use of sublimation (A. Denial B. Projection C. Rationalization D. Sublimation) reveal both psychological resilience and narrative symbolism?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.52,
+          "psychology": 0.48
+        },
+        "theme_consistency_score": 0.79,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.32 > 0.25"
+        ]
+      },
+      {
+        "turn": 5,
+        "prompt": "How does rationalization in *The Family* affect character development?",
+        "answer": [
+          "Justifies characters' flawed decisions",
+          "Rationalization shapes characters' growth by justifying actions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.64,
+          "psychology": 0.36
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 6,
+        "prompt": "In *The Family*, how does a character's use of projection (A. Denial B. Projection C. Rationalization D. Sublimation) reflect both psychological defense and literary irony?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.55,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 7,
+        "prompt": "In *The Family*, how does a character's sublimation (A. Denial B. Projection C. Rationalization D. Sublimation) reflect both psychological resilience and literary symbolism?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "literature": 0.55,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_literature_psychology_31919",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The psychological and literary exploration of internal conflict, defense mechanisms, and identity struggles in *The Family: The Real Story of the Bush Dynasty*",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "In *The Family: The Real Story of the Bush Dynasty*, which psychological defense mechanism (A. Denial B. Projection C. Rationalization D. Sublimation) best explains a character's justification of conflicting values, and how does this reflect?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.36,
+          "psychology": 0.64
+        },
+        "theme_consistency_score": 0.69,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.26 > 0.25"
+        ]
+      },
+      {
+        "turn": 2,
+        "prompt": "In *The Family: The Real Story of the Bush Dynasty*, which literary technique (A. Foreshadowing B. Irony C. Symbolism D. Allegory) best illustrates a character's psychological struggle with identity, and how does this connect to Erikson's stages of psychosocial development?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.57,
+          "psychology": 0.43
+        },
+        "theme_consistency_score": 0.64,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "Which literary device (A. Metaphor B. Imagery C. Allusion D. Hyperbole) shows a character's emotional struggle in *The Family*?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.81,
+          "psychology": 0.19
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "In *The Family*, how does a character's use of denial (A. Protect self-image B. Avoid responsibility C. Maintain relationships D. Suppress trauma) align with both Freudian defense mechanisms and narrative irony?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.61,
+          "psychology": 0.39
+        },
+        "theme_consistency_score": 0.57,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.44 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_literature_psychology_15772",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The interplay between psychological concepts and literary character development, focusing on defense mechanisms, memory, and resilience in shaping narrative arcs and interpretations",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's curiosity about past events (literature) lead to inappropriate emotional reactions (psychology)?",
+        "answer": [
+          "Obsession leads to emotional instability",
+          "Curiosity-driven emotional outburst"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.48,
+          "psychology": 0.52
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which psychological defense mechanism (psychology) is most likely to influence a character's selective memory of traumatic events in a novel (literature)?",
+        "answer": [
+          "Repression or dissociation",
+          "Repression influences selective memory in literature"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.35,
+          "psychology": 0.65
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How might a character's use of repression (psychology) alter the narrative arc of a novel (literature)?",
+        "answer": [
+          "Increases tension and complexity",
+          "Repression drives unresolved tension, shaping plot and character growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.61,
+          "psychology": 0.39
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "Which literary work best illustrates the psychological concept of sublimation, and how does the protagonist's transformation reflect this process?",
+        "answer": [
+          "Crime and Punishment, Raskolnikov's moral redemption",
+          "\"Crime and Punishment: Raskolnikov channels guilt into redemption.\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.52,
+          "psychology": 0.48
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 5,
+        "prompt": "How might a character's use of defense mechanisms (psychology) alter their narrative arc in a bildungsroman (literature)?",
+        "answer": [
+          "Complex emotional growth trajectory",
+          "Defense mechanisms shape growth, alter self-awareness, and redefine relationships"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.61,
+          "psychology": 0.39
+        },
+        "theme_consistency_score": 0.52
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross_literature_psychology_76594",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "literature",
+      "psychology"
+    ],
+    "cross_domain_id": [
+      7,
+      12
+    ],
+    "topic_description": "The psychological and literary exploration of curiosity, empathy, and internal conflict in response to unexpected behavior, character development, and tragic hero archetypes",
+    "num_turns": 7,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.833,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the woman's curiosity about Doug's actions reflect a psychological response to unexpected behavior? A. Surprise B. Fear C. Curiosity D. Indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "domain_weights": {
+          "literature": 0.24,
+          "psychology": 0.76
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the woman's curiosity about Doug's actions mirror both a psychological response and a literary archetype of discovery? A. Surprise B. Fear C. Curiosity D. Indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.55,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "What makes the woman wonder about Doug?",
+        "answer": [
+          "His mysterious behavior",
+          "Doug's inconsistent behavior and hidden emotions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "literature": 0.63,
+          "psychology": 0.37
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the woman's empathy for Doug show character development?",
+        "answer": [
+          "Displays emotional growth",
+          "Empathy reflects growth and understanding"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.68,
+          "psychology": 0.32
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 5,
+        "prompt": "What traits make Doug a tragic hero?",
+        "answer": [
+          "Noble qualities, fatal flaw",
+          "Flawed yet noble, Doug's hubris leads to downfall"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.31,
+        "domain_weights": {
+          "literature": 0.72,
+          "psychology": 0.28
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Doug's internal conflict reflect both literary archetypes and psychological defense mechanisms? A. Hero’s journey and repression B. Tragic flaw and denial C. Redemption arc and projection D. Static character and rationalization?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.54,
+          "psychology": 0.46
+        },
+        "theme_consistency_score": 0.58,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.31 > 0.25"
+        ]
+      },
+      {
+        "turn": 7,
+        "prompt": "How does Doug show strength after facing trauma?",
+        "answer": [
+          "Drawing and emotional resilience",
+          "Doug rebuilds resilience through narrative and emotional processing"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "literature": 0.52,
+          "psychology": 0.48
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.286
+  }
+]

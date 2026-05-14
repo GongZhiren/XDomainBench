@@ -1,0 +1,2731 @@
+[
+  {
+    "scenario_id": "cross_chemistry_engineering_83060",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The influence of metalloid electron configurations, doping concentrations, and phosphorus diffusion kinetics on semiconductor properties and transistor performance in thermal and electrical contexts",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the electron configuration of metalloids influence their use in semiconductor engineering?",
+        "answer": "Variable valence electrons allow controlled conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.62
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does varying doping concentrations in metalloid-based semiconductors influence band gap energy and carrier mobility to optimize field-effect transistor performance under thermal and electrical stress conditions?",
+        "answer": "Doping balances carrier density, mobility, and band gap for stability",
+        "task_type": "reasoning",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "engineering": 0.43,
+          "chemistry": 0.57
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the effect of phosphorus doping on the electrical conductivity and thermal stability of silicon-based semiconductors in high-power transistors?",
+        "answer": "Enhances conductivity, reduces thermal stability",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.37,
+          "chemistry": 0.63
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the diffusion rate of phosphorus in silicon during thermal annealing affect transistor performance metrics like threshold voltage and leakage current?",
+        "answer": "Increases leakage current, can shift threshold voltage",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.61
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between phosphorus diffusion kinetics in silicon and thermal management engineering affect power dissipation in high-frequency transistors?",
+        "answer": "Enhances efficiency, reduces overheating, improves device performance",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.44,
+          "chemistry": 0.56
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_63285",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The influence of metalloid properties, including electron configuration, doping effects, chemical bonding, and thermal stability, on the electrical, thermal, and structural performance of semiconductor materials and devices in engineering applications",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the electron configuration of metalloids influence their use in semiconductor engineering?",
+        "answer": "Their valence electrons form a small, tunable energy band gap",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.71
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the chemical bonding in metalloid alloys affect thermal conductivity, and what engineering methods optimize heat dissipation in semiconductor devices?",
+        "answer": "Bonding disorder scatters phonons; heat sinks and TIMs improve dissipation",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.64
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the incorporation of metalloid dopants with varying electron affinity and atomic radius influence the thermal conductivity, electrical resistivity, and bandgap engineering in semiconductor materials for advanced thermal management systems requiring precise control over heat dissipation and charge carrier mobility?",
+        "answer": "Adjusts thermal and electrical properties, optimizes bandgap",
+        "task_type": "reasoning",
+        "difficulty": 0.74,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.72
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the effect of varying dopant concentration on the thermal expansion coefficient of semiconductor materials, and how does this impact device reliability in high-temperature engineering applications?",
+        "answer": "Increases thermal expansion, potentially reducing device reliability",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.69
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the role of intermolecular forces in metalloid alloys when designing heat sinks for high-power semiconductor devices?",
+        "answer": "Enhance thermal conductivity and stability",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.42,
+          "chemistry": 0.58
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the chemical stability of metalloid dopants under high thermal stress influence the long-term performance and structural integrity of semiconductor devices in aerospace engineering applications?",
+        "answer": "Decreases reliability and device lifespan under extreme conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.71
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_32525",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The interplay between the chemical properties of metalloids and dopants and their engineering implications in semiconductor performance, stability, and reliability under thermal and electrical stress",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the electron configuration of metalloids influence their use in semiconductor engineering?",
+        "answer": "Variable valence allows for controlled electrical conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.66
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which factor most influences the doping efficiency of metalloids in semiconductor fabrication? A. Atomic radius B. Band gap energy C. Electron affinity D. Thermal conductivity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.64
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the chemical reactivity of dopant atoms affect the thermal stability of semiconductor junctions during fabrication? A. Increases stability B. Decreases stability C. No effect D. Depends on doping concentration?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.66
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the diffusion rate of dopant atoms (chemistry) affect the electrical performance of semiconductor devices (engineering)? A. Increases conductivity B. Decreases conductivity C. No effect D. Depends on temperature?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.66
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the chemical bonding strength between dopant atoms and semiconductor lattice (chemistry) influence device reliability under thermal stress (engineering)? A. Increases reliability B. Decreases reliability C. No effect D. Depends on dopant type?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.65
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the chemical composition of a semiconductor's passivation layer (chemistry) affect its thermal dissipation efficiency in high-power devices (engineering)? A. Increases efficiency B. Decreases efficiency C. No effect D. Depends on layer thickness and material properties?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.64
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the chemical stability of a semiconductor's oxide layer (chemistry) influence its resistance to electromigration-induced failure in nanoscale interconnects (engineering)? A. Increases resistance B. Decreases resistance C. No effect D. Depends on oxide composition and current density?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.62
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_37038",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The optimization of semiconductor properties through doping, focusing on conductivity, bandgap engineering, thermal stability, and the interplay between chemical reactivity and thermal stress in arsenic-doped silicon",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the conductivity of metalloids in semiconductor devices be optimized by manipulating their electron configurations?",
+        "answer": "Doping with impurities to alter band gaps",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "engineering": 0.22,
+          "chemistry": 0.78
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can bandgap engineering in semiconductors be achieved through doping with specific elements while considering thermal stability?",
+        "answer": "Doping with elements that enhance thermal stability",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.68
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 3,
+        "prompt": "Which doping element combination optimizes thermal stability and bandgap in semiconductors? A. Boron + Silicon B. Phosphorus + Germanium C. Arsenic + Silicon D. Gallium + Silicon?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.68
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the chemical reactivity of arsenic-doped silicon affect its thermal conductivity in semiconductor device engineering? A. Increases linearly with temperature B. Decreases exponentially with doping concentration C. Remains constant regardless of doping D. Varies non-linearly based on defect chemistry?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.65
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between arsenic's electron affinity (chemistry) and thermal stress distribution (engineering) affect semiconductor device longevity? A. Increases with higher doping B. Decreases due to lattice strain C. Remains unaffected D. Depends on cooling mechanisms?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.62
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the primary chemical mechanism by which arsenic doping influences thermal stress distribution in semiconductor lattice structures?",
+        "answer": "Lattice strain induced by atomic radius mismatch",
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "engineering": 0.25,
+          "chemistry": 0.75
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the chemical interaction between arsenic dopants and silicon lattice defects influence thermal stress distribution in semiconductor device engineering? A. Increases defect density B. Reduces thermal expansion C. Enhances electron mobility D. Stabilizes lattice structure?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.72
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_10723",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The integration of chemical reaction kinetics, thermodynamics, and heat transfer principles to optimize reactor design, thermal management, and cooling system efficiency in industrial chemical processes",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can chemical reaction kinetics influence the design of a chemical reactor in industrial engineering?",
+        "answer": "Reaction rates dictate reactor size and efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.72
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can the Arrhenius equation guide the optimization of heat exchanger design in a chemical reactor system?",
+        "answer": "Predicts reaction rates for optimal temperature control",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.42,
+          "chemistry": 0.58
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the effect of activation energy on heat exchanger efficiency in a chemical reactor system?",
+        "answer": "Higher activation energy reduces heat exchanger efficiency",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.47,
+          "chemistry": 0.53
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the principles of thermodynamics and reaction kinetics be integrated to optimize the design of a chemical reactor's heat transfer system?",
+        "answer": "Optimize control of reaction rates and heat removal",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.74
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "Analyzing the interplay between Arrhenius kinetics, non-isothermal reactor dynamics, and convective heat transfer coefficients, how can one optimize cooling system design to maintain thermal stability under exothermic reaction conditions?",
+        "answer": "Maximize heat transfer coefficient and surface area",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.49,
+          "chemistry": 0.51
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "Analyze how the electronic structure and surface chemistry of a heterogeneous catalyst influence reactor pressure dynamics and heat transfer efficiency during non-isothermal exothermic reactions in a packed-bed reactor system?",
+        "answer": "Enhances reaction rates, improves heat dissipation",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.71
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the choice of coolant chemistry (31.8% importance) affect the design of a reactor's thermal management system (68.2% importance) in maintaining optimal pressure and heat transfer efficiency during exothermic reactions? A. Coolant with high thermal stability minimizes?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "engineering": 0.52,
+          "chemistry": 0.48
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_94453",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The interplay between metalloid electron configuration, bandgap energy, doping effects, and thermal management in semiconductor engineering, focusing on conductivity, reliability, and material selection for high-performance devices",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the electron configuration of metalloids influence their use in semiconductor engineering?",
+        "answer": "Variable valence electrons enable controlled conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.65
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the band gap energy range for metalloids commonly used in semiconductor engineering, and how does it affect device performance?",
+        "answer": "1.0 to 2.5 eV; influences conductivity and switching properties",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.45,
+          "chemistry": 0.55
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How does doping with specific elements alter the band gap energy of metalloid-based semiconductors and impact their conductivity in electronic devices?",
+        "answer": "Doping modifies band gap, enhancing conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.25,
+          "chemistry": 0.75
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How does dopant electronegativity influence thermal conductivity in metalloid-based semiconductors?",
+        "answer": "Higher electronegativity reduces thermal conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.22,
+          "chemistry": 0.78
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between dopant diffusion kinetics (chemistry) and thermal management design (engineering) affect semiconductor device reliability under cyclic thermal loading?",
+        "answer": "Increases risk of failure due to dopant redistribution",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.65
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the primary mechanism by which dopant-induced changes in semiconductor bandgap (chemistry) influence thermal interface material selection (engineering) for high-power devices?",
+        "answer": "Bandgap changes alter heat generation via non-radiative recombination",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.67
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_51875",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The chemical and physical properties of semiconductors, including doping efficiency, thermal stability, passivation layers, and oxide interactions, influence their electrical performance and reliability under engineering stress conditions",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the electron configuration of metalloids influence their use in semiconductor engineering?",
+        "answer": "Variable valence electrons allow controlled conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.67
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which factor most influences the doping efficiency of metalloids in semiconductors? A. Atomic radius B. Electron affinity C. Bandgap energy D. Thermal conductivity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "engineering": 0.21,
+          "chemistry": 0.79
+        },
+        "theme_consistency_score": 0.6,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.47 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the chemical reactivity of dopants affect the thermal stability of semiconductor junctions during device fabrication? A. Increases stability B. Decreases stability C. No effect D. Depends on doping concentration?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.62
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the chemical composition of a semiconductor's passivation layer affect its electrical performance under high-temperature engineering conditions? A. Enhances conductivity B. Reduces leakage current C. Increases thermal resistance D. No significant effect?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.69
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the chemical interaction between a semiconductor's oxide layer and its metal contacts influence the device's electrical performance under thermal stress? A. Increases contact resistance B. Decreases contact resistance C. No effect D. Depends on oxide thickness?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.69
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the chemical degradation of a semiconductor's insulating layer affect its thermal management in high-power engineering applications? A. Increases heat dissipation B. Reduces thermal conductivity C. No significant effect D. Depends on layer composition?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.69
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the chemical stability of a semiconductor's dopant under high-temperature engineering stress affect its electrical conductivity and device reliability? A. Increases conductivity, reduces reliability B. Decreases conductivity, improves reliability C. No effect on either D. Depends on dopant type and concentration?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.68
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the chemical reactivity of a semiconductor's passivation layer affect its mechanical stress distribution under thermal cycling in engineering applications? A. Increases stress concentration B. Reduces stress distribution C. No effect D. Depends on layer composition and thickness?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.7
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_90892",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The interplay between metalloid electron configuration, doping efficiency, chemical reactivity, diffusion kinetics, and thermal management in optimizing semiconductor performance and reliability for engineering applications",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the electron configuration of metalloids influence their use in semiconductor engineering?",
+        "answer": "Variable valence electrons allow controlled conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.66
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which factor most influences the doping efficiency of metalloids in semiconductors? A. Atomic radius B. Electron affinity C. Band gap energy D. Thermal conductivity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.69
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the chemical reactivity of dopants affect the thermal stability of semiconductor junctions during fabrication? A. Ionic bonding B. Covalent bonding C. Metallic bonding D. Van der Waals forces?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.67
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between dopant diffusion kinetics (chemistry) and thermal stress distribution (engineering) affect semiconductor device reliability under cyclic loading? A. Increased dislocation density B. Reduced carrier lifetime C. Enhanced thermal fatigue D. Uniform stress distribution?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.47,
+          "chemistry": 0.53
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "How does optimizing dopant concentration (chemistry) influence thermal management system design (engineering) to minimize hotspots in high-power semiconductor devices? A. Improved heat dissipation B. Increased thermal resistance C. Reduced electrical conductivity D. Enhanced mechanical stability?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.61
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_93013",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The integration of chemical kinetics, thermodynamics, heat transfer, material properties, and corrosion mechanisms in designing and optimizing safe, efficient, and durable chemical reactors",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can chemical reaction kinetics influence the design of a reactor in chemical engineering?",
+        "answer": "Reaction rates dictate reactor size and efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.68
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can thermodynamic equilibrium constants (chemistry) affect the optimization of heat exchanger design in reactor systems (engineering)?",
+        "answer": "Optimize heat transfer efficiency and reaction rates",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.68
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the exothermic nature of a reaction, including heat release rates and thermal stress implications, influence material selection for reactor construction considering thermal expansion coefficients, creep resistance, and long-term structural integrity under operational cyclic loading?",
+        "answer": "Select materials with low thermal expansion, high creep resistance",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.56,
+          "chemistry": 0.44
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the minimum wall thickness, in millimeters, required for a reactor vessel made of stainless steel (thermal conductivity = 16 W/m·K) operating at 500°C to ensure structural integrity while minimizing heat loss, given a maximum allowable stress of 150",
+        "answer": "10 mm",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.75,
+          "chemistry": 0.25
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between localized corrosion mechanisms, such as pitting and crevice corrosion, and cyclic thermal stress conditions influence the fatigue crack propagation kinetics in a reactor vessel's material microstructure?",
+        "answer": "Accelerates fatigue crack growth under cyclic stresses",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.49,
+          "chemistry": 0.51
+        },
+        "theme_consistency_score": 0.51
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_64951",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The influence of metalloid electron configuration, chemical properties, bonding characteristics, doping, and composition on their thermoelectric efficiency, thermal conductivity, electrical performance, and mechanical durability in semiconductor and high-temperature engineering applications",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the electron configuration of metalloids influence their use in semiconductor engineering?",
+        "answer": "Valence electrons create a small, controllable band gap",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.23,
+          "chemistry": 0.77
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What specific chemical properties of metalloids allow them to be engineered into efficient thermoelectric materials?",
+        "answer": "Semi-metallic conductivity, adjustable band gaps",
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.67
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How do the chemical bonding characteristics of metalloids affect their thermal conductivity when engineered into thin films for thermoelectric devices?",
+        "answer": "Metalloids' mixed bonding enhances thermal conductivity variability",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.67
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the doping of metalloids with specific elements alter their electrical conductivity and thermoelectric efficiency in engineered devices?",
+        "answer": "Increases conductivity; enhances thermoelectric performance",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.66
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How can the chemical composition of a metalloid-based thermoelectric material be optimized to enhance its mechanical durability in high-temperature engineering applications?",
+        "answer": "Incorporate silicon and germanium alloys for stability",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.73
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 6,
+        "prompt": "Which method can reduce stress-induced failure in a thermoelectric material while keeping its conductivity high? A. Adjust doping levels B. Modify grain size C. Change substrate material D. Increase film thickness?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.55,
+          "chemistry": 0.45
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_26602",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "Optimizing polymer properties through chemical and engineering strategies to enhance thermal stability, mechanical integrity, and performance in high-temperature industrial applications",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can chemical reactions be optimized in industrial processes to improve material properties?",
+        "answer": "Controlling reaction conditions and catalyst selection",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.71
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which polymer modification technique optimizes thermal stability and mechanical integrity for high-temperature applications by integrating cross-linking density control with molecular weight enhancement through chain extension or copolymerization strategies?",
+        "answer": "Reactive extrusion",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.71
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "Which engineering design principle balances thermal expansion coefficients with polymer chain rigidity to optimize material performance in high-temperature applications? A. Minimizing cross-linking density B. Maximizing crystallinity C. Matching thermal expansion to mechanical constraints D. Reducing molecular weight variability?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.62
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "Which engineering method minimizes residual stress in polymer composites while optimizing cross-linking density for thermal stability?",
+        "answer": "Autoclave curing process",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.65
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How does optimizing polymer chain entanglement (chemistry) influence the design of injection molding parameters (engineering) to enhance thermal stability in step 7?",
+        "answer": "Improves melt flow and reduces thermal degradation risks",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.72
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_69010",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The interplay between the chemical properties and thermal behavior of metalloids in semiconductor engineering, focusing on their influence on device performance, stability, and reliability under varying operational conditions",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the electron configuration of metalloids influence their use in semiconductor engineering?",
+        "answer": "Variable valence electrons allow controlled conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.74
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does bonding in metalloids influence their ability to conduct heat in semiconductors?",
+        "answer": "Variable bonding structures moderate electrical and thermal conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.22,
+          "chemistry": 0.78
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the thermal expansion coefficient of metalloids affect semiconductor device reliability under varying temperatures? A. Minimal impact B. Moderate impact C. Significant impact D. Catastrophic impact?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "engineering": 0.41,
+          "chemistry": 0.59
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the chemical reactivity of metalloid dopants influence the thermal stability of semiconductor junctions under high current densities? A. Minimal influence B. Moderate influence C. Significant influence D. Catastrophic influence?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.67
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between metalloid surface oxidation (chemistry) and thermal dissipation design (engineering) affect semiconductor device longevity under high-power operation? A. Minimal effect B. Moderate effect C. Significant effect D. Catastrophic effect?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.69
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the chemical degradation of metalloid-based dielectrics (chemistry) interact with thermal management systems (engineering) to influence device performance under prolonged operation? A. Minimal interaction B. Moderate interaction C. Significant interaction D. Catastrophic interaction?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.62
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the chemical diffusion of metalloid dopants (chemistry) interact with thermal gradient engineering (engineering) to affect semiconductor junction stability under cyclic thermal stress? A. Minimal effect B. Moderate effect C. Significant effect D. Catastrophic effect?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.65
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the interplay between metalloid surface oxidation rates (chemistry) and heat sink material selection (engineering) influence thermal runaway thresholds in high-power semiconductor devices?",
+        "answer": "Increased oxidation reduces thermal stability, risking device failure",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.66
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_97154",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The influence of metalloid properties, doping, and thermal effects on semiconductor performance, bandgap stability, and device reliability under engineering and chemical constraints",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the electron configuration of metalloids influence their use in semiconductor engineering?",
+        "answer": "Variable valence allows tunable electrical properties",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.72
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the band gap energy range for metalloids commonly used in semiconductor engineering, and how does it affect their electrical conductivity?",
+        "answer": "1.0-1.8 eV; smaller band gaps increase conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.41,
+          "chemistry": 0.59
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How does doping with specific elements alter the band structure of metalloids, impacting semiconductor efficiency and conductivity?",
+        "answer": "Doping adjusts band gaps, enhancing conductivity and efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.73
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How does thermal expansion of metalloid-based semiconductors affect their band gap stability during high-temperature engineering applications?",
+        "answer": "Thermal expansion reduces the band gap",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.66
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does silicon dioxide passivation at varying thicknesses influence the charge carrier mobility, bandgap modulation, and thermal degradation kinetics in metalloid-based semiconductors under high-field stress conditions?",
+        "answer": "Increases mobility, modulates bandgap, slows thermal degradation",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.69
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the integration of rare-earth dopants (chemistry: 48.7%) alter thermal stress resistance (engineering: 51.3%) in metalloid-based semiconductors under cyclic loading? A. Increases brittleness B. Enhances thermal stability?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.45,
+          "chemistry": 0.55
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the chemical interaction between rare-earth dopants and semiconductor lattice defects influence thermal fatigue resistance in cyclically loaded metalloid-based devices?",
+        "answer": "Enhances defect stabilization, improving material durability",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.76
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the interplay between dopant diffusion kinetics (chemistry: 41.9%) and thermal stress distribution modeling (engineering: 58.1%) affect long-term device reliability in cyclically loaded metalloid semiconductors? A. Increases failure rates B. Enhances?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.43,
+          "chemistry": 0.57
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_98791",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The interplay between chemical kinetics, thermodynamics, material properties, and engineering design in optimizing heat exchanger performance, durability, and corrosion resistance under thermal and mechanical stresses",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can chemical reaction kinetics influence the design of a reactor in chemical engineering?",
+        "answer": "Reaction rates dictate reactor size and efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.66
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can thermodynamic equilibrium constants (chemistry) affect the optimization of heat exchanger design in reactor engineering?",
+        "answer": "Optimize thermal efficiency and reaction rates",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.37,
+          "chemistry": 0.63
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How does pH influence the electrochemical corrosion kinetics of heat exchanger materials, accounting for passivation layer stability, pitting potential shifts, material-specific Pourbaix diagram transitions, and the interplay of anodic/cathodic Tafel slopes under varying environmental conditions?",
+        "answer": "pH controls passivation stability, potentials, and reaction kinetics",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.64
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between galvanic corrosion rates (chemistry) and thermal stress distribution (engineering) influence the fatigue life of a heat exchanger under cyclic loading?",
+        "answer": "Accelerates fatigue, reducing heat exchanger lifespan",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.48,
+          "chemistry": 0.52
+        },
+        "theme_consistency_score": 0.47
+      },
+      {
+        "turn": 5,
+        "prompt": "How do the coupled effects of parabolic oxide layer growth kinetics, interfacial thermal expansion anisotropy, and dislocation-mediated stress relaxation influence subcritical crack propagation in a heat exchanger under high-cycle thermal fatigue?",
+        "answer": "Accelerates crack growth, enhances stress concentration",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.51,
+          "chemistry": 0.49
+        },
+        "theme_consistency_score": 0.47
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the minimum inhibitor concentration (chemistry) required to prevent pitting corrosion in a heat exchanger material exposed to a thermal gradient of 50°C/cm (engineering)?",
+        "answer": "100 ppm inhibitor under 50°C/cm gradient",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.72
+        },
+        "theme_consistency_score": 0.6,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.33 > 0.25"
+        ]
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the diffusion rate of hydrogen (chemistry) affect crack propagation thresholds in a heat exchanger under cyclic thermal loading (engineering)?",
+        "answer": "Higher diffusion rates lower crack propagation thresholds",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.47,
+          "chemistry": 0.53
+        },
+        "theme_consistency_score": 0.57,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.30 > 0.25"
+        ]
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the thermodynamic stability of oxide films (chemistry) influence fatigue crack initiation in heat exchangers under cyclic thermal stress (engineering)?",
+        "answer": "Stable oxide films reduce fatigue crack initiation",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.37,
+          "chemistry": 0.63
+        },
+        "theme_consistency_score": 0.63,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.37 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_66629",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The interplay between chemical principles and material performance in optimizing stress resistance, durability, and fatigue in curved structures under cyclic loading and environmental degradation",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the principles of valence bond theory inform the design of arcualia-like structures in engineering applications?",
+        "answer": "sp2-hybridized carbon informs arcualia-like structural design",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.66
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can molecular orbital theory (chemistry) guide the optimization of stress distribution in arcualia-like structures (engineering)?",
+        "answer": "Optimize electron distribution to enhance structural stability",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.71
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How does electron density affect material choice for reducing stress in curved structures?",
+        "answer": "Higher electron density materials distribute stress better",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.57,
+          "chemistry": 0.43
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 4,
+        "prompt": "How does a material's resistance to oxidation influence its durability under repeated stress?",
+        "answer": "Enhances longevity and performance under stress",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.7
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 5,
+        "prompt": "How does material fatigue affect redox reactions in cyclic loading conditions?",
+        "answer": "Material fatigue does not directly affect redox reactions",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.67
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 6,
+        "prompt": "What methods can reduce material damage caused by oxidation during repeated stress cycles?",
+        "answer": "Apply protective coatings and optimize material composition",
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.71
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_85856",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The interplay between chemical doping and thermal engineering in metalloid-doped semiconductors, focusing on dopant behavior, diffusion, solubility, and heat management to optimize device performance and reliability",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the electron configuration of metalloids influence their use in semiconductor engineering?",
+        "answer": "Variable valence electrons allow controlled conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.65
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Considering the interplay between dopant electron affinity, semiconductor band structure, and thermal activation energy, which factor predominantly governs doping efficiency in metalloid-doped semiconductors under non-equilibrium conditions?",
+        "answer": "Thermal activation energy",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.65
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "Considering lattice strain and electronic structure interactions, which factor predominantly governs dopant solubility in metalloid-doped semiconductors during high-temperature annealing: dopant atomic radius, semiconductor bandgap, dopant electronegativity, or thermal expansion coefficient?",
+        "answer": "Dopant atomic radius",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.7
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between dopant diffusion kinetics (chemistry) and thermal stress management (engineering) affect semiconductor device reliability during operation?",
+        "answer": "Increases failure risk due to material degradation and stress",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.41,
+          "chemistry": 0.59
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "How does optimizing thermal conductivity (engineering) while minimizing dopant segregation (chemistry) influence power efficiency in semiconductor devices?",
+        "answer": "Enhances device efficiency and reliability",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.61
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "In optimizing semiconductor thermal management, which factor?",
+        "answer": "The material's thermal conductivity",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.67,
+          "chemistry": 0.33
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interaction between dopant diffusion barriers (chemistry) and heat dissipation design (engineering) impact semiconductor thermal runaway prevention?",
+        "answer": "Enhances stability, reduces thermal stress and failure risks",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.44,
+          "chemistry": 0.56
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 8,
+        "prompt": "How does engineering thermal interface materials (70% engineering) with tailored chemical doping profiles (30% chemistry) enhance heat dissipation in high-power semiconductor devices?",
+        "answer": "Improves thermal conductivity and reduces interface resistance",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.65
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_98476",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The influence of metalloid electron configurations, doping effects, and chemical interactions on semiconductor properties, including band gap energy, thermal stability, interfacial adhesion, stress distribution, and device reliability under thermal cycling",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the electron configuration of metalloids influence their use in semiconductor engineering?",
+        "answer": "Electron configuration determines semiconductor behavior",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.7
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the role of doping concentration in altering the band gap energy of metalloid-based semiconductors?",
+        "answer": "Increases or decreases the band gap energy",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.64
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the chemical interaction between dopants and metalloid hosts affect the thermal stability of semiconductor devices?",
+        "answer": "Improves thermal stability by modifying band structure",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.73
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 4,
+        "prompt": "How do variations in the electronic band structure and surface oxidation states of metalloids influence the interfacial adhesion energetics of epitaxially grown semiconductor heterostructures under thermal stress conditions?",
+        "answer": "By modifying interfacial bond strength, charge transfer, and defect states",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.23,
+          "chemistry": 0.77
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the effect of varying dopant electronegativity on the mechanical stress distribution in semiconductor thin films during thermal cycling? A. Increased stress uniformity B. Reduced interfacial delamination C. Enhanced crack propagation D. No significant change?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.46,
+          "chemistry": 0.54
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between dopant diffusion rates (chemistry) and thermal expansion mismatch (engineering) affect semiconductor device reliability under cyclic thermal loading? A. Increased failure rates B. Enhanced thermal stability C. Reduced mechanical stress D. No significant impact?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.67
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_23732",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The interplay between metalloid electron configurations, doping effects, thermal management, and chemical stability in semiconductor engineering and their impact on device performance, reliability, and design",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do the electron configurations of metalloids influence their use in semiconductor engineering?",
+        "answer": "Variable valence electrons allow controlled conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.67
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do doping concentrations of metalloids, based on their electron configurations, affect the conductivity and thermal stability of semiconductor devices?",
+        "answer": "Higher doping increases conductivity, reduces thermal stability",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.62
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the choice of metalloid dopant, based on its electron configuration (chemistry), impact the thermal management design (engineering) in high-power semiconductor devices? A. It determines the band gap energy only B. It influences both electrical conductivity and heat dissipation efficiency C.",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.67
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "Analyzing the impact of a metalloid dopant's thermal expansion coefficient on semiconductor packaging, how do localized stress concentrations influence interfacial delamination and device failure mechanisms under thermal cycling conditions?",
+        "answer": "Localized stress accelerates delamination, leading to device failure",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.52,
+          "chemistry": 0.48
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the chemical reactivity of a metalloid dopant at high temperatures influence the thermal fatigue life of semiconductor interconnects? A. It increases brittleness only B. It affects both oxidation rates and mechanical stress distribution C. It reduces electrical conductivity only D.",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.7
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the chemical stability of a metalloid dopant under high electric fields influence the design of heat sinks in power semiconductor modules? A. It affects thermal conductivity only B. It impacts both electrical breakdown and thermal management efficiency C. It alters mechanical strength only D. It has no significant effect?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.46,
+          "chemistry": 0.54
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_83606",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The integration of chemical kinetics, thermodynamics, material properties, and reactor dynamics in optimizing industrial reactor design, performance, and integrity under varying operational conditions",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can chemical reaction kinetics influence the design of a chemical reactor in industrial engineering?",
+        "answer": "Reaction rates guide reactor size and efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.67
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can thermodynamic equilibrium constants (chemistry) affect the selection of materials for reactor construction (engineering)?",
+        "answer": "Material stability depends on equilibrium constants",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.72
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the pH-dependent corrosion rate of stainless steel (chemistry) influence its suitability for reactor vessels in high-temperature engineering applications? A. It increases durability at low pH B. It decreases durability at neutral pH C. It requires protective coatings at high pH D. It?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.71
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between catalyst porosity, surface area-to-volume ratio, and active site distribution influence pressure drop dynamics in a heterogeneous packed-bed reactor under varying flow regimes?",
+        "answer": "Porosity and surface area affect pressure drop nonlinearly",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.51,
+          "chemistry": 0.49
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the synergistic interaction between acid-base equilibria, thermal stress gradients, and material fatigue mechanisms influence reactor vessel integrity during exothermic reactions under varying pH and temperature conditions?",
+        "answer": "Increases risk of structural damage and failure",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.64
+        },
+        "theme_consistency_score": 0.51
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_17637",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The design, efficiency, and thermal stability of metalloid-based semiconductors in electrical and photovoltaic engineering, focusing on electron configuration, band gap energy, doping effects, and thermal properties",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the electron configuration of metalloids inform the design of semiconductor devices in electrical engineering?",
+        "answer": "Electron configuration guides semiconductor design",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.66
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the band gap energy range for metalloid-based semiconductors, and how does it influence their efficiency in photovoltaic engineering applications?",
+        "answer": "1.0-1.5 eV; smaller gaps enhance solar cell efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.64
+        },
+        "theme_consistency_score": 0.56,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.52 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the doping concentration of a metalloid semiconductor affect its electrical conductivity and band gap energy in photovoltaic applications?",
+        "answer": "Increases conductivity and slightly narrows the band gap",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.71
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the chemical bonding in metalloid alloys affect their thermal stability and suitability for high-temperature engineering applications?",
+        "answer": "Enhanced thermal stability, suitable for extreme conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.69
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the minimum thermal conductivity of a metalloid alloy with 3% doping required to prevent overheating in a high-power semiconductor device operating at 150°C?",
+        "answer": "At least 20 W/m·K",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.53,
+          "chemistry": 0.47
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the optimal doping profile to minimize thermal stress in a metalloid semiconductor while maintaining 95% electrical efficiency? A. Uniform doping throughout the material B. Graded doping with higher concentration at the edges C. Graded doping with higher concentration at the center D?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.47,
+          "chemistry": 0.53
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the chemical interaction between dopants and metalloid alloy defects influence thermal expansion coefficients in high-temperature semiconductor applications? A. Increases linearly B. Decreases exponentially C. Remains constant D. Fluctuates unpredictably?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.73
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_23418",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The influence of metalloid properties, including electron configuration, band gap energy, bonding, dopant diffusion, and thermal stress, on semiconductor performance, longevity, and fabrication in engineering applications",
+    "num_turns": 7,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the electron configuration of metalloids influence their use in semiconductor engineering?",
+        "answer": "Variable valence electrons allow controlled conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.73
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the band gap energy range for metalloids used in semiconductor doping, and how does it affect transistor performance?",
+        "answer": "1.0-1.5 eV; narrower gaps improve switching speeds",
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.42,
+          "chemistry": 0.58
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the chemical composition of a metalloid affect its thermal conductivity in semiconductor devices? A. Higher purity increases conductivity B. Dopant type determines conductivity C. Band gap energy correlates with thermal properties D. Metalloid density is the primary factor?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.65
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "Analyze how the interplay of covalent, metallic, and ionic bonding in metalloid alloys affects their mechanical stress tolerance and thermal expansion during semiconductor device fabrication, considering lattice strain and dislocation dynamics?",
+        "answer": "Enhances stress tolerance, moderates thermal expansion",
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "engineering": 0.25,
+          "chemistry": 0.75
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the diffusion rate of dopant atoms in a metalloid semiconductor depend on temperature and crystal lattice defects?",
+        "answer": "Increases with temperature and crystal lattice defects",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.73
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the thermal stress induced by dopant diffusion in a metalloid semiconductor affect its electrical performance under varying operational loads? A. Increases resistivity B. Reduces band gap C. Enhances conductivity D. Causes device failure",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.66
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interplay between dopant diffusion kinetics (chemistry) and thermal stress modeling (engineering) influence semiconductor device longevity under cyclic thermal loads? A. Increases failure rate B. Enhances thermal stability C. Reduces dopant efficiency D. Stabilizes lattice structure?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.74
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_55347",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "Design and material optimization of high-temperature reactor vessels, focusing on chemical kinetics, thermodynamics, corrosion resistance, mechanical properties, and microstructural stability under extreme conditions",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can chemical reaction kinetics influence the design of a reactor vessel in industrial applications?",
+        "answer": "Determines size, shape, and material of reactor",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.7
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can the Arrhenius equation guide the selection of materials for reactor vessel construction under varying temperature conditions?",
+        "answer": "Predicts material stability and reaction rates at different temperatures",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.66
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "When designing a reactor vessel to withstand high-temperature chemical corrosion, which properties are critical: thermal conductivity, yield strength, corrosion resistance, or electrical resistivity, considering their interplay with thermodynamic stability and material fatigue?",
+        "answer": "Corrosion resistance, yield strength, thermal conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.48,
+          "chemistry": 0.52
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 4,
+        "prompt": "What combination of alloying elements and microstructural features in high-temperature reactor vessels minimizes thermal expansion, creep deformation, and chemical degradation at 500°C under oxidizing conditions while maintaining mechanical integrity?",
+        "answer": "Nickel-based superalloys with stabilized microstructures",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.76
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the minimum thickness of a Ni-Cr-Mo alloy reactor vessel wall, considering thermal stress distribution, creep rupture strength, and chromium oxide layer stability at 700°C under 100 MPa pressure?",
+        "answer": "Minimum thickness required is 15 mm",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.47,
+          "chemistry": 0.53
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_80627",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The integration of chemical kinetics, thermodynamics, and material properties in designing and optimizing reactors and heat exchangers for efficient chemical processes",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can chemical reaction kinetics influence the design of a reactor in chemical engineering?",
+        "answer": "Reaction rates dictate reactor size and efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.69
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can thermodynamic equilibrium constants (chemistry) inform the optimization of reactor temperature control systems (engineering)?",
+        "answer": "Guide optimal temperatures for maximum reaction efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.62
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the enthalpy change of an exothermic reaction influence the heat transfer coefficient, pressure drop, and overall efficiency in a counter-flow heat exchanger design?",
+        "answer": "It has no direct influence on these parameters",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.56,
+          "chemistry": 0.44
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between catalyst surface area, porosity, and particle size distribution influence pressure drop and flow maldistribution in a heterogeneous packed-bed reactor under non-isothermal conditions?",
+        "answer": "Increases pressure drop, causes uneven flow distribution",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.51,
+          "chemistry": 0.49
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 5,
+        "prompt": "In designing a reactor for ammonia synthesis at 450°C, how does the equilibrium constant (Kp) influence material selection for withstanding pressure-temperature stress while considering thermodynamic trade-offs and catalytic activity dependencies?",
+        "answer": "Lower Kp requires materials resistant to higher pressures",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.23,
+          "chemistry": 0.77
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 6,
+        "prompt": "In optimizing a reactor's heat exchanger for ammonia synthesis, how does the thermal conductivity of the catalyst material (chemistry: 30%) affect the overall heat transfer coefficient and pressure drop across the system (engineering: 70%)? A. It increases both heat transfer and pressure?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.74,
+        "domain_weights": {
+          "engineering": 0.55,
+          "chemistry": 0.45
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_98639",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The interplay between chemical bonding, material properties, and mechanical performance in designing resilient arcualia-like structures for engineering applications",
+    "num_turns": 8,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the principles of valence bond theory inform the design of arcualia-like structures in engineering applications?",
+        "answer": "sp2-hybridized carbon informs arcualia-like structural design",
+        "task_type": "reasoning",
+        "difficulty": 0.74,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.71
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What material properties, derived from molecular orbital theory (chemistry), are critical for optimizing stress distribution in arcualia-like structures (engineering)?",
+        "answer": "HOMO-LUMO gap and bond order",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.76
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "What specific chemical bonding characteristics (chemistry) influence the mechanical resilience (engineering) of arcualia-like structures under cyclic loading?",
+        "answer": "Covalent bonding and cross-linking density",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.65
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "Which factor most significantly impacts the fatigue resistance of arcualia-like structures? A. Electron pair distribution in metallic bonds B. Stress concentration at geometric discontinuities C. Molecular weight of polymer additives D. Thermal expansion mismatch between layers?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.51,
+          "chemistry": 0.49
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "Which reaction helps prevent stress corrosion cracking in metals: A. Oxidation-reduction B. Hydrolysis C. Polymerization D. Acid-base neutralization?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.81
+        },
+        "theme_consistency_score": 0.46
+      },
+      {
+        "turn": 6,
+        "prompt": "How do intermetallic compounds affect an alloy's thermal fatigue resistance at high temperatures? A. Increase resistance B. Decrease resistance C. No effect D. Varies with composition?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.74
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the formation of chromium carbides at grain boundaries affect both the corrosion resistance and mechanical strength of stainless steel alloys? A. Increases both B. Decreases both C. Increases corrosion resistance, decreases strength D. Decreases corrosion resistance, increases strength?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.72
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the diffusion of nitrogen atoms in a titanium alloy at high temperatures affect both its mechanical strength and thermal stability? A. Increases strength, decreases stability B. Decreases strength, increases stability C. Increases both strength and stability D. Decreases both strength and stability?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.69
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_25328",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "Integrating chemical principles with engineering mechanics to optimize the design, material selection, and durability of arcualia-like structures under stress, fatigue, and environmental challenges",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the principles of valence bond theory inform the design of arcualia-like structures in engineering applications?",
+        "answer": "sp2-hybridized carbon informs arcualia-like structural design",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.71
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can molecular orbital theory (chemistry) guide the optimization of stress distribution in arcualia-like structures (engineering)?",
+        "answer": "Optimize stress via molecular orbital-guided material design",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.37,
+          "chemistry": 0.63
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How can the electron density distribution in molecular orbitals (chemistry) inform the material selection for minimizing fatigue in arcualia-like structures (engineering)?",
+        "answer": "Electron density guides material choice for fatigue resistance",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.65
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interaction between chemical bonding types (chemistry) and structural load distribution (engineering) influence the durability of arcualia-like structures? A. Ionic bonds enhance tensile strength under dynamic loads B. Covalent bonds reduce brittleness in high-stress regions C?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.66
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 5,
+        "prompt": "How can the thermal expansion coefficients of materials (chemistry) be optimized to reduce residual stress in arcualia-like structures under cyclic loading (engineering)?",
+        "answer": "Minimize the mismatch of thermal expansion coefficients",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.49,
+          "chemistry": 0.51
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 6,
+        "prompt": "How does corrosion resistance affect the strength of materials in harsh environments?",
+        "answer": "Enhances durability and longevity in aggressive conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.7
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 7,
+        "prompt": "How can material fatigue resistance be used to improve the design of curved structures for better load distribution?",
+        "answer": "Optimizing fatigue resistance enhances load-bearing efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "engineering": 0.65,
+          "chemistry": 0.35
+        },
+        "theme_consistency_score": 0.52
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_24457",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The application of valence bond theory, including hybridization and π-bond delocalization, to analyze and optimize the stability, thermal tolerance, and dynamic performance of arcualia-like engineering structures under various loading conditions",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the principles of valence bond theory inform the design of arcualia-like structures in engineering applications?",
+        "answer": "sp2-hybridized carbon informs arcualia-like structural design",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.72
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which factor most influences the stability of arcualia-like structures when applying valence bond theory? A. Electron pair repulsion B. Material tensile strength C. Orbital hybridization D. Thermal expansion coefficient?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "engineering": 0.09,
+          "chemistry": 0.91
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How does π-bond delocalization in sp² hybridized systems affect the thermal stress tolerance of arcualia-like structures? A. Increases ductility B. Reduces thermal expansion C. Enhances tensile strength D. Lowers fatigue resistance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.7
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between sp² hybridization energy levels and material strain distribution affect arcualia-like structure stability under cyclic loading? A. Increases brittleness B. Enhances fatigue resistance C. Reduces thermal stability D. Lowers tensile strength?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.67
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the impact of sp³ hybridization on the vibrational damping capacity of arcualia-like structures under dynamic loading conditions?",
+        "answer": "Increases vibrational damping efficiency under dynamic loads",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.64
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_chemistry_engineering_23421",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      2,
+      19
+    ],
+    "topic_description": "The integration of chemical bonding theories and material properties to optimize the design, stress distribution, and durability of arcualia-like structures in engineering applications",
+    "num_turns": 7,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the principles of valence bond theory inform the design of arcualia-like structures in engineering applications?",
+        "answer": "sp2 hybridization guides arcualia structural design",
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.7
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which material property, derived from molecular orbital theory (chemistry), is most critical for optimizing stress distribution in arcualia-like structures (engineering)? A. Elastic modulus B. Thermal conductivity C. Electrical resistivity D. Optical transparency?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.4,
+          "chemistry": 0.6
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "Which molecular orbital configuration (chemistry) minimizes fatigue failure in cyclically loaded arcualia-like structures (engineering)? A. σ-bonding B. π-bonding C. Non-bonding D. Antibonding?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.71
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "Which engineering principle, combined with the chemical concept of bond hybridization, optimizes load-bearing capacity in arcualia-like structures? A. Shear stress distribution B. Torsional rigidity C. Beam deflection D. Thermal expansion coefficient?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.52,
+          "chemistry": 0.48
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "Which chemical reaction mechanism (chemistry) most effectively reduces material degradation under cyclic loading in arcualia-like structures (engineering)? A. Oxidation B. Hydrolysis C. Polymerization D. Corrosion inhibition?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.62
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 6,
+        "prompt": "Which chemical treatment improves the durability of metal parts under stress? A. Anodizing B. Galvanizing C. Passivation D. Phosphating?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.65
+        },
+        "theme_consistency_score": 0.48
+      },
+      {
+        "turn": 7,
+        "prompt": "Which chemical bonding theory, combined with stress-strain analysis, predicts failure points in arcualia-like structures? A. Covalent bonding B. Metallic bonding C. Ionic bonding D. Van der Waals forces?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.45,
+          "chemistry": 0.55
+        },
+        "theme_consistency_score": 0.52
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

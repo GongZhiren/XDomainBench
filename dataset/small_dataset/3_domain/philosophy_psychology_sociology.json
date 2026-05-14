@@ -1,0 +1,2421 @@
+[
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_32424",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal norms, psychological guilt, and resilience in shaping Dave's evolving philosophical understanding of justice and his response to systemic injustice",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might Dave's guilt-driven acceptance of punishment reflect broader societal changes? A. hatred B. feel sorry for C. confusion and chaos D. retribution?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.39,
+          "psychology": 0.35,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might societal norms and psychological guilt influence Dave's philosophical understanding of justice? A. hatred B. feel sorry for C. confusion and chaos D. retribution?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.39,
+          "psychology": 0.3,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 3,
+        "prompt": "How might societal expectations and psychological guilt reshape Dave's philosophical view of justice? A. hatred B. feel sorry for C. confusion and chaos D. retribution?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "philosophy": 0.39,
+          "psychology": 0.37,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "How might Dave's evolving philosophical stance on justice be shaped by societal norms and psychological guilt? A. hatred B. feel sorry for C. confusion and chaos D. retribution",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.37,
+          "psychology": 0.31,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Dave's philosophical interpretation of justice evolve under societal pressures and psychological adaptation? A. hatred B. feel sorry for C. confusion and chaos D. retribution?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "philosophy": 0.32,
+          "psychology": 0.32,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 6,
+        "prompt": "How might Dave's philosophical concept of justice be influenced by societal structures and psychological resilience? A. empathy B. indifference C. rebellion D. conformity",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.37,
+          "psychology": 0.23,
+          "sociology": 0.4
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 7,
+        "prompt": "How might Dave's philosophical stance, psychological resilience, and societal influence shape his response to systemic injustice? A. acceptance B. activism C. apathy D. adaptation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.43,
+          "psychology": 0.34,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_28351",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal influences and an individual's psychological pursuit of philosophical truth, authenticity, and resilience, examining conformity, resistance, and empowerment",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a person's pursuit of knowledge about a passionate subject lead to societal change or personal elation? A. Change B. Elation C. Amnesia D. Knowledge?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "philosophy": 0.48,
+          "psychology": 0.31,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might societal norms influence an individual's psychological drive to seek philosophical truth? A. Conformity B. Rebellion C. Indifference D. Enlightenment?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "philosophy": 0.42,
+          "psychology": 0.32,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 3,
+        "prompt": "How do societal expectations shape an individual’s psychological resistance to philosophical conformity? A. Adaptation B. Defiance C. Acceptance D. Apathy?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "philosophy": 0.34,
+          "psychology": 0.38,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How might societal pressures alter an individual’s psychological pursuit of philosophical authenticity? A. Conformity B. Transformation C. Resistance D. Surrender?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.33,
+          "psychology": 0.36,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How do societal structures influence psychological resilience in pursuing philosophical ideals? A. Empowerment B. Suppression C. Adaptation D. Indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "philosophy": 0.22,
+          "psychology": 0.4,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_24777",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay of sociological norms, psychological development, and philosophical principles shaping self-haircutting as a cultural practice and its implications for autonomy, identity, and global trends",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal norms influence the psychological development of a learned trait like self-haircutting?",
+        "answer": [
+          "Shapes self-perception and acceptance",
+          "Societal norms shape self-haircutting through learned behavior and cultural expectations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "philosophy": 0.27,
+          "psychology": 0.4,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the psychological adaptation to self-haircutting reflect sociological pressures and philosophical ideals of autonomy?",
+        "answer": [
+          "Asserting control amid societal norms",
+          "Autonomy-driven self-haircutting adapts to societal norms and psychological needs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.34,
+          "psychology": 0.41,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How do philosophical ideals of self-expression, psychological identity formation, and sociological group dynamics interact in the practice of self-haircutting?",
+        "answer": [
+          "Autonomy, identity exploration, social rebellion",
+          "Self-expression shapes identity within social norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "philosophy": 0.31,
+          "psychology": 0.27,
+          "sociology": 0.42
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "What sociological trends, psychological motivations, and philosophical justifications explain the global rise of self-haircutting practices?",
+        "answer": [
+          "Autonomy, cost-saving, pandemic influence",
+          "Self-reliance, autonomy, and cost-efficiency drive global self-haircutting trends"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.33,
+          "psychology": 0.29,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_41241",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal norms, psychological well-being, and philosophical concepts such as autonomy, free will, and human agency in shaping individual identity and resilience",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When might societal rejection of a person’s behavior lead to psychological distress and raise philosophical questions about autonomy? A. Social ostracism B. Legal punishment C. Self-reflection D. Peer pressure?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "philosophy": 0.46,
+          "psychology": 0.31,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might societal norms influence an individual’s psychological resilience and philosophical understanding of free will?",
+        "answer": [
+          "Shapes resilience, constrains free will choices",
+          "Societal norms shape resilience and free will understanding"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "philosophy": 0.42,
+          "psychology": 0.32,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 3,
+        "prompt": "How do societal expectations shape psychological coping mechanisms and philosophical views on determinism?",
+        "answer": [
+          "Influence beliefs and coping strategies",
+          "Societal norms influence coping and determinism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.41,
+          "psychology": 0.34,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 4,
+        "prompt": "How do societal structures influence psychological identity formation and philosophical conceptions of the self?",
+        "answer": [
+          "Shapes self-perception and philosophical identity",
+          "Societal norms shape identity and self-concepts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.36,
+          "psychology": 0.39,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 5,
+        "prompt": "How do societal norms influence psychological resilience and philosophical interpretations of free will?",
+        "answer": [
+          "Shape perceptions and decision-making autonomy",
+          "Societal norms shape resilience and free will interpretations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "philosophy": 0.35,
+          "psychology": 0.34,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How do societal expectations shape psychological coping mechanisms and philosophical views on human agency?",
+        "answer": [
+          "Influences coping strategies and autonomy perceptions",
+          "Societal norms influence coping and agency"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.3,
+          "psychology": 0.42,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_24678",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay of existential philosophy, psychological resilience, and sociological identity in Hezbollah-influenced communities, focusing on meaning-making, agency, and collective empowerment",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal movements like Hezbollah influence individual perceptions of life's purpose and mental health outcomes?",
+        "answer": [
+          "Shapes identity and mental resilience",
+          "Hezbollah's ideology may distort purpose, harm mental health, and reshape social identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.25,
+          "psychology": 0.43,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might existential philosophy interact with psychological resilience and sociological identity in Hezbollah-influenced communities?",
+        "answer": [
+          "Existential crisis strengthens community identity",
+          "Existential purpose strengthens resilience, shapes collective identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.38,
+          "psychology": 0.31,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does collective identity play in shaping psychological resilience and philosophical meaning-making within Hezbollah-influenced communities?",
+        "answer": [
+          "Fosters resilience, shapes meaning",
+          "Collective identity fosters resilience and meaning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.36,
+          "psychology": 0.32,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How might philosophical existentialism intersect with psychological identity formation and sociological group cohesion in Hezbollah-influenced communities?",
+        "answer": [
+          "Identity crisis and group solidarity",
+          "Existential identity fosters group cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "philosophy": 0.35,
+          "psychology": 0.35,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does philosophical existentialism play in psychological resilience and sociological identity within Hezbollah-influenced communities?",
+        "answer": [
+          "Enhances coping and identity formation",
+          "Existentialism fosters resilience and identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "philosophy": 0.21,
+          "psychology": 0.4,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_72990",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal influences and individual psychology, exploring how social constructs shape identity, resilience, coping mechanisms, well-being, and philosophical concepts of self-worth, adaptability, flourishing, happiness, selfhood, and suffering",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the influence of social groups on learned traits like eye color perception challenge individual autonomy?",
+        "answer": [
+          "Undermines personal decision-making autonomy",
+          "Social learning shapes autonomy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.5,
+          "psychology": 0.35,
+          "sociology": 0.15
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do social constructs of beauty (sociology) interact with psychological identity formation and philosophical notions of self-worth?",
+        "answer": [
+          "Shapes self-esteem and identity",
+          "Beauty norms shape identity and self-worth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "philosophy": 0.42,
+          "psychology": 0.33,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 3,
+        "prompt": "How do societal norms (sociology) influence psychological resilience and align with philosophical views on human adaptability?",
+        "answer": [
+          "Norms shape resilience, promote adaptability",
+          "Societal norms shape resilience, reflecting adaptability philosophically"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "philosophy": 0.37,
+          "psychology": 0.4,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 4,
+        "prompt": "How do societal pressures (sociology) shape psychological coping mechanisms and relate to philosophical ideals of human flourishing?",
+        "answer": [
+          "Societal norms influence personal resilience",
+          "Societal norms shape coping, aligning with flourishing ideals"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.36,
+          "psychology": 0.37,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How do societal expectations (sociology) influence psychological well-being and connect to philosophical theories of happiness?",
+        "answer": [
+          "Shaping perceptions, affecting happiness",
+          "Societal norms shape well-being, aligning with philosophical happiness ideals"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.31,
+          "psychology": 0.34,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "How do societal structures (sociology) affect psychological identity formation and philosophical notions of selfhood?",
+        "answer": [
+          "Shapes self-concept and autonomy",
+          "Societal norms shape identity and self-concept"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "philosophy": 0.4,
+          "psychology": 0.31,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 7,
+        "prompt": "How do societal pressures (sociology) shape psychological coping mechanisms and relate to philosophical concepts of suffering?",
+        "answer": [
+          "Societal pressures mold resilience, influence suffering",
+          "Societal norms shape coping, reflecting suffering's philosophical roots"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "philosophy": 0.23,
+          "psychology": 0.39,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_44987",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The multifaceted influence of Hezbollah on ethical frameworks, psychological resilience, group identity, and societal norms across generations and post-conflict contexts",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal movements like Hezbollah shape ethical frameworks, psychological resilience, and group identity?",
+        "answer": [
+          "Reinforces identity, ethics, resilience",
+          "Hezbollah fosters resilience, identity, ethics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "philosophy": 0.29,
+          "psychology": 0.28,
+          "sociology": 0.43
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 2,
+        "prompt": "How might Hezbollah's influence on ethical frameworks (philosophy), resilience (psychology), and group identity (sociology) interact in shaping societal norms?",
+        "answer": [
+          "Reinforces militant ethical norms",
+          "Ethical resilience strengthens group norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "philosophy": 0.35,
+          "psychology": 0.35,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does collective memory (sociology) play in shaping moral judgments (philosophy) and emotional resilience (psychology) within communities influenced by Hezbollah?",
+        "answer": [
+          "Reinforces identity and resilience",
+          "Collective memory shapes moral resilience"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "philosophy": 0.19,
+          "psychology": 0.42,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_65348",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal influences, psychological processes, and philosophical concepts in shaping perceptions, identity, and behavior, with a focus on beauty, conformity, authenticity, and human potential",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What role do societal norms play in shaping individual perceptions of beauty, and how do philosophical ethics and psychological biases interact in this process?",
+        "answer": [
+          "Norms shape ethics, influence biases",
+          "Societal norms shape beauty perceptions through ethical ideals and cognitive biases"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.48,
+          "psychology": 0.35,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 2,
+        "prompt": "How do societal beauty standards, shaped by cultural norms, interact with psychological self-perception and philosophical notions of authenticity?",
+        "answer": [
+          "Beauty standards influence self-authenticity perceptions",
+          "Cultural norms shape self-perception, challenging authenticity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.39,
+          "psychology": 0.37,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How do psychological mechanisms of conformity interact with sociological power structures and philosophical theories of autonomy in shaping individual behavior?",
+        "answer": [
+          "Conformity suppresses autonomous behavior",
+          "Conformity pressures autonomy within societal structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "philosophy": 0.19,
+          "psychology": 0.51,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "What role do societal expectations play in shaping psychological resilience and philosophical views on human potential?",
+        "answer": [
+          "Influences resilience and potential beliefs",
+          "Societal norms shape resilience and potential views"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.37,
+          "psychology": 0.31,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_22216",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal norms, philosophical beliefs, and psychological adaptation in shaping perceptions of otters and responses to unfamiliar environments",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal norms influence an individual's instinctive fear of otters while learning to adapt to new environments?",
+        "answer": [
+          "Shaping perceptions and reactions",
+          "Societal norms shape instinctive fears through learned associations and cultural influences"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.15,
+          "psychology": 0.44,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might societal norms shape an individual’s philosophical interpretation of otters while managing psychological discomfort in unfamiliar settings?",
+        "answer": [
+          "Norms influence perception and comfort",
+          "Societal norms influence otter symbolism, psychological adaptation guides unfamiliar settings, philosophical meaning emerges"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "philosophy": 0.34,
+          "psychology": 0.27,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How do societal norms influence philosophical perspectives on otters while affecting psychological adaptation in new environments?",
+        "answer": [
+          "Norms shape adaptive philosophical views",
+          "Societal norms shape philosophical views on otters, influencing psychological adaptation through collective values"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "philosophy": 0.35,
+          "psychology": 0.24,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_70234",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal norms, psychological responses, and philosophical principles in shaping perceptions of justice, ethical dilemmas, and individual resilience",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "A. Retribution B. Hatred C. Justice D. Compromise",
+        "answer": "C",
+        "task_type": "factual",
+        "difficulty": 0.25,
+        "domain_weights": {
+          "philosophy": 0.43,
+          "psychology": 0.21,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do societal norms (sociology) influence the psychological perception of justice (psychology) as a philosophical concept?",
+        "answer": [
+          "Shapes subjective justice perceptions",
+          "Societal norms shape psychological justice perceptions philosophically"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.38,
+          "psychology": 0.35,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 3,
+        "prompt": "How do cultural norms (sociology) shape emotional responses (psychology) to ethical dilemmas (philosophy)?",
+        "answer": [
+          "Norms influence ethical emotional reactions",
+          "Cultural norms guide emotional ethics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "philosophy": 0.39,
+          "psychology": 0.37,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How do social structures (sociology) influence psychological resilience (psychology) in ethical conflicts (philosophy)?",
+        "answer": [
+          "Social norms shape resilience responses",
+          "Social structures shape resilience in ethical dilemmas"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.21,
+          "psychology": 0.32,
+          "sociology": 0.47
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "What philosophical principles guide psychological adaptation to shifting societal values?",
+        "answer": [
+          "Pragmatism and ethical relativism",
+          "Pragmatism and existentialism guide adaptation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "philosophy": 0.39,
+          "psychology": 0.36,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_38592",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay of philosophical ideals, psychological resilience, and sociological dynamics in shaping identity, purpose, and commitment among Hezbollah participants",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might participation in Hezbollah shape identity formation through philosophical ideals, psychological resilience, and sociological group dynamics?",
+        "answer": [
+          "Fosters ideological commitment, resilience, cohesion",
+          "Identity solidifies through ideological commitment, resilience training, and collective belonging"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.23,
+          "psychology": 0.29,
+          "sociology": 0.48
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 2,
+        "prompt": "What sociological factors, psychological effects, and philosophical beliefs drive commitment to Hezbollah’s cause?",
+        "answer": [
+          "Religious identity, resistance ideology",
+          "Collective identity, existential purpose, and social cohesion drive commitment"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "philosophy": 0.29,
+          "psychology": 0.29,
+          "sociology": 0.42
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "What philosophical, psychological, and sociological factors sustain long-term commitment in Hezbollah members?",
+        "answer": [
+          "Ideological commitment, community solidarity",
+          "Ideological conviction, identity fusion, communal solidarity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.3,
+          "psychology": 0.36,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_71337",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between individual psychology, societal norms, and philosophical concepts in shaping responses to moral dilemmas, guilt, justice, and identity within evolving frameworks",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might an individual's sense of guilt intersect with societal moral outrage and the philosophical concept of retribution when responding to an unpopular change? A. confusion B. acceptance C. justification D. resistance?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.4,
+          "psychology": 0.3,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might societal norms influence an individual’s psychological response to guilt while aligning with philosophical views on justice? A. conformity B. rebellion C. indifference D. adaptation?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.37,
+          "psychology": 0.34,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How might philosophical notions of virtue influence psychological resilience and societal conformity in response to moral dilemmas? A. alignment B. conflict C. indifference D. transformation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.37,
+          "psychology": 0.3,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How might societal pressures influence psychological coping mechanisms while reflecting philosophical perspectives on moral duty? A. conformity B. rebellion C. indifference D. adaptation?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "philosophy": 0.27,
+          "psychology": 0.37,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How might societal norms influence psychological responses to ethical dilemmas while reflecting philosophical theories of justice? A. alignment B. conflict C. indifference D. transformation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "philosophy": 0.27,
+          "psychology": 0.32,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "How might societal structures influence psychological identity formation while reflecting philosophical concepts of authenticity? A. alignment B. conflict C. indifference D. transformation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "philosophy": 0.25,
+          "psychology": 0.27,
+          "sociology": 0.48
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 7,
+        "prompt": "How might societal expectations shape psychological resilience while reflecting philosophical views on human agency? A. alignment B. conflict C. indifference D. transformation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "philosophy": 0.25,
+          "psychology": 0.26,
+          "sociology": 0.49
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 8,
+        "prompt": "How might philosophical theories of virtue influence psychological well-being within evolving societal frameworks? A. alignment B. conflict C. indifference D. transformation?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.41,
+          "psychology": 0.31,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_19780",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal norms, psychological experiences, and philosophical perspectives in shaping individual perceptions of autonomy, resilience, self-worth, and happiness",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal support systems (sociology) influence an individual’s coping strategies (psychology) and their philosophical view of suffering?",
+        "answer": [
+          "Shapes resilience and philosophical outlook",
+          "Societal support shapes coping and redefines suffering"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.25,
+          "psychology": 0.36,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 2,
+        "prompt": "How do societal norms (sociology) influence the philosophical concept of self-worth (philosophy) in individuals with depression (psychology)?",
+        "answer": [
+          "Norms shape perceived self-value",
+          "Societal norms shape self-worth, impacting depression"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "philosophy": 0.39,
+          "psychology": 0.33,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How do societal expectations (sociology) influence the psychological mechanisms of self-acceptance (psychology) and align with existentialist views of authenticity (philosophy)?",
+        "answer": [
+          "Societal pressures hinder authenticity",
+          "Societal norms shape self-acceptance through authenticity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "philosophy": 0.33,
+          "psychology": 0.19,
+          "sociology": 0.48
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How do societal pressures (sociology) influence the psychological pursuit of happiness (psychology) and align with Stoic ideals of contentment (philosophy)?",
+        "answer": [
+          "Societal pressures challenge Stoic contentment",
+          "Societal norms shape happiness pursuits, aligning with Stoic contentment through socialized resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "philosophy": 0.42,
+          "psychology": 0.23,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_87384",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal norms and their influence on psychological processes and philosophical interpretations of human nature, free will, moral responsibility, identity, existential meaning, and justice",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal norms influence instinctive behaviors and philosophical views on human nature?",
+        "answer": [
+          "Shape and modify human behavior",
+          "Societal norms shape instincts and philosophical views on human nature"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.33,
+          "psychology": 0.34,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do societal norms influence psychological resilience and philosophical perspectives on moral responsibility?",
+        "answer": [
+          "Shapes moral frameworks and coping mechanisms",
+          "Societal norms shape resilience and moral views"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "philosophy": 0.34,
+          "psychology": 0.34,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How do societal norms influence psychological coping mechanisms and philosophical views on existential meaning?",
+        "answer": [
+          "Shape beliefs and coping strategies",
+          "Societal norms shape coping and meaning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.19,
+          "psychology": 0.39,
+          "sociology": 0.42
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How do societal norms shape psychological well-being and philosophical theories of justice?",
+        "answer": [
+          "Influence perceptions, define fairness",
+          "Societal norms influence well-being and justice theories"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.34,
+          "psychology": 0.25,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_61481",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal influences and psychological-philosophical dimensions, exploring how norms, pressures, and structures shape behavior, resilience, identity, suffering, happiness, and responses to inequality",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal norms shape psychological resilience and philosophical interpretations of adversity?",
+        "answer": [
+          "Norms influence resilience and interpretations",
+          "Societal norms guide resilience and meaning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.33,
+          "psychology": 0.3,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 2,
+        "prompt": "How do societal expectations influence psychological coping mechanisms and philosophical perspectives on suffering?",
+        "answer": [
+          "Shape coping strategies and philosophical views",
+          "Societal norms shape coping and views on suffering"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "philosophy": 0.37,
+          "psychology": 0.38,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How do societal structures influence psychological identity formation and philosophical concepts of selfhood?",
+        "answer": [
+          "Shapes norms, values, self-perception",
+          "Societal norms shape identity and self-concepts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.3,
+          "psychology": 0.3,
+          "sociology": 0.4
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "How do societal norms shape psychological resilience and philosophical interpretations of adversity?",
+        "answer": [
+          "Norms influence resilience and interpretation",
+          "Societal norms guide resilience and meaning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "philosophy": 0.36,
+          "psychology": 0.35,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "How do societal structures influence psychological identity formation and philosophical concepts of self?",
+        "answer": [
+          "Shapes self-concept and philosophical identity",
+          "Societal norms shape identity and self-concepts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.3,
+          "psychology": 0.38,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "How do societal pressures influence psychological well-being and philosophical views on happiness?",
+        "answer": [
+          "Shapes happiness, increases stress",
+          "Societal norms shape well-being and happiness philosophically"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "philosophy": 0.16,
+          "psychology": 0.35,
+          "sociology": 0.49
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How do philosophical theories of justice influence psychological responses to societal inequality?",
+        "answer": [
+          "Shape moral judgments and actions",
+          "Philosophical justice theories shape psychological responses to societal inequality through normative expectations and social identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.33,
+          "psychology": 0.36,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.286
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_26939",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between ethical, psychological, and sociological factors in shaping human behavior, identity, and resilience within societal and multicultural contexts",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can you demonstrate agreement non-verbally while considering ethical implications and social norms? A. nodding B. shaking hand C. standing with them D. smiling silently?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "philosophy": 0.28,
+          "psychology": 0.37,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might ethical considerations influence psychological responses to social conformity pressures?",
+        "answer": [
+          "Promote resistance to conformity pressures",
+          "Ethical norms shape psychological resilience to social conformity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "philosophy": 0.4,
+          "psychology": 0.38,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 3,
+        "prompt": "How might societal norms shape psychological resilience while considering ethical frameworks?",
+        "answer": [
+          "Norms influence ethical resilience development",
+          "Societal norms guide resilience through ethical frameworks"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "philosophy": 0.26,
+          "psychology": 0.26,
+          "sociology": 0.48
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 4,
+        "prompt": "How might societal expectations (45.1%) influence psychological identity formation (30.3%) while considering philosophical perspectives on authenticity (24.5%)?",
+        "answer": [
+          "Conforms, challenges personal authenticity",
+          "Societal norms shape identity, guided by authenticity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "philosophy": 0.24,
+          "psychology": 0.32,
+          "sociology": 0.44
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "How do philosophical theories of selfhood (33.6%) intersect with psychological identity development (23.9%) and sociological constructs of community belonging (42.5%)?",
+        "answer": [
+          "Intersecting identity formation processes",
+          "Selfhood integrates identity and belonging"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.3,
+          "psychology": 0.19,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 6,
+        "prompt": "What role does philosophical existentialism (35.0%) play in shaping psychological coping mechanisms (28.8%) within sociological contexts of marginalization (36.2%)?",
+        "answer": [
+          "Fosters resilience and identity formation",
+          "Existentialism fosters resilience amid marginalization"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.38,
+          "psychology": 0.28,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_59246",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal structures, cultural norms, and philosophical ideals in shaping individual ethical reasoning, emotional resilience, psychological adaptability, and perceptions of fairness and equity",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal expectations influence an individual's pursuit of knowledge and emotional fulfillment?",
+        "answer": [
+          "Shapes goals and emotional responses",
+          "Societal norms shape knowledge goals and emotional fulfillment"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.27,
+          "psychology": 0.4,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do cultural norms shape an individual’s ethical reasoning and emotional resilience?",
+        "answer": [
+          "Influence reasoning, build resilience",
+          "Cultural norms guide ethical reasoning and build emotional resilience through shared values and social reinforcement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "philosophy": 0.42,
+          "psychology": 0.29,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 3,
+        "prompt": "How do societal structures influence an individual’s moral judgments and psychological adaptability?",
+        "answer": [
+          "Shapes norms, expectations, behaviors",
+          "Societal norms shape moral judgments and psychological resilience through philosophical ideals, social structures, and cognitive adaptation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "philosophy": 0.34,
+          "psychology": 0.31,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How do social hierarchies affect an individual’s ethical decision-making and emotional regulation?",
+        "answer": [
+          "Influences biases, moderates emotions",
+          "Social hierarchies shape ethics and emotions through norms, cognition, and power dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.26,
+          "psychology": 0.44,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "How do philosophical theories of justice interact with psychological perceptions of fairness and sociological patterns of inequality?",
+        "answer": [
+          "Theories shape, perceptions justify, inequalities challenge",
+          "Justice theories shape fairness perceptions and inequality patterns"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.36,
+          "psychology": 0.43,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 6,
+        "prompt": "How do sociological structures influence psychological resilience and philosophical views on human agency?",
+        "answer": [
+          "Shape beliefs and coping mechanisms",
+          "Sociological structures shape resilience and agency through norms, psychological adaptation, and philosophical interpretations of freedom"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "philosophy": 0.26,
+          "psychology": 0.24,
+          "sociology": 0.5
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 7,
+        "prompt": "How do philosophical ideals of autonomy interact with psychological identity formation and sociological norms in shaping individual behavior?",
+        "answer": [
+          "Autonomy shapes identity and norms",
+          "Autonomy shapes identity within societal norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.39,
+          "psychology": 0.27,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 8,
+        "prompt": "How do sociological pressures modify psychological responses to philosophical dilemmas about equality?",
+        "answer": [
+          "Shape perceptions and reactions",
+          "Sociological norms shape psychological reactions to philosophical equality dilemmas"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "philosophy": 0.26,
+          "psychology": 0.39,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.625
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_33620",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between personal introspection, societal influences, and ethical reasoning in shaping individual identity, collective memory, and psychological resilience across diverse cultural and structural contexts",
+    "num_turns": 5,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the pursuit of knowledge about a subject lead to personal elation while also influencing societal memory retention?",
+        "answer": [
+          "Enhances individual and collective memory",
+          "Elation drives collective memory retention"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.42,
+          "psychology": 0.34,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does introspection play in shaping collective memory and ethical understanding?",
+        "answer": [
+          "Fosters ethical reflection, shared understanding",
+          "Introspection shapes ethical understanding and collective memory through self-awareness, social interaction, and shared narratives"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.42,
+          "psychology": 0.36,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 3,
+        "prompt": "How does self-reflection influence societal norms and ethical decision-making?",
+        "answer": [
+          "Promotes ethical awareness, shapes norms",
+          "Self-reflection shapes ethics, norms, and behavior"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "philosophy": 0.34,
+          "psychology": 0.33,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 4,
+        "prompt": "How do cultural narratives influence individual self-concept and ethical frameworks?",
+        "answer": [
+          "Shape identity and moral beliefs",
+          "Cultural narratives shape self-concept and ethics through shared meanings, internalized identities, and societal norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "philosophy": 0.41,
+          "psychology": 0.38,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How do societal pressures influence psychological coping mechanisms and ethical accountability in high-stress environments?",
+        "answer": [
+          "Shape coping strategies and moral judgments",
+          "Societal norms shape coping, ethics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "philosophy": 0.25,
+          "psychology": 0.43,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_39257",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between philosophical ideals, psychological well-being, and sociological influences in shaping identity, resilience, and empowerment within societal structures and systemic challenges",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do philosophical concepts of identity influence psychological resilience and sociological roles in marginalized communities?",
+        "answer": [
+          "Shapes resilience, defines social roles",
+          "Identity shapes resilience and roles"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "philosophy": 0.32,
+          "psychology": 0.3,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 2,
+        "prompt": "How do philosophical theories of agency inform psychological empowerment strategies within sociological frameworks of community activism?",
+        "answer": [
+          "Enhancing autonomy, fostering resilience",
+          "Empowerment through agency in community activism frameworks integrates philosophical autonomy, psychological resilience, and sociological solidarity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "philosophy": 0.29,
+          "psychology": 0.18,
+          "sociology": 0.53
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How do philosophical perspectives on identity influence psychological resilience in sociological contexts of cultural assimilation?",
+        "answer": [
+          "Enhances adaptability and resilience",
+          "Identity philosophies shape resilience amid assimilation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.33,
+          "psychology": 0.39,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_78797",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between philosophical theories, psychological mechanisms, and sociological structures in shaping perceptions of individuality, conformity, autonomy, freedom, justice, responsibility, identity, adaptability, and fairness within societal contexts",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal norms (sociology) influence the perception of quirky behavior (psychology) and challenge philosophical views on individuality?",
+        "answer": [
+          "Norms shape individuality perception",
+          "Societal norms shape quirky behavior perceptions, challenging individuality philosophically"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.29,
+          "psychology": 0.17,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do philosophical theories on conformity (philosophy) interact with psychological mechanisms of social influence (psychology) and sociological structures of group behavior (sociology)?",
+        "answer": [
+          "Mutually reinforcing dynamics",
+          "Conformity arises from philosophical norms, psychological pressures, and sociological group dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "philosophy": 0.27,
+          "psychology": 0.41,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How do philosophical perspectives on autonomy (philosophy) interact with psychological studies on decision-making (psychology) and sociological analyses of power structures (sociology)?",
+        "answer": [
+          "Interdisciplinary influence and integration",
+          "Autonomy intersects decision-making and power structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.4,
+          "psychology": 0.28,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_82834",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal norms, philosophical perspectives, and psychological responses in shaping fear, resilience, and coping mechanisms within group dynamics and systemic contexts",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do philosophical perspectives on fear interact with psychological responses and sociological influences in shaping lutraphobia?",
+        "answer": [
+          "Fear shapes perception and social behavior",
+          "Fear's existential roots shape lutraphobia through conditioned responses and cultural stigma"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.35,
+          "psychology": 0.49,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do societal structures play in shaping philosophical interpretations of psychological fear responses?",
+        "answer": [
+          "Influence interpretation and response",
+          "Societal structures influence philosophical fear interpretations through psychological responses"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "philosophy": 0.27,
+          "psychology": 0.31,
+          "sociology": 0.42
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "What philosophical theories explain how societal norms shape psychological responses to fear?",
+        "answer": [
+          "Social constructionism, cultural psychology",
+          "Social constructivism explains fear norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "philosophy": 0.41,
+          "psychology": 0.26,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_49743",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal influences, psychological mechanisms, and philosophical perspectives on human nature, free will, moral responsibility, suffering, identity, fairness, and community",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal influences on learned behaviors impact philosophical views on human nature?",
+        "answer": [
+          "Shapes understanding of human nature",
+          "Societal norms shape learned behaviors, influencing philosophical views on human nature"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.44,
+          "psychology": 0.18,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do societal norms influence psychological conditioning and philosophical perspectives on moral responsibility?",
+        "answer": [
+          "Shape moral judgments and accountability",
+          "Societal norms shape psychological conditioning and philosophical views on moral responsibility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "philosophy": 0.42,
+          "psychology": 0.41,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How do sociological expectations influence psychological identity formation and philosophical views on authenticity?",
+        "answer": [
+          "Shape self-concept and authenticity perceptions",
+          "Societal norms shape identity and authenticity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "philosophy": 0.34,
+          "psychology": 0.32,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 4,
+        "prompt": "How do philosophical ideals of justice interact with psychological perceptions of fairness and sociological structures of inequality?",
+        "answer": [
+          "Influence and shape each",
+          "Justice ideals shape fairness perceptions and challenge inequality structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "philosophy": 0.3,
+          "psychology": 0.34,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 5,
+        "prompt": "How do philosophical concepts of community influence psychological belonging and sociological group dynamics?",
+        "answer": [
+          "Fosters identity and cohesion",
+          "Shared values foster belonging and cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "philosophy": 0.38,
+          "psychology": 0.27,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_79073",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal influences (sociology), psychological concepts like self-worth and resilience, and philosophical frameworks such as existentialism in shaping identity, coping mechanisms, and ethical decision-making",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal pressures (sociology) influence an individual’s perception of self-worth (psychology), and what philosophical framework could explain this phenomenon?",
+        "answer": [
+          "Social constructivism explains influence",
+          "Social constructs shape self-worth through existential reflection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.31,
+          "psychology": 0.39,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What philosophical concept explains how societal norms (sociology) shape emotional resilience (psychology)?",
+        "answer": [
+          "Social construction of resilience",
+          "Social constructivism resilience framework"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "philosophy": 0.51,
+          "psychology": 0.25,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How might social identity theory (sociology) intersect with cognitive dissonance (psychology) to challenge existential authenticity (philosophy)?",
+        "answer": [
+          "Identity conflicts undermine self-authenticity",
+          "Social identity clashes with authenticity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "philosophy": 0.32,
+          "psychology": 0.41,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the psychological concept of self-efficacy (psychology) interact with sociological structures of power (sociology) to influence ethical decision-making (philosophy)?",
+        "answer": [
+          "Self-efficacy shapes ethical choices",
+          "Self-efficacy shapes ethical choices within power structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "philosophy": 0.35,
+          "psychology": 0.4,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_philosophy_psychology_sociology_79970",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "philosophy",
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal norms and psychological processes, including learning, resilience, adaptation, and identity formation, analyzed through philosophical critiques on free will, ethics, and moral validity",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal norms (sociology) influence the psychological learning process of behaviors like squinting in bright light, and what philosophical debate could arise over whether such learned traits are inherent or acquired?",
+        "answer": [
+          "Nature versus nurture debate",
+          "Societal norms shape squinting habits; philosophical debate questions inherent versus acquired traits"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "philosophy": 0.26,
+          "psychology": 0.36,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do societal norms (sociology) shape psychological resilience, and what philosophical arguments could challenge the notion of resilience as a learned trait?",
+        "answer": [
+          "Norms influence, resilience can be innate",
+          "Societal norms shape resilience philosophically contested as innate"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "philosophy": 0.35,
+          "psychology": 0.31,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How do societal structures (sociology) influence psychological adaptation to change, and what philosophical principles might critique this interplay?",
+        "answer": [
+          "Structuralism critiques societal influence",
+          "Societal norms shape adaptation; existentialism critiques structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "philosophy": 0.17,
+          "psychology": 0.33,
+          "sociology": 0.5
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How might societal norms (sociology) influence psychological identity formation, and which philosophical theories could question the validity of such influences?",
+        "answer": [
+          "Social constructionism challenges validity",
+          "Societal norms shape identity; existentialism questions their validity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "philosophy": 0.37,
+          "psychology": 0.27,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How might societal pressures (sociology) shape psychological resilience, and which philosophical frameworks could evaluate their moral validity?",
+        "answer": [
+          "Resilience through Utilitarianism and Kantian Ethics",
+          "Societal norms test resilience; utilitarianism evaluates moral validity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "philosophy": 0.36,
+          "psychology": 0.26,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 6,
+        "prompt": "What sociological factors (sociology) most significantly shape psychological adaptation, and which philosophical principles (philosophy) could critique their societal implications?",
+        "answer": [
+          "Social norms, economic conditions; Utilitarianism critiques",
+          "Social structures shape adaptation; existentialism critiques their constraints"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "philosophy": 0.34,
+          "psychology": 0.27,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  }
+]

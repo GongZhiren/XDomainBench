@@ -1,0 +1,2554 @@
+[
+  {
+    "scenario_id": "cross_psychology_technology_16170",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The integration of psychological principles like flow, cognitive load, and attention restoration with adaptive IDE features to optimize developer efficiency, reduce mental fatigue, and enhance skill acquisition through personalized, distraction-minimizing interfaces",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the psychological principle of flow state (weight: 0.559) be integrated with adaptive technology features in an IDE (weight: 0.441) to dynamically adjust task difficulty and provide real-time feedback, ensuring developers remain in a productive and engaged mental state while working on complex coding challenges?",
+        "answer": [
+          "Adaptive difficulty and instant feedback",
+          "Adaptive IDEs can use flow state principles to adjust task difficulty and feedback dynamically"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.38,
+          "psychology": 0.62
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 2,
+        "prompt": "How can the psychological concept of cognitive load (weight: 0.54) be combined with technology-driven adaptive user interface design (weight: 0.46) to create an IDE feature that minimizes distractions and optimizes task-switching efficiency for developers working on multitasking-intensive projects?",
+        "answer": [
+          "Adaptive distraction-minimizing task interface",
+          "Adaptive IDE interfaces reduce cognitive load by dynamically simplifying layouts and prioritizing task-relevant tools"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.47,
+          "psychology": 0.53
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological principle (weight: 0.47) explains how personalized feedback in an IDE's adaptive learning system (weight: 0.53) can enhance a developer's intrinsic motivation and skill acquisition over time? A. Operant conditioning B. Self-determination theory C. Classical conditioning D. Social learning theory?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "technology": 0.44,
+          "psychology": 0.56
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_psychology_technology_52837",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The interplay between social media technology and psychological principles in shaping user experiences, trust, habits, and cognitive load while addressing mental health, anxiety, and engagement optimization",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the design of a social media platform's algorithm (technology) impact users' mental health by influencing their perception of self-worth and social comparison (psychology)?",
+        "answer": [
+          "Promotes negative self-comparison, lowers self-esteem",
+          "Algorithm-driven content amplifies social comparison, reducing self-worth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "technology": 0.38,
+          "psychology": 0.62
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What psychological principles (psychology) should guide the development of a social media platform's notification system (technology) to minimize user anxiety while maintaining engagement, and how can machine learning algorithms (technology) be designed to adapt to individual differences in stress responses (psychology)?",
+        "answer": [
+          "Personalized, adaptive notification timing",
+          "Balance notifications using psychological principles like habituation and individual stress thresholds, while machine learning personalizes frequency and timing to optimize engagement and reduce anxiety"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.38,
+          "psychology": 0.62
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological concept explains how personalized notification frequencies on a social media platform (technology) can reduce anxiety while maintaining user engagement, and which machine learning technique (technology) is best suited to identify individual stress thresholds based on behavioral data?",
+        "answer": [
+          "Operant conditioning; Reinforcement learning",
+          "Personalized notifications leverage habituation to reduce anxiety, while reinforcement learning identifies stress thresholds"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.68
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "What psychological theory explains how users develop trust in AI-driven recommendation systems on social media platforms, and which technological mechanism is most effective in enhancing this trust by ensuring transparency and personal relevance?",
+        "answer": [
+          "Social Proof Theory, explainable AI mechanisms",
+          "Trust in AI-driven systems is explained by the Elaboration Likelihood Model, while explainable AI mechanisms enhance transparency and relevance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "technology": 0.33,
+          "psychology": 0.67
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "What psychological phenomenon explains how users form habits around AI-driven notification systems on social media platforms, and which technological framework is most effective in optimizing these systems to balance habit formation with user well-being? A. Classical conditioning and reinforcement learning algorithms B. Operant conditioning and deep neural networks C. Habit loop theory and adaptive machine learning models D. Cognitive dissonance theory and rule-based expert systems?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "technology": 0.23,
+          "psychology": 0.77
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "Which theory explains how AI platforms reduce cognitive load while keeping users engaged?",
+        "answer": [
+          "Cognitive Load Theory",
+          "Cognitive Load Theory explains how AI platforms reduce mental effort while maintaining engagement through adaptive interfaces"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "technology": 0.26,
+          "psychology": 0.74
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 7,
+        "prompt": "What is decision fatigue in AI and how can it be reduced?",
+        "answer": [
+          "Simplify choices, limit decision-making tasks",
+          "Decision fatigue in AI refers to degraded model performance due to excessive decision-making tasks. Reduce it by simplifying decision paths and using adaptive algorithms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "technology": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.43
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.429
+  },
+  {
+    "scenario_id": "cross_psychology_technology_66450",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The psychological principles influencing user interactions with technology, focusing on designing intuitive, habit-forming, and energy-efficient systems for diverse audiences",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can cognitive dissonance help design better error messages?",
+        "answer": [
+          "Promotes user reflection and resolution",
+          "Leverage cognitive dissonance by aligning error messages with user expectations to reduce frustration and improve usability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "technology": 0.26,
+          "psychology": 0.74
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 2,
+        "prompt": "How does confirmation bias affect user decisions in AI tools?",
+        "answer": [
+          "Reinforces pre-existing beliefs",
+          "Confirmation bias leads users to favor AI outputs that align with their preexisting beliefs, potentially skewing decision-making"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.6
+        },
+        "theme_consistency_score": 0.48
+      },
+      {
+        "turn": 3,
+        "prompt": "How can operant conditioning encourage energy-saving habits in smart homes?",
+        "answer": [
+          "Rewarding energy-efficient behaviors",
+          "Smart home tech uses operant conditioning by rewarding energy-saving actions with feedback or incentives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "technology": 0.37,
+          "psychology": 0.63
+        },
+        "theme_consistency_score": 0.47
+      },
+      {
+        "turn": 4,
+        "prompt": "How can we make wearable health tech easier to use?",
+        "answer": [
+          "Simplify interfaces, enhance user guidance",
+          "Simplify interfaces and align with user habits for intuitive adoption"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "technology": 0.42,
+          "psychology": 0.58
+        },
+        "theme_consistency_score": 0.48
+      },
+      {
+        "turn": 5,
+        "prompt": "How can we make a voice assistant easier for elderly users to remember and use?",
+        "answer": [
+          "Simplify commands and interface",
+          "Simplify commands and use familiar, consistent phrases for better recall and ease of use"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.31,
+        "domain_weights": {
+          "technology": 0.39,
+          "psychology": 0.61
+        },
+        "theme_consistency_score": 0.47
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross_psychology_technology_16055",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The psychological and technological strategies for optimizing wearable device interactions, including sensory adaptation, reinforcement, cognitive load, habit formation, and stress detection while ensuring data privacy",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does sensory adaptation influence feelings about wearable devices?",
+        "answer": [
+          "Reduces discomfort and awareness",
+          "Sensory adaptation reduces discomfort, increasing acceptance of wearable devices through psychological habituation and technological design"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.3,
+          "psychology": 0.7
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 2,
+        "prompt": "How might sensory adaptation, a psychological phenomenon where reduced responsiveness occurs after prolonged exposure to a stimulus, affect a user’s perception of wearable device notifications over time, and what technological adjustments could developers make to maintain engagement without causing annoyance? A. Increase notification frequency to counteract reduced sensitivity B. Use variable notification patterns to prevent habituation C. Decrease notification intensity to align with sensory adaptation D. Remove notifications entirely to avoid overstimulation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.68
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological principle of intermittent reinforcement, which sustains engagement through unpredictable rewards, inform the design of wearable device algorithms to optimize user interaction while minimizing cognitive overload caused by excessive notifications? A. By delivering notifications at fixed intervals to create a sense of reliability B. By randomizing notification timing to enhance anticipation and reduce habituation C. By prioritizing high-importance notifications only during peak cognitive availability D. By disabling non-essential notifications entirely to prevent sensory fatigue",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "technology": 0.29,
+          "psychology": 0.71
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 4,
+        "prompt": "How can wearable devices leverage the psychological concept of habit formation, specifically through consistent cue-action-reward loops, to design technology-driven interventions that adaptively modify user behavior while ensuring data privacy and minimizing algorithmic bias? A. By using machine learning to personalize cues without storing sensitive user data B. By randomizing rewards to prevent over-reliance on notifications C. By prioritizing transparency in algorithmic decision-making to build user trust D. By limiting device functionality to essential features only",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "technology": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "How can wearable devices use machine learning algorithms to detect psychological stress patterns in real-time while ensuring user data privacy through encryption and anonymization techniques? A. By training models on decentralized data with federated learning B. By implementing end-to-end encryption for all data transmissions C. By using biometric markers like heart rate variability without storing raw data D. By allowing users to opt-out of data collection entirely",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "technology": 0.54,
+          "psychology": 0.46
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_psychology_technology_49088",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The interplay between psychological principles, persuasive design, and algorithmic mechanisms in shaping user behavior, engagement, and cognitive biases on social media platforms",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological concept of \"reactance\" influence a person's response to restrictive digital privacy settings in social media platforms? A. Increased compliance B. Decreased trust C. Heightened curiosity D. Indifference?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.68
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might algorithm-driven personalized social media content influence cognitive dissonance and user engagement patterns?",
+        "answer": [
+          "Increases engagement, reinforces biases",
+          "Personalized content may heighten cognitive dissonance by reinforcing biases, while algorithms boost engagement through tailored stimuli"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.68
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 3,
+        "prompt": "How might algorithm-driven social media platforms, utilizing machine learning to optimize engagement through echo chambers and filter bubbles, exacerbate confirmation bias by reinforcing heuristic-driven cognitive processing and selective exposure tendencies?",
+        "answer": [
+          "Reinforces selective exposure and biases",
+          "Algorithm-driven platforms reinforce biases by prioritizing familiar content, exploiting cognitive shortcuts and selective exposure"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.39,
+          "psychology": 0.61
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_psychology_technology_37206",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The interplay between psychological principles and technological design in shaping user experiences, behaviors, and well-being on social media platforms",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological concept of \"social comparison\" influence an individual's perception of success when using social media platforms, and what technological features could be designed to mitigate negative emotional impacts? A. Highlighting user achievements B. Encouraging anonymous interactions C. Promoting mindful usage reminders D. Increasing competitive elements",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "technology": 0.25,
+          "psychology": 0.75
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological principle of \"cognitive load\" affect a user's ability to engage with complex features on a social media app, and what technological design strategies could optimize both usability and emotional well-being? A. Simplifying interface navigation B. Adding gamification elements C. Introducing AI-driven content suggestions D. Increasing multimedia integration?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "technology": 0.41,
+          "psychology": 0.59
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological concept of \"habit formation\" interact with technological features like push notifications and streaks to influence user retention on a social media app, and what design adjustments could balance fostering positive habits with preventing overuse? A. Limiting notification frequency B. Introducing random reward intervals C. Removing streak indicators D. Personalizing notification content?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.68
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the psychological concept of \"social comparison\" interact with algorithmic content curation on social media platforms to influence user self-esteem, and what technological interventions could mitigate potential negative effects while enhancing user engagement? A. Implementing content diversity algorithms B. Introducing mood-based filtering options C. Reducing visibility of engagement metrics D. Encouraging mindful usage reminders?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.29,
+          "psychology": 0.71
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_psychology_technology_48472",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The integration of psychological principles and technological innovations to optimize user productivity, trust, and engagement in AI-driven and multitasking interfaces",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological concept of \"flow state\" be leveraged in designing user interfaces for technology platforms to enhance productivity?",
+        "answer": [
+          "Minimize distractions, optimize task feedback",
+          "Design UIs that minimize distractions and provide clear, immediate feedback to induce flow state"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.43,
+          "psychology": 0.57
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What specific psychological principles of attention management (psychology) can be integrated into the design of notification systems in multitasking technology platforms to minimize distractions while maintaining user engagement, and how do these principles interact with algorithmic prioritization techniques (technology) to optimize task-switching efficiency?",
+        "answer": [
+          "Selective attention, prioritized alerts, user-controlled settings",
+          "Integrate selective attention and cognitive load principles with algorithmic prioritization to optimize task-switching efficiency"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "technology": 0.45,
+          "psychology": 0.55
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological factors influence user trust in AI-driven decision-making systems, and how can blockchain technology be leveraged to enhance transparency and accountability in these systems while addressing cognitive biases?",
+        "answer": [
+          "Transparency, accountability, immutable records",
+          "Cognitive biases and transparency concerns influence trust; blockchain ensures immutable audit trails"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "technology": 0.37,
+          "psychology": 0.63
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 4,
+        "prompt": "What psychological principle explains how users build trust in AI systems that adapt to their emotional states, and how can emotion-detection algorithms in AI be designed to align with this principle while ensuring ethical data handling through blockchain technology?",
+        "answer": [
+          "Social proof and secure transparency",
+          "Trust in AI systems arises from perceived empathy and reliability. Design emotion-detection algorithms using blockchain to ensure secure, transparent data handling"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "technology": 0.45,
+          "psychology": 0.55
+        },
+        "theme_consistency_score": 0.53
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_psychology_technology_27028",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The integration of psychological principles with technology design to enhance user engagement, retention, and behavioral outcomes through adaptive algorithms, AI-driven personalization, and immersive features",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can principles of operant conditioning from psychology be integrated into the design of adaptive algorithms in technology to enhance user retention, and what specific algorithmic adjustments would align with psychological theories of reinforcement schedules?",
+        "answer": [
+          "Implement variable ratio reinforcement schedules",
+          "Adaptive algorithms can use variable reinforcement schedules to enhance user retention by dynamically adjusting rewards"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "technology": 0.39,
+          "psychology": 0.61
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 2,
+        "prompt": "What psychological principle explains why users are more likely to engage with technology that provides intermittent rewards, and how can this principle be implemented algorithmically in a recommendation system to optimize user satisfaction?",
+        "answer": [
+          "Variable ratio reinforcement schedule",
+          "Intermittent rewards leverage variable reinforcement, boosting engagement; algorithmically, this can be implemented by randomizing reward timing in recommendations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "technology": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How can the psychological concept of flow be leveraged in the design of immersive virtual reality (VR) environments, and what specific technological features—such as adaptive difficulty algorithms or sensory feedback systems—are essential to sustain user engagement without causing cognitive overload?",
+        "answer": [
+          "Adaptive difficulty, responsive sensory feedback",
+          "Adaptive difficulty and sensory feedback sustain flow by balancing challenge and skill"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "technology": 0.31,
+          "psychology": 0.69
+        },
+        "theme_consistency_score": 0.51,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.33 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the psychological concept of habit formation be integrated with machine learning algorithms to design a smartphone app that promotes long-term behavioral change, and what specific technological features—such as push notification timing or adaptive goal setting—are most effective in reinforcing consistent user engagement while avoiding over-reliance on external cues? A. Operant conditioning; randomized reinforcement schedules B. Cognitive restructuring; context-aware reminders C. Habit loop reinforcement; personalized feedback loops D. Social proof; gamified progress tracking?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.38,
+          "psychology": 0.62
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 5,
+        "prompt": "How can the psychological principle of self-efficacy be combined with AI-driven predictive analytics to design a system that dynamically adjusts user challenges in a productivity app, and what specific technological mechanisms—such as real-time data processing or confidence-based task scaling—are crucial to enhance motivation while preventing frustration? A. Self-efficacy reinforcement; adaptive task sequencing B. Cognitive load management; machine learning optimization C. Behavioral nudging; algorithmic personalization D. Emotional regulation; feedback loop modulation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.6
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 6,
+        "prompt": "How can the psychological concept of cognitive dissonance be addressed through technological solutions like AI-driven conflict resolution systems in collaborative platforms, and what specific features—such as real-time sentiment analysis or adaptive mediation algorithms—are most effective in reducing user discomfort while enhancing group decision-making efficiency? A. Sentiment tracking; bias detection B. Emotional regulation; consensus modeling C. Dissonance mapping; dynamic feedback loops D. Conflict prediction; personalized intervention strategies",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.68
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 7,
+        "prompt": "How can the psychological concept of intrinsic motivation be leveraged alongside AI-driven personalization algorithms to design a system that fosters deep user engagement in educational platforms, and what specific technological features—such as adaptive content delivery or emotion-aware interfaces—are most effective in sustaining long-term interest while minimizing reliance on extrinsic rewards? A. Intrinsic motivation reinforcement; context-sensitive learning paths B. Cognitive load balancing; real-time progress analytics C. Self-determination theory integration; sentiment-based feedback loops D. Flow state optimization; dynamic difficulty adjustment?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.33,
+          "psychology": 0.67
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 8,
+        "prompt": "What psychological framework explains how AI-driven adaptive interfaces can mitigate learned helplessness in users by leveraging real-time behavioral analytics and personalized feedback loops, and which technological feature—such as predictive modeling or emotion-aware algorithms—is most critical to achieving this outcome? A. Attribution theory; sentiment tracking B. Self-determination theory; dynamic difficulty scaling C. Cognitive restructuring; machine learning optimization D. Operant conditioning; reinforcement scheduling",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.68
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.125
+  },
+  {
+    "scenario_id": "cross_psychology_technology_90108",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The integration of psychological principles and technological features to optimize user experience, engagement, and well-being in app design, particularly for mental health applications",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological concept of \"flow\" be applied to enhance user experience in technology design?",
+        "answer": [
+          "Design for optimal challenge and engagement",
+          "Design technology to induce flow by balancing challenge and skill for optimal user engagement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.45,
+          "psychology": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "When designing a mobile app to reduce cognitive load and enhance user satisfaction, which combination of psychological principles and technological features is most effective?",
+        "answer": [
+          "Minimalist design, intuitive navigation, fast response times",
+          "Leverage Hick's Law and progressive disclosure with intuitive UI/UX design"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "technology": 0.39,
+          "psychology": 0.61
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How can operant conditioning principles, including cue-routine-reward loops, be strategically integrated into app design to enhance user engagement through reinforcement schedules?",
+        "answer": [
+          "Implement variable reward schedules",
+          "Integrate cue-routine-reward loops with variable reinforcement schedules to boost user engagement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "technology": 0.38,
+          "psychology": 0.62
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "When implementing a machine learning algorithm to personalize user notifications in an app, how can psychological principles of attention and habit reinforcement (35.0%) be balanced with technological constraints such as data processing speed and model accuracy (65.0%) to optimize both user engagement and system performance? A. Prioritize real-time notifications based on user behavior patterns B. Use batch processing to analyze user data weekly for less intrusive notifications C. Design a hybrid system that combines immediate cues with delayed reinforcement D. Focus solely on high-accuracy predictions regardless of notification timing?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.63,
+          "psychology": 0.37
+        },
+        "theme_consistency_score": 0.59,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.34 > 0.25"
+        ]
+      },
+      {
+        "turn": 5,
+        "prompt": "When designing an AI-driven recommendation system for a mental health app, how can psychological principles of trust-building and therapeutic alliance (34.6%) be integrated with technological considerations like algorithm transparency and user data privacy (65.4%) to ensure both user comfort and system reliability? A. Prioritize explainable AI models that provide clear rationales for recommendations B. Focus solely on maximizing prediction accuracy without explaining the algorithm C. Limit user control over recommendations to maintain consistency D. Use opaque algorithms but offer frequent user surveys to assess satisfaction?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.64,
+          "psychology": 0.36
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 6,
+        "prompt": "When designing a feedback mechanism for a mental health app, how can psychological principles of intrinsic motivation and self-efficacy (43.9%) be combined with technological features like real-time data analytics and adaptive interfaces (56.1%) to enhance user persistence and engagement? A. Use gamified progress tracking with personalized insights B. Provide static feedback based on weekly summaries C. Focus solely on accuracy of data without personalization D. Limit feedback to avoid overwhelming the user?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "technology": 0.53,
+          "psychology": 0.47
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "When developing a feature in a mental health app that uses AI to detect emotional distress from voice patterns, how can psychological principles of emotional regulation and crisis intervention (62.6%) be integrated with technological considerations like real-time signal processing and model sensitivity (37.4%) to ensure timely and appropriate user support? A. Prioritize high-sensitivity models to flag distress early but risk false positives B. Use low-sensitivity models to minimize false alarms but delay detection C. Combine real-time alerts with guided self-regulation exercises D. Focus solely on technical accuracy without incorporating psychological interventions?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "technology": 0.33,
+          "psychology": 0.67
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 8,
+        "prompt": "When implementing a machine learning model to predict user engagement drop-off in a mental health app, how can psychological theories of habit formation and motivation (34.3%) be combined with technological strategies like predictive analytics and user behavior tracking (65.7%) to design an intervention that effectively re-engages users? A. Use AI to identify drop-off patterns and trigger personalized motivational messages B. Focus solely on technical accuracy of predictions without personalization C. Send generic reminders based on fixed time intervals D. Avoid interventions to prevent user annoyance?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "technology": 0.57,
+          "psychology": 0.43
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.125
+  },
+  {
+    "scenario_id": "cross_psychology_technology_91690",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "Exploring how technology, particularly AI-driven apps, can detect emotions in messages to reduce social isolation, promote healthier online interactions, and empower users by fostering support, validation, and engagement",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of prolonged social media use, such as increased feelings of isolation or anxiety, be mitigated by technological solutions designed to promote healthier online interactions? A. By implementing AI-driven content filters B. Through mandatory screen time limits C. By encouraging offline activities D. Using virtual reality to simulate face-to-face communication",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "technology": 0.24,
+          "psychology": 0.76
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How could a technology-based intervention, such as an app using AI to analyze emotional tone in text communication, be designed to reduce feelings of social isolation while considering psychological principles of human connection and trust? A. By prioritizing user anonymity B. Through real-time sentiment analysis feedback C. By encouraging frequent offline breaks D. Using gamified challenges to promote interaction",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.31,
+          "psychology": 0.69
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How can an app detect emotions and adapt to keep users engaged?",
+        "answer": [
+          "Using emotion recognition algorithms",
+          "An app can detect emotions using facial recognition and adapt engagement through personalized content"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "technology": 0.25,
+          "psychology": 0.75
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How do apps detect emotions in messages?",
+        "answer": [
+          "Analyzing text using algorithms",
+          "Apps detect emotions in messages by analyzing text for psychological cues and using technology like NLP and sentiment analysis"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "technology": 0.51,
+          "psychology": 0.49
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_psychology_technology_39747",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The integration of psychological principles, such as flow state, cognitive load theory, and emotional regulation, into technology design to optimize user experience, engagement, and trust across various interfaces and systems",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can cognitive load theory help adjust interface complexity for users?",
+        "answer": [
+          "Optimize task difficulty and engagement",
+          "Cognitive load theory guides interface design by balancing mental effort and task complexity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.38,
+          "psychology": 0.62
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 2,
+        "prompt": "How can principles of cognitive load theory (psychology) be integrated into the design of machine learning algorithms (technology) to optimize real-time user interface adjustments for improved focus and engagement?",
+        "answer": [
+          "Adapt interfaces to cognitive load changes",
+          "Adapt ML algorithms to reduce extraneous cognitive load by simplifying UI elements and prioritizing essential information for user focus"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "technology": 0.43,
+          "psychology": 0.57
+        },
+        "theme_consistency_score": 0.65,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.34 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological principles of attention and perception (psychology) can be applied to optimize the design of augmented reality interfaces (technology) for reducing cognitive overload while enhancing user engagement?",
+        "answer": [
+          "Selective attention, minimalistic design principles",
+          "Leverage selective attention and perceptual salience to design AR interfaces that minimize distractions and highlight key interactive elements"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.39,
+          "psychology": 0.61
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How can principles of intrinsic motivation from psychology (29.2%) be leveraged to design a blockchain-based reward system (70.8%) that ensures long-term user engagement while maintaining transparency and trust in decentralized applications?",
+        "answer": [
+          "Reward autonomy, mastery, and purpose",
+          "Design transparent blockchain rewards aligning with autonomy, mastery, and purpose to sustain engagement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "technology": 0.67,
+          "psychology": 0.33
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 5,
+        "prompt": "How can principles of emotional regulation from psychology (42.7%) be integrated into the design of AI-driven virtual assistants (57.3%) to enhance user trust and reduce frustration during complex task management?",
+        "answer": [
+          "Implement empathetic response algorithms",
+          "Incorporate emotion-aware feedback loops and calming response strategies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.5,
+          "psychology": 0.5
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 6,
+        "prompt": "How can principles of cognitive load theory from psychology (33.5%) be applied to optimize the architecture of edge computing systems (66.5%) for real-time data processing in smart homes, ensuring minimal user stress while maximizing system efficiency and responsiveness?",
+        "answer": [
+          "Simplify interfaces, automate tasks",
+          "Optimize edge computing by reducing cognitive load: prioritize intuitive interfaces, minimize latency, and streamline data processing for real-time responsiveness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "technology": 0.63,
+          "psychology": 0.37
+        },
+        "theme_consistency_score": 0.5
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_psychology_technology_59609",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The psychological and technological interplay in sensory-enhancing devices during orgasm, focusing on expectations, adaptive stimuli, control perception, algorithmic principles, and limitations affecting user experience",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might Sam's psychological adaptation to sensory-enhancing technology during orgasm be influenced by the technology's ability to adjust stimuli based on real-time physiological feedback, and what role does cognitive appraisal of these adjustments play in shaping their overall experience?",
+        "answer": [
+          "Enhanced adaptation, improved experience perception",
+          "Real-time feedback enhances psychological adaptation by aligning stimuli with cognitive appraisal, intensifying experience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.66
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 2,
+        "prompt": "What specific technological features in sensory-enhancing devices most significantly influence Sam's psychological perception of control during orgasm, and how do these features interact with known principles of human cognitive processing to shape their experience?",
+        "answer": [
+          "Feedback sensitivity and adjustable intensity settings",
+          "Haptic feedback and adaptive stimulation algorithms enhance perceived control by aligning with cognitive expectations of agency"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "technology": 0.23,
+          "psychology": 0.77
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "What specific psychological principles, such as operant conditioning or sensory adaptation, are most effectively leveraged by advanced algorithms in sensory-enhancing technology to sustain Sam's engagement during prolonged use, and how do these algorithms adjust stimuli to align with both psychological thresholds and technological limitations?",
+        "answer": [
+          "Operant conditioning, adaptive stimulus adjustment",
+          "Algorithms leverage operant conditioning and sensory adaptation by dynamically adjusting stimuli intensity, frequency, and novelty to align with psychological thresholds and hardware constraints"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.47,
+          "psychology": 0.53
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "What specific technological limitations in sensory-enhancing devices could most significantly disrupt Sam's psychological state during orgasm, and how do these limitations interact with known principles of sensory overload or desensitization? A. Inability to process real-time data B. Insufficient algorithmic adaptability C. Over-reliance on pre-programmed stimuli D. Lack of user customization options?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.39,
+          "psychology": 0.61
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_psychology_technology_16315",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The interplay between psychological principles and AI-driven software design, focusing on user experience, trust, cognitive load, and emotional well-being in adaptive interfaces",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological concept of \"reactance\" influence a user's response to restrictive software interfaces that limit their freedom of choice? A. Users may feel indifferent B. Users may experience frustration and seek alternatives C. Users may appreciate the guidance D. Users may become more compliant?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "technology": 0.29,
+          "psychology": 0.71
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological concept of \"cognitive load\" interact with the design of a software interface that uses predictive algorithms to assist users, potentially overwhelming them with too many suggestions?",
+        "answer": [
+          "Increases cognitive load, reduces usability",
+          "Balancing predictive algorithm outputs with user cognitive load ensures intuitive software design"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "technology": 0.48,
+          "psychology": 0.52
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological principle of \"cognitive load\" influence a user's ability to effectively interact with a software interface that employs machine learning algorithms to dynamically adapt its functionality, and what technological design strategies could mitigate potential overwhelm?",
+        "answer": [
+          "Increases cognitive overload, simplify interface design",
+          "Cognitive load can overwhelm users; simplify interfaces and provide clear feedback to enhance usability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.51,
+          "psychology": 0.49
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the psychological concept of \"trust erosion\" be mitigated in a software system that uses AI-driven adaptive interfaces, and which technological features—such as transparency logs, user-controlled personalization, or real-time feedback loops—are most effective in rebuilding user confidence? A. Transparency logs to document AI decision-making processes B. User-controlled personalization to enhance perceived autonomy C. Real-time feedback loops to provide immediate clarification D. A combination of all three features working synergistically?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.47,
+          "psychology": 0.53
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the psychological phenomenon of \"learned helplessness\" interact with the design of error-handling mechanisms in AI-driven software, and which technological strategies—such as adaptive tutorials, contextual hints, or progressive disclosure—could best counteract its effects while maintaining user engagement? A. Adaptive tutorials to gradually build user competence B. Contextual hints to reduce cognitive strain C. Progressive disclosure to simplify complex interfaces D. A combination of all three tailored to individual user behavior?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "technology": 0.27,
+          "psychology": 0.73
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 6,
+        "prompt": "How can the psychological principle of \"cognitive load management\" be applied to optimize the design of AI-driven virtual assistants, and which technological approaches—such as natural language processing refinements, adaptive response prioritization, or multimodal input integration—are most effective in reducing user stress while enhancing task efficiency? A. Natural language processing refinements to improve conversational clarity B. Adaptive response prioritization to streamline decision-making C. Multimodal input integration to reduce reliance on single-mode interaction D. A combination of all three tailored to cognitive load thresholds?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.29,
+          "psychology": 0.71
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 7,
+        "prompt": "How can the psychological concept of \"emotional contagion\" be leveraged to design AI-driven social media algorithms that prioritize user well-being, and which technological strategies—such as sentiment analysis, content diversification filters, or adaptive notification systems—are most effective in reducing negative emotional influence while enhancing positive engagement? A. Sentiment analysis to detect and mitigate harmful content B. Content diversification filters to balance emotional exposure C. Adaptive notification systems to reduce stress-inducing alerts D. A combination of all three tailored to individual emotional patterns?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "technology": 0.27,
+          "psychology": 0.73
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 8,
+        "prompt": "How can the psychological principle of \"self-efficacy\" be integrated into the design of AI-powered learning platforms to enhance user persistence, and which technological features—such as personalized progress tracking, gamified feedback loops, or adaptive difficulty scaling—are most effective in reinforcing a user’s belief in their ability to succeed? A. Personalized progress tracking to provide clear evidence of improvement B. Gamified feedback loops to create motivating milestones C. Adaptive difficulty scaling to balance challenge and achievement D. A combination of all three tailored to individual self-efficacy levels?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.27,
+          "psychology": 0.73
+        },
+        "theme_consistency_score": 0.53
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_psychology_technology_34234",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The psychological factors influencing technology adoption decisions, including delayed gratification, decision fatigue, cognitive overload, habit formation, and intrinsic motivation, in the context of software updates, beta testing, and user interface design",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological concept of delayed gratification influence a person's choice between investing in immediate technological upgrades or waiting for more advanced options? A. Immediate upgrades provide short-term satisfaction B. Waiting ensures better long-term benefits C. Psychological biases favor instant rewards D. Technological advancements are unpredictable?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "technology": 0.25,
+          "psychology": 0.75
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might understanding the psychological impact of decision fatigue, combined with knowledge of software update cycles, influence a user’s choice between adopting a major technology upgrade immediately or waiting for a more stable release? A. Decision fatigue leads to impulsive upgrades B. Waiting minimizes cognitive overload and risks C. Frequent updates exploit psychological biases D. Stable releases align with long-term satisfaction?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.43,
+          "psychology": 0.57
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological phenomenon of cognitive overload, combined with an understanding of beta testing phases in software development, affect a user’s decision to adopt a new app immediately versus waiting for post-beta stability? A. Cognitive overload encourages quick adoption B. Beta testing ensures early bug detection C. Waiting reduces stress and improves satisfaction D. Immediate adoption maximizes technological benefits?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.6
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the psychological concept of habit formation, combined with knowledge of user interface design principles, influence a person’s likelihood of consistently using a new productivity app over time? Consider how psychological reinforcement strategies and technological features like personalized notifications or intuitive design could interact to either strengthen or weaken long-term app engagement",
+        "answer": [
+          "Enhances engagement through intuitive, personalized features",
+          "Personalized notifications and intuitive design reinforce habit formation, boosting long-term app engagement through psychological and technological synergy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.45,
+          "psychology": 0.55
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_psychology_technology_74670",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The integration of psychological principles and neuropsychological mechanisms into technology design to optimize user behavior, engagement, and performance while addressing cognitive and emotional challenges",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological concept of \"reactance\" influence a person's behavior when they are required to use a specific technology at work?",
+        "answer": [
+          "Increased resistance or non-compliance",
+          "Reactance may lead to resistance or avoidance when mandated tech use threatens autonomy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.68
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological principle of \"flow state\" be disrupted by technological interruptions, such as push notifications or software updates, and which design strategies could technology developers implement to align with psychological needs for sustained focus while ensuring critical updates are still delivered effectively? A. Disable all notifications permanently B. Schedule notifications during predefined low-focus periods C. Increase notification frequency to maintain user engagement D. Use visually complex alerts to capture attention immediately",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "technology": 0.55,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How can psychological principles of habit formation be integrated into the design of a technology-based reminder system to ensure long-term user engagement, and which technological features, such as adaptive algorithms or personalized notifications, would best support this integration while minimizing user fatigue? A. Use fixed reminders at the same time daily B. Implement adaptive reminders based on user behavior patterns C. Send frequent generic notifications to maintain awareness D. Disable all reminders to avoid overloading the user?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "technology": 0.36,
+          "psychology": 0.64
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 4,
+        "prompt": "How can psychological principles of intrinsic motivation be leveraged in the design of a technology-based learning platform to enhance user engagement, and which technological features—such as gamification elements, personalized feedback loops, or social connectivity tools—would most effectively align with these principles while avoiding overstimulation? A. Implement leaderboards to foster competition B. Use adaptive challenges based on user skill level C. Provide constant external rewards for every action D. Limit feedback to reduce cognitive overload?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "technology": 0.36,
+          "psychology": 0.64
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "How can psychological principles of cognitive load management be applied to the design of a technology-based multitasking interface to optimize user performance without causing mental fatigue, and which technological strategies—such as adaptive task prioritization, real-time feedback, or minimalist design elements—would best align with these principles while ensuring usability? A. Display all tasks simultaneously for maximum transparency B. Use adaptive interfaces that adjust based on user workload C. Provide constant notifications for every task update D. Eliminate all visual indicators to reduce distractions?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.68
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 6,
+        "prompt": "How can a technology-based stress management app leverage advanced psychological principles of emotional regulation, such as cognitive reappraisal and interoceptive awareness, through AI-driven mood tracking with real-time biofeedback integration to optimize personalized coping strategies while mitigating over-reliance on external tools?",
+        "answer": [
+          "AI-driven adaptive emotional regulation strategies",
+          "AI-driven mood tracking with biofeedback fosters cognitive reappraisal and interoceptive awareness, promoting personalized coping while encouraging internal skill-building"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "technology": 0.24,
+          "psychology": 0.76
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 7,
+        "prompt": "How can a technology-based mental health app integrate operant conditioning, cue-routine-reward loops, and neuroplasticity principles to design an AI-driven notification system that optimizes user engagement while minimizing psychological resistance and dependency?",
+        "answer": [
+          "Tailored, adaptive, reward-based notifications",
+          "AI-driven notifications can use operant conditioning by rewarding consistent engagement, cue-routine-reward loops to build habits, and neuroplasticity principles to adapt notifications based on user behavior patterns"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.66
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 8,
+        "prompt": "Which neuropsychological mechanism, when integrated with AI-driven predictive analytics leveraging explainable AI frameworks and addressing cognitive biases like confirmation bias and anchoring effects, most effectively enhances user trust and long-term engagement through transparent algorithmic decision-making?",
+        "answer": [
+          "Explainable AI with feedback mechanisms",
+          "Metacognitive feedback mechanisms integrated with explainable AI frameworks enhance trust and engagement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "technology": 0.31,
+          "psychology": 0.69
+        },
+        "theme_consistency_score": 0.5
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_psychology_technology_74942",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The intersection of technology and psychology in designing digital tools to improve mental health, reduce biases, foster healthy habits, and enhance productivity while addressing cognitive and behavioral challenges",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the design of a social media algorithm (technology) impact users' mental health by influencing their perception of self-worth and social comparison (psychology)?",
+        "answer": [
+          "Increases negative self-perception and envy",
+          "Social media algorithms (technology) can amplify users' mental health issues (psychology) by prioritizing content that triggers social comparison and lowers self-worth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.42,
+          "psychology": 0.58
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can technology help reduce echo chamber effects on users?",
+        "answer": [
+          "Promoting diverse content exposure",
+          "AI-driven content curation and diverse recommendation algorithms can counteract echo chambers by exposing users to varied perspectives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "technology": 0.52,
+          "psychology": 0.48
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 3,
+        "prompt": "How can technology help reduce anxiety caused by online harassment?",
+        "answer": [
+          "Filtering and blocking tools",
+          "AI-driven tools can detect and filter harassment, reducing psychological distress"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "technology": 0.54,
+          "psychology": 0.46
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 4,
+        "prompt": "How can reminders or gamification help users build healthier online habits?",
+        "answer": [
+          "Boost motivation, reinforce positive behavior",
+          "Reminders leverage psychological cues to prompt action, while gamification taps into intrinsic motivation and rewards, fostering sustained behavior change through tech-driven engagement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "technology": 0.33,
+          "psychology": 0.67
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 5,
+        "prompt": "How can a technology-based intervention, such as an app using AI-driven behavioral nudges, be designed to reduce procrastination while accounting for psychological factors like decision fatigue and intrinsic motivation?",
+        "answer": [
+          "Personalized motivational reminders and goals",
+          "AI-driven app with personalized nudges, timed reminders, and gamified rewards to combat decision fatigue and boost intrinsic motivation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.66
+        },
+        "theme_consistency_score": 0.53,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.37 > 0.25"
+        ]
+      },
+      {
+        "turn": 6,
+        "prompt": "How can wearable technology help people form healthy habits?",
+        "answer": [
+          "Tracking progress, providing reminders, motivating feedback",
+          "Wearable tech fosters habits by tracking progress and providing psychological motivation through feedback"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.3,
+        "domain_weights": {
+          "technology": 0.57,
+          "psychology": 0.43
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 7,
+        "prompt": "How can a machine learning algorithm be designed to analyze patterns in user behavior data from productivity apps, while incorporating psychological principles like habit formation and cognitive load theory, to provide personalized recommendations that optimize long-term engagement without overwhelming the user? A. Focus solely on psychological principles without leveraging technology B. Use machine learning to identify behavioral patterns but ignore psychological theories C. Combine machine learning insights with psychological frameworks to balance personalization and cognitive ease D. Rely entirely on pre-existing app features without customization or psychological considerations?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "technology": 0.42,
+          "psychology": 0.58
+        },
+        "theme_consistency_score": 0.51,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.44 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.714
+  },
+  {
+    "scenario_id": "cross_psychology_technology_41433",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The integration of psychological theories and machine learning techniques to design adaptive gaming interfaces that mitigate negative emotions and enhance player experience in competitive virtual environments",
+    "num_turns": 6,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the psychological phenomenon of \"emotional contagion\" be leveraged in designing competitive gaming interfaces to reduce resentment among players, while utilizing machine learning algorithms to dynamically adapt in-game feedback based on real-time emotional cues detected through biometric sensors?",
+        "answer": [
+          "Adapt feedback to enhance positive emotions",
+          "Leverage emotional contagion by designing interfaces that display empathetic feedback, using machine learning to adapt in-game responses based on biometric signals like heart rate and facial expressions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.66
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "What machine learning technique can be used to analyze biometric data for detecting emotional contagion in competitive gaming, and how does this align with psychological theories of emotion regulation? A. Supervised learning, focusing on cognitive reappraisal B. Unsupervised learning, emphasizing emotional suppression C. Reinforcement learning, targeting affective empathy D. Deep learning, leveraging automatic emotion recognition?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.66
+        },
+        "theme_consistency_score": 0.65,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.28 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How can psychological principles of affective empathy be integrated into the design of a reinforcement learning algorithm to dynamically adjust in-game rewards and penalties, ensuring that players’ emotional states are positively influenced while maintaining competitive balance?",
+        "answer": [
+          "Adapt rewards based on emotional cues",
+          "Incorporate affective empathy models to adapt rewards based on player emotions while balancing competitiveness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.42,
+          "psychology": 0.58
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "Which psychological framework, when integrated with a transformer-based neural architecture using multi-head self-attention mechanisms, optimizes real-time prediction and mitigation of negative emotional contagion in multiplayer gaming environments while ensuring ethical alignment, procedural fairness, and dynamic adaptability to emergent socio-cognitive dynamics?",
+        "answer": [
+          "Affective Computing Integration",
+          "Affective computing framework integrated with transformer-based neural architecture optimizes real-time emotional contagion mitigation while ensuring ethical alignment and adaptability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.37,
+          "psychology": 0.63
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 5,
+        "prompt": "Which hybrid psychological model integrates federated learning with differential privacy techniques to adapt user-specific emotional triggers in immersive virtual environments while ensuring algorithmic fairness, mitigating cognitive overload, and addressing ethical concerns related to data sovereignty?",
+        "answer": [
+          "Adaptive Privacy-Preserving Emotional Model",
+          "The Emotion-Aware Federated Learning Model integrates psychological triggers with privacy-preserving techniques"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.75,
+        "domain_weights": {
+          "technology": 0.45,
+          "psychology": 0.55
+        },
+        "theme_consistency_score": 0.48
+      },
+      {
+        "turn": 6,
+        "prompt": "Which neurocognitive model, when combined with hierarchical reinforcement learning and Bayesian inference frameworks, best predicts the modulation of cognitive dissonance and its interaction with neurocognitive load in immersive augmented reality environments while accounting for dynamic user engagement patterns?",
+        "answer": [
+          "Predictive Coding Model",
+          "The predictive coding model best explains this interaction"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "technology": 0.27,
+          "psychology": 0.73
+        },
+        "theme_consistency_score": 0.49
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_psychology_technology_55782",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The impact of AI task management systems on user psychology, focusing on reducing frustration, enhancing motivation, and maintaining engagement through adaptive strategies and feedback mechanisms",
+    "num_turns": 3,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can task management systems use chunking to reduce user frustration?",
+        "answer": [
+          "Grouping tasks into manageable units",
+          "Chunking tasks into smaller, manageable units reduces cognitive load and frustration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.23,
+        "domain_weights": {
+          "technology": 0.51,
+          "psychology": 0.49
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 2,
+        "prompt": "How can AI use intrinsic motivation to adapt task difficulty for users?",
+        "answer": [
+          "Adapting difficulty based on engagement levels",
+          "AI can adapt task difficulty by modeling user engagement and intrinsic motivation through reinforcement learning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "technology": 0.42,
+          "psychology": 0.58
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How can feedback help learners stay motivated?",
+        "answer": [
+          "Reinforces progress, encourages improvement",
+          "Feedback boosts motivation by providing clear goals and progress tracking through tech tools"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.26,
+        "domain_weights": {
+          "technology": 0.21,
+          "psychology": 0.79
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_psychology_technology_37003",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The integration of psychological principles, biometric feedback, and machine learning to optimize user engagement and adaptivity in virtual reality environments",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can psychological principles of attention and arousal be combined with real-time data analytics from biometric sensors to dynamically adjust virtual reality environments, ensuring sustained user engagement without causing cognitive overload or fatigue?",
+        "answer": [
+          "Adjust VR settings based on biometric feedback",
+          "Biometric sensors track arousal; VR adjusts stimuli to maintain optimal engagement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.39,
+          "psychology": 0.61
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 2,
+        "prompt": "What specific machine learning algorithms, leveraging psychological models of attention and arousal, can be used to process biometric sensor data in real-time for dynamically optimizing virtual reality environments while preventing cognitive overload? A. Decision Trees B. Recurrent Neural Networks (RNNs) C. K-Means Clustering D. Principal Component Analysis (PCA)?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "technology": 0.42,
+          "psychology": 0.58
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How can habit formation theories help design VR systems that use biometric feedback to keep users engaged?",
+        "answer": [
+          "Optimize reinforcement and feedback loops",
+          "Leverage habit loops and biometric triggers to design VR systems that adapt engagement strategies dynamically"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.53,
+          "psychology": 0.47
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 4,
+        "prompt": "How can reinforcement learning algorithms, informed by psychological theories of intrinsic motivation, be applied to optimize user interaction patterns in virtual environments while minimizing the risk of overstimulation or disengagement? A. By prioritizing immediate rewards over long-term engagement B. By balancing novelty and familiarity based on arousal thresholds C. By focusing solely on physiological feedback metrics D. By disregarding user behavior trends and emphasizing static content delivery",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.68
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 5,
+        "prompt": "How can cognitive load principles guide the design of adaptive interfaces using biometric data?",
+        "answer": [
+          "Optimizing user cognitive engagement",
+          "Adaptive interfaces can use biometric data to reduce cognitive load by dynamically simplifying tasks and prioritizing essential information"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "technology": 0.28,
+          "psychology": 0.72
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross_psychology_technology_49587",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The psychological mechanisms of social media engagement and addiction, focusing on algorithm design, reinforcement schedules, habit loops, and technology-based interventions to modify user behavior and reduce overuse",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of social media addiction be influenced by the design of algorithms that prioritize engagement? A. Increased self-esteem B. Reduced attention span C. Improved cognitive function D. Enhanced social connections",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "technology": 0.33,
+          "psychology": 0.67
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can variable reinforcement schedules be used in social media to keep users engaged?",
+        "answer": [
+          "Randomly timed likes and notifications",
+          "Variable reinforcement schedules can be used in social media by unpredictably rewarding user actions, leveraging psychological principles of operant conditioning to maintain high engagement through technological features like notifications and likes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "technology": 0.41,
+          "psychology": 0.59
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological principle of operant conditioning be applied to design a technology-based intervention that reduces social media overuse by altering notification patterns? A. By increasing notifications to enhance user control B. By using random notifications to maintain unpredictability C. By removing all notifications to eliminate triggers D. By scheduling fixed-interval notifications to reduce dependency",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "technology": 0.26,
+          "psychology": 0.74
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 4,
+        "prompt": "How can a smartphone app use habit loops to reduce social media use?",
+        "answer": [
+          "Trigger reminders to avoid social media",
+          "Use habit loops by tracking triggers, offering alternative actions, and rewarding reduced social media use with personalized tech feedback"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.6
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "How can apps use psychology to send notifications at the right time?",
+        "answer": [
+          "Leveraging user behavior patterns",
+          "Leverage psychological triggers and user behavior data to time notifications effectively"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "technology": 0.24,
+          "psychology": 0.76
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 6,
+        "prompt": "How can phones track stress without sharing personal info?",
+        "answer": [
+          "Using built-in sensors and algorithms",
+          "Phones track stress via sensors and AI, analyzing patterns while keeping data anonymized"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "technology": 0.44,
+          "psychology": 0.56
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 7,
+        "prompt": "How can a smartphone app keep users motivated?",
+        "answer": [
+          "Rewards, reminders, and personalized content",
+          "Use gamification, personalized feedback, and push notifications to engage users psychologically and technologically"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.3,
+        "domain_weights": {
+          "technology": 0.37,
+          "psychology": 0.63
+        },
+        "theme_consistency_score": 0.5
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.571
+  },
+  {
+    "scenario_id": "cross_psychology_technology_26877",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The integration of psychological principles with advanced technologies to design systems that enhance user well-being, engagement, and productivity through personalized, adaptive, and emotionally intelligent interactions",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the psychological principle of variable reinforcement schedules (weight: 0.395) be combined with adaptive AI-driven algorithms (weight: 0.605) to optimize user engagement while minimizing screen time dependency in a productivity app?",
+        "answer": [
+          "Integrate personalized reward algorithms",
+          "Adaptive AI algorithms can apply variable reinforcement schedules to reward productive behaviors intermittently, enhancing engagement while reducing screen time dependency"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.6
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 2,
+        "prompt": "How can the psychological principle of emotional regulation (weight: 0.515) be combined with real-time sentiment analysis algorithms (weight: 0.485) to design a system that helps users manage stress during high-pressure virtual meetings while maintaining engagement and productivity?",
+        "answer": [
+          "Adaptive sentiment-triggered coping prompts",
+          "Combine emotional regulation techniques with sentiment analysis to provide real-time feedback and coping strategies during virtual meetings"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.47,
+          "psychology": 0.53
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological principle (weight: 0.657) explains how virtual environments with customizable avatars can enhance self-efficacy during collaborative tasks, and which technological feature (weight: 0.343) is most critical for enabling this effect in augmented reality systems? A. Operant conditioning, real-time rendering B. Social identity theory, haptic feedback C. Self-perception theory, avatar customization tools D. Cognitive dissonance, voice modulation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "technology": 0.3,
+          "psychology": 0.7
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the psychological concept of flow state (weight: 0.275) be leveraged alongside adaptive AI algorithms in virtual environments (weight: 0.725) to dynamically adjust task difficulty and interface complexity, ensuring sustained user engagement and optimal performance?",
+        "answer": [
+          "Adaptive difficulty adjustments enhance flow",
+          "Adaptive AI adjusts task difficulty and interface complexity to maintain flow state, enhancing engagement and performance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "technology": 0.66,
+          "psychology": 0.34
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "How can the psychological concept of emotional contagion (weight: 0.659) be applied to design AI-driven virtual assistants (weight: 0.341) that adapt their tone and behavior to mitigate user stress during high-pressure tasks?",
+        "answer": [
+          "Adapt tone to reflect calming emotions",
+          "AI assistants can use emotional contagion principles to detect user stress and adapt their tone for calming effects"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "technology": 0.31,
+          "psychology": 0.69
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 6,
+        "prompt": "How can the psychological concept of cognitive load (weight: 0.523) be integrated with advancements in neural interface technology (weight: 0.477) to design systems that optimize information delivery and minimize user fatigue during prolonged virtual reality sessions?",
+        "answer": [
+          "Adaptive interfaces reduce cognitive overload",
+          "Adaptive neural interfaces can dynamically adjust information flow to match cognitive load thresholds, reducing fatigue during VR sessions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.42,
+          "psychology": 0.58
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_psychology_technology_85556",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The psychological effects of social media use, including addiction, social comparison, and habit formation, and how algorithmic design and technology features can mitigate or exacerbate these impacts",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of prolonged social media use (weight: 0.57) be influenced by the design of algorithms that prioritize addictive engagement patterns (weight: 0.43)? A. Increased feelings of isolation B. Enhanced cognitive abilities C. Improved social connections D. Reduced attention span",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.6
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological phenomenon of \"social comparison\" (weight: 0.767) be exacerbated by algorithmic features such as infinite scrolling and personalized content curation (weight: 0.233), leading to potential negative mental health outcomes? A. By increasing self-esteem through positive feedback loops B. By reducing exposure to diverse perspectives C. By amplifying feelings of inadequacy and envy D. By promoting mindful usage patterns",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "technology": 0.22,
+          "psychology": 0.78
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How can app timers and grayscale modes help reduce social media use?",
+        "answer": [
+          "Limit usage and reduce visual appeal",
+          "App timers limit usage by creating psychological boundaries, while grayscale modes reduce visual appeal, discouraging prolonged engagement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.28,
+        "domain_weights": {
+          "technology": 0.46,
+          "psychology": 0.54
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 4,
+        "prompt": "How can psychological principles of habit formation and self-regulation be integrated with technology features like AI-driven behavior tracking to help individuals reduce excessive social media use while maintaining a sense of autonomy and control?",
+        "answer": [
+          "Customizable AI-driven habit tracking apps",
+          "AI-driven tracking can align with habit psychology by offering personalized, autonomy-supportive nudges to reduce social media use"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.6
+        },
+        "theme_consistency_score": 0.55,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.47 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_psychology_technology_95014",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The integration of advanced technologies, such as AI, biometrics, and VR hardware, in virtual reality therapy to enhance psychological outcomes and user engagement",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of virtual reality exposure therapy (weight: 0.56) be influenced by the technological limitations of current VR hardware, such as latency and resolution (weight: 0.44)? A. Increased anxiety due to low immersion B. Reduced effectiveness from sensory mismatches C. Improved outcomes despite technical flaws D. Unaffected results as technology is irrelevant",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "technology": 0.39,
+          "psychology": 0.61
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological principle of cognitive load (weight: 0.672) interact with the technological design of VR interfaces (weight: 0.328), such as menu complexity and navigation cues, to influence a user’s ability to maintain focus during exposure therapy?",
+        "answer": [
+          "Complex interfaces increase cognitive load, reducing focus",
+          "Cognitive load impacts focus; VR menu complexity and cues should minimize distraction"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "technology": 0.19,
+          "psychology": 0.81
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How can biometric feedback in VR therapy improve emotional regulation and user engagement?",
+        "answer": [
+          "Enhances awareness and emotional control",
+          "Biometric feedback in VR therapy enhances emotional regulation and engagement by providing real-time physiological data to tailor immersive experiences"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.66
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 4,
+        "prompt": "How can machine learning algorithms (weight: 0.717) be designed to detect subtle changes in a user’s psychological state, such as anxiety or relaxation (weight: 0.283), by analyzing real-time biometric data like heart rate variability and skin conductance in VR therapy? A. By focusing solely on technological accuracy B. By integrating psychological theories of arousal with advanced signal processing C. By prioritizing user interface design D. By relying on pre-programmed emotional responses",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.58,
+          "psychology": 0.42
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_psychology_technology_51800",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The integration of psychological principles and technological features to optimize mobile app design for enhanced user engagement, sustained motivation, and reduced cognitive strain",
+    "num_turns": 6,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological concept of \"flow state\" be applied to enhance user experience in the design of a mobile app interface?",
+        "answer": [
+          "Optimize task engagement and simplicity",
+          "Design app to maintain user focus, reduce distractions, and align tasks with skill level for optimal engagement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "technology": 0.31,
+          "psychology": 0.69
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can operant conditioning principles help adjust a mobile app's interface to keep users engaged?",
+        "answer": [
+          "Implement rewarding user interactions",
+          "Use reinforcement schedules and feedback loops to shape user behavior through app design"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "technology": 0.49,
+          "psychology": 0.51
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "How can positive reinforcement in notifications increase app engagement without overwhelming users?",
+        "answer": [
+          "Tailored, timely, and rewarding notifications",
+          "Timely, personalized positive reinforcement in notifications boosts engagement by satisfying psychological needs for reward and recognition without overloading users"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "technology": 0.45,
+          "psychology": 0.55
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 4,
+        "prompt": "How can adaptive interfaces reduce decision fatigue in mobile apps?",
+        "answer": [
+          "Simplifying choices, easing user burden",
+          "Adaptive interfaces reduce decision fatigue by simplifying choices and personalizing options"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "technology": 0.57,
+          "psychology": 0.43
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 5,
+        "prompt": "How can principles of habit formation from psychology be integrated with machine learning algorithms to design a mobile app feature that promotes long-term user engagement while minimizing cognitive strain?",
+        "answer": [
+          "Implement personalized, rewarding notifications",
+          "Leverage habit loops and reinforcement learning to design intuitive, personalized app features"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "technology": 0.31,
+          "psychology": 0.69
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 6,
+        "prompt": "What psychological principles of motivation (56%) can be combined with technological features like push notifications and gamification (44%) to sustain user interest in a mobile app designed for long-term behavioral change?",
+        "answer": [
+          "Intrinsic motivation and reward systems",
+          "Leverage intrinsic motivation (psychology) with timely push notifications and gamified rewards (technology)"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.68
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_psychology_technology_24984",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The integration of psychological principles with technology to enhance developer productivity, reduce cognitive load, and improve well-being through adaptive tools and systems",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the psychological principle of \"attention restoration theory\" (weight: 0.176) be leveraged to design a technology-based intervention, such as an AI-driven notification management system (weight: 0.824), that minimizes distractions for developers during cognitively demanding coding tasks while ensuring critical alerts are not overlooked?",
+        "answer": [
+          "AI prioritizes and filters notifications",
+          "AI-driven notifications can prioritize critical alerts and schedule restorative breaks to enhance focus"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "technology": 0.7,
+          "psychology": 0.3
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 2,
+        "prompt": "How can the psychological concept of \"cognitive load theory\" (weight: 0.594) be integrated with technology-based solutions like adaptive user interfaces (weight: 0.406) to dynamically adjust the complexity of a software development environment, ensuring it aligns with a developer’s mental capacity while maintaining productivity?",
+        "answer": [
+          "Implement adaptive cognitive load management",
+          "Adaptive interfaces can reduce cognitive load by dynamically simplifying or enriching UI elements based on user performance and mental effort"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "technology": 0.43,
+          "psychology": 0.57
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How can the psychological concept of \"emotional regulation\" (weight: 0.603) be combined with wearable technology features like biofeedback sensors (weight: 0.397) to help developers manage stress during high-pressure coding tasks?",
+        "answer": [
+          "Biofeedback for real-time stress monitoring",
+          "Wearable biofeedback sensors can help developers regulate emotions by providing real-time stress data to guide calming techniques"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.6
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the psychological principle of \"attention restoration theory\" (weight: 0.39) be leveraged alongside AI-driven productivity tools (weight: 0.61) to design a system that identifies when a developer is experiencing mental fatigue and autonomously suggests restorative activities, ensuring sustained focus and preventing burnout?",
+        "answer": [
+          "AI monitors fatigue, suggests nature breaks",
+          "AI tools can monitor developer fatigue and suggest restorative breaks based on attention restoration theory"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "technology": 0.55,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_psychology_technology_39848",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14
+    ],
+    "topic_description": "The integration of psychological principles like flow, cognitive load, and chunking with advanced technology tools to optimize coding efficiency, debugging workflows, and team collaboration in software development",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the psychological concept of \"cognitive load\" (weight: 0.288) be applied to design a more efficient debugging workflow in integrated development environments (IDEs) by leveraging features like real-time error highlighting, automated refactoring tools, and customizable keyboard shortcuts (weight: 0.712)?",
+        "answer": [
+          "Reduce cognitive load, enhance debugging efficiency",
+          "Reduce cognitive load by using real-time error highlighting, automated refactoring, and shortcuts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.55,
+          "psychology": 0.45
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 2,
+        "prompt": "How can the psychological concept of \"flow state\" (weight: 0.494) be leveraged to design technology-driven tools, such as adaptive IDE interfaces or AI-powered task prioritization systems (weight: 0.506), that help developers maintain deep focus and productivity while minimizing interruptions during complex coding tasks?",
+        "answer": [
+          "Adaptive interfaces enhancing uninterrupted flow",
+          "Adaptive IDEs and AI tools can minimize distractions and match task complexity to skill level, fostering flow state"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "technology": 0.33,
+          "psychology": 0.67
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How can \"emotional contagion\" be used to improve team cohesion in virtual meetings?",
+        "answer": [
+          "Foster positive emotional expressions",
+          "Leverage video and tone cues to foster shared emotions and strengthen virtual team bonds"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "technology": 0.21,
+          "psychology": 0.79
+        },
+        "theme_consistency_score": 0.46
+      },
+      {
+        "turn": 4,
+        "prompt": "How can \"flow state\" principles improve productivity in software development projects?",
+        "answer": [
+          "Enhances focus, efficiency, and engagement",
+          "Applying flow state principles boosts focus and efficiency in coding tasks"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "technology": 0.5,
+          "psychology": 0.5
+        },
+        "theme_consistency_score": 0.45
+      },
+      {
+        "turn": 5,
+        "prompt": "How can machine learning algorithms be designed to detect and mitigate the psychological phenomenon of \"learned helplessness\" in users interacting with adaptive educational software, ensuring both technological accuracy and psychological validity?",
+        "answer": [
+          "Adaptive feedback and personalized challenges",
+          "Adaptive algorithms can track user engagement patterns and adjust challenges to prevent learned helplessness by balancing difficulty and providing timely feedback"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "technology": 0.36,
+          "psychology": 0.64
+        },
+        "theme_consistency_score": 0.44
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  }
+]

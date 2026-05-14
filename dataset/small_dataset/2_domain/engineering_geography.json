@@ -1,0 +1,1808 @@
+[
+  {
+    "scenario_id": "cross_engineering_geography_97679",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The interplay between geographic features, seismic activity, and climate patterns in engineering sustainable port infrastructure for agricultural exports",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which U.S. city, known for its port infrastructure, exports the most agricultural machinery to Asia?",
+        "answer": "Los Angeles",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.44,
+          "geography": 0.56
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which geographic feature most impacts the engineering design of port infrastructure for agricultural machinery exports?",
+        "answer": "Coastal water depth",
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.58,
+          "geography": 0.42
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "Which geographic feature most influences the structural engineering of deep-water ports for agricultural exports?",
+        "answer": "Water depth and seabed stability",
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.62,
+          "geography": 0.38
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "Which engineering solution best addresses geographic constraints in port expansion for agricultural exports?",
+        "answer": "Vertical port expansion",
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.66,
+          "geography": 0.34
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "Which engineering method optimizes port resilience against geographic-specific seismic activity?",
+        "answer": "Performance-based seismic design",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.69,
+          "geography": 0.31
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 6,
+        "prompt": "Which geographic region's climate patterns most challenge engineering designs for sustainable port infrastructure?",
+        "answer": "Tropical coastal regions",
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.54,
+          "geography": 0.46
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 7,
+        "prompt": "Which geographic features most influence engineering decisions for sustainable port expansion in seismic zones?",
+        "answer": "Fault lines, soil stability",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.62,
+          "geography": 0.38
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_57109",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The interplay between Houston's geography, climate, and engineering innovations in optimizing egg roll factory efficiency, sustainability, and resilience",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Houston's geographic location influence its engineering capacity for egg roll production?",
+        "answer": "Enhances supply chain efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.57,
+          "geography": 0.43
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can Houston's elevation and proximity to water optimize egg roll factory cooling systems?",
+        "answer": "Utilize natural cooling potential",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.68,
+          "geography": 0.32
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How can Houston's coastal geography and engineering design minimize energy use in egg roll factories?",
+        "answer": "Utilize natural ventilation",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.63,
+          "geography": 0.37
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How can Houston's prevailing wind patterns and engineering designs reduce air pollution in egg roll factories?",
+        "answer": "Optimized ventilation system design",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.63,
+          "geography": 0.37
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How can Houston's seasonal rainfall patterns and drainage engineering optimize egg roll factory flood resilience?",
+        "answer": "Elevated structures, improved drainage",
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.57,
+          "geography": 0.43
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "How can Houston's coastal features improve egg roll factory transport?",
+        "answer": "Enhanced maritime transportation",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.61,
+          "geography": 0.39
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How can Houston's topography and factory cooling systems reduce energy use in egg roll production?",
+        "answer": "Utilize natural cooling, efficient machinery",
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.67,
+          "geography": 0.33
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_26091",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The influence of Houston's coastal geography and environmental conditions on engineering decisions for egg roll factory design, logistics, and sustainability",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Houston's geographic location influence its engineering capacity for mass-producing egg rolls?",
+        "answer": "Proximity to supply chains",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.76,
+          "geography": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Houston's proximity to the Gulf of Mexico affect its engineering logistics for egg roll production?",
+        "answer": "Enhanced seafood supply chain",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.61,
+          "geography": 0.39
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Houston's coastal geography impact engineering decisions for egg roll factory cooling systems?",
+        "answer": "Enhanced corrosion-resistant materials",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.69,
+          "geography": 0.31
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "What engineering challenges arise from Houston's elevation and proximity to sea level for egg roll factory drainage systems?",
+        "answer": "Frequent flooding risk",
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.68,
+          "geography": 0.32
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Houston's coastal wind pattern influence engineering designs for egg roll factory ventilation systems?",
+        "answer": "Enhanced directional airflow designs",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.69,
+          "geography": 0.31
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How do Houston's seasonal humidity levels affect engineering material choices for egg roll factory roofing?",
+        "answer": "Corrosion-resistant materials required",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.73,
+          "geography": 0.27
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 7,
+        "prompt": "How does Houston's topography influence engineering decisions for egg roll factory flood prevention systems?",
+        "answer": "Elevated structures, improved drainage",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.55,
+          "geography": 0.45
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 8,
+        "prompt": "How do Houston's coastal sediment patterns impact engineering strategies for sustainable egg roll factory foundations?",
+        "answer": "Adapt foundations to sediment shifts",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.67,
+          "geography": 0.33
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_80990",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The interplay between Houston's coastal geography and engineering innovations in managing water resources, flood control, and sustainable infrastructure for food production and urban resilience",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.571,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Houston's geographic location influence its engineering-based food production dominance?",
+        "answer": "Proximity to shipping channels",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.62,
+          "geography": 0.38
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Houston's coastal geography and engineering innovations in irrigation systems together optimize crop yield?",
+        "answer": "Coastal irrigation optimizes yield",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.56,
+          "geography": 0.44
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "What engineering techniques adapt Houston's coastal geography for efficient water resource management?",
+        "answer": "Flood control reservoirs, levees",
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "engineering": 0.64,
+          "geography": 0.36
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How do Houston's geographic features influence engineering solutions for flood control?",
+        "answer": "Elevated structures, improved drainage",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.55,
+          "geography": 0.45
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How do Houston's geographic elevation changes influence engineering designs for sustainable urban drainage systems?",
+        "answer": "Necessitates gradient management",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.56,
+          "geography": 0.44
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "What geographic features in Houston require engineering solutions for effective storm surge mitigation?",
+        "answer": "Low-lying coastal areas",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.61,
+          "geography": 0.39
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "How do Houston's coastal geography and engineering infrastructure interact to manage sea level rise impacts?",
+        "answer": "Flood control and barriers",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.6,
+          "geography": 0.4
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 8,
+        "prompt": "How do Houston's geographic floodplains influence engineering strategies for resilient infrastructure?",
+        "answer": "Elevated structures, improved drainage",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.61,
+          "geography": 0.39
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_73464",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The interplay between geological and geographical factors, such as tectonic activity, coastal geography, and sediment patterns, in shaping engineering designs for earthquake, tsunami, and flood-resistant infrastructure in coastal regions",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the arcualia influence structural design in earthquake-prone regions like Japan?",
+        "answer": "No influence detected",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.67,
+          "geography": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do tectonic plate boundaries influence structural engineering requirements in coastal cities?",
+        "answer": "Enhanced seismic design requirements",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.64,
+          "geography": 0.36
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How do coastal geography and engineering principles jointly determine tsunami-resistant building design?",
+        "answer": "Structural integrity, elevation strategies",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.52,
+          "geography": 0.48
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "What geographical features influence the placement of earthquake-resistant infrastructure in coastal regions?",
+        "answer": "Soil type, coastal erosion",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.55,
+          "geography": 0.45
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How do sediment patterns affect erosion-resistant designs?",
+        "answer": "Influence structural stability designs",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.56,
+          "geography": 0.44
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 6,
+        "prompt": "What geographical data informs the engineering design of coastal flood barriers?",
+        "answer": "Topography, tidal patterns",
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.54,
+          "geography": 0.46
+        },
+        "theme_consistency_score": 0.52
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_17302",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The seismic stability and load distribution of arcualia structures in coastal engineering, influenced by geography, sediment patterns, erosion, wind, and land shape",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the arcualia's structural design relate to seismic stability in coastal engineering?",
+        "answer": "Enhances earthquake resistance",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.74,
+          "geography": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does coastal geography influence the arcualia's seismic-resistant engineering design?",
+        "answer": "Enhances foundation robustness",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.62,
+          "geography": 0.38
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "How do coastal sediment patterns affect foundation load distribution?",
+        "answer": "Influences uneven load distribution",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.67,
+          "geography": 0.33
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 4,
+        "prompt": "How does coastal erosion affect the load on arcualia structures?",
+        "answer": "Increases structural stress",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.69,
+          "geography": 0.31
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How do wind and land shape affect the load on arcualia?",
+        "answer": "Increases structural stress",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.67,
+          "geography": 0.33
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_73585",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "Houston's coastal geography and engineering systems collaboratively address food production, flood resilience, sediment stabilization, erosion mitigation, and wetland preservation while optimizing logistics and urban expansion impacts",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Houston's geographic location influence its engineering capacity for food production?",
+        "answer": "Favorable agricultural conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.57,
+          "geography": 0.43
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can Houston's coastal geography and engineering infrastructure optimize food distribution logistics?",
+        "answer": "Port access and efficient highways",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.58,
+          "geography": 0.42
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How can Houston's geography and engineering systems minimize flood risks while supporting agricultural infrastructure?",
+        "answer": "Elevated structures, controlled drainage",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.52,
+          "geography": 0.48
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "Which geotechnical and hydrological strategies optimize soil stabilization in Houston's coastal sedimentary zones?",
+        "answer": "Deep mixing, dewatering systems",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.67,
+          "geography": 0.33
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "Which coastal engineering solution optimally integrates hydrodynamic modeling and sediment transport analysis to mitigate erosion in Houston’s geography?",
+        "answer": "Beach nourishment and groynes",
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.72,
+          "geography": 0.28
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How can Houston's coastal geography and engineering systems collaboratively enhance storm surge resilience while preserving wetland ecosystems?",
+        "answer": "Integrated coastal defense systems",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.55,
+          "geography": 0.45
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 7,
+        "prompt": "How can Houston's coastal geography inform engineering designs to balance sediment retention and flood mitigation?",
+        "answer": "Incorporate adaptive flood barriers",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.58,
+          "geography": 0.42
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 8,
+        "prompt": "How can Houston's coastal geography guide engineering solutions to optimize sediment flow while addressing urban expansion impacts?",
+        "answer": "Leverage natural sediment pathways",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.63,
+          "geography": 0.37
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_17447",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The interplay between Houston's geography and engineering systems in optimizing food production, distribution, flood resilience, renewable energy, erosion control, and water management for sustainable urban and agricultural development",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Houston's geographic location influence its engineering capacity for food production?",
+        "answer": "Enhances agricultural productivity",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.6,
+          "geography": 0.4
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can Houston's coastal geography and engineering infrastructure jointly optimize food distribution logistics?",
+        "answer": "Strategic port utilization",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.54,
+          "geography": 0.46
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How can Houston's terrain and water systems reduce flood risks in farmland while improving soil drainage and crop strength?",
+        "answer": "Enhanced drainage infrastructure",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.53,
+          "geography": 0.47
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 4,
+        "prompt": "How can Houston's coastal geography and engineering systems jointly enhance renewable energy production while minimizing environmental impact?",
+        "answer": "Offshore wind, tidal energy",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.6,
+          "geography": 0.4
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "What engineering techniques can mitigate erosion in Houston's coastal geography?",
+        "answer": "Seawalls, beach nourishment, groynes",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.6,
+          "geography": 0.4
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "How can Houston's geography and engineering systems optimize water distribution for urban resilience?",
+        "answer": "Integrated flood control systems",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.57,
+          "geography": 0.43
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How can engineering innovations and geographic data optimize Houston's flood resilience in coastal areas?",
+        "answer": "Elevated structures, improved drainage",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.57,
+          "geography": 0.43
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_39511",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "Chicago's geographic and engineering advantages in optimizing food production, transportation, storage, flood prevention, urban cooling, water distribution, and renewable energy systems",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which U.S. city’s geographic location and industrial infrastructure make it a hub for egg roll production? A. Houston B. Chicago C. Los Angeles D. New York?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.44,
+          "geography": 0.56
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Chicago’s advanced engineering systems optimize food production logistics?",
+        "answer": "Automated routing and scheduling",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.68,
+          "geography": 0.32
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Chicago's river system and engineering infrastructure reduce food transportation costs?",
+        "answer": "Efficient waterway logistics",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.72,
+          "geography": 0.28
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Chicago's engineering infrastructure and geographic location optimize food storage efficiency?",
+        "answer": "Central location, cold climate",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.56,
+          "geography": 0.44
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Chicago's geographic location influence engineering solutions for flood prevention?",
+        "answer": "Enhanced stormwater management systems",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.6,
+          "geography": 0.4
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How can Chicago's geographic features inform engineering designs for sustainable urban cooling?",
+        "answer": "Leverage lakefront breezes, green roofs",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.58,
+          "geography": 0.42
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 7,
+        "prompt": "How can Chicago's geographic elevation changes inform engineering strategies for efficient water distribution?",
+        "answer": "Optimize pump placement and operation",
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "engineering": 0.58,
+          "geography": 0.42
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 8,
+        "prompt": "How can Chicago's geographic wind patterns optimize engineering designs for renewable energy systems?",
+        "answer": "Maximizing wind turbine efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.65,
+          "geography": 0.35
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_90415",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The interplay between Houston's coastal geography, engineering logistics, and adaptations in optimizing egg roll production scalability and managing supply chain risks",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Houston's geographic location influence its engineering capacity for producing egg rolls?",
+        "answer": "No significant influence",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.33,
+          "geography": 0.67
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Houston's coastal geography and engineering logistics impact egg roll production scalability?",
+        "answer": "Minimal impact observed",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.56,
+          "geography": 0.44
+        },
+        "theme_consistency_score": 0.67,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.31 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "What engineering adaptations are needed in Houston's coastal geography to optimize egg roll production scalability?",
+        "answer": "Automated food processing facilities",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.67,
+          "geography": 0.33
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How can Houston's geography inform engineering solutions to manage egg roll supply chain risks?",
+        "answer": "Flood-resistant transportation networks",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.56,
+          "geography": 0.44
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How can Houston's coastal geography and engineering constraints optimize egg roll production scalability?",
+        "answer": "Not applicable to geography",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.68,
+          "geography": 0.32
+        },
+        "theme_consistency_score": 0.83
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_70866",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The influence of geographic and environmental factors on port infrastructure and engineering adaptations for efficient global egg roll exports",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which U.S. city, known for its port infrastructure, exports the most egg rolls globally?",
+        "answer": "Houston Texas",
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.34,
+          "geography": 0.66
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the geography of a port city influence its engineering infrastructure for egg roll exports?",
+        "answer": "Optimizes logistics and storage",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.55,
+          "geography": 0.45
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "How do coastal geography-induced logistical constraints in port cities influence the design of thermally efficient packaging systems for perishable egg roll exports?",
+        "answer": "Enhanced insulation requirements",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.61,
+          "geography": 0.39
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "What geographic features most significantly impact engineering adaptations for port resilience in egg roll export regions?",
+        "answer": "Coastal storms, sea level rise",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.53,
+          "geography": 0.47
+        },
+        "theme_consistency_score": 0.61,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.34 > 0.25"
+        ]
+      },
+      {
+        "turn": 5,
+        "prompt": "How do geographic wind patterns influence the engineering of ventilation systems in port warehouses for egg roll exports?",
+        "answer": "Optimize airflow and direction",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.53,
+          "geography": 0.47
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_24432",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The adaptation of arcualia structures to seismic activity and coastal challenges, including soil dynamics, liquefaction, geographic resilience, and tsunami evacuation planning",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the arcualia's structural design reflect adaptations to geographic regions with high seismic activity?",
+        "answer": "Enhanced seismic resistance features",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.7,
+          "geography": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do arcualia's damping mechanisms adapt to varied soil compositions in seismic zones?",
+        "answer": "Variable stiffness and damping",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.73,
+          "geography": 0.27
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How do arcualia foundations handle soil liquefaction and seismic loads in coastal areas?",
+        "answer": "Deep foundations, soil stabilization",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.67,
+          "geography": 0.33
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "What geographic features influence arcualia's structural resilience in coastal seismic zones?",
+        "answer": "Soil type, topography, coastline shape",
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.66,
+          "geography": 0.34
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does coastal geography affect tsunami evacuation routes?",
+        "answer": "Determines safe paths",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.44,
+          "geography": 0.56
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_27708",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The interplay between Houston's coastal geography, climate, and topography in shaping engineering strategies for efficient, resilient, and sustainable egg roll production, logistics, and storage",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Houston's geographic location influence its engineering capacity for producing egg rolls?",
+        "answer": "No significant influence",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.35,
+          "geography": 0.65
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Houston's coastal proximity affect engineering logistics for egg roll production?",
+        "answer": "Enhances supply chain efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.68,
+          "geography": 0.32
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Houston's coastal geography impact engineering solutions for efficient egg roll distribution?",
+        "answer": "Flood-resistant transportation routes",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.57,
+          "geography": 0.43
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How can engineering optimize egg roll production in Houston's humid coastal climate?",
+        "answer": "Control humidity, optimize airflow",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.68,
+          "geography": 0.32
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Houston's topography influence engineering strategies for flood-resistant egg roll storage?",
+        "answer": "Elevated, waterproof facilities",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.62,
+          "geography": 0.38
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 6,
+        "prompt": "What engineering techniques address Houston's coastal geography for energy-efficient egg roll transport?",
+        "answer": "Adaptive cooling logistics",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.66,
+          "geography": 0.34
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How can Houston's elevation changes inform engineering designs for resilient egg roll production facilities?",
+        "answer": "Flood-resistant structural design",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.57,
+          "geography": 0.43
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 8,
+        "prompt": "How can Houston's coastal geography inform engineering solutions for energy-efficient egg roll transport systems?",
+        "answer": "Utilize coastal wind energy",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.65,
+          "geography": 0.35
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 9,
+        "prompt": "How do Houston’s prevailing wind patterns (geography) affect the design of air filtration systems (engineering) in egg roll factories?",
+        "answer": "Enhanced filtration efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.55,
+          "geography": 0.45
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_76642",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The engineering and geographic factors influencing egg roll production, distribution, and factory design in Los Angeles, leveraging its port, coastal geography, and environmental conditions for optimization",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which U.S. city, known for its port and industrial infrastructure, produces the majority of egg rolls sold nationwide? A. Houston B. Los Angeles C. New York D. Chicago?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.37,
+          "geography": 0.63
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What engineering process optimizes egg roll production in Los Angeles considering its geographic port advantages?",
+        "answer": "Supply chain optimization",
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.69,
+          "geography": 0.31
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Los Angeles' coastal geography influence engineering solutions for efficient egg roll distribution?",
+        "answer": "Optimized coastal logistics routes",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.5,
+          "geography": 0.5
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Los Angeles' topography affect engineering designs for egg roll factory ventilation systems?",
+        "answer": "Hills guide airflow design",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.71,
+          "geography": 0.29
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How do Los Angeles' prevailing wind patterns influence the engineering of egg roll factory air filtration systems? A. Adjust filter density B. Modify intake height C. Change airflow direction D. Increase fan speed?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.59,
+          "geography": 0.41
+        },
+        "theme_consistency_score": 0.63,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.36 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_56659",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The interplay between geological factors, material properties, and structural design in mitigating seismic impacts on building stability and energy dissipation",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the design of arcualia influence the structural integrity of buildings in seismic zones?",
+        "answer": "Improves earthquake resilience",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.81,
+          "geography": 0.19
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do soil type and earthquake waves influence arcualia design?",
+        "answer": "Determines structural resilience",
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "engineering": 0.7,
+          "geography": 0.3
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How do soil type and fault lines impact damping in engineering designs?",
+        "answer": "Influence vibration absorption rates",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.71,
+          "geography": 0.29
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 4,
+        "prompt": "How do topographic features and material elasticity affect seismic wave propagation in fault zones?",
+        "answer": "Alter speed and direction",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.64,
+          "geography": 0.36
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "How does material damping affect seismic energy in structures?",
+        "answer": "Reduces seismic energy transmission",
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.88,
+          "geography": 0.12
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "How do fault lines affect building stability during earthquakes?",
+        "answer": "Increases structural vulnerability",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.69,
+          "geography": 0.31
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_66059",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The interplay of coastal geography, seismic activity, and material engineering in designing earthquake- and tsunami-resilient bridges, focusing on durability, structural dynamics, and corrosion resistance",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do geographical features influence the design of bridges in coastal regions?",
+        "answer": "Corrosion resistance, structural stability",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.6,
+          "geography": 0.4
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do coastal geography and material engineering jointly determine bridge durability in earthquake-prone areas?",
+        "answer": "Seismic resistance, material selection",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.55,
+          "geography": 0.45
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How do coastal sediment composition, material fatigue resistance, and seismic wave propagation interplay in designing earthquake-resilient bridges?",
+        "answer": "Integrated structural design considerations",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.76,
+          "geography": 0.24
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "How do coastal bathymetry, bridge structural dynamics, and hydrological modeling interact to optimize tsunami evacuation route resilience in urban environments?",
+        "answer": "Integrated disaster risk management",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.67,
+          "geography": 0.33
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 5,
+        "prompt": "How does coastal topography influence the design of earthquake-resistant bridge foundations?",
+        "answer": "Determines foundation stability",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.67,
+          "geography": 0.33
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How does integrating coastal erosion modeling with sediment transport dynamics influence the selection of corrosion-resistant materials for bridge foundations in seismic zones?",
+        "answer": "Enhances durability predictions",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.66,
+          "geography": 0.34
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_65826",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The influence of Houston's geography on engineering and energy efficiency in egg roll production facilities, focusing on elevation, water proximity, rainfall patterns, and cooling system design",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Houston's geographic location influence its engineering capacity for producing egg rolls?",
+        "answer": "No significant influence",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.43,
+          "geography": 0.57
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Houston's elevation and proximity to water impact the energy efficiency of egg roll production facilities?",
+        "answer": "Increases cooling costs",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.67,
+          "geography": 0.33
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Houston's coastal geography affect engineering solutions for egg roll facility cooling systems?",
+        "answer": "Enhanced corrosion-resistant materials",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.62,
+          "geography": 0.38
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How do Houston's seasonal rainfall patterns (geography) affect the design of stormwater drainage systems (engineering) for egg roll factories?",
+        "answer": "Enhanced flood resilience measures",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.57,
+          "geography": 0.43
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How do Houston's coastal elevation changes impact the energy efficiency of egg roll factory HVAC systems?",
+        "answer": "Minimal impact observed",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.64,
+          "geography": 0.36
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_geography_11476",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The role of engineering innovations and geographic factors in optimizing Houston's food production, distribution efficiency, and supply chain resilience against challenges like floods and weather disruptions",
+    "num_turns": 5,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which engineering innovations enabled Houston to become a major food production hub in the U.S.?",
+        "answer": "Refrigeration, transportation infrastructure",
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.6,
+          "geography": 0.4
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Houston's geographic location and engineering infrastructure together optimize its food distribution efficiency?",
+        "answer": "Strategic port and highways",
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.63,
+          "geography": 0.37
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How can Houston's engineering systems adapt to geographic challenges in food supply chain resilience?",
+        "answer": "Enhanced logistics and storage solutions",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.61,
+          "geography": 0.39
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How can Houston's engineering systems mitigate geographic flood risks to ensure food supply stability?",
+        "answer": "Elevated infrastructure, improved drainage",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.64,
+          "geography": 0.36
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "How can Houston's coastal geography and engineering infrastructure jointly optimize food distribution routes during seasonal weather disruptions?",
+        "answer": "Elevated, resilient transport networks",
+        "task_type": "reasoning",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "engineering": 0.59,
+          "geography": 0.41
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

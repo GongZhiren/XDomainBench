@@ -1,0 +1,2250 @@
+[
+  {
+    "scenario_id": "cross_art_music_36249",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The intersection of jazz improvisation and abstract visual art, focusing on shared principles of rhythm, harmony, spontaneity, and emotional expression across bebop, Abstract Expressionism, and their pioneering artists",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.8,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which visual art technique did the artist in the duo use to complement the jazz improvisation's rhythm and harmony?",
+        "answer": [
+          "Abstract expressionist painting techniques",
+          "Action painting",
+          "Dynamic brushstrokes mirrored jazz's rhythmic flow"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "music": 0.42,
+          "art": 0.58
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 2,
+        "prompt": "Which art movement’s visual rhythms most closely parallel the syncopation and improvisation in bebop jazz? A. Cubism B. Futurism C. Abstract Expressionism D. Surrealism?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Abstract Expressionist technique, akin to bebop jazz's syncopated rhythms and spontaneous phrasing, employs gravity-driven paint application to emphasize gestural energy?",
+        "answer": [
+          "Jackson Pollock's drip painting technique",
+          "Drip painting",
+          "Drip painting mirrors bebop's spontaneity and rhythm"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "music": 0.28,
+          "art": 0.72
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Abstract Expressionist’s use of chromatic dissonance and gestural abstraction parallels bebop jazz’s complex tonal structures?",
+        "answer": [
+          "Jackson Pollock",
+          "Willem de Kooning",
+          "Jackson Pollock's chromatic dissonance parallels bebop's tonal complexity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Charlie Parker’s use of chromaticism and syncopation parallel Jackson Pollock’s drip technique in conveying rhythmic abstraction?",
+        "answer": [
+          "Both create spontaneous, complex patterns",
+          "Improvisational gestures create complex, layered rhythms",
+          "Chromatic syncopation mirrors drip abstraction"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "music": 0.48,
+          "art": 0.52
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Miles Davis’s modal improvisation in \"Kind of Blue\" parallel Mark Rothko’s use of chromatic gradients and spatial ambiguity to evoke emotional resonance?",
+        "answer": [
+          "Both create immersive, emotive experiences",
+          "Simplified structures create immersive emotional atmospheres",
+          "Modal improvisation and chromatic gradients evoke emotion through simplicity and space"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_art_music_77521",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The interplay between visual art and music, exploring parallels in technique, mood, and abstraction across works by artists and composers like Monet, Debussy, Kandinsky, and Stravinsky",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which ballet production features both Tchaikovsky's iconic score and Degas' famous depictions of dancers?",
+        "answer": [
+          "The Nutcracker Ballet",
+          "No ballet production features both",
+          "\"The Nutcracker\" ballet production features Tchaikovsky's score and Degas' dancer depictions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Monet’s Impressionist techniques relate to Debussy’s use of harmonic ambiguity in \"Clair de Lune\"?",
+        "answer": [
+          "Both evoke fleeting, atmospheric effects",
+          "Both dissolve form to create atmospheric mood",
+          "Monet’s blurred forms echo Debussy’s tonal fluidity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "music": 0.52,
+          "art": 0.48
+        },
+        "theme_consistency_score": 0.41
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Monet’s manipulation of luminosity and chromatic harmony in \"Impression, Sunrise\" reflect Debussy’s use of harmonic progression and fluidity in \"La Mer\"?",
+        "answer": [
+          "Both evoke fluid, atmospheric moods",
+          "Both dissolve structure to create atmospheric impressions",
+          "Monet’s luminosity mirrors Debussy’s harmonic fluidity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "music": 0.48,
+          "art": 0.52
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 4,
+        "prompt": "Which artist’s use of color theory in \"The Starry Night\" parallels the tonal shifts in Beethoven’s Symphony No. 9?",
+        "answer": [
+          "Vincent van Gogh",
+          "Van Gogh’s color theory parallels Beethoven’s tonal shifts"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.53
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_music_95407",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The interplay between artistic and musical elements, exploring connections between visual art movements, musical intervals, rhythms, and techniques through iconic works and composers",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which ballet production features both Tchaikovsky's iconic score and Degas' famously depicted dance scenes?",
+        "answer": "The Nutcracker Ballet",
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which interval is commonly associated with the golden ratio in art?",
+        "answer": [
+          "1:1.618 ratio",
+          "The minor sixth and major sixth",
+          "The golden ratio often aligns with harmonic intervals in art and music"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "music": 0.25,
+          "art": 0.75
+        },
+        "theme_consistency_score": 0.41
+      },
+      {
+        "turn": 3,
+        "prompt": "Which musical interval corresponds to the golden ratio's visual proportions in art? A. Perfect fifth B. Octave C. Major sixth D. Minor third?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "music": 0.52,
+          "art": 0.48
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "Which artistic movement's visual rhythms align with the syncopation in Stravinsky's \"The Rite of Spring\"? A. Impressionism B. Cubism C. Expressionism D. Surrealism?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.46
+      },
+      {
+        "turn": 5,
+        "prompt": "Which artistic technique uses color harmony similar to the tonal balance in a major chord? A. Cross-hatching B. Stippling C. Chiaroscuro D. Color blocking?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "music": 0.32,
+          "art": 0.68
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 6,
+        "prompt": "Which art movement's use of asymmetry parallels the irregular time signatures in progressive rock? A. Baroque B. Abstract Expressionism C. Rococo D. Minimalism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 7,
+        "prompt": "Which art movement's use of geometric patterns aligns with the polyrhythms in Steve Reich's compositions? A. Futurism B. Art Deco C. Minimalism D. Bauhaus?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "cross_art_music_84338",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The interplay between music and visual art, exploring their shared principles, influences, and techniques across ballet, composition, and artistic movements",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which ballet production features both Tchaikovsky's iconic score and Degas' famously depicted dance scenes?",
+        "answer": [
+          "The Nutcracker",
+          "No such production exists",
+          "\"The Nutcracker\" ballet production features Tchaikovsky's score and Degas' dance scenes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which artistic movement influenced both the set design of \"Swan Lake\" and the impressionist depiction of ballet dancers in music-themed paintings?",
+        "answer": [
+          "Romanticism and Russian ballet",
+          "The Romantic movement",
+          "Romanticism influenced both"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "music": 0.35,
+          "art": 0.65
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 3,
+        "prompt": "Which musical interval corresponds to the golden ratio often used in art composition? A. Perfect fifth B. Major third C. Octave D. Minor sixth?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "music": 0.62,
+          "art": 0.38
+        },
+        "theme_consistency_score": 0.44
+      },
+      {
+        "turn": 4,
+        "prompt": "Which art principle, often used in painting compositions, aligns with the structure of a sonata form in music? A. Rule of thirds B. Symmetry C. Balance D. Contrast?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "Which art technique, used to create depth in paintings, corresponds to the use of dynamics in music composition? A. Chiaroscuro B. Cross-hatching C. Stippling D. Impasto?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "music": 0.38,
+          "art": 0.62
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 6,
+        "prompt": "Which art movement’s emphasis on emotion and expression most closely parallels the use of dissonance in modernist music? A. Impressionism B. Romanticism C. Expressionism D. Surrealism?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.51
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_art_music_72952",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The influence of Pop Art, particularly Andy Warhol's style, on 1980s synth-pop album covers and their connection to artistic movements, color theory, and musical harmony",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artist, known for his Campbell's Soup Cans, inspired a music album cover that became iconic in the 1980s?",
+        "answer": [
+          "Andy Warhol inspired The Velvet Underground cover",
+          "Andy Warhol",
+          "Andy Warhol inspired Duran Duran's Rio album cover"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "music": 0.38,
+          "art": 0.62
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which artistic style, central to Andy Warhol's work, influenced the visual theme of a 1980s synth-pop album cover? A. Abstract Expressionism B. Pop Art C. Surrealism D. Minimal?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "music": 0.32,
+          "art": 0.68
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Pop Art-inspired album features a song whose melody mirrors the rhythm of brushstrokes in abstract painting? A. Thriller B. Purple Rain C. Like a Prayer D. True Blue?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "Which artist's work, referenced in a song from a Pop Art-inspired album, uses color theory to evoke emotion? A. Van Gogh B. Picasso C. Kandinsky D. Monet?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "music": 0.32,
+          "art": 0.68
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "Which Pop Art-inspired album has a song linked to a Van Gogh painting? A. Thriller B. Purple Rain C. Like a Prayer D. True Blue?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "Which artist's style, referenced in a song from a Pop Art-inspired album, uses rhythm and color to mirror musical harmony? A. Kandinsky B. Monet C. Picasso D. Van Gogh?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "music": 0.35,
+          "art": 0.65
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_art_music_80469",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The influence of Abstract Expressionist artists, particularly Mark Rothko, on The Velvet Underground's music, album art, and experimental style",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artist, known for his Campbell's Soup Cans, inspired a song by The Velvet Underground?",
+        "answer": [
+          "Andy Warhol",
+          "Andy Warhol inspired The Velvet Underground's \"All Tomorrow's Parties.\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "music": 0.42,
+          "art": 0.58
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which art style inspired The Velvet Underground's lyrics?",
+        "answer": [
+          "Pop art and avant-garde influences",
+          "Pop Art",
+          "Surrealism and avant-garde art inspired The Velvet Underground's lyrics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "music": 0.42,
+          "art": 0.58
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "Which art movement, influential in The Velvet Underground's lyrics, emphasized abstraction and color harmony? A. Cubism B. Abstract Expressionism C. Surrealism D. Pop Art?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "music": 0.35,
+          "art": 0.65
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Abstract Expressionist's use of color influenced a Velvet Underground album cover? A. Jackson Pollock B. Mark Rothko C. Willem de Kooning D. Franz Kline?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "domain_weights": {
+          "music": 0.35,
+          "art": 0.65
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "Which Abstract Expressionist's color palette inspired the harmonic structure in The Velvet Underground’s music? A. Jackson Pollock B. Mark Rothko C. Willem de Kooning D. Franz Kline?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 6,
+        "prompt": "Which Abstract Expressionist's visual rhythm aligns with The Velvet Underground’s experimental tempo changes? A. Jackson Pollock B. Mark Rothko C. Willem de Kooning D. Franz Kline?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 7,
+        "prompt": "Which artist’s style matches The Velvet Underground’s sound? A. Pollock B. Rothko C. de Kooning D. Kline?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 8,
+        "prompt": "Which artist’s use of color fields aligns with The Velvet Underground’s chord progressions? A. Pollock B. Rothko C. de Kooning D. Kline?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 9,
+        "prompt": "Which artist’s dynamic brushstrokes mirror The Velvet Underground’s use of dissonance? A. Pollock B. Rothko C. de Kooning D. Kline?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.111
+  },
+  {
+    "scenario_id": "cross_art_music_52991",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The integration of musical elements with visual artistry, exploring rhythm, symmetry, geometry, color, and texture in dance, costumes, and art to enhance emotional and structural connections across disciplines",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Darcey Bussell’s performances incorporate musical rhythm and visual artistry?",
+        "answer": [
+          "Seamlessly blended movement with music and aesthetics",
+          "Dynamic musicality and long, elegant lines",
+          "Darcey Bussell’s performances blended musical rhythm and visual artistry seamlessly"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Darcey Bussell use visual symmetry in dance to complement musical phrasing?",
+        "answer": [
+          "Mirrored movements to match musical patterns",
+          "Symmetrical poses punctuated musical phrases",
+          "Symmetry mirrored musical phrasing"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Darcey Bussell use color theory in costumes to emphasize musical dynamics?",
+        "answer": [
+          "Contrasting colors to highlight intensity changes",
+          "Vibrant colors for loud, subdued for quiet",
+          "Used contrasting hues to reflect crescendos and diminuendos"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "music": 0.42,
+          "art": 0.58
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How can musical counterpoint influence the use of asymmetrical balance in visual art compositions?",
+        "answer": [
+          "Inspires dynamic, visually engaging compositions",
+          "Interplay of elements creates dynamic visual equilibrium",
+          "Counterpoint's layered complexity inspires dynamic asymmetry in art"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 5,
+        "prompt": "How can the use of golden ratio in art composition influence the structure of a musical sonata form?",
+        "answer": [
+          "Balances proportions and thematic development",
+          "Dictates the proportions of its sections",
+          "Golden ratio guides harmonic proportions in both art and sonata form"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "music": 0.52,
+          "art": 0.48
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How can the use of polyphony in Baroque music inform the layering of textures in a Renaissance painting?",
+        "answer": [
+          "Inspires complex visual harmony and depth",
+          "By creating visual counterpoint and depth",
+          "Layered textures in painting can mirror polyphonic complexity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 7,
+        "prompt": "How can the use of sfumato in art complement the legato phrasing in a musical nocturne?",
+        "answer": [
+          "Blending visual and auditory smoothness",
+          "Creating a soft, seamless, and atmospheric flow",
+          "Sfumato's soft transitions enhance legato's smooth flow"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "music": 0.48,
+          "art": 0.52
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 8,
+        "prompt": "How can the interplay of chiaroscuro in visual art influence the dynamic contrast in a musical crescendo?",
+        "answer": [
+          "Enhances emotional and visual impact",
+          "Visual contrast parallels the build of tension",
+          "Chiaroscuro's contrast enhances crescendo's emotional depth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 8,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_music_44166",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The integration of musical elements and artistic principles in Darcey Bussell's ballet choreography to enhance emotional expression, dramatic tension, and visual harmony",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Darcey Bussell use visual symmetry in ballet to complement musical phrasing?",
+        "answer": [
+          "Mirrored movements to enhance musical accents",
+          "Her balanced lines echoed musical phrases",
+          "Symmetry mirrored musical phrasing"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Darcey Bussell use artistic contrast and dynamic musical phrasing to highlight dramatic tension in her performances?",
+        "answer": [
+          "Expressive body movements, timed to music crescendos",
+          "Juxtaposing powerful technique against delicate musicality",
+          "Expressive movements mirrored musical dynamics, amplifying emotional contrasts"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Darcey Bussell use musical crescendos and artistic spatial design to enhance emotional peaks in her performances?",
+        "answer": [
+          "Timed movements with music, dynamic stage use",
+          "Expanding movement to match musical and spatial climaxes",
+          "Crescendos and spatial design amplified emotional peaks"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How can visual rhythm in art enhance the perception of musical tempo in a performance?",
+        "answer": [
+          "Enhances synchronization and emotional engagement",
+          "Synchronized visuals reinforce the musical tempo",
+          "Visual rhythm mirrors musical tempo, enhancing perception"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.52
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_music_82281",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The interplay of artistic principles, techniques, and influences across ballet, visual arts, music, and architecture during the Baroque period and beyond",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which ballet production features both Tchaikovsky's iconic score and Degas' famously depicted dance scenes?",
+        "answer": [
+          "The Nutcracker Ballet",
+          "No such ballet production exists"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which proportional interval, often associated with the golden ratio in art, involves a 1:1.618 relationship and is linked to aesthetic harmony?",
+        "answer": [
+          "Golden Ratio",
+          "Golden Section",
+          "Golden ratio in art and music harmony"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "music": 0.11,
+          "art": 0.89
+        },
+        "theme_consistency_score": 0.42
+      },
+      {
+        "turn": 3,
+        "prompt": "Which artistic principle, linked to the golden ratio in visual composition, also corresponds to a harmonic interval in music theory? A. Symmetry B. Balance C. Proportion D. Rhythm?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "Which artistic technique, emphasizing light and shadow as seen in Caravaggio's works, also relates to dynamic contrast in Baroque music? A. Chiaroscuro B. Cross-hatching C. Stippling D. Impasto?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "music": 0.32,
+          "art": 0.68
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 5,
+        "prompt": "Which Baroque artist’s use of dramatic contrast influenced both chiaroscuro in painting and terraced dynamics in music? A. Rembrandt B. Vermeer C. Caravaggio D. Rubens?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "music": 0.38,
+          "art": 0.62
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "Which Baroque artist is known for using perspective in architectural paintings? A. Bernini B. Borromini C. Pozzo D. Rubens?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "music": 0.1,
+          "art": 0.9
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 7,
+        "prompt": "Which Baroque artist’s use of dramatic lighting parallels the emotional intensity of Vivaldi's concertos? A. Caravaggio B. Rembrandt C. Vermeer D. Rubens?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "music": 0.32,
+          "art": 0.68
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "cross_art_music_29986",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The interplay between visual art and music, exploring how Baroque artists and composers influenced each other through techniques like chiaroscuro, dynamic contrasts, and dramatic light and shadow",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artist, known for his iconic Campbell's Soup Cans, inspired a famous album cover designed by The Velvet Underground?",
+        "answer": [
+          "Andy Warhol",
+          "Andy Warhol inspired The Velvet Underground's debut album cover"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "music": 0.42,
+          "art": 0.58
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which art movement, influential in visual design, shares its name with a musical term for varying loudness? A. Baroque B. Impressionism C. Dynamics D. Surrealism?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Baroque artist known for chiaroscuro influenced a composer's symphonies? A. Caravaggio B. Rembrandt C. Vermeer D. Rubens?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "music": 0.38,
+          "art": 0.62
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Baroque artist’s use of light influenced a composer known for dynamic contrasts? A. Caravaggio B. Rembrandt C. Bach D. Handel?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "Which Baroque composer’s style matches Caravaggio’s dramatic light and shadow? A. Bach B. Handel C. Vivaldi D. Monteverdi?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "Which Baroque artist is known for using strong shadows like Caravaggio? A. Rembrandt B. Vermeer C. Rubens D. Vivaldi?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "music": 0.14,
+          "art": 0.86
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_art_music_12205",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The interplay between Degas' ballerina paintings and Tchaikovsky's ballet compositions, focusing on how visual art and music convey movement, emotion, tension, and dramatic impact in works like Swan Lake",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Darcey Bussell's 1989 ballet performance influence both visual art depictions of dancers and musical compositions inspired by movement?",
+        "answer": [
+          "Revitalized dynamic dance imagery and compositions",
+          "No documented influence on art or music",
+          "Inspired art and music through dynamic movement"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Degas' use of color and Tchaikovsky's tempo changes convey tension in their respective ballerina works?",
+        "answer": [
+          "Contrasting colors, varying musical speeds",
+          "Stark contrasts and unpredictable rhythms created psychological tension",
+          "Degas' muted colors and Tchaikovsky's dynamic tempo shifts heightened tension"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "music": 0.5,
+          "art": 0.5
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Degas' pastel techniques and Tchaikovsky's use of dissonance together evoke suspense in their ballerina works?",
+        "answer": [
+          "Heightened emotional tension and ambiguity",
+          "They did not work together",
+          "Degas' blurred pastels and Tchaikovsky's dissonant chords heightened tension"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Degas' use of shadow contrast with Tchaikovsky's dynamic crescendos to heighten dramatic impact in their ballerina works?",
+        "answer": [
+          "Visual versus auditory intensification of emotion",
+          "Instant visual impact versus building auditory suspense",
+          "Degas' shadows complemented Tchaikovsky's crescendos for dramatic effect"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Degas' use of pastel textures complement Tchaikovsky's orchestration techniques in evoking the ethereal quality of Swan Lake's finale?",
+        "answer": [
+          "No direct artistic collaboration exists",
+          "No such direct artistic connection exists",
+          "Degas' soft pastel textures mirrored Tchaikovsky's lush orchestration"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_music_62306",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The influence of Darcey Bussell’s 1989 ballet performance on interdisciplinary artistic expressions, exploring the interplay of visual art techniques, musical compositions, and design principles in shaping emotional and kinetic impact",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Darcey Bussell’s 1989 ballet performance influence both visual art and musical compositions inspired by her work?",
+        "answer": [
+          "Elevated ballet's artistic and musical interpretations",
+          "No documented influence on new art/music",
+          "Darcey Bussell inspired art and music alike"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the use of asymmetrical balance in set design and polyrhythmic structures in the score enhance the emotional impact of Darcey Bussell’s 1989 performance?",
+        "answer": [
+          "Enhanced dynamic tension and emotional depth",
+          "Heightened dramatic tension and emotional complexity",
+          "Asymmetrical balance and polyrhythmic structures heightened emotional depth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the use of golden ratio in set design and syncopated rhythms in the score interact to elevate Darcey Bussell’s 1989 performance?",
+        "answer": [
+          "Enhanced visual and auditory harmony",
+          "This interaction is not historically documented",
+          "Golden ratio and syncopation harmonized visual and auditory rhythm"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the interplay between chiaroscuro lighting and modal interchange in the score shape the audience's perception of tension in Darcey Bussell’s 1989 performance?",
+        "answer": [
+          "Enhanced dramatic and emotional impact",
+          "Heightened psychological tension through sensory dissonance",
+          "Chiaroscuro and modal interchange heightened tension seamlessly"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the integration of abstract expressionist set design principles and polyrhythmic score structures influence the kinetic pacing and emotional resonance of Darcey Bussell’s 1989 performance?",
+        "answer": [
+          "Enhanced dynamic intensity and emotional depth",
+          "Such a performance is not documented",
+          "Enhanced dynamic tension and emotional depth through visual abstraction and rhythmic complexity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the use of color field painting techniques in the backdrop interact with the atonal harmonies in the score to influence the audience’s emotional response?",
+        "answer": [
+          "Enhanced emotional depth and tension",
+          "Reinforced dissonance, creating an unsettling emotional state",
+          "Atonal harmonies clashed with color fields, evoking tension and introspection"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "music": 0.48,
+          "art": 0.52
+        },
+        "theme_consistency_score": 0.53
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_music_39721",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The interplay between abstract art and jazz music, exploring shared principles of rhythm, improvisation, emotional tension, and structural complexity through specific artists, techniques, and musical forms",
+    "num_turns": 4,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artistic technique, often used in abstract painting, shares principles with jazz improvisation's use of syncopation and rhythm?",
+        "answer": [
+          "Action painting or gestural abstraction",
+          "Action painting",
+          "Abstract expressionism shares principles with jazz improvisation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 2,
+        "prompt": "Which abstract art technique aligns with jazz improvisation through dynamic rhythm and visual syncopation?",
+        "answer": [
+          "Action painting or gestural abstraction",
+          "Action Painting",
+          "Abstract expressionism mirrors jazz improvisation through dynamic rhythm and visual syncopation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "Which musical form’s structural development parallels the layered complexity in Mark Rothko’s color field paintings? A. Sonata B. Fugue C. Rondo D. Symphony?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "music": 0.48,
+          "art": 0.52
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 4,
+        "prompt": "Which musical interval’s emotional tension aligns with the spatial depth in Rothko’s \"No. 61 (Rust and Blue)\"? A. Minor third B. Perfect fifth C. Major seventh D. Tritone?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_art_music_48788",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The interplay of artistic techniques, such as chiaroscuro and dynamic symmetry, in A-ha's \"Take On Me\" music video and its musical elements enhances emotional depth, rhythmic structure, and harmonic progression",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artistic movement influenced the visual style of the music video for \"Take On Me\" by A-ha?",
+        "answer": [
+          "Rotoscope animation, comic book style",
+          "Pop Art",
+          "The artistic movement that influenced the visual style of the \"Take On Me\" music video is **art nouveau**"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "music": 0.32,
+          "art": 0.68
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the interplay of chiaroscuro and minor key tonality in \"Take On Me\" enhance its emotional depth?",
+        "answer": [
+          "Chiaroscuro and minor key not present in song",
+          "Visual contrast amplified the music's melancholic hope",
+          "Chiaroscuro and minor key tonality deepen emotional resonance through visual and auditory contrast"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "music": 0.62,
+          "art": 0.38
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the use of asymmetrical balance in \"Take On Me\" influence its rhythmic structure and visual symbolism?",
+        "answer": [
+          "Enhances dynamic tension and narrative flow",
+          "Creates rhythmic tension, symbolizing clashing realities",
+          "Asymmetrical balance creates dynamic rhythm and visual tension"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "music": 0.42,
+          "art": 0.58
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the synthesis of dynamic symmetry in \"Take On Me\" influence its harmonic progression and visual rhythm?",
+        "answer": [
+          "Enhances cohesion and visual impact",
+          "Visual composition enhances rhythm, not harmonic progression",
+          "Balances visual rhythm with harmonic tension"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_music_20665",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The integration of Picasso’s cubist set designs and Stravinsky’s or Satie’s music in ballets like *Parade*, emphasizing how visual art and musical rhythm unite to create a cohesive avant-garde expression",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which ballet production features both Picasso’s set designs and Stravinsky’s groundbreaking score?",
+        "answer": [
+          "Pulcinella ballet by Picasso and Stravinsky",
+          "The ballet Pulcinella",
+          "Picasso and Stravinsky’s *Parade* ballet production"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "music": 0.5,
+          "art": 0.5
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which musical composition in the ballet uses Picasso’s cubist set design to enhance its rhythmic structure? A. The Rite of Spring B. Petrushka C. Parade D. Firebird?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Picasso-designed set in Parade emphasizes the musical rhythm through its angular shapes? A. The Rite of Spring B. Petrushka C. Parade D. Firebird",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "music": 0.38,
+          "art": 0.62
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "What shapes does Picasso use in Parade?",
+        "answer": [
+          "Cubist and abstract shapes",
+          "Angular, architectural, and geometric shapes",
+          "Cubist shapes, fragmented forms, rhythmic patterns"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "music": 0.11,
+          "art": 0.89
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between Picasso’s cubist set design and Erik Satie’s dissonant score in Parade create a unified artistic expression?",
+        "answer": [
+          "Fusion of modernist fragmentation and discordance",
+          "A shared modernist fragmentation of reality",
+          "Cubist visuals and dissonant music fuse into a cohesive avant-garde experience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross_art_music_64127",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The interplay of chiaroscuro in Baroque art and its influence on the emotional depth, dynamic contrasts, and allegorical structures in classical music, particularly Vivaldi's \"The Four Seasons",
+    "num_turns": 8,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artistic technique is commonly used in album cover design to create mood through light and shadow? A. Chiaroscuro B. Cross-hatching C. Stippling D. Hatching",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "music": 0.24,
+          "art": 0.76
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which musical genre often uses chiaroscuro-inspired visuals in its album art to enhance emotional depth? A. Jazz B. Classical C. Heavy Metal D. Pop?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "Which art movement's use of bold contrasts is most commonly reflected in the album covers of classical music? A. Impressionism B. Baroque C. Surrealism D. Minimalism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "music": 0.35,
+          "art": 0.65
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Baroque art technique is most frequently used in classical music album covers to enhance dramatic contrast? A. Chiaroscuro B. Cross-hatching C. Stippling D. Impasto?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "music": 0.32,
+          "art": 0.68
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "Which musical term describes the dynamic contrast often depicted in Baroque chiaroscuro art? A. Crescendo B. Staccato C. Fortissimo D. Adagio?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "music": 0.55,
+          "art": 0.45
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the intricate interplay of chiaroscuro in Baroque art inform the dynamic ornamentation and emotional depth of Baroque music?",
+        "answer": [
+          "Enhances emotional expression and drama",
+          "A shared aesthetic of dramatic, emotional contrast",
+          "Chiaroscuro's contrast inspires Baroque music's emotional depth and dynamic expression"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 7,
+        "prompt": "Which Baroque artist’s use of chiaroscuro most closely parallels Vivaldi’s dynamic contrasts in \"The Four Seasons\"? A. Caravaggio B. Rembrandt C. Vermeer D. Rubens?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 8,
+        "prompt": "How does Caravaggio’s chiaroscuro technique in \"Judith Beheading Holofernes\" reflect Vivaldi’s use of dynamic contrasts in \"Winter,\" and what emotional impact does this parallel achieve?",
+        "answer": [
+          "Intensifies dramatic tension and emotion",
+          "Extreme contrasts create dramatic, visceral tension",
+          "Dramatic contrasts evoke tension and visceral emotion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_art_music_86734",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The intersection of Andy Warhol's pop art techniques, such as silkscreen printing and bold color usage, with The Velvet Underground's music and album cover design, highlighting parallels between visual art movements and musical innovation",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artist, known for his Campbell's Soup Cans, inspired a musician to create an album cover using his pop art style?",
+        "answer": [
+          "Andy Warhol inspired The Velvet Underground",
+          "Andy Warhol",
+          "Andy Warhol inspired David Bowie's album cover"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "music": 0.38,
+          "art": 0.62
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which pop art-inspired album cover features a musician’s interpretation of Warhol’s color techniques? A. The Velvet Underground & Nico B. Sgt. Pepper's Lonely Hearts Club Band C. Abbey Road D. Nevermind?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "music": 0.42,
+          "art": 0.58
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "Which pop art technique, used by Warhol, is echoed in the color gradients of The Velvet Underground & Nico’s album cover? A. Cross-hatching B. Stippling C. Silkscreen printing D. Pointillism",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "domain_weights": {
+          "music": 0.28,
+          "art": 0.72
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "Which art movement’s visual rhythm is mirrored in the Velvet Underground’s music tempo? A. Cubism B. Pop Art C. Surrealism D. Abstract Expressionism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 5,
+        "prompt": "Which art technique, central to Warhol’s style, is echoed in the Velvet Underground’s use of layered sound textures? A. Silkscreen printing B. Cross-hatching C. Stippling D. Pointillism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "music": 0.35,
+          "art": 0.65
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "Which Velvet Underground song uses dissonance? A. Heroin B. Venus in Furs C. All Tomorrow's Parties D. I'll Be Your Mirror?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "music": 0.78,
+          "art": 0.22
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 7,
+        "prompt": "Which art movement uses bold colors and simple shapes like De Stijl?",
+        "answer": [
+          "De Stijl art movement",
+          "Hard-edge painting",
+          "De Stijl and Bauhaus share bold colors, simple shapes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "music": 0.1,
+          "art": 0.9
+        },
+        "theme_consistency_score": 0.49
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "cross_art_music_71574",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The intersection of visual art and music, exploring artists who linked painting techniques, rhythmic patterns, and art movements to inspire both visual and auditory creativity",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artist, known for his Campbell's Soup Cans, inspired a song by The Velvet Underground?",
+        "answer": [
+          "Andy Warhol",
+          "Andy Warhol inspired \"Sunday Morning\" by The Velvet Underground"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "music": 0.38,
+          "art": 0.62
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which painting technique, used by Andy Warhol in his soup cans, shares its name with a musical term for a repeating rhythm?",
+        "answer": [
+          "Screen printing",
+          "Ostinato",
+          "Silkscreen printing shares its name with a musical ostinato"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "music": 0.42,
+          "art": 0.58
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "What art movement is linked to Andy Warhol's soup cans?",
+        "answer": [
+          "Pop Art movement",
+          "Pop Art",
+          "Pop art, like a repetitive melody in music"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.21,
+        "domain_weights": {
+          "music": 0.09,
+          "art": 0.91
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "Which artist’s work, blending Pop Art and musical rhythm visualization, inspired both album covers and concert visuals? A. Roy Lichtenstein B. Piet Mondrian C. Bridget Riley D. Jean-Michel Basquiat?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "music": 0.32,
+          "art": 0.68
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "Which artist’s fusion of Pop Art and syncopated rhythms influenced both visual art and jazz improvisation? A. Salvador Dalí B. Romare Bearden C. Jackson Pollock D. Wassily Kandinsky?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "music": 0.42,
+          "art": 0.58
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 6,
+        "prompt": "Which artist’s use of musical motifs in abstract painting influenced both art and music theory? A. Mark Rothko B. Paul Klee C. Joan Miró D. Georges Braque?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "music": 0.38,
+          "art": 0.62
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 7,
+        "prompt": "Which artist used shapes and colors to influence both art and music? A. Malevich B. Klee C. Kandinsky D. Mondrian?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "music": 0.35,
+          "art": 0.65
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "cross_art_music_72017",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The interplay between Andy Warhol’s Pop Art techniques and David Bowie’s \"Heroes\" album, exploring visual repetition, musical elements, and shared artistic influences",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artist, known for his Campbell's Soup Cans, inspired the cover art of David Bowie's album \"Heroes\"?",
+        "answer": [
+          "Andy Warhol",
+          "Andy Warhol inspired Bowie's \"Heroes\" cover art"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "music": 0.38,
+          "art": 0.62
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which musical element in David Bowie's \"Heroes\" reflects the visual repetition style of Andy Warhol’s Campbell's Soup Cans? A. Melodic motif B. Harmonic progression C. Rhythmic ostinato D.",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "Which visual art technique in Warhol’s work is echoed by the layered instrumentation in Bowie’s \"Heroes\"? A. Collage B. Stippling C. Cross-hatching D. Monochromatic shading",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 4,
+        "prompt": "Which art movement uses bold outlines and flat colors like in David Bowie’s \"Heroes\"? A. Cubism B. Pop Art C. Impressionism D. Surrealism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "domain_weights": {
+          "music": 0.25,
+          "art": 0.75
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the use of dissonance in Bowie’s \"Heroes\" parallel Warhol’s use of contrasting colors in Pop Art? A. Creates tension B. Evokes nostalgia C. Suggests harmony D. Represents minimalism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.58,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.32 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_art_music_33899",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The interplay between music, visual art, and mathematical principles like the golden ratio and Fibonacci sequence in creative compositions across ballet, impressionism, and Baroque art",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which ballet production features both Tchaikovsky's iconic score and Degas' famously depicted dance scenes?",
+        "answer": [
+          "The Nutcracker Ballet",
+          "No such ballet production exists",
+          "The Nutcracker ballet production"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "music": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which artistic movement influenced both the set design of \"Swan Lake\" and the impressionist depiction of its dancers?",
+        "answer": [
+          "Romanticism and Impressionism",
+          "Romanticism influenced both"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "music": 0.32,
+          "art": 0.68
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 3,
+        "prompt": "Which interval, when expressed as a frequency ratio, most closely approximates the golden ratio's irrational value in artistic compositions?",
+        "answer": [
+          "Major sixth interval (5:3 ratio)",
+          "The minor sixth (8:5)",
+          "Major sixth interval approximates golden ratio in art and music"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "music": 0.58,
+          "art": 0.42
+        },
+        "theme_consistency_score": 0.42
+      },
+      {
+        "turn": 4,
+        "prompt": "Which artist-composer pair collaborated on a work that visually and musically represents the Fibonacci sequence? A. Monet and Debussy B. Kandinsky and Schoenberg C. Dali and Ravel D. Escher and?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "music": 0.48,
+          "art": 0.52
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 5,
+        "prompt": "Which musical form, often depicted in visual art, uses a structure based on the golden ratio and features a recurring theme? A. Sonata B. Fugue C. Rondo D. Symphony?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "music": 0.67,
+          "art": 0.33
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 6,
+        "prompt": "How do the dynamic compositions and chiaroscuro techniques of Baroque art mirror the layered, contrapuntal structure of a Baroque fugue?",
+        "answer": [
+          "Both emphasize complexity and contrast",
+          "Both create drama through interwoven, contrasting elements",
+          "Dynamic contrasts and interwoven textures unite both forms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "music": 0.48,
+          "art": 0.52
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_art_music_71531",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "music"
+    ],
+    "cross_domain_id": [
+      0,
+      9
+    ],
+    "topic_description": "The integration of musical elements, visual aesthetics, and artistic techniques to enhance emotional expression and harmony in ballet and art",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Darcey Bussell use visual symmetry in ballet to complement musical phrasing?",
+        "answer": [
+          "Mirrored movements to match musical patterns",
+          "Aligning balanced poses with musical phrasing",
+          "Symmetry mirrored musical phrasing"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "music": 0.48,
+          "art": 0.52
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Darcey Bussell use artistic lighting contrasts to emphasize musical dissonance in her performances?",
+        "answer": [
+          "No evidence of such techniques used by her",
+          "There is no evidence for this practice",
+          "Used sharp lighting shifts to mirror dissonance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "music": 0.46,
+          "art": 0.54
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Darcey Bussell integrate kinetic phrasing, spatial dynamics, and polyrhythmic structures to amplify emotional resonance in her choreographic works?",
+        "answer": [
+          "Darcey Bussell is not a choreographer",
+          "She is a performer, not a choreographer",
+          "Kinetic phrasing and spatial dynamics intertwined with polyrhythmic structures heightened emotional depth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "music": 0.28,
+          "art": 0.72
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 4,
+        "prompt": "How can chiaroscuro techniques in art visually amplify the emotional tension of a musical crescendo?",
+        "answer": [
+          "Enhances dramatic light and shadow contrasts",
+          "Escalating light and shadow builds visual tension",
+          "Chiaroscuro mirrors crescendo's emotional rise"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "music": 0.47,
+          "art": 0.53
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "How can the use of golden ratio proportions in art enhance the perception of harmonic intervals in a musical composition?",
+        "answer": [
+          "Enhances visual-musical harmony correlation",
+          "Visual harmony reinforces auditory harmony",
+          "Golden ratio in art mirrors harmonic intervals in music"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "music": 0.47,
+          "art": 0.53
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 1.0
+  }
+]

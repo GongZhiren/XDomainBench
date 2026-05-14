@@ -1,0 +1,1723 @@
+[
+  {
+    "scenario_id": "cross_history_music_55893",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The evolution of anti-war protest songs after the Tonkin Gulf incident, focusing on their musical structure, harmonic complexity, rhythmic patterns, and dissonance reflecting societal discord during the Vietnam War era",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the musical structure of protest songs evolve after the Tonkin Gulf incident?",
+        "answer": [
+          "More politically charged and explicit themes",
+          "Protest songs became more complex and politically charged after the Tonkin Gulf incident"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "music": 0.45,
+          "history": 0.55
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the harmonic complexity of protest songs reflect historical sentiments post-Tonkin Gulf incident?",
+        "answer": [
+          "Increased complexity mirrored escalating tensions",
+          "Harmonic complexity mirrored rising dissent post-Tonkin Gulf"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the rhythmic patterns in post-Tonkin Gulf protest songs reflect historical events of the 1960s?",
+        "answer": [
+          "Mirrored anti-war sentiments and unrest",
+          "Rhythmic patterns mirrored protest intensity and war opposition"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "Which musical technique, characterized by clashing tonal centers and symbolic dissonance, reflected the societal discord of the Vietnam War era?",
+        "answer": [
+          "Polytonality and atonality",
+          "Atonality reflected societal discord"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "music": 0.43,
+          "history": 0.57
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_history_music_40635",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The influence of historical events like the Vietnam War and the Civil Rights Movement on the lyrical themes, harmonic structures, and cultural impact of Bob Dylan's protest songs",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which musical elements in Bob Dylan's \"Masters of War\" reflect the historical anti-war sentiment during the Vietnam War era?",
+        "answer": [
+          "Acoustic guitar, confrontational lyrics",
+          "Haunting melody, accusatory lyrics reflect anti-war sentiment"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the historical context of the Vietnam War influence the lyrical themes and musical structure of Bob Dylan's \"Masters of War\"?",
+        "answer": [
+          "Protested war through anti-war messages",
+          "Vietnam War's tension inspired Dylan's anti-war lyrics and stark, acoustic structure"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the historical events of the Vietnam War shape the harmonic structure and lyrical tone in Bob Dylan's protest songs?",
+        "answer": [
+          "Influenced anti-war sentiment and moral questioning",
+          "Vietnam War's chaos inspired Dylan's dissonant harmonies and somber lyrical tone"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the historical significance of the 1960s counterculture movement influence the evolution of protest music's lyrical and harmonic complexity?",
+        "answer": [
+          "Increased thematic depth and musical experimentation",
+          "Counterculture's rebellion fueled protest music's lyrical depth and harmonic innovation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross_history_music_89874",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "Connections between historical figures, events, and their influence on music, operas, and cultural themes across different eras",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical figure's speech inspired the theme of a Band Aid song performed at Live Aid? A. Benjamin Franklin B. Martin Luther King Jr. C. Winston Churchill D. Mahatma Gandhi?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which historical event's anniversary coincided with a famous rock opera's premiere? A. Battle of Waterloo B. Fall of the Berlin Wall C. Signing of the Magna Carta D. Moon Landing?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.43
+      },
+      {
+        "turn": 3,
+        "prompt": "Which composer’s symphony premiered on the anniversary of the Treaty of Versailles? A. Beethoven B. Mozart C. Tchaikovsky D. Brahms?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "music": 0.45,
+          "history": 0.55
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 4,
+        "prompt": "Which historical figure inspired a famous opera? A. Napoleon B. Julius Caesar C. Cleopatra D. Alexander the Great?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.46
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_history_music_39764",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The connection between historical figures' opposition to taxation and the thematic inspiration for a 1980s charity rock anthem, including its revolutionary tempo changes",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical figure's critique of taxation policies inspired the theme of a Band Aid song? A. Benjamin Franklin B. Thomas Jefferson C. William Pitt D. George Washington?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "music": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which historical figure's tax critique aligns with the lyrical theme of a 1980s charity rock song? A. Benjamin Franklin B. Thomas Jefferson C. William Pitt D. George Washington?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "Which historical figure’s opposition to taxation aligns with the theme of a 1980s charity rock anthem? A. Benjamin Franklin B. Thomas Jefferson C. William Pitt D. George Washington?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "Which historical figure’s opposition to taxation inspired a 1980s charity rock anthem’s theme? A. Benjamin Franklin B. Thomas Jefferson C. William Pitt D. George Washington?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "music": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 5,
+        "prompt": "Which historical event inspired the tempo change in a famous 1980s charity rock anthem? A. Boston Tea Party B. French Revolution C. American Revolution D. Industrial Revolution?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "Which historical event’s anniversary coincides with the release of a 1980s charity rock anthem that features a key change symbolizing revolution? A. Boston Tea Party B. French Revolution C. American Revolution D. Industrial Revolution?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.75,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.29 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_history_music_81479",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The influence of the Tonkin Gulf incident and Resolution on the evolution, structure, and societal impact of anti-war protest songs during the Vietnam War and their lasting legacy in modern protest music",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the musical structure of protest songs evolve after the Tonkin Gulf Resolution?",
+        "answer": [
+          "More complex, diverse genres and themes",
+          "Protest songs grew more complex and urgent"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "music": 0.45,
+          "history": 0.55
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Tonkin Gulf Resolution affect anti-war protest songs?",
+        "answer": [
+          "Intensified and inspired more songs",
+          "Inspired protest songs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "music": 0.33,
+          "history": 0.67
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the historical context of the Vietnam War shape the lyrical themes and musical structure of anti-war songs like \"Fortunate Son\"?",
+        "answer": [
+          "Protest against military draft and injustice",
+          "Vietnam War's turmoil inspired \"Fortunate Son\"'s protest themes and raw, defiant rock structure"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_history_music_30819",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The evolution of anti-war protest songs in response to historical conflicts, focusing on their musical styles, lyrical themes, harmonic structures, and influences from socio-political movements",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the fall of Saigon in 1975 influence the lyrical themes and musical style of protest songs?",
+        "answer": [
+          "Increased focus on anti-war and disillusionment themes",
+          "It concluded the era of anti-war protest songs",
+          "Inspired anti-war themes and raw emotional expression"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "music": 0.45,
+          "history": 0.55
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the use of minor keys in protest songs during the Vietnam War reflect both musical trends and historical anti-war sentiment?",
+        "answer": [
+          "Evoked emotional resonance and dissent",
+          "Minor keys expressed emotional gravity and dissent"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "Which composer, influenced by Enlightenment ideals during the French Revolution, employed polyphonic techniques and leitmotifs to symbolize liberty in his symphonic works?",
+        "answer": [
+          "Ludwig van Beethoven",
+          "Beethoven used polyphony and leitmotifs to symbolize liberty"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "music": 0.49,
+          "history": 0.51
+        },
+        "theme_consistency_score": 0.46
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_history_music_30713",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The evolution of anti-war protest songs in the USA from 1964 onward, examining their musical style, harmonic structure, and rhythmic patterns in relation to historical events and the political climate of the Vietnam War era",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the musical style of anti-war songs evolve after the Tonkin Gulf Resolution, and what historical events influenced these changes?",
+        "answer": [
+          "Shifted towards rock; influenced by Vietnam War escalation",
+          "Protest songs grew louder and more defiant as the Vietnam War escalated, reflecting rising public dissent and anger"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the harmonic structure of protest songs reflect the political climate after 1964?",
+        "answer": [
+          "Mirrored tensions and calls for change",
+          "Harmonic structure mirrored political unrest and hope"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "music": 0.45,
+          "history": 0.55
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the use of minor keys in protest songs after 1964 reflect both musical traditions and the historical mood of the Vietnam War era?",
+        "answer": [
+          "Expressed somber mood and cultural dissent",
+          "Minor keys mirrored somber historical mood and folk protest traditions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the rhythmic patterns in anti-war songs of the 1970s reflect both musical innovation and the historical anti-draft movement?",
+        "answer": [
+          "Innovative syncopation mirrored protest urgency",
+          "Rhythmic patterns mirrored protest urgency and musical experimentation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_history_music_94276",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The evolution of protest songs' musical structure, harmonic complexity, and lyrical themes in response to the Tonkin Gulf incident and its impact on societal disillusionment during the Vietnam War",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the musical structure of protest songs evolve after the Tonkin Gulf incident?",
+        "answer": [
+          "More politically charged and direct",
+          "Protest songs grew more complex and urgent"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "music": 0.45,
+          "history": 0.55
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the harmonic complexity of protest songs change after the Tonkin Gulf incident?",
+        "answer": [
+          "Increased slightly in complexity",
+          "Harmonic complexity increased post-Tonkin Gulf incident"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "music": 0.48,
+          "history": 0.52
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the political climate post-Tonkin Gulf influence the lyrical themes and musical style of protest songs by 1968?",
+        "answer": [
+          "Increased anti-war and civil rights focus",
+          "Protest songs intensified, reflecting anti-war sentiment and disillusionment"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "music": 0.45,
+          "history": 0.55
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the use of minor keys in protest songs post-Tonkin Gulf reflect broader societal disillusionment by 1970?",
+        "answer": [
+          "Expressed emotional and cultural discontent",
+          "Minor keys expressed disillusionment and unrest post-Tonkin Gulf"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "music": 0.45,
+          "history": 0.55
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_history_music_79751",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The influence of the Tonkin Gulf incident and its geopolitical consequences on the lyrical themes, musical style, and emotional tone of Vietnam War-era protest songs",
+    "num_turns": 4,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the historical context of the Tonkin Gulf incident shape the lyrical themes and musical style of protest songs in the 1960s?",
+        "answer": [
+          "Anti-war sentiment, increased political activism",
+          "Escalation of Vietnam War inspired anti-war protest songs with raw emotion and folk-rock fusion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Tonkin Gulf Resolution's legislative impact and geopolitical ramifications shape lyrical themes, harmonic dissonance, and countercultural messaging in 1960s protest music?",
+        "answer": [
+          "Inspired anti-war and countercultural music themes",
+          "War's shadow fueled protest music's rise"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.74,
+        "domain_weights": {
+          "music": 0.45,
+          "history": 0.55
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the harmonic structure of protest songs evolve in response to the escalation of the Vietnam War post-Tonkin Gulf Resolution?",
+        "answer": [
+          "Increased use of dissonance and minor keys",
+          "Protest songs adopted darker harmonies and dissonance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the fall of Saigon in 1975 influence the use of minor keys and tempo in protest songs reflecting post-war disillusionment?",
+        "answer": [
+          "Increased minor keys, slower tempos",
+          "Darker tones, slower tempos reflected disillusionment"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_history_music_91007",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The interplay between military and political history and musical compositions, focusing on marches and Baroque influences across historical periods and figures",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical figure composed a famous march during the American Revolution? A. George Washington B. Benjamin Franklin C. John Philip Sousa D. Thomas Jefferson?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "music": 0.29,
+          "history": 0.71
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 2,
+        "prompt": "Which Baroque-originated musical form is embedded in John Philip Sousa's march compositions, and how does it reflect historical stylistic influences?",
+        "answer": [
+          "Ritornello form, reflects Baroque influence",
+          "Fugue form reflects Baroque influence in Sousa's marches"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "music": 0.49,
+          "history": 0.51
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Baroque composer's D-minor piece, inspired by the Treaty of Westphalia, influenced march rhythms in military music?",
+        "answer": [
+          "Johann Philipp Krieger",
+          "Johann Pachelbel's D-minor piece influenced march rhythms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "music": 0.55,
+          "history": 0.45
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Baroque concerto grosso employs polyphonic march-like rhythms to allegorically depict the War of Spanish Succession's geopolitical complexities?",
+        "answer": [
+          "Handel's Concerto Grosso in D Major",
+          "Handel's \"Alexander's Feast\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "music": 0.43,
+          "history": 0.57
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_history_music_34406",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The influence of historical figures and periods on classical music, focusing on Beethoven's symphonies and their connections to Enlightenment ideals, revolutionary events, and specific musical forms",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical figure inspired the lyrics of Do They Know It's Christmas? A. Winston Churchill B. Mahatma Gandhi C. Nelson Mandela D. Benjamin Franklin?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "music": 0.42,
+          "history": 0.58
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What event inspired Beethoven's Eroica Symphony? A. Battle of Waterloo B. French Revolution C. American Civil War D. Renaissance Art Movement?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.46
+      },
+      {
+        "turn": 3,
+        "prompt": "Which historical period's ideals influenced Beethoven's Eroica Symphony? A. Renaissance B. Enlightenment C. Industrial Revolution D. Romantic Era?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "Which historical figure's ideals are reflected in Beethoven's Ninth Symphony's \"Ode to Joy\"? A. Napoleon Bonaparte B. Martin Luther C. Frederick the Great D. Voltaire?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "music": 0.36,
+          "history": 0.64
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "Which musical form did Beethoven use in his Ninth Symphony that was influenced by Enlightenment ideals? A. Sonata B. Fugue C. Choral D. Concerto",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "music": 0.58,
+          "history": 0.42
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_history_music_22420",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The interplay between historical events, figures, and musical compositions, exploring how socio-political contexts and revolutionary ideals have inspired thematic and structural elements in classical music",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical event inspired a symphony's minor key theme symbolizing its impact? A. American Revolution B. French Revolution C. Tet Offensive D. Cold War?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "music": 0.28,
+          "history": 0.72
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 2,
+        "prompt": "Which historical figure inspired a symphony's second movement with their revolutionary speeches? A. Napoleon Bonaparte B. Martin Luther King Jr. C. Winston Churchill D. Mahatma Gandhi?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "music": 0.3,
+          "history": 0.7
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 3,
+        "prompt": "Which historical period's tension is reflected in Shostakovich's use of dissonance and minor keys? A. Renaissance B. Cold War C. Industrial Revolution D. Enlightenment?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "domain_weights": {
+          "music": 0.3,
+          "history": 0.7
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 4,
+        "prompt": "Which historical event's tension is mirrored in Beethoven's Eroica Symphony's third movement? A. Fall of the Berlin Wall B. French Revolution C. American Civil War D. Russian Revolution?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "music": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 5,
+        "prompt": "Which musical form did Mozart use to symbolize the Enlightenment's emphasis on balance and order? A. Sonata B. Fugue C. Symphony D. Opera",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "music": 0.65,
+          "history": 0.35
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 6,
+        "prompt": "Which historical figure's ideals are reflected in Beethoven's use of polyphony in his late string quartets? A. Napoleon Bonaparte B. Martin Luther C. Thomas Jefferson D. Johann Sebastian Bach?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "music": 0.37,
+          "history": 0.63
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_history_music_78775",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "A 1968 symphony inspired by the Vietnam War musically depicts a historical military figure's strategy and reflects Operation Junction City's outcome through its thematic structure",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which composer's symphony references Operation Junction City and premiered in 1968?",
+        "answer": [
+          "Karlheinz Stockhausen's \"Hymnen\"",
+          "Karlheinz Stockhausen's \"Hymnen\" references Operation Junction City and premiered in 1968"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "music": 0.55,
+          "history": 0.45
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 2,
+        "prompt": "Which composer's 1968 symphony references Operation Junction City and uses a theme in sonata form?",
+        "answer": [
+          "Krzysztof Penderecki's \"Threnody\"",
+          "Krzysztof Penderecki's Symphony No. 2"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "music": 0.55,
+          "history": 0.45
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "Which historical figure's military strategy is musically depicted in the symphony referencing Operation Junction City? A. Napoleon B. Patton C. Eisenhower D. MacArthur?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "music": 0.29,
+          "history": 0.71
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "Which musical form in the symphony's finale reflects the historical outcome of Operation Junction City? A. Rondo B. Fugue C. Sonata D. Theme and Variations?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.57,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.30 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_history_music_33450",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The influence of historical events and figures, particularly the French Revolution and Napoleonic Wars, on Beethoven's symphonies and their musical significance",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What historical event inspired the creation of a famous symphony? A. American Revolution B. French Revolution C. Industrial Revolution D. Renaissance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which composer’s symphony was influenced by the Napoleonic Wars and features a famous four-note motif? A. Beethoven B. Mozart C. Bach D. Tchaikovsky",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "music": 0.56,
+          "history": 0.44
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "Which historical figure, associated with the French Revolution, inspired a symphony by Beethoven? A. Napoleon B. Louis XVI C. Robespierre D. Marie Antoinette",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "music": 0.36,
+          "history": 0.64
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 4,
+        "prompt": "Which composer’s work was influenced by the Congress of Vienna and features a choral finale? A. Beethoven B. Mozart C. Bach D. Tchaikovsky",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "music": 0.52,
+          "history": 0.48
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "Which historical event inspired Beethoven’s Symphony No. 9, and what is its musical significance? A. French Revolution B. Congress of Vienna C. Napoleonic Wars D. Fall of the Berlin Wall?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_history_music_50998",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The historical, political, and musical influences on the composition and performance of protest songs at Live Aid, focusing on taxation writings, rhythmic chants, speech patterns, and era-specific inspirations",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical figure's writings on taxation influenced the lyrics of a protest song performed at Live Aid? A. Benjamin Franklin B. Thomas Jefferson C. John Locke D. Adam Smith?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "music": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which historical event inspired the melody of a protest song performed at Live Aid? A. Boston Tea Party B. French Revolution C. American Civil War D. Industrial Revolution?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "music": 0.36,
+          "history": 0.64
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "Which historical event's rhythmic chants influenced the tempo of a Live Aid protest song? A. Boston Tea Party B. French Revolution C. American Civil War D. Industrial Revolution?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "music": 0.36,
+          "history": 0.64
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 4,
+        "prompt": "Which historical figure's speech rhythm influenced the syncopation in a Live Aid protest song? A. Martin Luther King Jr. B. Winston Churchill C. Mahatma Gandhi D. Franklin D. Roosevelt?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "Which period's music inspired a Live Aid song's chords? A. Baroque B. Renaissance C. Classical D. Romantic?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "music": 0.59,
+          "history": 0.41
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 6,
+        "prompt": "Which historical era's political turmoil most influenced the minor key shifts in a Live Aid anthem? A. Renaissance B. Enlightenment C. Victorian Era D. Cold War?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "music": 0.36,
+          "history": 0.64
+        },
+        "theme_consistency_score": 0.57,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.29 > 0.25"
+        ]
+      },
+      {
+        "turn": 7,
+        "prompt": "Which event matches the time of Live Aid's anthem? A. Berlin Wall B. Moon Landing C. Apartheid End D. Treaty of Versailles?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "music": 0.36,
+          "history": 0.64
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 8,
+        "prompt": "Which historical figure's speech inspired a Live Aid song's lyrical theme and chord progression? A. Martin Luther King Jr. B. Winston Churchill C. Nelson Mandela D. John F. Kennedy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_history_music_79610",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The scenario explores the historical inspiration, musical style, and nationalistic elements of Tchaikovsky's \"1812 Overture,\" focusing on its connection to Napoleon's defeat and its Romantic-era composition",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What historical event inspired the creation of a famous symphony premiered in 1812?",
+        "answer": [
+          "Napoleon's invasion of Russia",
+          "Napoleon's invasion of Russia inspired Tchaikovsky's 1812 Overture"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "music": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which historical figure’s victory inspired a symphony featuring brass and cannon effects? A. Napoleon Bonaparte B. George Washington C. Alexander the Great D. Julius Caesar?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "Which historical figure’s victory inspired a symphony using brass and cannon effects? A. Napoleon Bonaparte B. George Washington C. Alexander the Great D. Julius Caesar",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 4,
+        "prompt": "Which historical period's musical style is reflected in the symphony’s third movement? A. Baroque B. Classical C. Romantic D. Renaissance?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "music": 0.59,
+          "history": 0.41
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 5,
+        "prompt": "Which musical form in the symphony’s fourth movement reflects the historical rise of nationalism? A. Sonata B. Fugue C. Rondo D. Chorale?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.24,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_history_music_47493",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The influence of historical figures and events, particularly taxation policies and Napoleon's rise and fall, on classical music compositions by Beethoven and others",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical figure's critique of taxation policies inspired a song performed at Live Aid? A. Benjamin Franklin B. Thomas Jefferson C. George Washington D. John Adams?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "music": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which composer's work was influenced by the same historical figure whose taxation critique inspired a Live Aid song? A. Ludwig van Beethoven B. Wolfgang Amadeus Mozart C. Johann Sebastian Bach D. Franz Schubert",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.63,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.35 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "Which symphony by Beethoven, inspired by Napoleon's taxation policies, features a key change in its final movement? A. Symphony No. 3 B. Symphony No. 5 C. Symphony No. 6 D. Symphony No. 9",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "music": 0.58,
+          "history": 0.42
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "What inspired Beethoven’s \"Wellington's Victory\" and a famous patriotic song? A. Battle of Waterloo B. Boston Tea Party C. Storming of the Bastille D. Declaration of Independence?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "music": 0.38,
+          "history": 0.62
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 5,
+        "prompt": "Which musical form did Beethoven use in his \"Eroica\" symphony to reflect Napoleon's rise and fall? A. Sonata B. Rondo C. Fugue D. Theme and Variations",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "domain_weights": {
+          "music": 0.67,
+          "history": 0.33
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_history_music_29217",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The influence of historical figures' critiques of taxation on the musical elements and themes of a Band Aid song, alongside their broader impact on tax policy and famous tax-related quotes",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical figure's critique of taxation influenced the lyrics of a Band Aid song? A. Benjamin Franklin B. Thomas Jefferson C. William Lloyd Garrison D. Helen Hunt Jackson?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "music": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which historical figure's tax critique inspired the melody structure of a Band Aid song? A. Benjamin Franklin B. Thomas Jefferson C. William Lloyd Garrison D. Helen Hunt Jackson?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "music": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 0.86,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.28 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "Which historical figure’s opposition to taxation influenced the chord progression in a Band Aid song? A. Benjamin Franklin B. Thomas Jefferson C. William Lloyd Garrison D. Helen Hunt Jackson?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "music": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "Which historical figure’s tax critique inspired the tempo changes in a Band Aid song? A. Benjamin Franklin B. Thomas Jefferson C. William Lloyd Garrison D. Helen Hunt Jackson?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "music": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 5,
+        "prompt": "Which historical figure is known for their influence on tax policy? A. Benjamin Franklin B. Thomas Jefferson C. William Lloyd Garrison D. Helen Hunt Jackson?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.2,
+        "domain_weights": {
+          "music": 0.04,
+          "history": 0.96
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "Which historical figure is known for saying, \"Nothing is certain except death and taxes?\" A. Benjamin Franklin B. Thomas Jefferson C. William Lloyd Garrison D. Helen Hunt Jackson?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "domain_weights": {
+          "music": 0.04,
+          "history": 0.96
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_history_music_16792",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The influence of historical figures' tax critiques and colonial trade policies on various musical elements of a Band Aid song",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical figure's critique of taxation influenced the lyrics of a Band Aid song? A. Benjamin Franklin B. Thomas Jefferson C. George Washington D. John Adams?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "music": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which historical figure's tax critique inspired the melody structure of a Band Aid song? A. Benjamin Franklin B. Thomas Jefferson C. George Washington D. John Adams?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "music": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 0.85,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "Which historical figure's tax critique inspired the chord progression in a Band Aid song? A. Benjamin Franklin B. Thomas Jefferson C. George Washington D. John Adams?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "music": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 4,
+        "prompt": "Which historical figure's tax critique inspired the tempo change in a Band Aid song? A. Benjamin Franklin B. Thomas Jefferson C. George Washington D. John Adams?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "music": 0.36,
+          "history": 0.64
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 5,
+        "prompt": "Which historical figure's tax critique inspired the key modulation in a Band Aid song? A. Benjamin Franklin B. Thomas Jefferson C. George Washington D. John Adams?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "music": 0.36,
+          "history": 0.64
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 6,
+        "prompt": "Which historical figure's tax critique inspired the lyrical rhythm in a Band Aid song? A. Benjamin Franklin B. Thomas Jefferson C. George Washington D. John Adams?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "music": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 7,
+        "prompt": "Which historical figure influenced colonial trade policies? A. Benjamin Franklin B. Thomas Jefferson C. George Washington D. John Adams?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "domain_weights": {
+          "music": 0.03,
+          "history": 0.97
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_history_music_59779",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "history",
+      "music"
+    ],
+    "cross_domain_id": [
+      6,
+      9
+    ],
+    "topic_description": "The influence of historical figures, events, and periods on musical compositions and lyrics, exploring connections between taxation writings, revolutionary ideals, and symphonic inspirations across different eras",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which historical figure's writings on taxation influenced the lyrics of a Band Aid song? A. Benjamin Franklin B. Thomas Jefferson C. William Lloyd Garrison D. Helen Hunt Jackson?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "music": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which historical event inspired the tempo changes in Beethoven's Symphony No. 3? A. Battle of Waterloo B. Congress of Vienna C. Storming of the Bastille D. Fall of Constantinople?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.4
+      },
+      {
+        "turn": 3,
+        "prompt": "Which period influenced Mozart's Symphony No. 31? A. Renaissance B. Baroque C. Classical D. Romantic?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "domain_weights": {
+          "music": 0.58,
+          "history": 0.42
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 4,
+        "prompt": "What event inspired Beethoven's Symphony No. 3? A. French Revolution B. American Revolution C. Industrial Revolution D. Renaissance?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "music": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

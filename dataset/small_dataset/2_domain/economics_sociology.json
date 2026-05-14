@@ -1,0 +1,1921 @@
+[
+  {
+    "scenario_id": "cross_economics_sociology_95721",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The interplay between economic inequality, social mobility, cultural norms, social trust, and policy effectiveness in shaping income distribution and community resilience in Southeast Asia",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does economic inequality influence social mobility in Southeast Asian countries?",
+        "answer": [
+          "Reduces social mobility opportunities",
+          "Limits opportunities, perpetuates disparities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do social networks play in mitigating economic inequality's impact on social mobility in Southeast Asia?",
+        "answer": [
+          "Enhances upward mobility opportunities",
+          "Facilitate access to opportunities"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How do economic policies in Southeast Asia interact with social network structures to affect income distribution and social mobility?",
+        "answer": [
+          "Influences equity and mobility",
+          "Economic policies and social networks jointly shape income distribution and mobility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.71,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.26 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How do cultural norms in Southeast Asia influence the effectiveness of economic policies aimed at reducing inequality?",
+        "answer": [
+          "May hinder policy effectiveness",
+          "Cultural norms shape policy effectiveness through social structures and economic behaviors"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "What role do social trust levels play in shaping economic policy effectiveness in Southeast Asia?",
+        "answer": [
+          "Enhances policy cooperation",
+          "Social trust enhances policy compliance and economic cooperation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "What economic policies in Southeast Asia most effectively reduce income inequality while considering social trust dynamics?",
+        "answer": [
+          "Progressive taxation, social welfare programs",
+          "Progressive taxation and social safety nets strengthen trust"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "economics": 0.56,
+          "sociology": 0.44
+        },
+        "theme_consistency_score": 0.67,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.39 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_economics_sociology_90675",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The impact of economic sanctions on income inequality and distribution in developing countries, including the roles of social networks, trust, policies, incentives, norms, and job retention strategies",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do sanctions impact income gaps in developing countries?",
+        "answer": [
+          "Widens income disparities",
+          "Widen income gaps"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.62,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 2,
+        "prompt": "How do economic sanctions affect income inequality in developing countries?",
+        "answer": [
+          "Increases income inequality",
+          "Worsen income inequality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "economics": 0.56,
+          "sociology": 0.44
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "How do social trust levels influence economic recovery post-sanctions in developing nations?",
+        "answer": [
+          "Enhances economic resilience",
+          "Social trust accelerates economic recovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.53,
+          "sociology": 0.47
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How do economic policies after sanctions affect income distribution?",
+        "answer": [
+          "Can worsen income inequality",
+          "Income inequality often rises"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.65,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How do incentives and norms affect work after sanctions?",
+        "answer": [
+          "Modify behavior and productivity",
+          "Incentives drive behavior, norms shape compliance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 6,
+        "prompt": "How do social networks help people keep jobs after sanctions?",
+        "answer": [
+          "Networking and support opportunities",
+          "Social networks provide job leads and emotional support"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.43,
+          "sociology": 0.57
+        },
+        "theme_consistency_score": 0.52
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross_economics_sociology_47594",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The Treaty of Rome's economic policies and their multifaceted impacts on European social structures, cohesion, mobility, identity, inequality, trust, market behavior, resilience, and adaptability",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the Treaty of Rome impact both economic integration and social cohesion in Europe?",
+        "answer": [
+          "Enhanced economic and social integration",
+          "Boosted economic integration, strengthened social cohesion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Treaty of Rome's economic policies influence social class structures in Europe?",
+        "answer": [
+          "Increased economic integration",
+          "Economic integration reduced class disparities through market expansion and social mobility"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the Treaty of Rome's trade liberalization policies alter socioeconomic mobility and class identity in Europe?",
+        "answer": [
+          "Increased economic mobility",
+          "Boosted mobility, reshaped class identity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the Treaty of Rome's economic policies influence social identity formation in European communities?",
+        "answer": [
+          "Promoted economic integration",
+          "Economic integration fostered shared European identity through trade and policy alignment"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the Treaty of Rome's economic integration policies affect social cohesion and income inequality in European societies?",
+        "answer": [
+          "Improved social cohesion, reduced inequality",
+          "Boosted cohesion, reduced inequality"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the Treaty of Rome’s economic policies influence social trust and market behavior in European societies?",
+        "answer": [
+          "Increased trust, market integration",
+          "Boosted trust, stabilized markets"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 7,
+        "prompt": "How might the Treaty of Rome's economic policies have shaped long-term societal resilience and market adaptability in European communities?",
+        "answer": [
+          "Enhanced economic integration",
+          "Fostered economic integration and social cohesion through shared policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.62,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.429
+  },
+  {
+    "scenario_id": "cross_economics_sociology_11287",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The interplay between Burma's economic policies, trade dynamics, and social impacts on border communities, including social trust, identity formation, migration, and resilience",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does economic inequality in Burma influence social cohesion among its bordering countries?",
+        "answer": [
+          "Strains regional relationships",
+          "Economic inequality in Burma strains social cohesion with bordering countries"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Burma's trade policy (economics) affect social trust (sociology) in its border regions?",
+        "answer": [
+          "Decreases social trust",
+          "Trade policy impacts social trust through economic stability and cultural exchange"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Burma's trade policy impact social trust in border regions?",
+        "answer": [
+          "Decreases social cohesion",
+          "Trade restrictions erode social trust"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "How do trade incentives affect communities in Burma?",
+        "answer": [
+          "Boost economic growth",
+          "Trade incentives boost economic growth and social development in Burma"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How do economic reforms in Burma affect community resilience?",
+        "answer": [
+          "Improves economic stability",
+          "Economic reforms strengthen community resilience through improved livelihoods and social cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross_economics_sociology_52821",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The socio-economic impacts of economic sanctions on developing countries, focusing on social movements, wealth distribution, community resilience, employment, marginalized groups, and recovery dynamics",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do economic sanctions influence social movements in developing countries?",
+        "answer": [
+          "Can hinder or galvanize",
+          "Economic sanctions can fuel social movements by creating economic hardship and political dissent"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do economic sanctions alter social stratification and wealth distribution in low-income nations?",
+        "answer": [
+          "Increases wealth inequality",
+          "Exacerbate inequality, deepen poverty"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How do economic sanctions affect jobs and income in poor countries?",
+        "answer": [
+          "Reduce jobs and income",
+          "Job losses, income decline, social unrest"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.67,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How do social trust levels influence economic recovery after sanctions are lifted?",
+        "answer": [
+          "Enhances economic resilience",
+          "Social trust accelerates economic recovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "economics": 0.53,
+          "sociology": 0.47
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_economics_sociology_12891",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The interplay between economic inequality, policy interventions, and sociological dynamics in Rhode Island, particularly their impact on marginalized communities' social mobility, trust, identity formation, and resilience",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does economic inequality in Rhode Island influence social mobility trends?",
+        "answer": [
+          "Reduces social mobility opportunities",
+          "Economic inequality limits social mobility in Rhode Island"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do economic policies addressing inequality in Rhode Island affect sociological patterns of community trust and cohesion?",
+        "answer": [
+          "Increases trust and cohesion",
+          "Economic policies reducing inequality strengthen community trust and cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How do tax incentives in Rhode Island impact social trust and economic participation among marginalized communities?",
+        "answer": [
+          "Increases economic engagement",
+          "Boost economic participation, build social trust"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How do asymmetric economic incentives and institutional barriers interact to influence sociological identity formation among Rhode Island's marginalized groups?",
+        "answer": [
+          "Reinforce social exclusion",
+          "Economic disparities shape identity through systemic exclusion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "economics": 0.36,
+          "sociology": 0.64
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How do asymmetric economic incentives in Rhode Island, mediated by sociological mechanisms, influence the elasticity of community resilience and the endogenous formation of social capital dynamics?",
+        "answer": [
+          "Increases social capital formation",
+          "Asymmetric incentives shape resilience and social capital dynamically"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 6,
+        "prompt": "How do asymmetric economic incentives, compounded by institutional barriers, shape sociological trust networks in Rhode Island's marginalized communities?",
+        "answer": [
+          "Erodes community trust",
+          "Economic disparities erode trust networks"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_economics_sociology_35897",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The Treaty of Rome's economic policies and their multifaceted impacts on European social structures, including stratification, mobility, family dynamics, labor markets, and cultural cohesion",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the Treaty of Rome’s trade liberalization policies affect social stratification in Europe?",
+        "answer": [
+          "Increased economic inequality",
+          "Reduced economic inequality, reshaped social classes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Treaty of Rome's economic integration policies influence social mobility and class structures in Europe?",
+        "answer": [
+          "Increased social mobility opportunities",
+          "Economic integration policies promoted upward social mobility and reduced class rigidity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the Treaty of Rome's economic policies alter family structures and labor market participation in Europe?",
+        "answer": [
+          "Increased female workforce participation",
+          "Economic integration shifted labor participation and family roles"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the Treaty of Rome's economic policies influence cultural identity and social cohesion in Europe?",
+        "answer": [
+          "Enhanced integration and unity",
+          "Fostered unity through economic integration"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_economics_sociology_31464",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The Treaty of Rome's economic policies and their multifaceted impacts on social structures, gender roles, labor markets, class identity, family dynamics, social cohesion, and community resilience within the EEC",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the Treaty of Rome's economic integration policies influence social identity and class structures within the EEC?",
+        "answer": [
+          "Increased social mobility, class blending",
+          "Economic integration reshaped social identity and class structures within the EEC"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "economics": 0.29,
+          "sociology": 0.71
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the Treaty of Rome's economic policies have influenced social mobility and class identity within the EEC?",
+        "answer": [
+          "Increased economic integration opportunities",
+          "Fostered upward mobility, reshaped class identity through economic integration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "economics": 0.47,
+          "sociology": 0.53
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the Treaty of Rome's economic policies alter family structures and labor market participation in the EEC?",
+        "answer": [
+          "Increased female workforce participation",
+          "Boosted female labor participation through economic integration and social shifts"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.4,
+          "sociology": 0.6
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How might economic integration post-Treaty of Rome influence social cohesion and income inequality within member states?",
+        "answer": [
+          "Increased cohesion, reduced inequality",
+          "Economic integration post-Treaty of Rome may reduce income inequality but challenge social cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.61,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.25 > 0.25"
+        ]
+      },
+      {
+        "turn": 5,
+        "prompt": "How did post-Treaty of Rome economic policies reshape social identity and community resilience amid shifting labor markets?",
+        "answer": [
+          "Enhanced integration, labor mobility",
+          "Economic integration fostered resilient communities through shared identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "economics": 0.41,
+          "sociology": 0.59
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_economics_sociology_21219",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The impact of post-Treaty of Rome economic policies on social integration, mobility, stratification, cohesion, and cultural identity in European communities",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the Treaty of Rome's economic framework influence social integration in Europe?",
+        "answer": [
+          "Promoted economic cooperation",
+          "Economic unity fostered social cohesion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "economics": 0.47,
+          "sociology": 0.53
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did economic policies post-Treaty of Rome affect social class mobility in Europe?",
+        "answer": [
+          "Improved social mobility opportunities",
+          "Economic integration boosted mobility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "economics": 0.44,
+          "sociology": 0.56
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How did post-Treaty of Rome economic policies alter social stratification and class identity in Europe?",
+        "answer": [
+          "Increased economic mobility",
+          "Economic integration reduced class rigidities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "economics": 0.43,
+          "sociology": 0.57
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 4,
+        "prompt": "What economic policies post-Treaty of Rome most significantly influenced social cohesion in European communities?",
+        "answer": [
+          "Common Agricultural Policy, Cohesion Funds",
+          "Common Agricultural Policy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How did post-Treaty of Rome economic policies reshape cultural identity and influence social solidarity in European communities?",
+        "answer": [
+          "Enhanced economic integration, cultural convergence",
+          "Economic integration fostered cultural unity and social cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "economics": 0.29,
+          "sociology": 0.71
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 6,
+        "prompt": "How did economic disparities post-Treaty of Rome influence social stratification in European communities?",
+        "answer": [
+          "Increased economic inequality",
+          "Economic disparities post-Treaty of Rome deepened social stratification in European communities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "economics": 0.44,
+          "sociology": 0.56
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_economics_sociology_18367",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The Treaty of Rome's economic policies and their impact on social structures, inequality, mobility, and cohesion in European societies",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the Treaty of Rome's trade liberalization policies affect social stratification in European societies?",
+        "answer": [
+          "Increased economic inequality",
+          "Reduced economic inequality"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Treaty of Rome's trade policies alter economic mobility and social class dynamics in Europe?",
+        "answer": [
+          "Increased economic integration",
+          "Boosted trade, increased mobility, reshaped class structures"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the Treaty of Rome's economic integration policies influence social cohesion in European communities?",
+        "answer": [
+          "Enhanced economic solidarity",
+          "Economic integration fostered social cohesion through shared prosperity and cultural exchange"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the Treaty of Rome impact labor mobility and regional development in Europe?",
+        "answer": [
+          "Increased labor mobility, regional growth",
+          "Boosted labor mobility, fostered regional development"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.65,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the Treaty of Rome affect social inequality in Europe?",
+        "answer": [
+          "Promoted economic integration",
+          "Reduced inequality through economic integration and social policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How did economic policies after the Treaty of Rome affect families and communities in Europe?",
+        "answer": [
+          "Improved economic integration and growth",
+          "Economic growth strengthened communities"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "economics": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "How did post-Treaty of Rome economic reforms influence social mobility and class structures in Europe?",
+        "answer": [
+          "Increased upward mobility opportunities",
+          "Economic reforms post-Rome Treaty boosted social mobility, reshaping class structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.429
+  },
+  {
+    "scenario_id": "cross_economics_sociology_71439",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The impact of the Treaty of Rome's economic policies on social integration, mobility, cohesion, identity, trust, hierarchies, and cultural norms in European societies, with attention to economic inequality's role",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the Treaty of Rome's economic policies influence social integration in Europe?",
+        "answer": [
+          "Promoted economic cooperation",
+          "Economic unity fostered social cohesion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Treaty of Rome's trade liberalization policies affect social class mobility in Europe?",
+        "answer": [
+          "Increased social mobility opportunities",
+          "Increased economic opportunities facilitated upward mobility for lower classes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the Treaty of Rome's economic policies alter social cohesion and class structures in Europe?",
+        "answer": [
+          "Increased economic integration",
+          "Strengthened social cohesion, reduced class divides through economic integration"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the Treaty of Rome affect social identity in Europe?",
+        "answer": [
+          "Strengthened European unity",
+          "Strengthened European identity through economic integration and social cohesion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "economics": 0.28,
+          "sociology": 0.72
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the Treaty of Rome's economic policies influence social trust and collective identity in European communities?",
+        "answer": [
+          "Increased social cohesion",
+          "Fostered economic interdependence, strengthening social trust and collective identity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the Treaty of Rome’s economic policies influence social mobility and class structures in European societies?",
+        "answer": [
+          "Increased economic integration",
+          "Economic integration boosted social mobility and reshaped class structures"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_economics_sociology_63096",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The interplay between Rhode Island's economic policies, social mobility, inequality, and identity formation in diverse communities, focusing on taxation, welfare, and socio-cultural dynamics",
+    "num_turns": 4,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does economic inequality in Rhode Island influence social mobility trends?",
+        "answer": [
+          "Reduces social mobility opportunities",
+          "Economic inequality limits social mobility in Rhode Island"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do progressive taxation and welfare policies in Rhode Island influence Gini coefficient trends and social capital accumulation?",
+        "answer": [
+          "Reduces inequality, boosts cohesion",
+          "Reduce inequality, boost social trust"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.53,
+          "sociology": 0.47
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How do Rhode Island’s progressive tax policies and income redistribution mechanisms influence social trust dynamics within its heterogeneous socioeconomic landscape?",
+        "answer": [
+          "Increases social trust slightly",
+          "Enhance trust through equitable policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How do Rhode Island's tax incentives, labor regulations, and socio-cultural dynamics interplay to influence identity formation in marginalized communities through economic policy frameworks?",
+        "answer": [
+          "Shaping economic identities",
+          "Economic policies shape identity through socio-cultural adaptation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "economics": 0.5,
+          "sociology": 0.5
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_economics_sociology_20125",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The economic and policy dynamics of Theodore Francis Airport’s influence on employment, social mobility, community development, and sociocultural identity in Rhode Island",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the economic impact of Theodore Francis Airport influence social mobility in Rhode Island?",
+        "answer": [
+          "Boosts employment and income opportunities",
+          "Boosts jobs, aids mobility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do economic incentives at Theodore Francis Airport affect sociological patterns of employment and community development in Rhode Island?",
+        "answer": [
+          "Boosts employment and development",
+          "Economic incentives drive employment and community growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "What economic factors at Theodore Francis Airport most influence sociological employment patterns in Rhode Island?",
+        "answer": [
+          "Airport employment and connectivity",
+          "Airport job demand impacts local employment patterns"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "economics": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "How do microeconomic policy frameworks at Theodore Francis Airport integrate with sociocultural dynamics to influence Rhode Island's community identity formation?",
+        "answer": [
+          "Enhances local cultural identity",
+          "Economic policies shape sociocultural identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How do spatial equilibrium models explain the interaction between agglomeration economies, labor market frictions, and intergenerational income elasticity near Theodore Francis Airport?",
+        "answer": [
+          "Balances labor and location advantages",
+          "Agglomeration effects shape labor frictions and income elasticity near airports"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "economics": 0.66,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_economics_sociology_56745",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The interplay between Rhode Island's economic policies, income inequality, and social dynamics in shaping community resilience, social mobility, and cultural identity",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does economic inequality in Rhode Island influence social mobility and community structures?",
+        "answer": [
+          "Reduces social mobility, alters communities",
+          "Inequality limits mobility, strains communities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Rhode Island's economic policies, including tax incentives and labor market regulations, impact social cohesion and cultural identity through indirect multiplier effects?",
+        "answer": [
+          "Enhances community integration",
+          "Strengthen community bonds through economic stability and shared cultural values"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How do progressive tax incentives in Rhode Island influence social trust and economic participation through behavioral and institutional mechanisms?",
+        "answer": [
+          "Boosts engagement and trust",
+          "Boost trust, encourage participation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How do Rhode Island’s economic policies on income inequality (62.1% economics) interact with social mobility trends (37.9% sociology) to shape community resilience?",
+        "answer": [
+          "Enhances community resilience",
+          "Balanced policies foster resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "economics": 0.54,
+          "sociology": 0.46
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How do economic policies in Rhode Island (30% economics) affect social trust and collective identity (70% sociology)?",
+        "answer": [
+          "Enhances community cohesion",
+          "Economic policies shape social trust and identity through resource distribution and community investment"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "economics": 0.28,
+          "sociology": 0.72
+        },
+        "theme_consistency_score": 0.69,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.32 > 0.25"
+        ]
+      },
+      {
+        "turn": 6,
+        "prompt": "How do Rhode Island’s economic policies, including tax incentives and regulatory frameworks, influence long-term GDP growth and income inequality?",
+        "answer": [
+          "Boosts GDP, increases inequality",
+          "Balanced policies reduce inequality, boost GDP"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "economics": 0.69,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 7,
+        "prompt": "How do economic mobility trends in Rhode Island (64.8% economics) interact with social capital erosion (35.2% sociology) to shape community resilience?",
+        "answer": [
+          "Weakens community resilience",
+          "Economic mobility fosters resilience despite social capital decline"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "economics": 0.56,
+          "sociology": 0.44
+        },
+        "theme_consistency_score": 0.63,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.31 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.429
+  },
+  {
+    "scenario_id": "cross_economics_sociology_42599",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The interplay between economic inequality, policy measures, social norms, and trust in shaping social mobility, unity, and poverty reduction in developing nations",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does economic inequality influence social mobility in developing countries?",
+        "answer": [
+          "Reduces social mobility opportunities",
+          "Limits opportunities, reinforces social hierarchies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do policies to reduce inequality affect social unity in developing nations?",
+        "answer": [
+          "Enhances social cohesion",
+          "Reduce inequality, strengthen social unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the impact of progressive taxation on growth in developing countries?",
+        "answer": [
+          "Potentially increases growth",
+          "Mixed effects on growth and equity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "economics": 0.75,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 4,
+        "prompt": "How do social norms around wealth distribution influence economic policy effectiveness in developing nations?",
+        "answer": [
+          "Shapes policy acceptance and success",
+          "Social norms shape policy impact through public compliance and trust"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "How do social trust levels influence the success of economic reforms in reducing poverty?",
+        "answer": [
+          "Enhances reform effectiveness",
+          "High social trust boosts reform success"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross_economics_sociology_28669",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The interplay of economic inequality, policies, incentives, trust, social norms, and community dynamics in shaping social mobility, labor participation, entrepreneurship, and resilience in developing nations",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does economic inequality influence social mobility in developing countries?",
+        "answer": [
+          "Reduces social mobility opportunities",
+          "Limits opportunities, perpetuates disparities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do economic policies addressing inequality (53.7%) interact with social structures (46.3%) to affect upward mobility in developing nations?",
+        "answer": [
+          "Enhance economic opportunities",
+          "Economic policies and social structures jointly shape upward mobility in developing nations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.48,
+          "sociology": 0.52
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How does progressive taxation affect social cohesion in developing nations?",
+        "answer": [
+          "Enhances social solidarity",
+          "Enhances equity, fosters unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "How do incentives and norms affect labor participation in developing nations?",
+        "answer": [
+          "Increase or decrease participation",
+          "Incentives boost participation; norms shape willingness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.53,
+          "sociology": 0.47
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "How do social connections and rewards affect community growth?",
+        "answer": [
+          "Enhance participation and growth",
+          "Social ties and incentives drive expansion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "economics": 0.34,
+          "sociology": 0.66
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 6,
+        "prompt": "How do rewards and trust influence community decisions?",
+        "answer": [
+          "Increase cooperation, enhance loyalty",
+          "Rewards incentivize actions; trust fosters cooperation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "economics": 0.43,
+          "sociology": 0.57
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 7,
+        "prompt": "How do social norms help communities recover from challenges?",
+        "answer": [
+          "Fostering resilience and cooperation",
+          "Social norms guide collective action and resource allocation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.3,
+        "domain_weights": {
+          "economics": 0.24,
+          "sociology": 0.76
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.429
+  },
+  {
+    "scenario_id": "cross_economics_sociology_80309",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The interplay between social factors (inequality, networks, norms, trust) and economic outcomes (mobility, resource allocation, labor markets, growth) in developing countries, particularly in post-conflict contexts",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does economic inequality influence social mobility in developing countries?",
+        "answer": [
+          "Reduces social mobility opportunities",
+          "Limits opportunities, perpetuates disparities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "economics": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do social networks (sociology) affect the allocation of economic resources (economics) in developing countries?",
+        "answer": [
+          "Influences resource distribution",
+          "Social networks influence resource allocation through trust and informal institutions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How do economic policies affect labor markets in developing countries?",
+        "answer": [
+          "Influence employment and wages",
+          "Influence employment opportunities and social structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "economics": 0.72,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "How does trust in society affect economic growth after conflict?",
+        "answer": [
+          "Enhances economic recovery",
+          "Trust rebuilds trade, boosts recovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "economics": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.53
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_economics_sociology_31595",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      17
+    ],
+    "topic_description": "The Treaty of Rome's impact on European social structures, economic inequality, social mobility, identity formation, cohesion, and regional economic differences within the European Economic Community",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the Treaty of Rome's economic policies alter class structures in European societies?",
+        "answer": [
+          "Increased middle-class mobility",
+          "Integrated markets shifted class dynamics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "economics": 0.48,
+          "sociology": 0.52
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Treaty of Rome’s common market policies influence social mobility and economic inequality in European societies?",
+        "answer": [
+          "Increased mobility, reduced inequality",
+          "Boosted mobility, reduced inequality"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "economics": 0.44,
+          "sociology": 0.56
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the Treaty of Rome’s economic integration policies influence social identity formation in European communities?",
+        "answer": [
+          "Strengthened European unity",
+          "Economic unity fostered shared European identity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "economics": 0.3,
+          "sociology": 0.7
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the Treaty of Rome’s economic policies influence social cohesion and collective identity in European communities?",
+        "answer": [
+          "Enhanced integration and unity",
+          "Fostered unity through economic integration"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "economics": 0.34,
+          "sociology": 0.66
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the Treaty of Rome affect regional economic differences in Europe?",
+        "answer": [
+          "Reduced regional disparities",
+          "Reduced economic disparities, fostered social cohesion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "economics": 0.72,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

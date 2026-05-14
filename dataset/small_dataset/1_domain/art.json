@@ -1,0 +1,657 @@
+[
+  {
+    "scenario_id": "art_14774",
+    "is_cross_domain": false,
+    "domain": "art",
+    "domain_id": 0,
+    "topic_description": "The scenario explores artistic techniques and concepts across ballet, Renaissance art, and their stylistic representations, focusing on collaboration, depth, moral ambiguity, exaggeration, harmony, and emotion",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Ballet dancers Margot Fonteyn and Rudolph Nureyev first danced together at the 1962 Royal Ballet performance of which ballet?",
+        "answer": [
+          "Giselle",
+          "The ballet Giselle"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which Renaissance art technique uses light and shadow to create depth? A. Chiaroscuro B. Cross-hatching C. Stippling D. Hatching?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What term describes the artistic representation of moral ambiguity in Renaissance art? A. Symbolism B. Realism C. Romanticism D. Classicism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What term describes the use of exaggerated features in Renaissance art? A. Realism B. Symbolism C. Classicism D. Romanticism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What term describes the Renaissance focus on balanced and harmonious composition? A. Realism B. Classicism C. Romanticism D. Symbolism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.77,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What term describes the Renaissance emphasis on human emotion and individualism? A. Classicism B. Romanticism C. Realism D. Symbolism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.78,
+        "domain_weights": {
+          "art": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "art_84720",
+    "is_cross_domain": false,
+    "domain": "art",
+    "domain_id": 0,
+    "topic_description": "The scenario explores impasto painting techniques, focusing on how different brush strokes like Butt, Barrel, and Butterfly enhance texture and depth in artworks",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Butt, Barrel and Butterfly are all types of what?",
+        "answer": [
+          "Hinges",
+          "Types of hinges",
+          "Butt, Barrel and Butterfly are all types of knots"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What do the terms Butt, Barrel, and Butterfly refer to in art? A. Painting techniques B. Sculpture tools C. Types of brush strokes D. Art movement names?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What type of art tool is primarily used to create Butt, Barrel, and Butterfly strokes? A. Palette knife B. Brush C. Chisel D. Sponge?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which painting technique uses Butt, Barrel, and Butterfly strokes to create dynamic textures? A. Impasto B. Glazing C. Stippling D. Cross-hatching?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which stroke technique is best for creating bold textures in impasto? A. Butt stroke B. Barrel stroke C. Butterfly stroke D. Cross-hatching?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which stroke is ideal for blending colors smoothly in impasto? A. Butt stroke B. Barrel stroke C. Butterfly stroke D. Stippling?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What effect does layering impasto strokes create in a painting? A. Smooth gradients B. Textured depth C. Blurred outlines D. Uniform tones?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "art": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "art_20928",
+    "is_cross_domain": false,
+    "domain": "art",
+    "domain_id": 0,
+    "topic_description": "The scenario explores potential reasons and explanations for why stolen art pieces remain missing or undiscovered, focusing on their fate and the factors contributing to their continued absence",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What might have happened to the stolen art pieces that were not recovered?",
+        "answer": [
+          "Sold, destroyed, or hidden indefinitely",
+          "Destroyed or held in private collections",
+          "They might have been sold illegally"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What might explain why some stolen art pieces remain missing?",
+        "answer": [
+          "Illegal possession, difficult recovery, hidden ownership",
+          "Hidden, destroyed, or held for ransom",
+          "The art is kept hidden or destroyed"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.9,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What might be a common reason stolen art pieces remain undiscovered?",
+        "answer": [
+          "Illegal private collections and black markets",
+          "Hidden in private collections"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "art": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "art_87359",
+    "is_cross_domain": false,
+    "domain": "art",
+    "domain_id": 0,
+    "topic_description": "Ben Nicholson's artistic career, focusing on his marriage to a British sculptor, his abstract style, techniques, materials, and characteristic features of his abstract reliefs",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "English artist Ben Nicholson married which British sculptor in 1938?",
+        "answer": "Barbara Hepworth",
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What style is Ben Nicholson best known for in his art? A. Abstract B. Realism C. Impressionism D. Surrealism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What technique did Ben Nicholson often use in his abstract art? A. Carving B. Collage C. Stippling D. Etching",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What material did Ben Nicholson frequently use in his abstract reliefs? A. Wood B. Metal C. Stone D. Glass",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is a common feature of Ben Nicholson's abstract reliefs? A. Bold colors B. Geometric shapes C. Detailed textures D. Organic forms?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What material did Ben Nicholson often combine with paint in his reliefs? A. Wood B. Metal C. Stone D. Glass",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "art": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "art_80132",
+    "is_cross_domain": false,
+    "domain": "art",
+    "domain_id": 0,
+    "topic_description": "The scenario explores connections between the 1968 film ‘Witchfinder General,’ Renaissance art techniques like chiaroscuro, and artists such as Caravaggio, focusing on the interplay of light, shadow, and artistic mastery",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Who played the title role in the 1968 film ‘Witchfinder General’?",
+        "answer": "Vincent Price",
+        "task_type": "factual",
+        "difficulty": 0.24,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What was the name of the character played by Vincent Price in ‘Witchfinder General’?",
+        "answer": "Matthew Hopkins",
+        "task_type": "reasoning",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What Renaissance technique often uses light and shadow to create depth? A. Chiaroscuro B. Cross-hatching C. Stippling D. Hatching?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Renaissance artist is known for mastering chiaroscuro in religious scenes? A. Leonardo da Vinci B. Michelangelo C. Caravaggio D. Raphael?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the term for the artistic representation of light and shadow in Caravaggio's works? A. Cross-hatching B. Stippling C. Chiaroscuro D. Hatching?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "art": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "art_69907",
+    "is_cross_domain": false,
+    "domain": "art",
+    "domain_id": 0,
+    "topic_description": "The art and techniques of millinery, focusing on designing, shaping, and crafting ornamental headwear using materials like silk, tools such as blocks, and methods including steaming and blocking",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What is a person who makes and sells ladies hats called?",
+        "answer": [
+          "Milliner or hatmaker",
+          "Milliner"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.24,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the term for an artist who specializes in designing and crafting ornamental headwear? A. Milliner B. Sculptor C. Painter D. Architect?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the primary material used by milliners to create ornamental headwear? A. Silk B. Clay C. Wood D. Metal",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What technique do milliners use to shape silk into ornamental headwear? A. Blocking B. Carving C. Weaving D. Painting?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What tool is essential for a milliner to block silk into ornamental shapes? A. Hammer B. Needle C. Block D. Brush?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the primary purpose of using a block in millinery? A. Decoration B. Measurement C. Shaping D. Storage",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What material is traditionally stretched over a millinery block to create shape? A. Silk B. Wool C. Cotton D. Linen?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the primary reason milliners steam silk before shaping it on a block? A. To clean the fabric B. To increase elasticity C. To add decorative patterns D. To reduce weight?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "art": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "art_69171",
+    "is_cross_domain": false,
+    "domain": "art",
+    "domain_id": 0,
+    "topic_description": "The scenario explores the 2011 Academy Awards, focusing on \"The King's Speech,\" its Oscar wins, and Colin Firth's role as a monarch overcoming a speech impediment",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which film won the Oscar for Best Picture at the 2011 Academy Awards?",
+        "answer": "The King's Speech",
+        "task_type": "factual",
+        "difficulty": 0.16,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which film won the Oscar for Best Director at the 2011 Academy Awards? A. The King's Speech B. Inception C. Black Swan D. The Fighter?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.23,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which 2011 Oscar-winning film features a monarch overcoming a speech impediment? A. The King's Speech B. Inception C. Black Swan D. The Fighter?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.19,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which actor played the lead role in \"The King's Speech\"? A. Colin Firth B. Christian Bale C. James Franco D. Jesse Eisenberg?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.18,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which film's success helped Colin Firth win the Oscar for Best Actor? A. The King's Speech B. Inception C. Black Swan D. The Fighter?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.18,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "art": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "art_61064",
+    "is_cross_domain": false,
+    "domain": "art",
+    "domain_id": 0,
+    "topic_description": "The scenario explores details about the 2011 Oscar-winning animated film \"Rango,\" focusing on its main character, setting, and key elements of the story",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which 2011 Oscar-winning animated film features a chameleon as its main character? A. Rango B. Kung Fu Panda 2 C. Puss in Boots?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the name of the chameleon character in the 2011 Oscar-winning animated film? A. Rango B. Johnny C. Puss D. Po?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.18,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the setting of the 2011 Oscar-winning animated film featuring a chameleon? A. A desert town B. A snowy village C. A jungle D. An underwater city?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.63,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the name of the town where Rango becomes the sheriff? A. Dirt B. Dust C. Mud D. Sand?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.16,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does Rango play in the town of Dirt? A. Mayor B. Sheriff C. Outlaw D. Shopkeeper?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.2,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "art": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the name of the saloon in the town of Dirt? A. The Thirsty Lizard B. The Rusty Cactus C. The Dry Gulch D. The Old West Saloon?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "art": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

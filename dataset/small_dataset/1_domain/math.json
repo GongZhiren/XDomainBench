@@ -1,0 +1,587 @@
+[
+  {
+    "scenario_id": "math_95432",
+    "is_cross_domain": false,
+    "domain": "math",
+    "domain_id": 8,
+    "topic_description": "The scenario explores age-related relationships and mathematical reasoning involving Yuan and David’s ages across different timeframes, focusing on proportional comparisons and future/past age calculations",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "If Yuan is twice David's age and 7 years older than him, how many years from now will Yuan be three times David’s current age?",
+        "answer": "14 years",
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the sum of Yuan’s age and David’s age five years from now if Yuan is currently twice David’s age and 7 years older than him?",
+        "answer": "42 years",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "If Yuan is currently twice David’s age and 7 years older than him, how many years ago was Yuan’s age equal to three times David’s age at that time?",
+        "answer": "14 years ago",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.99,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the difference between Yuan’s age and David’s age when Yuan was four times as old as David?",
+        "answer": "12 years",
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What will be the sum of Yuan’s age and David’s age ten years from now if Yuan is currently twice as old as David?",
+        "answer": "3 times David's current age plus 20 years",
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "math": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "math_16532",
+    "is_cross_domain": false,
+    "domain": "math",
+    "domain_id": 8,
+    "topic_description": "A mathematical problem-solving scenario analyzing the distribution of money between two individuals, Bridget and Sarah, based on their combined total and the difference in their amounts",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "If Bridget and Sarah together have $3, and Bridget has 50 cents more than Sarah, how much more money does Bridget have than half of their total amount?",
+        "answer": "25 cents more",
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "If Bridget has 50 cents more than Sarah, and together they have $3, what is half of Bridget’s amount in cents?",
+        "answer": "75 cents",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.83,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "If Bridget has 50 cents more than Sarah, and together they have $3, how much is half of Sarah’s amount in cents?",
+        "answer": "62.5 cents",
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "If Bridget and Sarah together have $3, and Bridget has 50 cents more than Sarah, how much does Sarah have in dollars?",
+        "answer": "1.25 dollars",
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "If Bridget has 50 cents more than Sarah, and together they have $3, how much does Bridget have in dollars?",
+        "answer": "$1.75",
+        "task_type": "factual",
+        "difficulty": 0.37,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "If Bridget has 50 cents more than Sarah, and together they have $3, how much more does Bridget have than half of Sarah’s amount in cents?",
+        "answer": "25 cents more",
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "math_64437",
+    "is_cross_domain": false,
+    "domain": "math",
+    "domain_id": 8,
+    "topic_description": "The scenario explores cost relationships between plastic chairs and portable tables, calculating expenses for various combinations within a $100 budget",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Three plastic chairs cost as much as a portable table. Five plastic chairs cost $55. If Manny wants to buy one portable table and two chairs, how much will be left in his $100?",
+        "answer": "$45",
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the cost of one portable table if Manny buys two chairs and has $100, given that three chairs cost as much as one table and five chairs cost $55?",
+        "answer": "$33",
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the cost of one portable table if three chairs cost as much as one table and five chairs cost $55?",
+        "answer": "$33",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.89,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the total cost of one portable table and three chairs if five chairs cost $55 and three chairs cost as much as one table?",
+        "answer": "$55",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.91,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "If Manny buys one table and two chairs, how much money will he spend if five chairs cost $55 and three chairs cost as much as one table?",
+        "answer": "$66",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "If Manny buys two tables and four chairs, how much will he spend if five chairs cost $55 and three chairs cost as much as one table?",
+        "answer": "$121",
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "If Manny buys one table and one chair, how much will he spend if five chairs cost $55 and three chairs cost as much as one table?",
+        "answer": "$66",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "If Manny buys three tables and six chairs, how much will he spend if five chairs cost $55 and three chairs cost as much as one table?",
+        "answer": "$165",
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "math_79969",
+    "is_cross_domain": false,
+    "domain": "math",
+    "domain_id": 8,
+    "topic_description": "The scenario tracks the dynamic movement and changing population of seagulls between a roof and a McDonald's parking lot through successive departures and returns",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What is the total number of seagulls that flew to McDonald's parking lot if 1/3 of the remaining birds after Step 1 decided to leave?",
+        "answer": "Depends on initial number",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How many seagulls remained on the roof after 1/4 were scared away and 1/3 of the remaining flew to McDonald's parking lot?",
+        "answer": "1/2 of the original number remained",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How many seagulls are left on the roof if 1/5 of the remaining birds after Step 3 decide to fly away?",
+        "answer": "4/5 of the birds remain",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How many seagulls are still in the parking lot if 1/2 of them flew away after Step 4?",
+        "answer": "Half of them",
+        "task_type": "reasoning",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How many seagulls are still in the parking lot if 1/4 of them flew back to the roof after Step 5?",
+        "answer": "3/4 of the seagulls are still in the parking lot",
+        "task_type": "reasoning",
+        "difficulty": 0.3,
+        "theme_consistency_score": 0.79,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "How many seagulls remain in the parking lot if 1/3 of those present after Step 6 decide to fly away?",
+        "answer": "2/3 of the seagulls remain",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.63,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "How many seagulls are left in the parking lot if 5 more flew away after Step 7?",
+        "answer": "2 seagulls",
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "How many seagulls are still in the parking lot if 2 more flew away after Step 8?",
+        "answer": "0",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.88,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "How many seagulls are in the parking lot now if 3 more flew away after Step 9?",
+        "answer": "6 seagulls",
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "math_77199",
+    "is_cross_domain": false,
+    "domain": "math",
+    "domain_id": 8,
+    "topic_description": "The scenario explores age-related relationships between Frank and Ty over time, focusing on their current and future ages, differences, sums, and ratios based on given proportional conditions",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How many years older will Frank be than Ty in 5 years, given that Frank’s age will be three times Ty’s current age at that time?",
+        "answer": "10 years older",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How old is Ty currently if Frank will be three times as old as Ty in 5 years?",
+        "answer": "Ty is 10 years old",
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What will be the sum of Frank’s and Ty’s ages in 10 years if Frank is currently three times as old as Ty?",
+        "answer": "8T + 40",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.91,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What will be the difference in age between Frank and Ty in 15 years if Frank is currently three times as old as Ty?",
+        "answer": "30 years",
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What will be the ratio of Frank’s age to Ty’s age in 20 years if Frank is currently three times as old as Ty?",
+        "answer": "3:2 ratio",
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "math_96669",
+    "is_cross_domain": false,
+    "domain": "math",
+    "domain_id": 8,
+    "topic_description": "The scenario involves a father distributing candies among his three children during a picnic, focusing on tracking the number of candies given to each child and remaining after distribution",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How many candies did their father give to Andy after distributing some to Billy and Caleb?",
+        "answer": "3",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How many candies did their father distribute in total to Billy and Caleb before giving the rest to Andy?",
+        "answer": "12",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How many candies did their father originally buy before distributing them to Billy, Caleb, and Andy?",
+        "answer": "36 candies",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How many candies did their father give to Andy if he distributed 12 candies to Billy and 8 candies to Caleb?",
+        "answer": "4",
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How many candies did their father give to Andy if he had 20 candies left after distributing to Billy and Caleb?",
+        "answer": "Not enough information",
+        "task_type": "factual",
+        "difficulty": 0.32,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "math_22119",
+    "is_cross_domain": false,
+    "domain": "math",
+    "domain_id": 8,
+    "topic_description": "Alice's savings progress over three months, focusing on monthly amounts, cumulative totals, and comparisons between months",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "It took Alice three months to save up to buy new shoes. If she saved 10 dollars the first month and 30 more each month, how much did she have",
+        "answer": "90 dollars",
+        "task_type": "factual",
+        "difficulty": 0.34,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How much more money did Alice save in the third month compared to the first month?",
+        "answer": "$50 more in the third month",
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How much money did Alice save in the first month?",
+        "answer": "$50",
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.86,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How much money did Alice save in total during the first two months?",
+        "answer": "$300",
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "math": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How much money did Alice save in the third month if she saved twice as much as in the first month?",
+        "answer": "Twice the first month's savings",
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "math": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

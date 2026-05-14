@@ -1,0 +1,2769 @@
+[
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_55607",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay of psychological, sociological, and technological factors in online radicalization, group dynamics, and digital interventions",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of online radicalization (psychology) contribute to an individual's involvement in a sociopolitical movement like Hezbollah (sociology), and what role does encrypted communication technology (technology) play in facilitating such connections? A. Increased isolation B. Enhanced group identity C. Access to restricted networks D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.24,
+          "psychology": 0.43,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might psychological factors like cognitive dissonance (psychology) interact with sociological pressures from extremist groups (sociology) and the anonymity provided by encrypted messaging apps (technology) to influence an individual’s decision to engage in illegal activities? A. Rationalization of actions B. Strengthened group loyalty C. Reduced fear of surveillance D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.35,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How might psychological mechanisms like deindividuation (psychology) combine with sociological dynamics of group conformity (sociology) and the use of decentralized social media algorithms (technology) to shape an individual’s likelihood of adopting extremist ideologies? A. Increased susceptibility to propaganda B. Amplified peer pressure C. Echo chamber effects D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.34,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the psychological need for belonging (psychology) intersect with sociological factors like in-group favoritism (sociology) and algorithm-driven content curation on social media platforms (technology) to influence an individual’s likelihood of joining a radicalized online community? A. Heightened group loyalty B. Increased exposure to extremist content C. Reduced critical thinking D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.3,
+          "psychology": 0.33,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How might psychological resilience (psychology) interact with sociological support systems (sociology) and the use of AI-driven early warning systems (technology) to prevent an individual’s progression from radicalized beliefs to violent actions? A. Enhanced coping mechanisms B. Strengthened community interventions C. Timely detection of behavioral changes D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.32,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the psychological impact of online anonymity (psychology) interact with sociological norms of accountability in digital spaces (sociology) and blockchain-based identity verification systems (technology) to influence trust and cooperation in virtual communities? A. Increased transparency B. Reduced anonymity C. Enhanced social cohesion D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.33,
+          "psychology": 0.33,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 7,
+        "prompt": "How might psychological factors like cognitive dissonance (psychology) interact with sociological dynamics of group polarization (sociology) and the role of AI moderation tools (technology) in shaping the outcomes of online debates within radicalized communities? A. Increased ideological entrenchment B. Reduced engagement with opposing views C. Enhanced detection of harmful rhetoric D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.26,
+          "sociology": 0.42
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_69412",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The psychological and societal impacts of AI-driven social media content on individuals' mental health, trust, identity, and perceptions of justice, with a focus on technological design strategies to promote equity and cohesion",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might constant exposure to global injustices through digital platforms affect an individual's mental health and societal outlook? A. Increased empathy B. Emotional exhaustion C. Activism D. Apathy",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "technology": 0.26,
+          "psychology": 0.49,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the design of social media algorithms influence an individual’s perception of societal norms and their psychological response to global injustices? A. Amplification of outrage B. Normalization of apathy C. Strengthened community bonds D. Increased individualism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.36,
+          "psychology": 0.25,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological impact of algorithm-driven content on social media users influence societal trust in institutions, and what role does technology design play in mitigating or exacerbating this effect? A. Increased skepticism B. Erosion of trust C. Strengthened institutional loyalty D. Neutral impact?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.35,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the integration of AI-driven content moderation tools on social media platforms alter societal perceptions of justice, influence individual psychological responses to online conflicts, and require technological advancements to balance fairness and efficiency? A. Enhanced trust in digital spaces B. Increased polarization C. Improved conflict resolution D. Technological overreach?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.42,
+          "psychology": 0.32,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the psychological effects of prolonged exposure to AI-curated social media content influence societal cohesion, and what technological safeguards could be implemented to promote healthier digital interactions while addressing potential biases in algorithmic design? A. Increased social fragmentation B. Enhanced digital well-being C. Persistent algorithmic discrimination D. Balanced societal integration?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "technology": 0.43,
+          "psychology": 0.36,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the psychological effects of AI-generated social recommendations on individual behavior influence societal norms, and what technological strategies could ensure these systems promote equitable social structures while addressing potential biases? A. Reinforcement of existing inequalities B. Creation of more inclusive communities C. Amplification of echo chambers D. Neutral impact on social dynamics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.5,
+          "psychology": 0.25,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 7,
+        "prompt": "How might the psychological impact of personalized AI feedback on social media users' self-esteem influence broader societal trust in technology, and what technological design principles could mitigate potential negative effects while promoting equitable user experiences? A. Increased societal skepticism B. Enhanced user empowerment C. Persistent inequality reinforcement D. Balanced psychological adaptation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "technology": 0.35,
+          "psychology": 0.36,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 8,
+        "prompt": "How might the sociological implications of AI-driven content moderation on community trust be influenced by psychological perceptions of fairness, and what technological frameworks could ensure transparency while balancing user expectations? A. Increased societal skepticism B. Enhanced community trust C. Persistent algorithmic bias D. Balanced moderation outcomes",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.3,
+          "psychology": 0.31,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 9,
+        "prompt": "How might the psychological effects of prolonged AI-mediated social interactions on individual identity influence societal cohesion, and what technological innovations could foster healthier digital ecosystems while addressing potential sociological fragmentation? A. Strengthened collective identity B. Increased social polarization C. Balanced digital integration D. Persistent individual isolation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.3,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_74155",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between technology, psychology, and sociology in shaping online behavior, community dynamics, and individual decision-making through anonymity, algorithms, AI moderation, and curated content",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of online anonymity (technology) influence group behavior in social movements (sociology) and affect an individual's decision-making process (psychology)? A. Increased conformity B. Reduced accountability C. Enhanced creativity D. Heightened aggression?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "technology": 0.33,
+          "psychology": 0.3,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the design of social media algorithms (technology) amplify psychological tendencies like confirmation bias (psychology) and shape collective behavior in online communities (sociology)? A. Increased polarization B. Enhanced collaboration C. Reduced misinformation D. Greater individualism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.52,
+          "psychology": 0.22,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the integration of AI-driven content moderation tools (technology) influence psychological responses to perceived fairness (psychology) and alter social dynamics within online communities (sociology)? A. Increased trust B. Reduced engagement C. Enhanced inclusivity D. Heightened conflict?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.27,
+          "psychology": 0.36,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "What psychological factors influence how individuals perceive AI moderation in online groups, and how do these perceptions affect sociological dynamics like trust or conflict within those communities? A. Cognitive biases B. Social identity C. Algorithmic transparency D. Emotional contagion?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.17,
+          "psychology": 0.43,
+          "sociology": 0.4
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the psychological impact of prolonged exposure to AI-curated content (psychology) interact with sociological shifts in community norms (sociology) and the technical design of recommendation systems (technology) to influence user engagement patterns? A. Increased dependency B. Decreased trust C. Enhanced critical thinking D. Social fragmentation?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.3,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_28533",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay of psychological recovery, societal influences, and technological innovations in shaping emotional healing and adaptation following an unwanted divorce",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of an unwanted divorce, such as depression, combine with societal effects like children suffering and the role of technology in facilitating legal proceedings, influence an individual’s long-term well-being? A. Improved mental health B. Increased social support C. Reduced emotional resilience D. Enhanced coping mechanisms?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.28,
+          "psychology": 0.41,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the integration of psychological counseling, societal support systems, and advanced communication technologies create a more effective framework for addressing emotional recovery post-divorce, considering factors like accessibility, stigma reduction, and personalized care?",
+        "answer": [
+          "Enhanced accessibility, reduced stigma, personalized support",
+          "Integrating counseling, societal support, and tech enhances accessibility, reduces stigma, and personalizes recovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "technology": 0.38,
+          "psychology": 0.37,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological need for emotional validation, societal pressures to conform to post-divorce roles, and the use of AI-driven support platforms interact to shape an individual’s recovery trajectory, considering accessibility barriers, cultural norms, and technological trust? A. Faster recovery B. Increased dependency C. Balanced adaptation D. Social isolation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "technology": 0.21,
+          "psychology": 0.39,
+          "sociology": 0.4
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the psychological effects of post-divorce loneliness, societal expectations around rebuilding identity, and the role of virtual reality therapy platforms interact to influence an individual’s ability to reintegrate into social networks? A. Strengthened social bonds B. Persistent isolation C. Enhanced self-esteem D. Technological dependency?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.36,
+          "psychology": 0.39,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the psychological impact of rebuilding trust, societal norms around post-divorce relationships, and the integration of blockchain-secured communication platforms influence an individual’s willingness to engage in new social connections? A. Increased openness B. Heightened skepticism C. Balanced caution D. Technological avoidance?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.31,
+          "psychology": 0.36,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the psychological need for closure, societal expectations of resilience post-divorce, and the role of AI-driven predictive analytics in forecasting emotional recovery trajectories interact to influence an individual’s long-term adaptability? A. Enhanced self-awareness B. Over-reliance on technology C. Social reintegration D. Emotional stagnation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.3,
+          "psychology": 0.35,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_16072",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The integration of psychological, sociological, and technological principles in designing virtual reality systems to enhance social skills, group dynamics, and user engagement while ensuring inclusivity and ethical AI moderation",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might someone who struggles with forming friendships due to a lack of social skills use virtual reality simulations to practice interactions and explore psychological strategies for becoming more approachable?",
+        "answer": [
+          "Practice social interactions in controlled environments",
+          "Use VR to simulate social scenarios, practice approachability strategies, and build confidence in interactions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "technology": 0.35,
+          "psychology": 0.41,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What psychological factors influence the effectiveness of virtual reality systems in fostering sociological group cohesion, and how can technological design principles like immersive environments and real-time analytics be leveraged to optimize these outcomes?",
+        "answer": [
+          "Presence, interactivity, shared goals",
+          "Immersive VR designs leverage psychological presence and social identity to enhance group cohesion through real-time analytics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "technology": 0.37,
+          "psychology": 0.33,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How can virtual reality systems balance psychological needs for autonomy with sociological demands for structured group interactions, while leveraging technological advancements like AI-driven personalization and dynamic content adaptation?",
+        "answer": [
+          "Adaptive AI-driven personalized environments",
+          "AI-driven VR systems can personalize autonomy while adapting to group dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.34,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "What specific psychological triggers and sociological norms must be considered when designing AI-driven moderation tools in virtual reality systems to ensure ethical technology use while maintaining user engagement? A. Psychological triggers only B. Sociological norms only C. Ethical technology principles only D. A combination of psychological triggers, sociological norms, and ethical technology principles?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "technology": 0.3,
+          "psychology": 0.36,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_18853",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay of psychological, societal, and technological factors in shaping motivation, engagement, and ethical design within social media-integrated group exercise platforms",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the use of social media platforms during group exercise sessions influence motivation levels, considering both individual psychological factors and societal norms around competition?",
+        "answer": [
+          "Increases motivation through social comparison",
+          "Social media during group exercise boosts motivation through psychological engagement, societal competition norms, and tech-enabled interaction"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.4,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the integration of gamified feedback systems in social media platforms during group exercise sessions affect individual psychological resilience, collective societal engagement, and the role of algorithmic personalization in shaping these outcomes?",
+        "answer": [
+          "Increases engagement, resilience, and personalization",
+          "Gamified feedback boosts resilience, fosters collective engagement, and personalizes algorithmic influence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "technology": 0.22,
+          "psychology": 0.37,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the use of real-time biometric feedback in social media-integrated group exercise platforms influence psychological stress responses, alter societal perceptions of performance, and interact with data privacy concerns?",
+        "answer": [
+          "Increases stress, shifts performance norms, raises privacy issues",
+          "Real-time biometric feedback in group exercise platforms may reduce stress psychologically, shift societal norms on performance visibility, and raise privacy concerns over shared health data"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.33,
+          "psychology": 0.38,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "What role do psychological factors, societal expectations, and technological design play in shaping user engagement with virtual rewards during social media-integrated group exercise sessions?",
+        "answer": [
+          "Motivation, social norms, interface usability",
+          "Psychological motivation, societal norms, and gamified tech design drive engagement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.29,
+          "psychology": 0.36,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the implementation of AI-driven social comparison features in group exercise platforms influence psychological self-esteem, societal norms around competition, and the ethical design of algorithms?",
+        "answer": [
+          "May lower self-esteem, increase competitive norms",
+          "AI-driven social comparison in group exercise can boost self-esteem through achievement tracking, reshape societal norms by gamifying competition, and require ethical algorithm design to prevent harmful comparisons"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.31,
+          "psychology": 0.36,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "What technological features in group exercise platforms could address societal concerns about inclusivity while minimizing psychological resistance to change, and how might these features be designed to balance user engagement with algorithmic fairness?",
+        "answer": [
+          "Adaptive interfaces, personalized feedback, bias-aware algorithms",
+          "Adaptive algorithms ensuring equitable participation while fostering psychological safety and social cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.38,
+          "psychology": 0.31,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 7,
+        "prompt": "What psychological strategies can be integrated into the design of group exercise platforms to address sociological concerns about social comparison while leveraging technological tools like AI-driven feedback systems to enhance user motivation and engagement?",
+        "answer": [
+          "Personalized feedback, collaborative goals, anonymized comparisons",
+          "Leverage AI feedback for personalized goals, foster group cohesion through shared progress, and reduce comparison via anonymized leaderboards"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.22,
+          "psychology": 0.48,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 8,
+        "prompt": "What sociological factors, combined with psychological insights into group dynamics and technological capabilities for real-time data sharing, determine the long-term adoption and effectiveness of community-driven fitness platforms in diverse cultural contexts?",
+        "answer": [
+          "Social norms, technology access, group cohesion",
+          "Social norms, group identity, and real-time feedback drive adoption"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.32,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.375
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_41505",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The psychological and societal challenges of single parenthood post-divorce, and the role of technology and AI-driven tools in coping, adapting, and reshaping family dynamics amidst societal expectations",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of an unwanted divorce, such as depression or anguish, influence a parent's ability to support their children through the societal challenges of familial restructuring, and what role could technology play in mitigating these effects? A. By providing virtual therapy B. Through online support groups C. Using educational apps D. All of the above",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "technology": 0.2,
+          "psychology": 0.51,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a parent’s psychological adaptation to an unwanted divorce, societal pressures to maintain family stability, and the integration of AI-driven emotional support tools collectively shape their long-term coping strategies and family dynamics?",
+        "answer": [
+          "Enhanced resilience, evolving family roles",
+          "Psychological resilience, societal expectations, and AI tools foster adaptive coping and evolving family roles"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "technology": 0.28,
+          "psychology": 0.42,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "What role do societal norms around single parenthood play in shaping the psychological acceptance of AI-driven tools, such as emotion-tracking wearables, to manage stress and foster family cohesion post-divorce? A. Societal norms discourage reliance on technology B. Psychological resistance outweighs societal influence C. Societal expectations drive adoption despite initial hesitation D. Technology adoption is unrelated to societal or psychological factors?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "technology": 0.27,
+          "psychology": 0.35,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the interplay between a parent’s psychological need for social connection, societal stigma around single parenthood, and the role of virtual reality support groups influence their long-term emotional well-being and family relationships? A. Psychological needs override societal stigma B. Societal stigma limits technology adoption C. Technology bridges psychological and societal gaps D. All factors remain independent with no significant impact?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "technology": 0.33,
+          "psychology": 0.31,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the integration of AI-driven conflict resolution tools in family therapy challenge societal norms around privacy while addressing psychological barriers to communication and leveraging technological advancements to improve post-divorce family dynamics? A. Societal norms reject technology use B. Psychological barriers prevent adoption C. Technology reshapes societal and psychological interactions D. Privacy concerns outweigh all benefits?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.28,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_69270",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between psychological identity, societal pressures from groups like Hezbollah in the 1980s, and the influence of technology on trust and self-discovery",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of discovering a hidden truth about oneself (psychology) be influenced by societal pressures from a group like Hezbollah in the 1980s (sociology), and what role could modern digital communication tools play in either alleviating or exacerbating this impact (technology)? A. Increased isolation B. Heightened self-awareness C. Social conformity D. Emotional resilience",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "technology": 0.16,
+          "psychology": 0.52,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might societal expectations in a group like Hezbollah during the 1980s (sociology) shape an individual’s psychological response to uncovering personal secrets (psychology), and what role could encrypted messaging apps (technology) play in either protecting or exposing these secrets? A. Enhanced secrecy B. Increased vulnerability C. Social ostracism D. Psychological relief?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "technology": 0.29,
+          "psychology": 0.45,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the use of encrypted messaging apps (technology) alter an individual’s psychological response to societal pressures from a group like Hezbollah in the 1980s (sociology), and what impact could this have on their ability to maintain personal autonomy (psychology)? A. Strengthened independence B. Increased conformity C. Emotional detachment D. Social integration?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "technology": 0.3,
+          "psychology": 0.37,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the societal norms of a group like Hezbollah in the 1980s (sociology) influence an individual’s psychological reliance on digital tools for identity exploration (psychology), and what technological features could either reinforce or challenge these societal expectations? A. Enhanced anonymity B. Increased surveillance C. Cultural assimilation D. Psychological empowerment?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.29,
+          "psychology": 0.32,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the integration of advanced AI algorithms in encrypted messaging apps (technology) influence societal trust dynamics within a group like Hezbollah in the 1980s (sociology), and what psychological effects could arise from individuals perceiving these tools as extensions of their personal agency (psychology)? A. Heightened group cohesion B. Erosion of trust C. Increased individualism D. Collective paranoia?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.29,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_33263",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between psychological experiences, societal norms, and AI-driven technology in shaping emotional resilience, authenticity, and perceptions of independence and emotional expression",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a person’s relief after ending an unhappy marriage (psychology) be influenced by societal expectations of being single (sociology) and the role of social media platforms in reshaping personal identity (technology)?",
+        "answer": [
+          "Increased social scrutiny and identity shifts",
+          "Relief may be tempered by societal stigma and online identity shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.43,
+          "psychology": 0.35,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do AI-driven social platforms (technology) play in shaping an individual’s perception of societal norms around independence (sociology) and their ability to develop emotional resilience after significant life changes (psychology)?",
+        "answer": [
+          "Influences perceptions, impacts emotional resilience",
+          "AI platforms shape norms on independence and resilience by curating social comparisons and emotional support"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.39,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "What impact do AI-driven social media algorithms (technology) have on an individual’s ability to conform to societal expectations of emotional expression (sociology) while managing their own psychological well-being (psychology)?",
+        "answer": [
+          "Increases emotional expression conformity, reduces well-being",
+          "AI-driven algorithms amplify societal emotional norms, pressuring conformity while straining psychological well-being"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.38,
+          "psychology": 0.33,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "What psychological factors influence how individuals perceive AI-driven social media content (technology) as aligning with or challenging societal norms of emotional expression (sociology), and how does this perception affect their mental health resilience?",
+        "answer": [
+          "Cognitive biases, emotional regulation, resilience impact",
+          "Perceived alignment of AI-driven content with emotional norms impacts mental resilience through cognitive appraisal and social validation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.21,
+          "psychology": 0.48,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How might AI-driven social platforms (technology) influence societal expectations of emotional authenticity (sociology) and what psychological strategies can individuals use to navigate potential conflicts between their personal emotions and algorithmically reinforced norms?",
+        "answer": [
+          "Increase self-awareness, practice mindfulness",
+          "AI-driven platforms may reshape emotional norms, requiring self-awareness and boundary-setting to align personal emotions with algorithmic influences"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.32,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_28521",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between psychological, sociological, and technological factors in shaping the post-divorce experiences of individuals and their families",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological relief experienced after a divorce, which can lead to happiness , interact with the sociological impact on children and the role of technology in inducing depression for someone resisting the divorce? A. Improved well-being B. Increased family tension C. Emotional conflict D. Enhanced social connections?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.2,
+          "psychology": 0.5,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the sociological effects of divorce on family dynamics combine with psychological coping mechanisms and the influence of social media algorithms to shape a parent’s decision-making process? A. Strengthened family bonds B. Increased reliance on digital support C. Heightened emotional distress D. Improved adaptability?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "technology": 0.15,
+          "psychology": 0.39,
+          "sociology": 0.46
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the sociological pressure to conform to post-divorce societal norms (sociology) interact with psychological identity reconstruction (psychology) and the role of AI-driven support systems (technology) in shaping an individual’s long-term adaptation? A. Enhanced self-acceptance B. Increased dependency on technology C. Social alienation D. Balanced personal and social growth?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.26,
+          "psychology": 0.37,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the integration of AI-driven community platforms (technology) influence the sociological reintegration of divorced individuals into new social circles (sociology) while considering the role of self-efficacy beliefs in overcoming psychological barriers to trust? A. Facilitated social inclusion B. Reinforced isolation C. Enhanced trust-building D. Diminished self-reliance?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.39,
+          "psychology": 0.2,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_91343",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between psychological responses to digital threats, sociological influences of historical movements like Hezbollah, and technological advancements in encryption, AI, and blockchain on individual and collective behavior",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of online anonymity , combined with societal pressures from movements like Hezbollah's influence in the 890s, affect an individual’s decision to engage in risky digital behaviors? A. Increased vulnerability B. Enhanced resilience C. Social isolation D. Technological dependency?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "technology": 0.22,
+          "psychology": 0.48,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the interplay between psychological tendencies toward risk-taking, societal norms shaped by historical movements like Hezbollah’s influence, and the role of encryption technologies in digital communication platforms alter an individual’s likelihood of engaging in covert online activities? A. Heightened secrecy B. Reduced engagement C. Increased transparency D. Neutral behavior",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.35,
+          "psychology": 0.45,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How might psychological factors like risk perception, sociological influences such as cultural norms shaped by historical movements like Hezbollah’s influence, and the integration of AI-driven surveillance technologies in digital platforms collectively shape an individual’s willingness to adopt privacy-enhancing tools? A. Increased adoption B. Decreased adoption C. Indifference D. Selective use",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.19,
+          "psychology": 0.4,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How might psychological responses to perceived digital threats, sociological dynamics influenced by historical movements like Hezbollah’s legacy, and the role of blockchain technology in ensuring data integrity collectively influence an individual’s trust in decentralized communication systems? A. Increased trust B. Decreased trust C. Conditional trust D. Indifference",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.28,
+          "psychology": 0.37,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How might psychological resilience to digital stressors, sociological shifts influenced by historical movements like Hezbollah’s impact on group identity, and the deployment of quantum encryption technologies interact to shape an individual’s long-term engagement with secure communication ecosystems? A. Sustained engagement B. Periodic disengagement C. Complete withdrawal D. Selective participation",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.31,
+          "psychology": 0.38,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How might psychological adaptation to evolving digital threats, sociological changes driven by historical movements like Hezbollah’s influence on collective behavior, and advancements in AI-based threat detection systems interact to determine an individual’s long-term reliance on automated security solutions? A. High reliance B. Moderate reliance C. Low reliance D. Intermittent reliance",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.16,
+          "psychology": 0.38,
+          "sociology": 0.46
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_97665",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between psychological experiences, societal norms, and algorithmic amplification in shaping perceptions of emotional vulnerability through divorce narratives on social media",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What role do psychological coping mechanisms play in how individuals respond to algorithmically curated divorce narratives on social media, and how might these responses collectively shape societal attitudes toward digital emotional expression?",
+        "answer": [
+          "Modulate emotional responses, influence societal norms",
+          "Coping mechanisms shape emotional responses to curated narratives, influencing collective attitudes toward digital expression"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.34,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological impact of receiving algorithmically amplified divorce-related content on social media platforms influence an individual’s perception of societal norms around emotional vulnerability, and what role does technological design play in shaping collective attitudes toward digital empathy?",
+        "answer": [
+          "Promotes normalization of emotional sharing",
+          "Algorithmic amplification of divorce content can heighten emotional distress, reshaping perceptions of vulnerability and normalizing digital empathy through platform design"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "technology": 0.2,
+          "psychology": 0.42,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "What sociological factors influence how algorithmically curated divorce narratives on social media platforms affect collective perceptions of emotional vulnerability, and how do psychological responses to such content interact with technological design features like recommendation algorithms?",
+        "answer": [
+          "Social norms, emotional contagion, algorithm biases",
+          "Algorithmic curation amplifies emotional vulnerability by reinforcing societal norms and psychological biases through tailored content"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "technology": 0.25,
+          "psychology": 0.36,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "What technological mechanisms, psychological triggers, and sociological dynamics collectively contribute to the persistence of algorithmically reinforced emotional narratives on social media, and how do these factors shape long-term user engagement?",
+        "answer": [
+          "Personalization, feedback loops, social validation",
+          "Algorithmic amplification, emotional contagion, and social validation reinforce narratives, driving sustained engagement through personalized content loops"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.45,
+          "psychology": 0.29,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_58107",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The impact of AI-driven communication tools on family dynamics, exploring psychological, sociological, and technological factors influencing adoption, interaction patterns, and long-term integration",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "A. Improved focus on child’s needs B. Increased feelings of isolation C. Enhanced communication with children D. Strengthened family bonds",
+        "answer": "B",
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "technology": 0.23,
+          "psychology": 0.42,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the adoption of AI-driven communication platforms in family environments alter sociological interaction patterns, psychological attachment styles, and technological reliance, while considering their influence on feelings of isolation and strengthened family bonds?",
+        "answer": [
+          "Increases isolation, alters attachment, boosts tech reliance",
+          "AI-driven platforms may strengthen bonds through shared tech reliance, yet risk isolation due to altered attachment styles and interaction norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.44,
+          "psychology": 0.22,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological effects could arise from prolonged use of AI-driven communication tools on family dynamics, considering sociological implications like attachment styles and the technological aspect of platform dependency?",
+        "answer": [
+          "Increased dependency, altered attachment dynamics",
+          "Increased anxiety and detachment may result from AI-mediated communication altering attachment dynamics and fostering platform dependency"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.35,
+          "psychology": 0.41,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the integration of AI-driven communication tools in family settings influence sociological structures like power dynamics, considering psychological impacts on trust and the role of technological transparency in shaping user perceptions?",
+        "answer": [
+          "Shifts power dynamics, affects trust levels",
+          "AI tools may shift family power dynamics by altering trust and communication transparency"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.42,
+          "psychology": 0.19,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How might psychological factors like cognitive load and sociological influences such as cultural norms interact with technological design elements like voice recognition accuracy to shape family communication patterns when using AI-driven tools?",
+        "answer": [
+          "Influences communication efficiency and style",
+          "Cognitive load and cultural norms influence voice recognition accuracy, shaping family communication patterns"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "technology": 0.26,
+          "psychology": 0.37,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 6,
+        "prompt": "What technological design features, informed by psychological principles of habit formation and sociological insights into group behavior, are most effective in ensuring long-term adoption of AI-driven communication tools among families?",
+        "answer": [
+          "Personalized, interactive, and reward-based features",
+          "AI tools with customizable, socially engaging, and habit-reinforcing features ensure family adoption"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "technology": 0.37,
+          "psychology": 0.35,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_21187",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The psychological and sociological interplay of isolation, societal pressures, and digital communication during life transitions, focusing on mitigating loneliness and fostering resilience through technology and community dynamics",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What psychological techniques, supported by sociological insights into community dynamics, can be integrated into the design of digital platforms to foster resilience and social connection during life transitions?",
+        "answer": [
+          "Community building, peer support features",
+          "Leverage psychological resilience training, sociological community-building strategies, and adaptive digital interfaces to foster connection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.43,
+          "psychology": 0.34,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 2,
+        "prompt": "What psychological principles, combined with sociological understandings of group behavior and technological innovations in AI-driven personalization, can be leveraged to design digital tools that enhance emotional well-being during life transitions?",
+        "answer": [
+          "Social support algorithms, personalized coping strategies",
+          "Leverage psychological resilience, sociological support networks, and AI-driven personalized interventions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.29,
+          "psychology": 0.45,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "What technological innovations, informed by psychological insights into stress management and sociological research on community support systems, can be implemented to create digital platforms that effectively reduce feelings of isolation during major life transitions?",
+        "answer": [
+          "Virtual support groups, stress management apps",
+          "AI-driven peer support platforms with stress-reducing features and community-building tools"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.45,
+          "psychology": 0.33,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_47126",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between societal expectations, psychological concepts, and technology in shaping emotional recovery, coping mechanisms, and social role renegotiation after marital abandonment",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the feeling of isolation after a spouse abandons you, as understood through psychological concepts, be influenced by societal expectations of marriage, and what role could technology play in either alleviating or exacerbating this emotional state? A. Technology provides constant social connection B. Society views marriage as permanent C. Isolation is solely a personal experience D. Technology replaces human interaction",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "technology": 0.21,
+          "psychology": 0.44,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do online communities (technology) play in reshaping societal perceptions of post-divorce identity, and how might psychological theories of self-concept clarify the influence of these digital interactions on an individual’s social reintegration?",
+        "answer": [
+          "Facilitates positive self-redefinition, social support",
+          "Online communities reshape post-divorce identity by offering social support and shared narratives, while psychological self-concept theories explain how digital interactions influence personal growth and societal reintegration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "technology": 0.51,
+          "psychology": 0.3,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological factors might explain how individuals use technology-mediated communication to renegotiate their social roles after marital abandonment, and how do societal norms influence the effectiveness of these digital interactions in rebuilding identity?",
+        "answer": [
+          "Seeking validation, social support, identity reconstruction",
+          "Digital tools enable identity rebuilding by addressing psychological needs, reshaping societal roles, and leveraging tech-mediated support"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "technology": 0.35,
+          "psychology": 0.33,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "What psychological mechanisms explain how individuals leverage technology to rebuild trust in social relationships after marital abandonment, and how do societal expectations shape the effectiveness of these digital tools in fostering long-term emotional recovery?",
+        "answer": [
+          "Online communication and societal validation",
+          "Digital tools aid emotional recovery by rebuilding trust through psychological safety, societal validation, and accessible communication"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "technology": 0.2,
+          "psychology": 0.48,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_40433",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The psychological and sociological impacts of encrypted digital communication on trust, identity, leadership, and collective action within decentralized social movements like Hezbollah",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of online anonymity (technology) influence group behavior in social movements, such as Hezbollah's activities in Lebanon, and what role does digital communication play in shaping identity and motivation within such groups? A. Increased empathy B. Decreased accountability C. Enhanced solidarity D. Reduced cohesion?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.49,
+          "psychology": 0.21,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological effects of prolonged exposure to encrypted communication platforms (technology) alter trust dynamics within social movements like Hezbollah, and what sociological factors could amplify or mitigate these changes? A. Increased paranoia B. Strengthened in-group loyalty C. Weakened leadership authority D. Enhanced transparency?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.17,
+          "psychology": 0.32,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological effects of encrypted communication platforms (technology) on trust dynamics within social movements like Hezbollah interact with sociological identity formation and leadership structures, influencing group cohesion or fragmentation? A. Increased in-group solidarity B. Erosion of hierarchical control C. Amplified external mistrust D. Neutralized internal dissent?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.26,
+          "psychology": 0.25,
+          "sociology": 0.49
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the psychological impact of encrypted communication platforms (technology) on trust dynamics within social movements like Hezbollah influence sociological patterns of collective action, and what role does technological mediation play in reshaping these movements' long-term resilience? A. Strengthened adaptability B. Increased vulnerability to external disruption C. Enhanced ideological entrenchment D. Diminished capacity for mass mobilization?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "technology": 0.25,
+          "psychology": 0.3,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the psychological reliance on encrypted communication platforms (technology) shape sociological trust networks within decentralized movements like Hezbollah, and what technological features most significantly influence these dynamics? A. End-to-end encryption B. Anonymity protocols C. Centralized data storage D. Real-time communication tools?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "technology": 0.3,
+          "psychology": 0.25,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_31911",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The psychological and sociological impacts of AI-driven digital platforms on mental health, societal norms, empathy, and trust, shaped by technological advancements and algorithmic influences",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might constant exposure to global injustices through digital platforms affect an individual's mental health and societal outlook, potentially leading to either heightened awareness or emotional distress? A. Enlightenment B. Confusion C. Loss of innocence D. Solution E. Sadness",
+        "answer": "E",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.33,
+          "psychology": 0.38,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the design of social media algorithms influence an individual’s perception of societal norms and mental well-being, considering both psychological vulnerabilities and sociological group dynamics? A. Increased conformity B. Heightened individualism C. Emotional resilience D. Social fragmentation E. Cognitive dissonance?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.39,
+          "psychology": 0.3,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological impact of algorithm-driven content on social media, combined with sociological pressures to conform, be influenced by technological features like personalized recommendations, leading to either strengthened group identity or increased isolation? A. Strengthened group identity B. Increased isolation C. Emotional resilience D. Cognitive dissonance E. Social fragmentation",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.14,
+          "psychology": 0.48,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the integration of AI-driven content moderation tools on social media platforms alter group dynamics and individual psychological responses, while addressing technological challenges like bias detection and transparency? A. Enhanced trust B. Increased skepticism C. Social cohesion D. Algorithmic alienation E. Emotional resilience?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.36,
+          "psychology": 0.32,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the psychological effects of prolonged exposure to AI-curated social media content, combined with sociological shifts in community trust, be influenced by technological advancements in real-time sentiment analysis, leading to either increased social cohesion or heightened individual anxiety? A. Increased social cohesion B. Heightened individual anxiety C. Emotional resilience D. Algorithmic alienation",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.25,
+          "psychology": 0.43,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the psychological effects of AI-driven echo chambers on individual self-esteem, combined with sociological shifts in peer validation patterns, be influenced by technological advancements in content personalization algorithms, leading to either enhanced social belonging or increased feelings of alienation? A. Enhanced social belonging B. Increased feelings of alienation C. Emotional resilience D. Algorithmic transparency",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.25,
+          "psychology": 0.48,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 7,
+        "prompt": "How might the psychological impact of AI-mediated communication on empathy levels, combined with sociological changes in interpersonal trust, be shaped by technological innovations in virtual reality social platforms, leading to either deeper social connections or increased detachment? A. Deeper social connections B. Increased detachment C. Emotional resilience D. Algorithmic transparency",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.38,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 8,
+        "prompt": "How might the psychological effects of AI-driven emotional regulation tools, combined with sociological shifts in collective identity formation, be influenced by technological advancements in decentralized social networks, leading to either strengthened community resilience or fragmented social identities? A. Strengthened community resilience B. Fragmented social identities C. Emotional adaptability D. Algorithmic governance",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "technology": 0.2,
+          "psychology": 0.34,
+          "sociology": 0.46
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_71420",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The psychological, sociological, and technological impacts of AI-driven tools on children and family dynamics during and after divorce, focusing on emotional support, communication, and power structures",
+    "num_turns": 10,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the use of social media platforms to cope with emotional distress during a divorce impact children in the family, and what role could AI-driven mental health apps play in addressing this situation? A. Worsen child outcomes B. Improve coping mechanisms C. Increase family conflict D. Reduce emotional support?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.35,
+          "psychology": 0.28,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the integration of AI-driven communication tools in family therapy sessions alter power dynamics within the household, and what psychological and sociological factors should be considered to ensure equitable participation? A. Empower marginalized voices B. Reinforce existing hierarchies C. Create dependency on technology D. Reduce interpersonal trust?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.33,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological effects of using AI-driven therapy tools during divorce mediation influence family power structures, and what sociological considerations should guide their technological implementation to avoid unintended consequences? A. Strengthen individual agency B. Exacerbate power imbalances C. Foster equitable communication D. Undermine traditional roles",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.16,
+          "psychology": 0.46,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the use of AI-driven virtual assistants in post-divorce family communication influence children's perception of authority, and what psychological, sociological, and technological strategies could mitigate potential negative effects? A. Enhance trust in authority B. Erode traditional authority structures C. Promote egalitarian interactions D. Increase dependency on technology?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "technology": 0.44,
+          "psychology": 0.32,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "What psychological impacts could arise from children relying on AI-driven virtual assistants for emotional support during parental separation, and how should sociological norms and technological design principles be balanced to address these effects? A. Foster resilience B. Increase dependency C. Promote social isolation D. Enhance emotional regulation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "technology": 0.27,
+          "psychology": 0.46,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the integration of AI-driven conflict resolution tools in family therapy impact children’s psychological development, reshape sociological dynamics within the household, and rely on technological safeguards to ensure ethical use? A. Promote emotional resilience B. Reinforce hierarchical structures C. Encourage collaborative problem-solving D. Increase reliance on external mediation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "technology": 0.37,
+          "psychology": 0.33,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 7,
+        "prompt": "How might the use of AI-driven virtual assistants to mediate post-divorce family interactions influence children’s psychological attachment styles, alter sociological family structures, and depend on technological customization to balance authority and empathy? A. Strengthen secure attachments B. Reinforce traditional hierarchies C. Promote flexible family roles D. Increase reliance on external tools?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.4,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 8,
+        "prompt": "How can AI-driven tools in post-divorce family settings be designed to minimize psychological resistance in children, align with evolving sociological expectations of blended families, and leverage technological advancements to ensure adaptability and inclusivity? A. Prioritize user-centric design B. Enforce rigid structures C. Focus solely on efficiency D. Ignore cultural differences?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.42,
+          "psychology": 0.37,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 9,
+        "prompt": "How might the psychological impact of prolonged AI-mediated family therapy on children’s self-esteem be influenced by sociological shifts toward non-traditional family structures and depend on technological innovations to personalize therapeutic interventions? A. Foster independence B. Reinforce dependency C. Promote adaptability D. Increase social isolation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.25,
+          "psychology": 0.5,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 10,
+        "prompt": "How might the integration of AI-driven emotion recognition systems in post-divorce family counseling impact children’s psychological resilience, reflect broader sociological trends toward emotional intelligence in relationships, and rely on technological advancements to ensure ethical data usage? A. Enhance emotional awareness B. Increase privacy concerns C. Strengthen relational bonds D. Undermine human empathy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.36,
+          "psychology": 0.37,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_13099",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between psychological needs and societal influences in shaping the design, adoption, and use of digital tools and platforms for personal and social adaptation",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the emotional relief experienced after a divorce, combined with the shift to being single , influence one's ability to adapt to new social dynamics and utilize digital tools like online support groups or apps for mental health? A. Increased isolation B. Enhanced self-awareness C. Decreased motivation D. Improved social connections?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.3,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological impact of emotional relief after a divorce, combined with societal expectations around singlehood , affect one’s willingness to adopt digital tools for rebuilding social identity? A. Resistance due to fear of judgment B. Increased reliance on anonymity C. Preference for offline support D. Enhanced engagement with virtual communities?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.22,
+          "psychology": 0.42,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological need for emotional validation after a divorce, influenced by societal norms around independence , shape one’s preference for specific features in digital platforms, such as anonymity or community engagement? A. Prioritizing private messaging B. Seeking public affirmation C. Avoiding online interactions D. Favoring anonymous forums",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.26,
+          "psychology": 0.44,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How might societal pressures to maintain a positive online image , combined with the psychological need for emotional validation , influence the design and adoption of features in social media platforms that promote authenticity while protecting user privacy? A. Increased use of encrypted messaging B. Preference for curated content C. Avoidance of social media D. Demand for transparent algorithms?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "technology": 0.28,
+          "psychology": 0.34,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 5,
+        "prompt": "How might societal norms around digital privacy , combined with the psychological need for control over personal data , influence the development and adoption of blockchain-based identity management systems? A. Increased demand for decentralized solutions B. Preference for traditional platforms C. Avoidance of digital tools D. Reliance on government-regulated systems?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.41,
+          "psychology": 0.27,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the psychological need for belonging , influenced by societal expectations of digital connectivity , drive the adoption of augmented reality social platforms that balance immersive experiences with user privacy controls? A. Increased demand for AR privacy features B. Preference for traditional social media C. Avoidance of AR technology D. Reliance on offline communities",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.33,
+          "psychology": 0.4,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 7,
+        "prompt": "How might the psychological need for self-expression , influenced by societal trends toward digital minimalism , shape the design of AI-driven content creation tools that prioritize user creativity while ensuring data privacy? A. Increased demand for privacy-focused AI tools B. Preference for manual content creation C. Avoidance of AI technologies D. Reliance on default platform settings",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.33,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 8,
+        "prompt": "How might the psychological need for trust , shaped by societal concerns about algorithmic bias , influence the development of transparent AI systems that prioritize explainability and fairness in decision-making? A. Increased demand for interpretable AI models B. Preference for opaque algorithms C. Avoidance of AI technologies D. Reliance on human oversight",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.34,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 9,
+        "prompt": "How might the psychological need for autonomy , influenced by societal shifts toward decentralized digital ecosystems , guide the design of blockchain-based platforms that empower user control while ensuring technological accessibility? A. Increased demand for user-centric blockchain solutions B. Preference for centralized platforms C. Avoidance of blockchain technologies D. Reliance on traditional systems",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.27,
+          "psychology": 0.44,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_45460",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The integration of AI-driven features in mobile fitness apps to address psychological and sociological factors influencing exercise motivation, engagement, and community support",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the use of mobile messaging apps (technology) satisfy both the psychological need for inspiration during workouts and the sociological tendency to seek answers through group interaction?",
+        "answer": [
+          "Facilitates motivational group communication",
+          "Mobile apps enable group chats that inspire workouts and provide answers"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.41,
+          "psychology": 0.28,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the integration of AI-driven motivational features in mobile apps (technology) address psychological barriers to consistent exercise while also fostering sociological group dynamics that enhance accountability and support?",
+        "answer": [
+          "Promotes accountability and social support",
+          "AI-driven apps use psychological triggers (e.g., rewards) and sociological mechanisms (e.g., group challenges) to enhance motivation and accountability through personalized, tech-enabled engagement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "technology": 0.35,
+          "psychology": 0.32,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "What specific AI-driven features in mobile apps (technology) can be designed to reduce psychological resistance to starting exercise routines while leveraging sociological principles of peer influence and community support?",
+        "answer": [
+          "Social sharing, group challenges, leaderboards",
+          "AI-driven gamified challenges with social sharing and community leaderboards"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "technology": 0.44,
+          "psychology": 0.26,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How can AI-driven fitness apps (technology) leverage psychological principles of intrinsic motivation and sociological theories of social capital to design features that enhance user collaboration while minimizing feelings of competition?",
+        "answer": [
+          "Promote cooperative challenges, highlight shared goals",
+          "AI-driven apps can use gamified teamwork (psychology), community-building features (sociology), and real-time collaboration tools (technology) to foster shared goals"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.31,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "What specific technological features (technology) can AI-driven fitness apps implement to address the psychological need for belonging while reinforcing sociological patterns of community support in virtual fitness groups? A. Gamified leaderboards B. Personalized goal-setting tools C. Group chat functionalities D. Virtual reality workout environments?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.26,
+          "sociology": 0.4
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_80732",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between psychological factors, technological tools, and sociopolitical movements, focusing on how encryption, AI, and blockchain influence behavior, identity, and decision-making in groups like Hezbollah",
+    "num_turns": 10,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.222,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of online radicalization (psychology) contribute to an individual's involvement in movements like Hezbollah (sociology), and what role does encryption technology (technology) play in facilitating or preventing such activities? A. Increases isolation B. Strengthens group identity C. Enhances surveillance D. Reduces accountability?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.31,
+          "psychology": 0.4,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might psychological factors like cognitive dissonance (psychology) influence an individual’s decision to engage with encrypted communication platforms (technology) used by groups such as Hezbollah (sociology), and what societal implications arise from this intersection? A. Encourages critical thinking B. Reinforces ideological commitment C. Increases digital surveillance D. Reduces social cohesion?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.19,
+          "psychology": 0.42,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological need for belonging (psychology) drive individuals to adopt encrypted messaging apps (technology) favored by sociopolitical movements like Hezbollah (sociology), and what impact does this have on societal trust and digital privacy? A. Strengthens community bonds B. Increases anonymity concerns C. Reduces institutional authority D. Encourages technological innovation",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.24,
+          "psychology": 0.37,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How might psychological mechanisms like confirmation bias (psychology) influence an individual’s reliance on encrypted platforms (technology) to reinforce their alignment with sociopolitical groups such as Hezbollah (sociology), and what are the implications for societal polarization and digital trust? A. Amplifies ideological divides B. Encourages technological dependency C. Reduces exposure to dissenting views D. Strengthens collective identity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "technology": 0.29,
+          "psychology": 0.35,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the psychological phenomenon of groupthink (psychology) interact with the use of decentralized communication technologies (technology) to shape collective behavior within sociopolitical movements like Hezbollah (sociology), and what are the implications for societal resilience and technological governance? A. Enhances adaptability B. Reduces critical evaluation C. Strengthens institutional oversight D. Encourages technological monopolies?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "technology": 0.34,
+          "psychology": 0.4,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the psychological need for cognitive closure (psychology) influence the adoption of blockchain-based voting systems (technology) within sociopolitical movements like Hezbollah (sociology), and what are the implications for societal trust and technological transparency? A. Increases demand for verifiable systems B. Reduces reliance on centralized authorities C. Encourages ideological conformity D. Strengthens resistance to change?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.4,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 7,
+        "prompt": "How might the psychological drive for belonging (psychology) interact with the use of AI-driven social media algorithms (technology) to shape identity formation within sociopolitical groups like Hezbollah (sociology), and what are the implications for societal cohesion and technological ethics? A. Strengthens in-group loyalty B. Encourages algorithmic bias C. Reduces individual autonomy D. Promotes cross-group dialogue?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.27,
+          "psychology": 0.35,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 8,
+        "prompt": "How might the psychological impact of confirmation bias (psychology) interact with AI-driven content curation systems (technology) to influence the polarization of sociopolitical movements like Hezbollah (sociology), and what strategies could mitigate this effect while balancing individual autonomy and societal cohesion?",
+        "answer": [
+          "Promote diverse information exposure, encourage critical thinking",
+          "AI-curated content amplifies confirmation bias, deepening group polarization like Hezbollah's sociopolitical divides; diverse algorithmic exposure and critical media literacy can balance autonomy with cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.76,
+        "domain_weights": {
+          "technology": 0.32,
+          "psychology": 0.21,
+          "sociology": 0.47
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 9,
+        "prompt": "How might the psychological concept of cognitive dissonance (psychology) interact with decentralized communication technologies (technology) to influence sociopolitical movements like Hezbollah's internal dynamics (sociology), and what strategies could address resulting identity conflicts? A. Encourage ideological flexibility B. Strengthen groupthink tendencies C. Promote technological transparency D. Reduce reliance on hierarchical structures?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "technology": 0.25,
+          "psychology": 0.37,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 10,
+        "prompt": "How might the psychological need for cognitive closure (psychology) interact with blockchain-based communication platforms (technology) to influence sociopolitical movements like Hezbollah's decision-making processes (sociology), and what strategies could balance transparency with group cohesion? A. Enhance decentralized consensus mechanisms B. Promote algorithmic governance C. Strengthen hierarchical oversight D. Encourage participatory deliberation?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "technology": 0.48,
+          "psychology": 0.27,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.1
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_13775",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The psychological and sociological processes of post-divorce recovery, identity reformation, and societal reintegration, examining how digital tools and technology influence personal healing, social adaptation, and cultural narratives",
+    "num_turns": 8,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the relief felt after ending an unloving marriage (psychological response) influence one’s reintegration into single life (sociological status), and what role could digital communication tools play in managing emotional boundaries during this transition? A. Strengthen social connections B. Increase emotional distress C. Facilitate privacy and control D. Cause technological dependency?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "technology": 0.21,
+          "psychology": 0.52,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological relief from ending an unloving marriage impact one’s ability to form new social identities, and what role could privacy-focused digital tools play in balancing personal healing with societal expectations? A. Enhance self-expression B. Create social isolation C. Reinforce emotional resilience D. Lead to over-reliance on technology?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.17,
+          "psychology": 0.56,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological process of rebuilding self-esteem after ending an unloving marriage intersect with societal pressures to conform to relational norms, and what role could technology-mediated support groups play in fostering resilience while mitigating feelings of isolation? A. Promote authentic self-expression B. Reinforce societal expectations C. Encourage dependency on virtual communities D. Diminish personal accountability?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.29,
+          "psychology": 0.41,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the psychological need for autonomy after ending an unloving marriage interact with societal expectations of independence, and what role could technology-based self-help platforms play in balancing personal growth with social validation? A. Foster genuine self-reliance B. Amplify societal pressures C. Encourage over-dependence on digital tools D. Diminish interpersonal connections?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.29,
+          "psychology": 0.39,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the psychological challenge of rebuilding trust after ending an unloving marriage intersect with societal norms around vulnerability, and what role could privacy-enhancing digital communication tools play in fostering authentic connections while protecting emotional boundaries? A. Strengthen interpersonal trust B. Reinforce societal stigmas C. Encourage over-reliance on anonymity D. Diminish meaningful engagement?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "technology": 0.29,
+          "psychology": 0.39,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the psychological process of redefining personal identity after ending an unloving marriage be influenced by societal narratives about success and failure, and what role could technology-driven personalized feedback systems play in reshaping self-perception while addressing cultural biases? A. Enhance self-awareness B. Reinforce societal stereotypes C. Encourage over-reliance on algorithms D. Diminish emotional authenticity",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "technology": 0.29,
+          "psychology": 0.36,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 7,
+        "prompt": "How might the psychological need for closure after ending an unloving marriage be shaped by societal rituals of separation, and what role could technology-mediated storytelling platforms play in facilitating emotional resolution while navigating cultural expectations? A. Promote healing through shared narratives B. Reinforce rigid societal norms C. Encourage over-reliance on virtual validation D. Diminish authentic emotional processing",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "technology": 0.3,
+          "psychology": 0.36,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 8,
+        "prompt": "How might the psychological integration of post-divorce growth be influenced by evolving societal attitudes toward non-traditional family structures, and what role could AI-driven community platforms play in balancing individual healing with collective cultural adaptation? A. Foster inclusive support networks B. Reinforce outdated societal norms C. Encourage over-reliance on algorithmic matchmaking D. Diminish personal agency in rebuilding identity",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.29,
+          "psychology": 0.36,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_45644",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The psychological and societal impacts of digital infrastructure failure, focusing on isolation, resilience, coping mechanisms, and recovery through technological and community support systems",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal norms and technological reliance influence individual coping mechanisms during a prolonged period of social isolation caused by a digital infrastructure failure?",
+        "answer": [
+          "Increased reliance on non-digital coping strategies",
+          "Increased reliance on tech and societal norms may heighten stress, altering coping strategies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "technology": 0.21,
+          "psychology": 0.47,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the interplay between societal support systems, psychological adaptation strategies, and technological recovery efforts influence community resilience during the restoration phase following a digital infrastructure failure?",
+        "answer": [
+          "Enhances community resilience significantly",
+          "Societal networks and psychological coping, enhanced by tech restoration tools, build collective resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.33,
+          "psychology": 0.25,
+          "sociology": 0.42
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "What specific societal structures and technological systems most significantly impact the psychological recovery of individuals in the aftermath of a digital infrastructure failure, and how do these factors interact during the rebuilding process?",
+        "answer": [
+          "Community support, resilient communication networks",
+          "Community support systems, digital communication restoration, and psychological resilience training interact to rebuild trust and functionality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.35,
+          "psychology": 0.3,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_17168",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between psychological impacts of social movements, sociological group dynamics, and advancements in surveillance technology in shaping public perceptions of privacy and trust over time",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of social movements like Hezbollah's actions in the 1980s influence the development of modern surveillance technologies? A. Increased public fear leading to innovation B. Decreased trust in technology C. No impact on technological advancements D. Solely economic factors driving change?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "technology": 0.29,
+          "psychology": 0.3,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the sociological dynamics of group identity in movements like Hezbollah interact with psychological responses to surveillance and technological advancements in data collection to shape public acceptance of modern monitoring systems?",
+        "answer": [
+          "Heightened distrust and resistance",
+          "Group identity fosters resilience, psychological stress from surveillance increases acceptance, and advanced tech normalizes monitoring"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "technology": 0.35,
+          "psychology": 0.24,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the interplay between sociological factors like group identity in movements such as Hezbollah, psychological responses to perceived threats, and advancements in surveillance technology influence the ethical boundaries of data collection in modern societies?",
+        "answer": [
+          "Challenges ethical data collection norms",
+          "Group identity and threat perception can justify invasive surveillance, challenging ethical data use"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.15,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "What psychological factors, combined with sociological influences on group behavior and the role of surveillance technology, have most significantly shaped public perceptions of privacy in the decades following movements like Hezbollah's actions in the 1980s? A. Fear-driven compliance B. Increased societal trust C. Technological indifference D. Legal system reliance?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.3,
+          "psychology": 0.38,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the psychological impact of long-term surveillance, combined with sociological shifts in group trust dynamics and advancements in encryption technology, influence future societal norms around digital privacy? A. Increased public demand for transparency B. Widespread adoption of decentralized systems C. Normalization of surveillance D. Rejection of technological solutions?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.27,
+          "psychology": 0.24,
+          "sociology": 0.49
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_82703",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The psychological impacts of divorce, including relief, growth, and resilience, interact with evolving societal family norms and the role of AI-driven support systems in reshaping identity and belonging",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological relief experienced after a divorce (E. happiness) influence societal perceptions of family structures, and what role could technology-mediated communication play in mitigating the negative effects on children? A. Strengthen family bonds B. Increase social isolation C. Improve coping mechanisms D. Reduce emotional impact?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.19,
+          "psychology": 0.32,
+          "sociology": 0.49
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological concept of post-traumatic growth in divorced individuals (37.1%) interact with societal shifts in defining family roles (26.5%) and the integration of AI-driven support systems (36.4%) to reshape community support networks for single-parent families?",
+        "answer": [
+          "Enhanced adaptive community support systems",
+          "Post-traumatic growth fosters resilience, societal redefined family roles expand acceptance, and AI-driven systems enhance personalized support"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "technology": 0.38,
+          "psychology": 0.39,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological resilience developed during post-divorce recovery (32.5%) intersect with evolving societal norms around single-parent households (38.5%) and the adoption of AI-driven emotional support tools (29.1%) to influence the perceived legitimacy of non-traditional family structures? A. Reinforce traditional family ideals B. Normalize diverse family models C. Increase reliance on technology D. Diminish community support systems?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.33,
+          "psychology": 0.32,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the psychological process of identity reconstruction in post-divorce individuals (42.8%) interact with shifting societal attitudes toward non-traditional family roles (33.3%) and the integration of AI-driven virtual counseling platforms (23.9%) to influence perceptions of individual autonomy? A. Strengthen self-reliance B. Encourage dependency on technology C. Normalize diverse identities D. Reinforce societal conformity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "technology": 0.21,
+          "psychology": 0.45,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the psychological need for belonging in post-divorce individuals (35.2%) interact with societal pressures to conform to evolving family norms (24.3%) and the increasing reliance on AI-driven social networking platforms (40.4%) to shape perceptions of community acceptance? A. Strengthen community ties B. Increase isolation C. Promote digital dependency D. Redefine traditional belonging?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "technology": 0.4,
+          "psychology": 0.33,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross3_psychology_sociology_technology_41727",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology"
+    ],
+    "cross_domain_id": [
+      12,
+      14,
+      17
+    ],
+    "topic_description": "The psychological and societal impacts of technological blackouts and digital communication tools, focusing on isolation, resilience, coping mechanisms, and equitable design for diverse cultural groups",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of social isolation during a widespread technological blackout be best understood?",
+        "answer": [
+          "Increased anxiety and loneliness risks",
+          "Psychological distress from isolation during a technological blackout can be understood through increased anxiety, societal disconnection, and reliance on digital coping mechanisms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.11,
+          "psychology": 0.69,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What are the psychological effects of prolonged reliance on digital communication tools post-blackout, and how do societal norms and technological design influence individuals' ability to balance online and offline interactions?",
+        "answer": [
+          "Increased isolation, altered social norms",
+          "Prolonged reliance on digital tools post-blackout can heighten anxiety and social isolation, as societal norms favor connectivity, while technological design often prioritizes engagement over balance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.35,
+          "psychology": 0.36,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How can societal structures and psychological adaptation influence the design of digital tools to ensure equitable access and usage across diverse cultural groups?",
+        "answer": [
+          "Incorporate cultural sensitivity and accessibility features",
+          "Cultural norms and cognitive biases shape inclusive tech design"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "technology": 0.33,
+          "psychology": 0.25,
+          "sociology": 0.42
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 1.0
+  }
+]

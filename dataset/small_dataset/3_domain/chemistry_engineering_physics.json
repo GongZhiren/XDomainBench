@@ -1,0 +1,3485 @@
+[
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_22457",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The influence of graphene's sp2 hybridization on the aerodynamic, thermal, and mechanical properties of Airbus A320 wings during a simulated solar eclipse viewed from the moon",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sp2 hybridization in benzene's structure influence the aerodynamic stability of an Airbus A320 if its wings were made of graphene during a simulated solar eclipse viewed from the moon?",
+        "answer": "Graphene's sp2 hybridization enhances aerodynamic stability during simulated solar eclipse",
+        "task_type": "reasoning",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.29,
+          "physics": 0.43
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the effect of graphene's sp2 hybridization on the thermal conductivity of an Airbus A320 wing during a simulated solar eclipse viewed from the moon?",
+        "answer": "Graphene's sp2 hybridization does not affect the wing's thermal conductivity",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.26,
+          "physics": 0.35
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the sp2 hybridization in graphene affect the stress distribution and thermal expansion of an Airbus A320 wing during a simulated solar eclipse viewed from the moon?",
+        "answer": "Graphene's properties do not affect Airbus A320 wing behavior",
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "engineering": 0.43,
+          "chemistry": 0.39,
+          "physics": 0.18
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the sp2 hybridization in graphene influence the vibrational frequency and acoustic resonance of an Airbus A320 wing during a simulated solar eclipse viewed from the moon?",
+        "answer": "Sp2 hybridization stiffens graphene, altering wing resonance during eclipse",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.32,
+          "physics": 0.32
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the role of graphene's sp2 hybridization in determining the optimal wing material composition for minimizing thermal stress during a simulated solar eclipse viewed from the moon?",
+        "answer": "Graphene's sp2 bonds enhance thermal conductivity and material strength",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.4,
+          "chemistry": 0.37,
+          "physics": 0.23
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_72752",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay between coolant properties, heat exchanger design, and thermal system efficiency under varying operational conditions",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the kinetic energy of water molecules influence the design of a heat exchanger in thermal systems?",
+        "answer": "Determines efficiency and size requirements",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.42,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the thermal conductivity of materials used in heat exchangers affect molecular diffusion rates and system efficiency under varying pressure conditions?",
+        "answer": "Higher conductivity improves efficiency, reduces diffusion time",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.4,
+          "chemistry": 0.45,
+          "physics": 0.15
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the specific heat capacity of a coolant material affect the thermodynamic efficiency of an engineered cooling system under varying thermal loads?",
+        "answer": "Higher specific heat enhances system's thermal stability and efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.32,
+          "physics": 0.32
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the viscosity of a coolant, influenced by molecular interactions, impact the pressure drop and energy efficiency in an engineered thermal system operating under non-equilibrium conditions?",
+        "answer": "Higher viscosity increases pressure drop, reducing system efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.36,
+          "physics": 0.25
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the effect of molecular weight distribution in a coolant on thermal resistance and pump design efficiency under turbulent flow conditions?",
+        "answer": "Increases thermal resistance, reduces pump efficiency",
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.45,
+          "chemistry": 0.3,
+          "physics": 0.25
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the thermal conductivity of a coolant, influenced by its molecular structure and flow dynamics, affect the heat transfer efficiency in an engineered system operating under high-pressure physics conditions?",
+        "answer": "Higher thermal conductivity enhances heat transfer efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.43,
+          "chemistry": 0.3,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interplay between coolant viscosity, heat exchanger design, and fluid dynamics influence system stability under fluctuating thermal loads?",
+        "answer": "Enhances efficiency, stability, and response to load changes",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.49,
+          "chemistry": 0.13,
+          "physics": 0.38
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the coolant's molecular composition and thermal expansion coefficient impact the structural integrity of heat exchanger materials under cyclic thermal stress?",
+        "answer": "Thermal mismatch causes material fatigue and failure",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.49,
+          "chemistry": 0.23,
+          "physics": 0.28
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 9,
+        "prompt": "What is the effect of coolant's chemical degradation on the thermal efficiency and mechanical wear in a high-pressure heat exchanger system?",
+        "answer": "Reduces efficiency, increases mechanical wear",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.46,
+          "chemistry": 0.28,
+          "physics": 0.26
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_48568",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The impact of electrolyte properties and their interactions with thermal, electrical, and radiation factors on the efficiency, stability, and safety of nuclear fission reactor electrochemical cells",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.571,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does overpotential affect the efficiency of a nuclear fission reactor's electrochemical cell during energy conversion?",
+        "answer": "Increases energy losses, reducing overall efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.34,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the chemical composition of the electrolyte influence the thermal conductivity and electrical efficiency in a nuclear fission reactor's electrochemical cell?",
+        "answer": "Electrolyte composition affects ion mobility and heat transfer",
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.51,
+          "physics": 0.16
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does the electrolyte's viscosity play in heat transfer and electrical resistance within a nuclear fission reactor's electrochemical cell?",
+        "answer": "Higher viscosity reduces heat transfer and increases electrical resistance",
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.38,
+          "physics": 0.36
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the electrolyte's chemical stability under high radiation influence the reactor's thermal efficiency and electrical output?",
+        "answer": "Improves efficiency, maintains consistent electrical output",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.47,
+          "chemistry": 0.34,
+          "physics": 0.19
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the chemical reactivity of the electrolyte at high temperatures affect the structural integrity of reactor components and thermal energy distribution?",
+        "answer": "Increases corrosion, affects material stability and heat transfer efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.39,
+          "physics": 0.28
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "How does thermal expansion of the electrolyte affect reactor pressure vessel integrity and electrical conductivity under neutron bombardment?",
+        "answer": "Increases pressure, decreases electrical conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.37,
+          "chemistry": 0.36,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 7,
+        "prompt": "What material properties are critical for maintaining electrolyte conductivity under thermal stress and neutron exposure? A. Thermal expansion coefficient B. Electrical resistivity C. Chemical stability D. Mechanical strength?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.28,
+          "physics": 0.36
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the interplay between electrolyte viscosity (chemistry), heat exchanger design (engineering), and thermal neutron flux distribution (physics) affect reactor efficiency under varying operational temperatures?",
+        "answer": "Increases efficiency, but requires precise control and monitoring",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.23,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_94347",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay of thermodynamics, chemistry, and engineering principles in optimizing energy efficiency, thermal performance, and structural integrity of advanced engines and heat systems",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the principle of thermodynamics (physics) explain the role of enthalpy (chemistry) in optimizing energy-efficient engines (engineering)?",
+        "answer": "Enthalpy minimizes heat loss, improving engine efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.23,
+          "physics": 0.42
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does the Gibbs free energy (chemistry) play in determining the efficiency of heat engines (engineering) under non-equilibrium thermodynamic conditions (physics)?",
+        "answer": "Determines feasibility and direction of energy transformations",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.29,
+          "physics": 0.42
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the impact of entropy changes (chemistry) on the design of heat exchangers (engineering) operating under non-equilibrium thermodynamic conditions (physics)?",
+        "answer": "Increases complexity in thermal efficiency optimization",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.24,
+          "physics": 0.49
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the chemical kinetics of a reaction (chemistry) influence the thermal efficiency (physics) of an engine designed with advanced heat recovery systems (engineering)?",
+        "answer": "Faster reactions improve heat transfer efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.43,
+          "chemistry": 0.31,
+          "physics": 0.26
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the effect of varying reaction enthalpy (chemistry) on the pressure dynamics (physics) in a turbocharged engine system (engineering)?",
+        "answer": "Increases pressure, enhances combustion efficiency",
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.26,
+          "physics": 0.47
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the choice of catalyst (chemistry) affect the aerodynamic performance (physics) of a fuel-efficient aircraft engine (engineering)?",
+        "answer": "Catalyst choice does not directly affect aerodynamic performance",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.29,
+          "physics": 0.33
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the thermal conductivity of a reaction byproduct (chemistry) affect the structural integrity (engineering) of an engine component under high-frequency vibrations (physics)?",
+        "answer": "High thermal conductivity reduces thermal stress and fatigue",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.23,
+          "physics": 0.42
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_29616",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay between chemical properties, physical phenomena, and engineering design in optimizing electrochemical cell performance, focusing on overpotential, thermal management, material stability, and energy efficiency",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.222,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What term describes the extra voltage needed in an electrochemical cell, relating to energy loss due to resistance and charge transfer inefficiency? A. Overpotential B. Volt C. Resistance D. Capacitance?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.5,
+          "physics": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does overpotential in an electrochemical cell affect the design of a circuit's resistance and its energy efficiency based on thermodynamic principles? A. Increases resistance, lowers efficiency B. Decreases resistance, increases efficiency C. No effect on resistance or efficiency D. Reduces both resistance and efficiency?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.33,
+          "physics": 0.35
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interplay between overpotential, material conductivity, and thermodynamic energy losses influence the optimization of electrochemical cell efficiency?",
+        "answer": "Balancing these factors maximizes cell performance and efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.41,
+          "chemistry": 0.33,
+          "physics": 0.26
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the thermal conductivity of electrode materials (chemistry) and their impact on heat dissipation (physics) influence the design of an electrochemical cell's thermal management system (engineering)? A. Increases efficiency, reduces overheating B. Decreases efficiency, increases overheating C. No impact on efficiency or overheating D. Reduces both efficiency?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.27,
+          "physics": 0.37
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the choice of electrode material (chemistry) affect the electrical resistance (physics) and thermal management design (engineering) in optimizing an electrochemical cell’s performance? A. Lowers resistance, improves thermal control B. Increases resistance, worsens thermal control C. No impact on resistance or thermal control D. Reduces both resistance and thermal efficiency?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.39,
+          "physics": 0.26
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the chemical stability of electrolytes (chemistry) affect the thermal management system's design (engineering) and the heat transfer rate within an electrochemical cell (physics)? A. Enhances stability, improves heat transfer B. Reduces stability, hinders heat transfer C. No impact on stability or heat transfer D. Improves stability but increases thermal resistance?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.24,
+          "physics": 0.43
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the chemical reactivity of electrode coatings (chemistry) influence thermal expansion stresses (physics) and structural integrity in electrochemical cell design (engineering)? A. Increases stress, weakens structure B. Reduces stress, strengthens structure C. No impact on stress or structure D. Enhances stress but improves durability?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.41,
+          "physics": 0.24
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the chemical degradation of electrolytes (chemistry) impact the thermal conductivity (physics) and long-term reliability of heat dissipation systems (engineering) in electrochemical cells? A. Reduces conductivity, lowers reliability B. Enhances conductivity, improves reliability C. No impact on conductivity or reliability D. Increases conductivity but reduces reliability?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.39,
+          "physics": 0.28
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the chemical composition of electrode materials (chemistry) affect the thermal efficiency (physics) and design complexity (engineering) of heat exchangers in electrochemical systems? A. Increases efficiency, simplifies design B. Reduces efficiency, complicates design C. No impact on efficiency or design D. Enhances efficiency but increases design complexity?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.25,
+          "chemistry": 0.41,
+          "physics": 0.34
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 10,
+        "prompt": "How does the chemical stability of electrolyte additives (chemistry) affect thermal runaway thresholds (physics) and safety system redundancy in electrochemical devices (engineering)? A. Lowers threshold, reduces redundancy B. Raises threshold, increases redundancy C. No impact on threshold or redundancy D. Raises threshold but decreases redundancy?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.43,
+          "physics": 0.29
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_88124",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The influence of hydrogen bonding in H2O on steam turbine performance, focusing on material selection, thermal stress, energy efficiency, and design optimization for blades under varying pressure and fluid dynamics",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the molecular structure of H2O influence its behavior in a steam turbine, and what physical principle explains its phase transition under pressure? A. Hydrogen bonding B. Quantum tunneling C. Thermodynamic equilibrium D. Gravitational force?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.48,
+          "physics": 0.19
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does hydrogen bonding in H2O affect turbine blade material selection, considering thermal expansion and fluid dynamics? A. Corrosion resistance B. Shear stress C. Viscosity changes D. Heat conductivity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.41,
+          "chemistry": 0.45,
+          "physics": 0.14
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 3,
+        "prompt": "How does hydrogen bonding in H2O affect the thermal stress on turbine blades, considering material expansion and fluid viscosity? A. Increased brittleness B. Reduced shear force C. Enhanced heat transfer D. Decreased corrosion?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.44,
+          "chemistry": 0.35,
+          "physics": 0.21
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between hydrogen bonding in H2O, thermal conductivity of turbine materials, and fluid pressure dynamics influence energy efficiency? A. Reduced entropy B. Enhanced heat dissipation C. Increased turbulence D. Lower viscosity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.4,
+          "chemistry": 0.28,
+          "physics": 0.32
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How does hydrogen bonding in H2O influence the design of turbine blade coatings to minimize friction and thermal fatigue? A. Enhanced lubricity B. Reduced thermal expansion C. Increased hardness D. Improved corrosion resistance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.45,
+          "chemistry": 0.37,
+          "physics": 0.18
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "How does hydrogen bonding in H2O affect the optimization of turbine blade curvature for minimizing drag and maximizing energy transfer? A. Reduced flow separation B. Increased thermal resistance C. Enhanced structural rigidity D. Decreased pressure drop?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.58,
+          "chemistry": 0.23,
+          "physics": 0.19
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 7,
+        "prompt": "How does hydrogen bonding in H2O affect the thermal stress distribution in turbine blades during rapid pressure changes? A. Increased ductility B. Reduced thermal gradients C. Enhanced fatigue resistance D. Decreased material expansion?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.32,
+          "physics": 0.29
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 8,
+        "prompt": "How does hydrogen bonding in H2O influence the vibrational damping of turbine blade materials under high-frequency stress? A. Reduced resonance B. Enhanced thermal stability C. Increased stiffness D. Improved fatigue resistance?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.43,
+          "chemistry": 0.19,
+          "physics": 0.38
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 9,
+        "prompt": "How does hydrogen bonding in H2O affect the optimization of turbine blade material selection for minimizing erosion under high-velocity fluid flow? A. Enhanced surface energy B. Reduced material porosity C. Increased thermal conductivity D. Improved mechanical toughness?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.43,
+          "chemistry": 0.26,
+          "physics": 0.31
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_53136",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "Optimizing nuclear reactor performance by balancing chemical, thermal, and neutron dynamics to enhance energy production, safety, and structural integrity while minimizing interference and maximizing efficiency",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.375,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can equilibrium in a chemical reaction be maintained while optimizing energy production through nuclear fission in a reactor system?",
+        "answer": "Control reactor temperature and neutron flux",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.47,
+          "chemistry": 0.39,
+          "physics": 0.14
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can the rate of a catalytic chemical reaction in a reactor be optimized while ensuring thermal stability and minimizing neutron flux interference?",
+        "answer": "Optimize catalyst selection, control temperature, shield reactor",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.45,
+          "physics": 0.21
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How can the reactor's coolant chemistry be adjusted to enhance heat transfer efficiency while maintaining catalytic reaction rates and minimizing neutron scattering effects?",
+        "answer": "Adjust pH and add surfactants to coolant",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.46,
+          "physics": 0.24
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the chemical composition of a reactor's fuel rods be modified to enhance both catalytic efficiency and structural integrity while minimizing neutron absorption effects? A. Increase uranium-235 concentration B. Add boron carbide coatings C. Introduce zirconium alloys with specific impurities D. Reduce overall rod length?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.38,
+          "physics": 0.28
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How can the reactor's pressure vessel material be chemically treated to enhance neutron moderation efficiency while ensuring structural durability and optimal heat dissipation? A. Apply a boron nitride coating B. Introduce hydrogen-rich alloys C. Increase carbon content D. Use pure zirconium cladding?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.45,
+          "chemistry": 0.4,
+          "physics": 0.15
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 6,
+        "prompt": "How can the reactor's coolant flow rate be optimized to balance chemical stability, engineering constraints, and thermal neutron flux distribution?",
+        "answer": "Adjust flow rate using computational fluid dynamics simulations",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.47,
+          "chemistry": 0.31,
+          "physics": 0.22
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 7,
+        "prompt": "How can the reactor's shielding design balance gamma radiation attenuation (chemistry), structural load distribution (engineering), and neutron scattering effects (physics) to ensure safety and efficiency? A. Use lead-lined steel B. Introduce borated polyethylene layers C. Optimize concrete thickness D. Combine tungsten alloys with polymer composites?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.43,
+          "chemistry": 0.3,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 8,
+        "prompt": "How can the reactor's control rod composition be optimized to balance neutron absorption (chemistry), mechanical stress distribution (engineering), and thermal expansion effects (physics) for maximum safety? A. Use boron carbide rods B. Introduce hafnium alloys C. Optimize cadmium plating D. Combine silver-indium-cadmium with graphite cladding?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "engineering": 0.41,
+          "chemistry": 0.28,
+          "physics": 0.31
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 9,
+        "prompt": "How can the reactor's emergency cooling system integrate endothermic chemical reactions (chemistry), fail-safe mechanical design (engineering), and heat transfer optimization (physics) to prevent meltdown? A. Use liquid sodium coolant B. Implement nitrogen-based quenching C. Optimize water spray nozzles D. Combine helium gas with ceramic insulation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.3,
+          "physics": 0.37
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_61774",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The impact of overpotential, electron transfer kinetics, and thermal efficiency on the design, optimization, and sustainability of electrochemical systems, focusing on energy loss, heat dissipation, and energy conversion",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What term describes the additional voltage required in an electrochemical cell, influenced by reaction kinetics and electrical resistance? A. Overpotential B. Voltage C. Resistance D. Capacitance",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.43,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does overpotential in an electrochemical cell affect the design of a circuit involving resistors and capacitors, considering electron transfer kinetics? A. Increases energy loss B. Decreases efficiency C. Stabilizes voltage D. Reduces resistance?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.35,
+          "physics": 0.32
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interplay of overpotential, electron transfer kinetics, and circuit resistance influence the thermal efficiency of an electrochemical system? A. Increases heat loss B. Enhances energy conversion C. Reduces system stability D. Optimizes power output?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.43,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the combination of overpotential, thermal efficiency, and electrical resistance affect the design of an electrochemical reactor's heat dissipation system? A. Increases complexity B. Reduces material costs C. Enhances energy storage D. Minimizes power loss?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.38,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the integration of overpotential, thermal efficiency, and electrical resistance influence the optimization of an electrochemical reactor's energy conversion rate? A. Maximizes output B. Reduces efficiency C. Increases heat loss D. Stabilizes voltage?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.38,
+          "physics": 0.26
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "How does optimizing electrode surface chemistry, thermal management engineering, and electrical resistance physics collectively affect the sustainability of an electrochemical reactor's energy output? A. Reduces environmental impact B. Increases operational costs C. Lowers efficiency D. Enhances heat dissipation?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.37,
+          "physics": 0.32
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_89944",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The influence of benzene's molecular properties, including resonance energy, stability, and rigidity, on the structural, thermal, and vibrational behavior of Airbus A320 wing materials during solar eclipse-induced environmental changes",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sp2-hybridized structure of benzene influence the aerodynamic design of an Airbus A320 wing during a solar eclipse?",
+        "answer": "Sp2 hybridization ensures benzene's stability, influencing aerodynamic efficiency during reduced solar radiation",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "engineering": 0.42,
+          "chemistry": 0.35,
+          "physics": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does the resonance energy of benzene play in optimizing the structural integrity of an Airbus A320 wing during turbulence caused by solar eclipse-induced temperature changes?",
+        "answer": "Resonance energy has no relevance to Airbus A320 wing integrity",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.49,
+          "chemistry": 0.32,
+          "physics": 0.19
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the effect of benzene's resonance energy on the thermal expansion coefficients of an Airbus A320 wing material during a solar eclipse?",
+        "answer": "No relevant effect on thermal expansion coefficients",
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.45,
+          "physics": 0.22
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does benzene's molecular stability under solar radiation influence the stress distribution in an Airbus A320 wing's composite material during a solar eclipse?",
+        "answer": "No influence; unrelated chemical and mechanical properties",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.4,
+          "chemistry": 0.33,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How does benzene's resonance energy affect the vibrational modes of an Airbus A320 wing material under turbulence-induced shear forces during a solar eclipse?",
+        "answer": "Benzene's resonance energy has no relevant effect",
+        "task_type": "reasoning",
+        "difficulty": 0.77,
+        "domain_weights": {
+          "engineering": 0.37,
+          "chemistry": 0.38,
+          "physics": 0.25
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 6,
+        "prompt": "How does benzene's molecular resonance influence the damping ratio of an Airbus A320 wing material under vibrational stress during a solar eclipse?",
+        "answer": "No influence; unrelated chemical and mechanical properties",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.43,
+          "chemistry": 0.3,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the effect of benzene's photochemical stability on the thermal expansion coefficient of an Airbus A320 wing composite during a solar eclipse?",
+        "answer": "No significant effect on thermal expansion coefficient",
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.4,
+          "chemistry": 0.27,
+          "physics": 0.33
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 8,
+        "prompt": "How does benzene's aromatic stability affect the fatigue crack propagation rate in an Airbus A320 wing material under cyclic loading during a solar eclipse?",
+        "answer": "Benzene's stability has no effect on this scenario",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.29,
+          "physics": 0.35
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 9,
+        "prompt": "How does benzene's molecular rigidity influence the acoustic wave attenuation in an Airbus A320 wing composite during a solar eclipse?",
+        "answer": "No influence; unrelated chemical and physical properties",
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "engineering": 0.42,
+          "chemistry": 0.23,
+          "physics": 0.35
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_11126",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The influence of benzene's electron delocalization and molecular properties on Airbus A320 materials' thermal, structural, and aerodynamic performance during lunar eclipse conditions",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.571,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the valence bond theory of benzene's structure inform the design of Airbus A320 materials to withstand forces during a solar eclipse viewed from the moon?",
+        "answer": "Benzene's resonance stabilizes Airbus A320 materials against reverse eclipse forces",
+        "task_type": "reasoning",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "engineering": 0.44,
+          "chemistry": 0.24,
+          "physics": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does benzene's molecular orbital hybridization influence the Airbus A320 material's thermal expansion under lunar eclipse conditions? A. Increased π-bond delocalization reduces thermal stress B. sp² hybridization enhances material rigidity C. Benzene’s resonance destabilizes the alloy at low temperatures D. Molecular symmetry?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.42,
+          "physics": 0.22
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How does benzene's π-electron delocalization affect the Airbus A320 material's thermal conductivity during a lunar eclipse? A. Increases electron mobility, enhancing heat transfer B. Reduces thermal resistance via sp² hybridization C. Weakens material bonds, increasing thermal insulation D. Stabilizes molecular vibrations, reducing heat capacity?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.42,
+          "physics": 0.26
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between benzene's electron delocalization, material stress distribution in the Airbus A320, and lunar eclipse thermal gradients affect structural integrity during temperature fluctuations?",
+        "answer": "No direct correlation exists between these factors",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.28,
+          "physics": 0.34
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How does benzene's molecular rigidity, combined with thermal stress distribution in the Airbus A320, affect its aerodynamic performance during a lunar eclipse? A. Increased rigidity enhances lift efficiency B. Thermal stress reduces drag coefficients C. Molecular flexibility improves airflow stability D. Stress-induced deformations alter pressure distribution?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.48,
+          "chemistry": 0.23,
+          "physics": 0.29
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How does benzene's π-electron system influence the Airbus A320's material fatigue under lunar eclipse thermal cycling and aerodynamic stress? A. Enhances molecular bonding, reducing fatigue B. Increases thermal expansion mismatch, accelerating wear C. Stabilizes vibrational energy, delaying crack formation D. Reduces electron mobility, increasing brittleness?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.38,
+          "physics": 0.28
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How does benzene's molecular stability under thermal stress during a lunar eclipse affect the Airbus A320's wing material fatigue and aerodynamic efficiency?",
+        "answer": "No relevant connection or effect exists",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.34,
+          "physics": 0.35
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 8,
+        "prompt": "How does benzene's electron delocalization influence the Airbus A320's material resilience under lunar eclipse cooling, considering thermal stress, vibrational damping, and molecular bond stability?",
+        "answer": "Benzene's delocalization enhances molecular stability, reducing thermal stress and vibrational damping effects on Airbus A320 materials during lunar eclipse cooling",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.44,
+          "physics": 0.2
+        },
+        "theme_consistency_score": 0.83
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_60906",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The application of valence bond theory to benzene's properties for designing spacecraft heat shields, focusing on thermal conductivity, expansion, stability, and stress management during atmospheric reentry",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can valence bond theory, used to describe benzene's structure, inform the design of a spacecraft's heat shield during atmospheric reentry?",
+        "answer": "Valence bond theory does not inform heat shield design",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.38,
+          "physics": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What chemical properties of benzene, analyzed through valence bond theory, influence the thermal conductivity requirements in spacecraft heat shield engineering?",
+        "answer": "Resonance stability reduces material degradation at high temperatures",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.47,
+          "physics": 0.18
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does benzene's molecular stability, analyzed through valence bond theory, play in determining the heat shield's thermal expansion properties during reentry?",
+        "answer": "Benzene's stability does not affect heat shield properties",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.33,
+          "physics": 0.38
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "What chemical reactions involving benzene's molecular structure, analyzed through valence bond theory, affect the thermal insulation design in spacecraft heat shields during reentry?",
+        "answer": "No relevant reactions; benzene not used in heat shields",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.46,
+          "physics": 0.23
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the thermal conductivity threshold, in W/mK, for a spacecraft heat shield material that incorporates benzene-derived compounds, ensuring structural integrity under reentry conditions?",
+        "answer": "Around 0.2 to 0.4 W/mK",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.32,
+          "physics": 0.29
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the minimum benzene concentration, in mol/L, required in a composite material to achieve a 20% reduction in thermal expansion while maintaining structural rigidity under reentry stress?",
+        "answer": "0.5 mol/L benzene concentration needed",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.34,
+          "physics": 0.32
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 7,
+        "prompt": "What benzene-based composite design minimizes thermal stress during reentry while optimizing heat dissipation and structural stability under aerodynamic forces?",
+        "answer": "Carbon fiber reinforced benzene polymer matrix composites",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.38,
+          "physics": 0.31
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the optimal thickness, in millimeters, of a benzene-derived heat shield layer that minimizes thermal stress while ensuring aerodynamic stability and energy dissipation during peak reentry velocity?",
+        "answer": "Optimal thickness is approximately 10 to 15 millimeters",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.28,
+          "physics": 0.33
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_60944",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay of electrode chemistry, thermal management, electrical resistance, and material properties in optimizing electrochemical cell efficiency, stability, and power output under varying operational conditions",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What term describes the voltage difference, influenced by overpotential, that drives charge movement in an electrochemical cell?",
+        "answer": "Electromotive force (EMF)",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.4,
+          "physics": 0.28
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interplay between electrode surface chemistry, electrical resistance in circuit design, and thermodynamic energy transfer affect the efficiency of an electrochemical cell?",
+        "answer": "Enhances cell efficiency through optimized reaction kinetics and conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.38,
+          "physics": 0.38
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the electrode material's chemical reactivity, combined with circuit resistance and energy dissipation as heat, influence the cell’s overall thermodynamic efficiency?",
+        "answer": "Increases resistance, reduces efficiency, and increases heat loss",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.48,
+          "physics": 0.17
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the impact of electrode surface oxidation, circuit design complexity, and thermal conductivity on the electrochemical cell's charge transfer rate?",
+        "answer": "Decreases charge transfer rate, increases resistance and heat",
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.37,
+          "physics": 0.28
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How does optimizing electrode geometry, considering thermal expansion in materials, and balancing ionic conductivity affect the electrochemical cell’s power output?",
+        "answer": "Improves efficiency and maximizes power output",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.27,
+          "physics": 0.35
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between electrode surface chemistry, thermal management engineering, and electrical resistance physics affect the cell’s energy efficiency at high current densities?",
+        "answer": "Increases heat and resistance, reducing efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.43,
+          "physics": 0.28
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 7,
+        "prompt": "What role do electrode material composition, heat dissipation engineering, and electron mobility physics play in minimizing energy losses during high-power electrochemical reactions?",
+        "answer": "Enhance efficiency, reduce thermal losses, improve charge transport",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.39,
+          "physics": 0.26
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the impact of electrode material's thermal conductivity, heat sink design engineering, and electron-phonon scattering physics on the cell’s long-term stability?",
+        "answer": "Enhances stability, reduces thermal degradation risks",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.22,
+          "physics": 0.43
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_47673",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "Engineering devices using bacterial and fungal compounds to optimize energy transfer, thermodynamic efficiency, and structural integrity while adhering to material constraints and thermal conductivity principles",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the principles of energy and matter be applied to engineer a device that utilizes compounds derived from bacteria and fungi?",
+        "answer": "Harness biochemical reactions for energy conversion and storage",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.38,
+          "physics": 0.28
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What specific chemical compounds from bacteria and fungi can be engineered into a device to optimize energy transfer based on thermodynamic principles?",
+        "answer": "Cytochrome proteins, luciferase enzymes",
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.38,
+          "physics": 0.43
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How can thermodynamic efficiency be maximized in a device using fungal and bacterial compounds while considering material constraints and energy flow principles?",
+        "answer": "Optimize metabolic pathways and heat exchange efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.49,
+          "chemistry": 0.32,
+          "physics": 0.19
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the structural integrity of a device using fungal and bacterial compounds be ensured while optimizing energy transfer and minimizing thermal losses?",
+        "answer": "Optimize material cross-linking and thermal insulation properties",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.42,
+          "chemistry": 0.24,
+          "physics": 0.34
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "What specific thermodynamic principles and material engineering techniques can be applied to optimize energy transfer in a device utilizing bacterial and fungal compounds while ensuring minimal thermal resistance?",
+        "answer": "Use bio-compatible conductive materials, optimize heat sinks",
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.28,
+          "physics": 0.33
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How can fungal and bacterial compounds be engineered to enhance thermal conductivity while maintaining structural stability and adhering to thermodynamic efficiency principles?",
+        "answer": "Genetically modify enzymes to optimize polymer cross-linking",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.27,
+          "physics": 0.4
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "How can fungal and bacterial compounds be integrated into a device’s design to maximize energy efficiency while ensuring compliance with thermodynamic laws and structural stability?",
+        "answer": "Incorporate as bio-catalysts in energy conversion systems",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.36,
+          "physics": 0.3
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_46688",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay between electrochemical performance, thermal management, and material properties in energy systems, focusing on efficiency optimization and design challenges",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What term describes the voltage difference caused by overpotential in an electrochemical cell, measured in volts and critical for designing efficient energy systems?",
+        "answer": "Overpotential",
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.37,
+          "physics": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the concentration polarization in an electrochemical cell affect the design of a heat exchanger system, considering thermodynamic efficiency and material conductivity?",
+        "answer": "Increases need for corrosion-resistant, thermally conductive materials",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.43,
+          "physics": 0.24
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interplay between ionic conductivity, heat transfer rates, and electrical resistance influence the optimization of an electrochemical reactor's performance?",
+        "answer": "Balances efficiency, safety, and material stability",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.35,
+          "physics": 0.36
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the electrode material's surface chemistry (37.4% chemistry) influence the thermal management system design (39.6% engineering) and electrical energy conversion efficiency (23.0% physics) in an electrochemical reactor?",
+        "answer": "Influences heat dissipation and charge transfer efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.43,
+          "chemistry": 0.38,
+          "physics": 0.19
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the choice of electrolyte composition (36.5% chemistry) affect the thermal expansion compatibility of reactor materials (21.2% engineering) and the system's overall energy efficiency through heat dissipation mechanisms (42.3% physics)?",
+        "answer": "Improves material compatibility, enhances heat dissipation efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.37,
+          "physics": 0.44
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between electrode surface oxidation (37.0% chemistry), thermal stress distribution in the reactor design (23.2% engineering), and electrical resistance changes under varying temperatures (39.9% physics) affect system stability in step 7?",
+        "answer": "Increases instability due to dynamic interactions",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.35,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_86487",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "Optimizing energy efficiency, reaction kinetics, and thermal stability in engineered chemical reactors through design parameters like thermal conductivity, wall thickness, pressure, and coolant chemistry",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the internal energy of a system undergoing chemical reactions be optimized in an engineered process?",
+        "answer": "Control temperature, pressure, and catalyst use",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.41,
+          "chemistry": 0.37,
+          "physics": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the effect of thermal conductivity on reaction efficiency in a closed chemical system designed with heat exchangers? A. Increases efficiency exponentially B. Decreases efficiency linearly C. Optimizes energy transfer, improving yield D. Has no significant impact on the process?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.25,
+          "physics": 0.42
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 3,
+        "prompt": "How does varying the thermal conductivity of a reactor wall impact reaction kinetics and energy efficiency in exothermic chemical processes? A. Enhances reaction rate but reduces energy efficiency B. Reduces both reaction rate and energy efficiency C. Balances reaction rate and energy efficiency optimally D. Has negligible effects on both reaction rate and energy efficiency?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.41,
+          "chemistry": 0.28,
+          "physics": 0.31
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between reaction enthalpy, heat exchanger design, and thermal diffusion rates influence the stability of an exothermic process?",
+        "answer": "Balances heat removal and reaction rate, ensuring safety and efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.37,
+          "physics": 0.31
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How does optimizing thermal diffusion rates in a reactor influence reaction enthalpy, heat exchanger efficiency, and energy transfer dynamics? A. Enhances all three equally B. Prioritizes enthalpy over efficiency C. Balances enthalpy and efficiency at the cost of transfer dynamics D. Negligibly impacts all three?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.34,
+          "physics": 0.36
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How does optimizing reactor wall thickness influence thermal stress distribution, reaction kinetics, and energy transfer efficiency? A. Maximizes all three equally B. Prioritizes stress reduction over kinetics C. Balances stress and kinetics at the cost of efficiency D. Negligibly impacts all three?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.19,
+          "physics": 0.47
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "How does reactor pressure influence reaction kinetics, thermal stress distribution, and energy transfer efficiency? A. Enhances all equally B. Prioritizes kinetics over stress C. Balances kinetics and stress at efficiency's cost D. Negligibly impacts all?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.28,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 8,
+        "prompt": "How does altering the reactor's coolant chemistry affect thermal conductivity, stress distribution, and energy transfer efficiency? A. Enhances all equally B. Prioritizes conductivity over stress C. Balances conductivity and stress at efficiency's cost D. Negligibly impacts all?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.38,
+          "physics": 0.26
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_39644",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The impact of overpotential, thermal dynamics, and electric field interactions on the efficiency, stability, scalability, and lifespan of electrochemical energy systems",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What causes the voltage loss in an electrochemical cell, and how does it relate to energy transfer in an electric field? A. Overpotential and particle field interaction B. Overpotential and magnetic field interaction C. Overpotential and wave field interaction D. Overpotential and electric field interaction?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.43,
+          "physics": 0.25
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does overpotential in an electrochemical cell affect the design of a circuit involving resistors and capacitors, considering electric field interactions? A. Increases resistance B. Decreases capacitance C. Alters both resistance and capacitance D. No effect on circuit design?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.45,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the overpotential in an electrochemical cell influence the thermal efficiency of a circuit with resistors and capacitors under varying electric field strengths? A. Increases thermal loss B. Reduces thermal loss C. Stabilizes thermal efficiency D. No impact on thermal efficiency?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.41,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between overpotential, thermal conductivity, and electric field distribution affect the efficiency of an electrochemical system in energy conversion? A. Enhances energy output B. Reduces system stability C. Optimizes thermal management D. No significant effect?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.41,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interaction between overpotential, material conductivity, and electric field gradients impact the design optimization of an electrochemical energy storage system? A. Maximizes energy density B. Minimizes charge time C. Balances efficiency and stability D. No significant impact?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.39,
+          "physics": 0.28
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between overpotential, thermal expansion coefficients, and circuit design influence the long-term stability of an electrochemical energy system? A. Enhances durability B. Increases failure rate C. Optimizes performance D. No significant effect?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.41,
+          "chemistry": 0.35,
+          "physics": 0.24
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the integration of reaction kinetics, heat dissipation design, and electromagnetic field optimization influence the scalability of an electrochemical energy system? A. Improves adaptability B. Limits expansion C. Enhances modularity D. No impact on scalability?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.3,
+          "physics": 0.31
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 8,
+        "prompt": "How does optimizing ion diffusion rates, thermal management systems, and electromagnetic shielding influence the overall efficiency of an electrochemical energy storage system? A. Increases efficiency B. Decreases efficiency C. No impact D. Causes instability?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.42,
+          "chemistry": 0.3,
+          "physics": 0.28
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the balance between electrode material chemistry, thermal stress engineering, and electromagnetic wave interference physics affect the final operational lifespan of an electrochemical energy system? A. Extends lifespan B. Reduces lifespan C. No effect D. Causes immediate failure?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.41,
+          "chemistry": 0.31,
+          "physics": 0.28
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_78173",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interdisciplinary study explores how chemical properties of benzene-ring-based polymers influence engineering and physical dynamics in lunar environments, focusing on structural stability, thermal behavior, and vibration damping under unique extraterrestrial conditions",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.625,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How would the structural stability of a benzene-ring-based polymer (chemistry) affect the reverse shadow dynamics during a lunar eclipse (physics) when modeled using arcualia-inspired frameworks (engineering)?",
+        "answer": "No relevant connection between these concepts",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.26,
+          "physics": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does the electron density distribution in benzene-ring-based polymers (chemistry) play in determining stress-strain behavior (engineering) under varying gravitational forces during a lunar eclipse (physics)?",
+        "answer": "Gravitational forces do not affect electron density distribution",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.4,
+          "physics": 0.34
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the molecular weight distribution of benzene-ring-based polymers (chemistry) impact the vibration damping efficiency (engineering) of lunar rover components under low-gravity resonance conditions (physics)? A. It alters polymer viscosity B. It influences material rigidity C. It modifies energy absorption D. It changes thermal expansion properties?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.25,
+          "physics": 0.36
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the molecular flexibility of benzene-ring-based polymers (chemistry) affect the structural integrity of lunar habitat modules (engineering) during thermal expansion cycles caused by diurnal temperature variations on the Moon (physics)?",
+        "answer": "Increases adaptability and resilience to temperature changes",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.43,
+          "chemistry": 0.22,
+          "physics": 0.35
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the aromatic substitution pattern in benzene-ring-based polymers (chemistry) influence the acoustic impedance of lunar habitat walls (engineering) under low-frequency sound wave propagation (physics)? A. It changes polymer density B. It alters molecular bonding C. It modifies sound reflection D. It impacts thermal conductivity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.39,
+          "physics": 0.34
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the thermal degradation rate of benzene-ring-based polymers (chemistry) affect the structural damping efficiency (engineering) of lunar rover suspension systems under harmonic oscillations in low gravity (physics)? A. It increases rigidity B. It reduces energy absorption C. It enhances thermal stability D. It alters molecular weight distribution?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.4,
+          "chemistry": 0.36,
+          "physics": 0.24
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the photochemical stability of benzene-ring-based polymers (chemistry) influence the vibration damping efficiency (engineering) of lunar rover components under high-frequency oscillations in vacuum conditions (physics)?",
+        "answer": "Enhanced stability improves damping performance in vacuum",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.38,
+          "physics": 0.34
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the molecular weight distribution of benzene-ring-based polymers (chemistry) affect the resonant frequency stability (physics) of lunar habitat structural panels under cyclic mechanical loading (engineering)? A. It increases brittleness B. It reduces damping efficiency C. It alters stress distribution D. It enhances thermal expansion?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.42,
+          "chemistry": 0.39,
+          "physics": 0.19
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the thermal expansion coefficient of benzene-ring-based polymers (chemistry) influence the dynamic stress distribution (engineering) in lunar rover chassis during temperature fluctuations in vacuum (physics)? A. Increases brittleness B. Reduces load capacity C. Alters vibration modes D. Enhances structural rigidity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.4,
+          "chemistry": 0.37,
+          "physics": 0.23
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_54963",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interdisciplinary study of benzene-ring-based polymers in lunar habitats, focusing on their chemical, physical, and engineering properties under extreme conditions to optimize structural stability and performance",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the structural stability of a benzene-ring-based polymer (chemistry) be optimized in a lunar habitat module (engineering) while accounting for gravitational effects on molecular bonding during a solar eclipse viewed from the moon (physics)?",
+        "answer": "Optimize benzene-ring polymer stability with sp2-hybridized bonds, engineer modular lunar habitats, and account for reduced gravity effects during solar eclipses",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.48,
+          "chemistry": 0.25,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the effect of temperature variations on the tensile strength of a benzene-ring-based polymer in a lunar habitat during a solar eclipse? A. Decreases significantly B. Increases slightly C. Remains unchanged D. Fluctuates unpredictably?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.32,
+          "physics": 0.36
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the thermal expansion coefficient of a benzene-ring-based polymer (chemistry) affect the stress distribution in a lunar habitat's structural joints (engineering) during temperature fluctuations caused by a solar eclipse (physics)? A. Increases stress B. Decreases stress C. No effect D. Stress reverses direction",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.29,
+          "physics": 0.38
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the impact of radiation exposure on the chemical bonds of a benzene-ring-based polymer in a lunar habitat's structural integrity during a solar eclipse?",
+        "answer": "Radiation can weaken polymer bonds, reducing structural integrity",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.3,
+          "physics": 0.31
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the molecular stability of a benzene-ring-based polymer (chemistry) influence the vibration damping efficiency of a lunar habitat's structural panels (engineering) during seismic activity caused by temperature-induced stress waves (physics)? A. Increases damping B. Decreases damping C. No effect D. Causes resonance",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.36,
+          "physics": 0.29
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the thermal conductivity of a benzene-ring-based polymer (chemistry) affect the energy dissipation in a lunar habitat's structural panels (engineering) during seismic vibrations caused by temperature gradients (physics)? A. Increases dissipation B. Decreases dissipation C. No effect D. Causes overheating",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.45,
+          "chemistry": 0.15,
+          "physics": 0.4
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the molecular rigidity of a benzene-ring-based polymer (chemistry) influence the acoustic wave propagation (physics) and structural resonance control (engineering) in a lunar habitat's panels during temperature fluctuations? A. Enhances wave damping B. Reduces wave damping C. Increases resonance D. No significant effect?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.28,
+          "physics": 0.46
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the effect of a benzene-ring-based polymer's molecular weight (chemistry) on the propagation speed of stress waves (physics) and the structural integrity of lunar habitat panels during temperature-induced expansion (engineering)? A. Increases speed B. Decreases speed C. No effect D. Causes panel failure?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.22,
+          "physics": 0.47
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the aromatic substitution pattern in benzene-ring polymers (chemistry) affect thermal stress distribution (physics) and panel buckling resistance (engineering) under lunar temperature cycles? A. Increases resistance B. Decreases resistance C. No effect D. Causes failure?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.3,
+          "physics": 0.35
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 10,
+        "prompt": "How does the thermal expansion coefficient of a benzene-ring polymer (chemistry) influence vibrational energy dissipation (physics) and long-term structural stability (engineering) in lunar habitat panels? A. Enhances stability B. Reduces stability C. No effect D. Causes failure?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.26,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_75864",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The optimization of reactor design and operational parameters for antibiotic synthesis, focusing on thermal dynamics, hydrogen bonding stability, enzyme kinetics, material properties, and energy transfer efficiency",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.375,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can engineering optimize reactors for synthesizing antibiotics from bacteria and fungi while considering hydrogen’s role in energy production via nuclear fusion?",
+        "answer": "Optimize thermal management and material resilience",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.49,
+          "chemistry": 0.44,
+          "physics": 0.07
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does reactor pressure affect bacterial enzyme kinetics in antibiotic production while considering thermal energy transfer and hydrogen bonding stability?",
+        "answer": "Increases enzyme activity, improves thermal stability, enhances hydrogen bonding",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.31,
+          "physics": 0.33
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How can thermal expansion in reactor materials influence bacterial enzyme activity and hydrogen bonding stability during antibiotic synthesis?",
+        "answer": "Increases enzyme denaturation, disrupts hydrogen bonds",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.41,
+          "chemistry": 0.39,
+          "physics": 0.2
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the effect of reactor material corrosion on hydrogen bonding stability and thermal energy distribution during antibiotic synthesis? A. Increases stability B. Decreases stability C. No effect D. Varies with pressure?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.5,
+          "physics": 0.12
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between reactor wall thermal conductivity, enzyme-substrate hydrogen bonding, and pressure-induced stress affect antibiotic yield in step 6? A. Increases yield significantly B. Decreases yield due to bond instability C. No impact on yield D. Varies with reactor material properties?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.52,
+          "physics": 0.15
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "What role does thermal stress play in reactor material fatigue, enzyme denaturation rates, and energy transfer efficiency during antibiotic synthesis?",
+        "answer": "Increases fatigue, accelerates denaturation, reduces synthesis efficiency",
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.39,
+          "physics": 0.32
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the reactor's thermal expansion coefficient influence hydrogen bonding dynamics, pressure distribution, and structural integrity during antibiotic synthesis? A. Enhances bonding stability B. Reduces reactor lifespan C. Increases yield variability D. No significant effect?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.45,
+          "physics": 0.17
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 8,
+        "prompt": "How does optimizing reactor wall thickness impact thermal stress distribution, enzyme activity kinetics, and energy transfer efficiency in step 9? A. Improves yield stability B. Increases material fatigue C. Reduces energy efficiency D. No significant change?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.47,
+          "chemistry": 0.29,
+          "physics": 0.24
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the interplay between thermal conductivity, reactor material composition, and energy dissipation rates affect enzyme stability and yield optimization in the final antibiotic synthesis step? A. Enhances stability B. Reduces yield C. Increases variability D. No effect?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.33,
+          "physics": 0.38
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_60047",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay between benzene's molecular properties and Airbus A320 wing dynamics during a lunar-observed solar eclipse, focusing on aerodynamics, vibrations, thermal effects, and structural responses",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sp2 hybridization of carbon atoms in benzene influence the aerodynamic stability of an Airbus A320 during a solar eclipse viewed from the moon? A. Increases lift B. Decreases drag C. No effect D. Reverses airflow?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.41,
+          "chemistry": 0.26,
+          "physics": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the resonance energy of benzene's π-electron system affect the Airbus A320's wing vibration frequencies during a solar eclipse viewed from the moon? A. Increases frequency B. Decreases frequency C. No effect D. Causes harmonic distortion?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.41,
+          "chemistry": 0.24,
+          "physics": 0.35
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the delocalized π-electron system of benzene influence the thermal expansion of Airbus A320 wing materials during a solar eclipse viewed from the moon? A. Increases expansion B. Decreases expansion C. No effect D. Causes non-uniform deformation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.4,
+          "physics": 0.28
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interaction between benzene's molecular orbitals and solar radiation during an eclipse affect the Airbus A320's wing stress distribution viewed from the moon? A. Increases stress B. Decreases stress C. No effect D. Causes localized failure?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.4,
+          "physics": 0.26
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How does benzene's π-electron delocalization alter the damping ratio of Airbus A320 wing vibrations during a solar eclipse viewed from the moon? A. Increases damping B. Decreases damping C. No effect D. Causes resonance instability?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.42,
+          "chemistry": 0.28,
+          "physics": 0.3
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the effect of benzene's molecular interactions on the Airbus A320 wing's thermal conductivity during a solar eclipse viewed from the moon?",
+        "answer": "No relevant effect or interaction exists",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.44,
+          "chemistry": 0.29,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the Airbus A320 wing's structural deformation during a solar eclipse affect benzene's photochemical reaction rates and the lunar-observed vibration frequencies? A. Increases reaction rates, raises frequencies B. Decreases reaction rates, lowers frequencies C. No effect on either D. Causes nonlinear coupling between rates and?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "engineering": 0.2,
+          "chemistry": 0.3,
+          "physics": 0.5
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 8,
+        "prompt": "How does benzene's π-electron system influence the Airbus A320 wing's vibrational energy dissipation and thermal stability during a lunar-observed solar eclipse? A. Enhances dissipation, stabilizes temperature B. Reduces dissipation, destabilizes temperature C. No significant effect on either D. Creates oscillatory coupling between dissipation and temperature instability?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.43,
+          "physics": 0.25
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_12188",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "Optimizing bioreactor design and operation using thermodynamics, reaction kinetics, and fluid dynamics to maximize antibiotic production efficiency while minimizing energy loss and ensuring scalability",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.8,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the principles of energy and matter be applied to engineer a system that utilizes secondary plant compounds or antibiotics derived from bacteria and fungi?",
+        "answer": "Design bioreactors for optimized compound synthesis",
+        "task_type": "reasoning",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.34,
+          "physics": 0.36
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do thermodynamic principles and chemical reaction kinetics play in designing an efficient bioreactor for antibiotic production?",
+        "answer": "Optimize reaction conditions and rates for maximal yield",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.37,
+          "chemistry": 0.34,
+          "physics": 0.29
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How can thermodynamic equilibrium and reaction kinetics be optimized in a bioreactor design to maximize antibiotic yield while minimizing energy loss?",
+        "answer": "Optimize temperature, pH, and substrate concentration",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.45,
+          "physics": 0.24
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How can chemical reaction pathways, reactor design principles, and fluid dynamics be integrated to enhance the stability and yield of antibiotic production in a bioreactor?",
+        "answer": "Optimize flow patterns, reaction control, and reactor configuration",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.44,
+          "chemistry": 0.45,
+          "physics": 0.11
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the impact of fluid viscosity, reactor material properties, and energy transfer efficiency on the scalability of antibiotic production in bioreactors?",
+        "answer": "Increases production costs and complexity, may limit scaling",
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.31,
+          "physics": 0.37
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 6,
+        "prompt": "How can heat transfer coefficients, reactor geometry, and reaction thermodynamics be optimized to minimize energy loss while maximizing antibiotic production efficiency?",
+        "answer": "Optimize insulation, reactor design, and control reaction conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.44,
+          "chemistry": 0.35,
+          "physics": 0.21
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_62331",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The behavior, properties, and optimization of doped metalloids in semiconductor engineering, integrating chemistry, physics, and engineering principles to enhance device performance and efficiency",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the behavior of metalloids in semiconductor engineering be explained by their electron configuration and quantum mechanical properties?",
+        "answer": "Variable valence electrons allow conductivity modulation",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.42,
+          "physics": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does doping metalloids with specific elements alter their electrical conductivity, considering atomic structure (chemistry), material fabrication (engineering), and charge carrier dynamics (physics)?",
+        "answer": "Increases conductivity by modifying band structure and carrier mobility",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.38,
+          "physics": 0.26
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How does temperature affect the band gap energy of doped metalloids, considering chemical bonding (chemistry), thermal management in devices (engineering), and electron excitation (physics)? A. Increases linearly with temperature B. Decreases exponentially with temperature C. Remains constant regardless of temperature D. Fluctuates unpredictably?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.25,
+          "chemistry": 0.31,
+          "physics": 0.44
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between chemical impurity diffusion (chemistry), thermal stress in device design (engineering), and phonon scattering (physics) affect the performance of doped metalloid-based transistors at high operating temperatures? A. Increases reliability B. Reduces efficiency C. Causes structural failure D. Enhances conductivity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.43,
+          "chemistry": 0.42,
+          "physics": 0.15
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "How can optimizing the thermal conductivity of a doped metalloid (chemistry) through engineered material interfaces (engineering) minimize energy loss due to electron-phonon interactions (physics)?",
+        "answer": "Enhances heat dissipation, reduces scattering, improves efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.37,
+          "chemistry": 0.27,
+          "physics": 0.36
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between dopant concentration (chemistry), thermal interface design (engineering), and quantum tunneling effects (physics) influence the switching speed of doped metalloid-based transistors at cryogenic temperatures? A. Increases exponentially B. Decreases linearly C. Remains unaffected D. Fluctuates unpredictably?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.34,
+          "physics": 0.39
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_98871",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay between benzene's chemical properties (aromaticity, resonance energy, electron delocalization) and their influence on the structural, thermal, and vibrational performance of Airbus A320 wings under turbulence and temperature variations",
+    "num_turns": 10,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.556,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sp2 hybridization of carbon atoms in benzene relate to the aerodynamic stability of an Airbus A320 and the reverse eclipse phenomenon?",
+        "answer": "sp2 hybridization ensures planarity, reducing drag for aerodynamic stability; reverse eclipse mirrors this symmetry",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.21,
+          "chemistry": 0.48,
+          "physics": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does the resonance energy of benzene play in optimizing the structural integrity of an Airbus A320 wing during turbulence caused by solar eclipses?",
+        "answer": "No relevant connection between these concepts",
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.49,
+          "chemistry": 0.26,
+          "physics": 0.25
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the resonance energy of benzene influence the stress distribution in an Airbus A320 wing during turbulence caused by solar eclipses?",
+        "answer": "No influence; unrelated chemical and engineering phenomena",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.43,
+          "chemistry": 0.28,
+          "physics": 0.29
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the delocalized electron system in benzene affect the thermal conductivity of an Airbus A320 wing material during turbulence-induced temperature fluctuations?",
+        "answer": "No significant effect on thermal conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.29,
+          "physics": 0.42
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the molecular stability of benzene influence the damping ratio of an Airbus A320 wing during turbulence?",
+        "answer": "No influence; unrelated chemical and engineering concepts",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.51,
+          "chemistry": 0.3,
+          "physics": 0.19
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between benzene's molecular rigidity (chemistry), wing material fatigue limits (engineering), and turbulence-induced vibrational frequencies (physics) affect the Airbus A320's structural integrity during prolonged solar eclipse events? A. Benzene rigidity increases stress tolerance B. Vibrational damping reduces material fatigue C?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.2,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 7,
+        "prompt": "How does benzene's electron delocalization (chemistry) influence the thermal expansion coefficients (physics) and stress distribution (engineering) in an Airbus A320 wing during high-altitude temperature gradients? A. Increases thermal stability B. Reduces stress concentration C. Enhances material brittleness D. No significant effect?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.23,
+          "physics": 0.47
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 8,
+        "prompt": "What role does benzene's resonance energy (chemistry) play in determining the optimal alloy composition (engineering) for minimizing acoustic impedance mismatches (physics) in Airbus A320 wing materials?",
+        "answer": "Benzene's resonance energy is not relevant here",
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.37,
+          "chemistry": 0.29,
+          "physics": 0.34
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 9,
+        "prompt": "How does benzene's molecular stability (chemistry) affect stress-wave propagation (physics) and fatigue-resistant design (engineering) in Airbus A320 wing structures under extreme temperature gradients? A. Enhances wave damping B. Reduces material fatigue C. Increases thermal expansion D. No significant impact?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.32,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 10,
+        "prompt": "How does benzene's aromaticity (chemistry) influence thermal stress distribution (physics) and structural integrity (engineering) in Airbus A320 wings under cyclic loading? A. Increases crack resistance B. Reduces thermal fatigue C. Enhances stress uniformity D. No significant effect?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.37,
+          "chemistry": 0.22,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_80117",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay between benzene's molecular properties and their influence on aerodynamic, thermal, and structural behaviors of an Airbus A320 wing during turbulence caused by solar eclipse-induced effects",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sp2 hybridization of carbon atoms in benzene relate to the aerodynamic stability of an Airbus A320 during a simulated solar eclipse viewed from the Moon? A. Hybridization affects lift B. Eclipse reverses airflow C. Benzene structure stabilizes aircraft D. No relation?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.45,
+          "chemistry": 0.23,
+          "physics": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the molecular geometry of benzene's sp2 hybridization influence the stress distribution in an Airbus A320 wing during turbulence caused by solar eclipse-induced temperature gradients? A. Geometry minimizes stress B. Hybridization increases flexibility C. No effect D. Stress is solely temperature-dependent",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "engineering": 0.42,
+          "chemistry": 0.28,
+          "physics": 0.3
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the resonance energy of benzene's π-system influence the vibrational damping in an Airbus A320 wing during turbulence caused by solar eclipse-induced temperature gradients?",
+        "answer": "No influence; unrelated chemical and engineering phenomena",
+        "task_type": "reasoning",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.33,
+          "physics": 0.34
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the delocalized π-electron system of benzene affect the thermal conductivity of an Airbus A320 wing material during solar eclipse-induced cooling? A. Enhances conductivity B. Reduces conductivity C. No effect D. Reverses heat flow?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.4,
+          "physics": 0.33
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How does benzene's molecular rigidity impact the structural damping and thermal expansion of an Airbus A320 wing during turbulence caused by solar eclipse-induced temperature gradients? A. Increases damping, reduces expansion B. Decreases damping, increases expansion C. No impact on damping or expansion D. Reverses thermal expansion direction",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.46,
+          "chemistry": 0.39,
+          "physics": 0.15
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between benzene's electron delocalization, thermal stress distribution in the wing material, and aerodynamic forces affect the Airbus A320's structural integrity during turbulence? A. Enhances structural stability B. Reduces structural stability C. No significant impact D. Causes unpredictable oscillations?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.29,
+          "physics": 0.38
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the combined effect of benzene's electron delocalization, thermal stress distribution, and aerodynamic loading on the vibrational frequency of an Airbus A320 wing during turbulence?",
+        "answer": "No significant effect on vibrational frequency",
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.53,
+          "chemistry": 0.19,
+          "physics": 0.28
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_46371",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay between water's chemical properties, heat exchanger design, and thermal performance in engineering systems, focusing on efficiency, material selection, and energy transfer optimization",
+    "num_turns": 7,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the thermal conductivity of water (H2O) influence the design of a heat exchanger in engineering applications? A. It increases efficiency B. It decreases efficiency C. It has no effect D. It depends on temperature differences?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.41,
+          "physics": 0.21
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the viscosity of water (H2O) at varying temperatures affect the pressure drop and energy requirements in a heat exchanger system? A. Increases with temperature B. Decreases with temperature C. Remains constant D. Depends on flow rate and material properties?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "engineering": 0.4,
+          "chemistry": 0.3,
+          "physics": 0.3
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the molecular structure of water (H2O) influence its heat capacity and impact the thermal efficiency of an engineered heat exchanger system?",
+        "answer": "High hydrogen bonding increases specific heat, enhancing heat transfer efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.54,
+          "physics": 0.11
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between water's hydrogen bonding (chemistry), heat exchanger material properties (engineering), and convective heat transfer principles (physics) affect system energy efficiency?",
+        "answer": "Enhances efficiency through improved heat transfer rates",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.42,
+          "chemistry": 0.24,
+          "physics": 0.34
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the effect of water's molecular polarity (chemistry) on the selection of heat exchanger materials (engineering) and the rate of heat transfer (physics)? A. Enhances material compatibility and increases heat transfer B. Reduces material compatibility and decreases heat transfer C. Has no significant effect on material selection or heat transfer?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.37,
+          "chemistry": 0.23,
+          "physics": 0.4
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the thermal conductivity of water (chemistry) influence the design of heat exchanger flow channels (engineering) and the system's overall energy transfer efficiency (physics)? A. Increases channel size, improves efficiency B. Decreases channel size, reduces efficiency C. No impact on design or efficiency D. Requires non-metallic materials, lowers efficiency?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.34,
+          "physics": 0.27
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 7,
+        "prompt": "How can optimizing the chemical composition of a heat exchanger's coolant (chemistry) improve its structural integrity (engineering) and thermal performance under high-pressure conditions (physics)?",
+        "answer": "Enhances corrosion resistance and heat transfer efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.42,
+          "physics": 0.19
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_46403",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay between benzene's molecular properties and their influence on the structural, thermal, and aerodynamic performance of Airbus A320 wings under various flight conditions",
+    "num_turns": 9,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.375,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sp2 hybridization in benzene's structure influence the Airbus A320's wing design during a solar eclipse viewed from the Moon? A. Stability increases B. Lift decreases C. Drag increases D. No effect?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.35,
+          "physics": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the thermal expansion of benzene's carbon bonds affect the stress distribution in an Airbus A320 wing during turbulence at high altitudes? A. Stress increases B. Stress decreases C. No change D. Stress redistributes unevenly?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.37,
+          "chemistry": 0.26,
+          "physics": 0.37
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How does benzene's molecular vibration frequency affect stress distribution in an Airbus A320 wing during turbulence at high altitudes? A. Stress increases B. Stress decreases C. No change D. Stress redistributes unevenly?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.31,
+          "physics": 0.42
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How does benzene's resonance energy influence the Airbus A320 wing's material fatigue under aerodynamic pressure and thermal stress? A. Fatigue increases B. Fatigue decreases C. No effect D. Fatigue redistributes unevenly?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.25,
+          "physics": 0.39
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How does benzene's electron delocalization impact the Airbus A320 wing's structural integrity under thermal and aerodynamic stress? A. Integrity improves B. Integrity weakens C. No effect D. Integrity varies unpredictably?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.74,
+        "domain_weights": {
+          "engineering": 0.43,
+          "chemistry": 0.33,
+          "physics": 0.24
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How does benzene's molecular stability under thermal stress influence the Airbus A320 wing's aerodynamic performance and structural damping during turbulence? A. Performance improves, damping increases B. Performance degrades, damping decreases C. No significant change in performance or damping D. Performance varies unpredictably, damping remains constant?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.33,
+          "physics": 0.43
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "What role does benzene's heat capacity play in the thermal expansion and stress distribution of Airbus A320 wing materials during high-altitude flight?",
+        "answer": "Benzene is not used in Airbus A320 wing materials",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.32,
+          "physics": 0.34
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 8,
+        "prompt": "How does benzene's thermal conductivity affect the Airbus A320 wing's heat dissipation, stress distribution, and aerodynamic efficiency during supersonic flight? A. Heat dissipation improves, stress decreases, efficiency increases B. Heat dissipation worsens, stress increases, efficiency decreases C. No significant change in heat diss?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.21,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 9,
+        "prompt": "What is the impact of benzene's molecular interactions on the thermal stress distribution and vibrational damping in Airbus A320 wing materials during high-altitude turbulence?",
+        "answer": "Benzene not relevant to Airbus A320 wing materials",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.25,
+          "chemistry": 0.31,
+          "physics": 0.44
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_chemistry_engineering_physics_79641",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay between benzene's chemical properties and their influence on aerospace material performance, thermal dynamics, and aerodynamic principles in flight engineering and physics",
+    "num_turns": 9,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.375,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sp2 hybridization of carbon atoms in benzene relate to the aerodynamic design of the Airbus A320 and the reversal of an eclipse as seen from the moon?",
+        "answer": "sp2 hybridization stabilizes benzene's planar structure, like the A320's aerodynamic efficiency, while an eclipse reverses on the moon due to relative motion",
+        "task_type": "reasoning",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.28,
+          "physics": 0.39
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the molecular stability of benzene (chemistry) influence the choice of materials in aerospace engineering and affect lift calculations in aerodynamics? A. It determines thermal resistance only B. It impacts material strength and wing design efficiency C. It solely affects fuel combustion rates D. It has no significant impact on aerospace design?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.24,
+          "physics": 0.37
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does benzene's molecular stability (chemistry) affect aerospace material selection (engineering) and influence drag force calculations in flight dynamics (physics)? A. It alters thermal expansion coefficients only B. It impacts material durability and aerodynamic efficiency C. It solely modifies fuel viscosity D. It has negligible effects on aerospace design?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.46,
+          "chemistry": 0.29,
+          "physics": 0.25
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How does benzene's molecular resonance (chemistry) influence aerospace material fatigue resistance (engineering) and affect turbulence modeling in high-speed airflow (physics)? A. It alters thermal conductivity only B. It impacts material longevity and flow stability C. It solely modifies fuel ignition points D. It has negligible effects on aerodynamic performance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.2,
+          "physics": 0.48
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How does benzene's molecular resonance (chemistry) affect material thermal expansion (engineering) and alter shockwave propagation in supersonic flight (physics)? A. It modifies heat distribution only B. It impacts material integrity and wave dynamics C. It solely changes fuel efficiency D. It has minimal effects on flight performance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.31,
+          "physics": 0.4
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How does benzene's aromatic stability (chemistry) influence thermal barrier coatings (engineering) and affect heat transfer in supersonic combustion (physics)? A. It modifies thermal resistance only B. It impacts coating durability and energy efficiency C. It solely alters fuel oxidation rates D. It has negligible effects on combustion performance?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.34,
+          "physics": 0.28
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 7,
+        "prompt": "How does benzene's resonance energy (chemistry) affect thermal stress distribution in aerospace alloys (engineering) and influence boundary layer stability in hypersonic flow (physics)? A. It alters thermal gradients only B. It impacts material deformation and flow separation C. It solely modifies fuel combustion rates D. It has negligible effects on aerodynamic heating?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.31,
+          "physics": 0.37
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 8,
+        "prompt": "What role does benzene's molecular structure (chemistry) play in optimizing thermal insulation materials (engineering) and reducing drag in hypersonic vehicles (physics)?",
+        "answer": "Benzene's stability and aromaticity enhance material properties",
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.31,
+          "physics": 0.42
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 9,
+        "prompt": "How does benzene's electron delocalization (chemistry) affect the thermal fatigue resistance of aerospace composites (engineering) and alter shockwave propagation in hypersonic flight (physics)? A. It modifies thermal expansion only B. It impacts material integrity and wave damping C. It solely changes fuel ignition dynamics D. It has negligible effects on structural?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.23,
+          "chemistry": 0.42,
+          "physics": 0.35
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

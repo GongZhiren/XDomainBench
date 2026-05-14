@@ -1,0 +1,2530 @@
+[
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_36185",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "Designing an AI system to mediate emotional conflicts in divorcing families by integrating Parfit’s ethical framework, psychological validation, sociological dynamics, and technological principles",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might Parfit’s ethical framework (endorsing relief of greater suffering) inform the design of an AI system that mediates emotional conflicts in families experiencing divorce, considering both individual psychological responses and societal impacts?",
+        "answer": [
+          "Prioritize minimizing emotional distress",
+          "Relieve greater suffering, prioritize children's emotional needs, integrate AI mediation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "technology": 0.28,
+          "philosophy": 0.35,
+          "psychology": 0.19,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What psychological and sociological factors should an AI system consider when applying Parfit’s ethical framework to mediate emotional conflicts in families, and how might technological design principles ensure equitable outcomes while addressing philosophical concerns about suffering?",
+        "answer": [
+          "Empathy, fairness, and unbiased algorithms",
+          "Empathy, social norms, fairness algorithms, and suffering minimization"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "technology": 0.34,
+          "philosophy": 0.3,
+          "psychology": 0.17,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How should an AI system balance psychological needs (e.g., emotional validation) and sociological dynamics (e.g., group norms) when applying Parfit’s ethical framework to mediate conflicts?",
+        "answer": [
+          "Prioritize overarching ethical principles",
+          "Harmonize emotional validation with group norms via ethical AI design"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.11,
+          "philosophy": 0.38,
+          "psychology": 0.2,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "What ethical principle from Parfit’s philosophy should guide an AI system in prioritizing emotional validation for individuals while respecting group norms, and how does this balance align with psychological theories of well-being and sociological concepts of collective behavior?",
+        "answer": [
+          "Impartiality and inclusiveness principles",
+          "Parfit’s impersonal ethics should guide AI to balance emotional validation and group norms, aligning with well-being theories and collective behavior dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "technology": 0.29,
+          "philosophy": 0.29,
+          "psychology": 0.19,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_43228",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between societal norms, psychological needs, philosophical principles, and technological design in shaping ethical systems that balance autonomy, trust, and well-being while regulating surveillance and dependency",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What philosophical principles (philosophy) might guide the societal balance (sociology) between an individual’s psychological need for autonomy (psychology) and the benefits of pervasive technological surveillance (technology)?",
+        "answer": [
+          "Utilitarian and libertarian ethics principles",
+          "Autonomy and surveillance balanced by ethical principles and social contracts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "technology": 0.26,
+          "philosophy": 0.24,
+          "psychology": 0.14,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 2,
+        "prompt": "What philosophical frameworks (philosophy) could help societies (sociology) design technological systems that respect psychological needs for trust and autonomy (psychology) while ensuring ethical data use (technology)?",
+        "answer": [
+          "Utilitarianism, Kantian ethics, Virtue ethics",
+          "Virtue ethics guides tech to honor trust and autonomy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "technology": 0.47,
+          "philosophy": 0.15,
+          "psychology": 0.18,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological principles (psychology) should guide societal decisions (sociology) in regulating technology that aligns with philosophical theories of human dignity and autonomy (philosophy)?",
+        "answer": [
+          "Respect autonomy, ensure informed consent",
+          "Balance autonomy, dignity, and social cohesion through informed, ethical tech regulation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.2,
+          "philosophy": 0.2,
+          "psychology": 0.3,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "Which approach best integrates psychological trust models (psychology), societal norms (sociology), ethical AI design principles (philosophy), and blockchain transparency (technology) to foster reliable digital ecosystems? A. Prioritizing user consent mechanisms B. Implementing decentralized governance frameworks C. Enhancing algorithmic accountability D. Promoting data minimalism strategies?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "technology": 0.27,
+          "philosophy": 0.25,
+          "psychology": 0.2,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_76113",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between psychological, sociological, and philosophical impacts of technological blackouts on human interconnectedness, resilience, and community trust",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of social isolation during a technological blackout influence philosophical debates on human interconnectedness? A. Strengthen arguments for individualism B. Highlight the need for communal resilience C. Diminish the value of technology D. Reinforce existential loneliness?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.17,
+          "philosophy": 0.26,
+          "psychology": 0.32,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "In what ways could the sociological effects of prolonged technological disconnection during a blackout reshape psychological resilience, and how might this inform philosophical perspectives on the essence of human relationships? A. Strengthen communal bonds B. Increase individualism C. Foster existential reflection D. Diminish social trust?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "technology": 0.16,
+          "philosophy": 0.25,
+          "psychology": 0.29,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological effects of prolonged social isolation during a technological blackout influence sociological shifts in community trust, and what philosophical perspective could best explain this phenomenon? A. Existentialism B. Utilitarianism C. Social Contract Theory D. Nihilism?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.14,
+          "philosophy": 0.33,
+          "psychology": 0.26,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_31731",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The ethical, societal, and philosophical dimensions of designing accessible technology that balances psychological impacts and human enhancement while addressing individual needs and autonomy",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a person experiencing an adverse reaction to technology, such as seizures from flashing lights, find societal norms disrupted while seeking help, and what ethical obligation do others have to assist them? A. Societal norms remain unchanged B. Assistance is optional C. Ethical duty to help exists D. Technology reactions are ignored?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "technology": 0.2,
+          "philosophy": 0.2,
+          "psychology": 0.33,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What ethical principles should guide technological design to balance societal expectations of accessibility with psychological needs, while considering philosophical perspectives on human enhancement?",
+        "answer": [
+          "Inclusivity, autonomy, and beneficence",
+          "Balance accessibility, autonomy, and equity with ethical enhancement principles"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.29,
+          "philosophy": 0.18,
+          "psychology": 0.33,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How can philosophical perspectives on human agency inform technological design to meet societal accessibility expectations while addressing psychological impacts on individual autonomy?",
+        "answer": [
+          "Incorporate ethical design principles",
+          "Empower users through inclusive, autonomy-respecting design"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.35,
+          "philosophy": 0.15,
+          "psychology": 0.22,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_53341",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The intersection of psychological resilience, societal norms, and philosophical perspectives in parents using AI-driven therapy tools to navigate unwanted divorce and crises",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a parent's psychological response to an unwanted divorce, influenced by societal expectations and the suffering of their children, intersect with philosophical views on moral obligations, while also considering the role of technology in mediating emotional support? A. Depression and duty-driven aid B. Anguish and tech-enabled relief C. Joy and ethical indifference D. Freedom and societal detachment",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.22,
+          "philosophy": 0.12,
+          "psychology": 0.38,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a parent’s psychological resilience to an unwanted divorce, shaped by societal norms and their child's suffering, be influenced by philosophical perspectives on adversity and mediated through technological tools for emotional support?",
+        "answer": [
+          "Enhanced coping through philosophical insights and digital support",
+          "Resilience grows through societal support, philosophical reflection, and tech-mediated emotional tools"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.23,
+          "philosophy": 0.16,
+          "psychology": 0.36,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How might advancements in technology, such as AI-driven therapy tools, influence a parent’s psychological resilience during an unwanted divorce while considering societal norms and philosophical perspectives on human suffering?",
+        "answer": [
+          "Enhanced coping and emotional support",
+          "AI tools may bolster resilience by blending societal support, psychological insights, and philosophical acceptance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "technology": 0.32,
+          "philosophy": 0.08,
+          "psychology": 0.33,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the philosophical concept of existential resilience be challenged by societal expectations when a parent uses AI-driven therapy tools to cope with an unwanted divorce?",
+        "answer": [
+          "Societal judgment may undermine resilience",
+          "Existential resilience may falter as societal norms judge AI therapy use"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.26,
+          "philosophy": 0.18,
+          "psychology": 0.29,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the use of AI-driven therapy tools (technology) during a societal crisis (sociology) affect a parent’s psychological resilience (psychology), and what philosophical implications arise regarding human dependency on technology?",
+        "answer": [
+          "Increases resilience, raises dependency concerns",
+          "AI tools may bolster resilience but raise dependency concerns"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "technology": 0.23,
+          "philosophy": 0.2,
+          "psychology": 0.27,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the philosophical implications of relying on AI-driven therapy tools (technology) during a societal crisis (sociology) influence a parent’s psychological resilience (psychology)?",
+        "answer": [
+          "May enhance or undermine resilience",
+          "AI tools may challenge values, societal norms, and personal resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.19,
+          "philosophy": 0.25,
+          "psychology": 0.25,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 7,
+        "prompt": "What are the societal implications of a parent prioritizing AI-driven therapy tools over traditional psychological support during a crisis, and how does this choice reflect philosophical views on human dependency and technological integration?",
+        "answer": [
+          "Increased reliance on technology, reduced human interaction",
+          "Balancing AI and human support reflects evolving societal norms and philosophical debates on dependency"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.29,
+          "philosophy": 0.3,
+          "psychology": 0.19,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.429
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_67500",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The ethical, psychological, and sociological dimensions of a hacker’s use of technology to expose societal injustices, evaluated through philosophical frameworks and considerations of moral responsibility",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the moral judgment of a hacker who exposes societal injustices by breaching secure systems be influenced by psychological motivations, philosophical ethics, and the role of technology in modern social movements? A. Justified by utilitarian ethics B. Entirely morally wrong C. Depends on societal context D. Psychologically inevitable",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "technology": 0.19,
+          "philosophy": 0.29,
+          "psychology": 0.24,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological motivations of a hacker exposing societal injustices through breaching secure systems intersect with sociological implications of trust, technological advancements in cybersecurity, and philosophical debates on consequentialism versus deontology?",
+        "answer": [
+          "Balancing ethical dilemmas and trust erosion",
+          "Hackers driven by justice may disrupt trust, challenge cybersecurity, and provoke ethical dilemmas"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "technology": 0.25,
+          "philosophy": 0.29,
+          "psychology": 0.2,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological and sociological factors might influence a hacker’s decision to expose societal injustices through breaching secure systems, and how do philosophical perspectives on morality and technological advancements shape the ethical debate surrounding such actions?",
+        "answer": [
+          "Moral beliefs, societal impact, technological ethics",
+          "Hackers may act from psychological drives like rebellion and societal injustice awareness, shaped by philosophical morality debates and enabled by technological system vulnerabilities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.21,
+          "philosophy": 0.25,
+          "psychology": 0.23,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "From a philosophical standpoint, how should society evaluate the ethical implications of a hacker’s actions when psychological motivations (e.g., moral outrage) and sociological consequences (e.g., public awareness) are considered alongside technological risks? A. The hacker’s intent justifies the means B. The societal benefits outweigh potential harm C. Technological risks invalidate any moral justification D. Ethical evaluation depends on cultural context?",
+        "answer": "D",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "technology": 0.24,
+          "philosophy": 0.33,
+          "psychology": 0.23,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How might a hacker’s psychological drive for moral justice and societal change, influenced by sociological pressures and enabled by technological tools, challenge philosophical notions of ethical responsibility in exposing systemic injustices?",
+        "answer": [
+          "Challenges traditional ethical boundaries",
+          "A hacker's drive for justice, shaped by societal norms and tech tools, challenges ethical responsibility in exposing systemic flaws"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.17,
+          "philosophy": 0.28,
+          "psychology": 0.31,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_40735",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between philosophical concepts of autonomy and free will, psychological models of decision-making, sociological group dynamics, and technological advancements in AI ethics and behavioral design",
+    "num_turns": 3,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the philosophical categorization of human behavior intersect with psychological theories on decision-making, sociological insights into group dynamics like Hezbollah's influence, and technological systems such as AI-driven behavioral analysis?",
+        "answer": [
+          "Interdisciplinary behavioral analysis integration",
+          "Behavioral categories shape AI-driven group influence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "technology": 0.29,
+          "philosophy": 0.15,
+          "psychology": 0.26,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does technology play in shaping philosophical debates on autonomy, psychological theories of decision-making, and sociological observations of group behavior?",
+        "answer": [
+          "Facilitates and influences discussions",
+          "Technology influences autonomy debates, decision-making theories, and group behavior dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "technology": 0.25,
+          "philosophy": 0.25,
+          "psychology": 0.27,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "What philosophical arguments support or challenge the psychological concept of autonomy in decision-making, and how do sociological group dynamics and technological advancements interact with these perspectives?",
+        "answer": [
+          "Autonomy challenged by social conformity, tech influence",
+          "Autonomy balances individual agency with societal influence and tech mediation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "technology": 0.17,
+          "philosophy": 0.43,
+          "psychology": 0.15,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_33246",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "How couples can ethically use digital tools to enhance empathy, align with philosophical principles, and navigate psychological and sociological dynamics in relationships",
+    "num_turns": 3,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can a couple best resolve conflicts by using digital tools to facilitate open dialogue while considering philosophical alignment on shared values?",
+        "answer": [
+          "Use shared values-based communication apps",
+          "Use digital tools to talk openly, align values, and listen"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.25,
+          "philosophy": 0.15,
+          "psychology": 0.38,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can a couple leverage psychological principles of empathy and active listening , sociological insights on relationship norms , digital communication tools like video calls or messaging apps , and philosophical perspectives on ethical compromise to strengthen their conflict resolution strategies?",
+        "answer": [
+          "Practice empathetic active listening and compromise",
+          "Empathize, adapt norms, use tech, and ethically compromise"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "technology": 0.15,
+          "philosophy": 0.19,
+          "psychology": 0.42,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How can a couple use digital tools (technology) to enhance empathy (psychology) while respecting cultural norms of relationships (sociology) and aligning with philosophical principles of mutual growth?",
+        "answer": [
+          "Use culturally sensitive communication apps",
+          "Use apps for shared journaling, fostering empathy and growth within cultural norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.25,
+          "philosophy": 0.31,
+          "psychology": 0.27,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_54275",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The philosophical concept of alienation is examined through its intersection with psychological resilience, sociological group dynamics, and the transformative influence of digital communication and immersive technologies",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the philosophical concept of alienation intersect with psychological impacts on individuals, sociological movements like Hezbollah's influence, and technological advancements in communication? A. Enhanced connectivity B. Increased isolation C. Collective empowerment D. Societal fragmentation?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "technology": 0.2,
+          "philosophy": 0.33,
+          "psychology": 0.26,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the philosophical concept of alienation, exacerbated by psychological feelings of isolation, intersect with sociological dynamics like Hezbollah's influence, and what role could technology play in either amplifying or alleviating this phenomenon?",
+        "answer": [
+          "Technology can amplify or mitigate effects",
+          "Alienation and isolation intertwine with Hezbollah's sociopolitical influence, while technology amplifies or alleviates through connectivity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "technology": 0.29,
+          "philosophy": 0.2,
+          "psychology": 0.29,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 3,
+        "prompt": "How has the philosophical concept of alienation, influenced by psychological isolation and sociological group dynamics like Hezbollah's influence, been reshaped by advancements in digital communication technology?",
+        "answer": [
+          "Increased isolation, fragmented group identities",
+          "Digital tech reshapes alienation via isolation, group dynamics, and philosophical reinterpretation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "technology": 0.2,
+          "philosophy": 0.37,
+          "psychology": 0.22,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the philosophical concept of alienation, analyzed through the lens of psychological resilience, sociological group dynamics, and the influence of immersive virtual reality technology, redefine human identity?",
+        "answer": [
+          "Expanding virtual self-concept and resilience",
+          "Alienation redefines identity through resilience, group dynamics, and virtual immersion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "technology": 0.22,
+          "philosophy": 0.31,
+          "psychology": 0.27,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_69778",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between virtual reality, authenticity, and identity formation, exploring psychological resilience, sociological norms, and philosophical debates on self-perception in evolving technological environments",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might advancements in virtual reality (VR) technology influence societal norms around identity, considering psychological impacts on self-perception and philosophical debates about the nature of existence? A. Reinforce traditional identities B. Create fluid, evolving identities C. Eliminate personal identity D. Strengthen collective identity?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "technology": 0.25,
+          "philosophy": 0.22,
+          "psychology": 0.35,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the philosophical implications of virtual reality's impact on self-identity intersect with psychological theories of self-perception, sociological shifts in identity norms, and technological advancements that blur the boundaries between physical and virtual existence?",
+        "answer": [
+          "Redefining identity across realities",
+          "Virtual reality reshapes self-identity through tech, psychology, sociology, and philosophy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "technology": 0.23,
+          "philosophy": 0.28,
+          "psychology": 0.19,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the philosophical concept of \"authenticity\" in virtual environments challenge psychological theories of identity formation, sociological constructs of community, and technological design principles?",
+        "answer": [
+          "Challenges identity, community, and design principles",
+          "Authenticity in virtual realms disrupts identity, community, and design norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "technology": 0.25,
+          "philosophy": 0.35,
+          "psychology": 0.2,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_68347",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The ethical and psychological implications of pain medication and AI-driven pain management on family dynamics, societal norms, and resilience during divorce",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the moral implications of selling prescription pain medication (philosophy) affect family dynamics during a divorce (sociology), while considering the psychological harm caused to others (psychology) and the role of technology in facilitating or preventing such actions? A. Strengthen family bonds B. Increase public outcry C. Cause emotional distress D. Promote ethical behavior?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.29,
+          "philosophy": 0.16,
+          "psychology": 0.31,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the ethical debate over selling prescription pain medication (philosophy) influence family power structures during divorce proceedings (sociology), while considering the psychological effects on children (psychology) and the role of digital platforms in facilitating or regulating such transactions (technology)?",
+        "answer": [
+          "Increased stress and family instability",
+          "Ethical debates on pain meds reshape family dynamics, harm kids psychologically, and challenge digital regulation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "technology": 0.26,
+          "philosophy": 0.3,
+          "psychology": 0.25,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the ethical debate over selling prescription pain medication (philosophy) influence family power structures during divorce proceedings (sociology), while considering the psychological impact on decision-making (psychology) and the role of digital health records in exposing vulnerabilities (technology)? A. It creates equal bargaining power B. It shifts focus to financial assets C. It amplifies existing inequalities D. It minimizes emotional stress?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.21,
+          "philosophy": 0.23,
+          "psychology": 0.23,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the ethical implications of selling prescription pain medication (philosophy) reshape family communication patterns during divorce (sociology), while considering the role of digital platforms in facilitating or hindering these interactions (technology), and what does this reveal about human autonomy and dependency (philosophy)?",
+        "answer": [
+          "Increased reliance on digital communication",
+          "Ethical dilemmas of medication sales can strain family communication during divorce, influenced by digital platforms that both connect and isolate, reflecting tensions between autonomy and dependency"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "technology": 0.13,
+          "philosophy": 0.49,
+          "psychology": 0.14,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the integration of AI-driven pain management apps (technology) influence psychological resilience (psychology) and societal norms (sociology) in the context of ethical debates over prescription medication access (philosophy)?",
+        "answer": [
+          "Promotes resilience, shifts societal norms",
+          "AI pain apps may boost resilience, redefine norms, and spark ethical debates"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "technology": 0.28,
+          "philosophy": 0.21,
+          "psychology": 0.24,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the ethical concerns surrounding AI-driven pain management apps (philosophy) affect psychological resilience (psychology), alter societal norms around medication use (sociology), and influence technological adoption in healthcare?",
+        "answer": [
+          "Increases reliance on non-pharmacological solutions",
+          "Ethical AI concerns may reduce reliance on medication, boost resilience, and reshape norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.17,
+          "philosophy": 0.29,
+          "psychology": 0.31,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.79
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_23530",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between psychological resilience, sociological adaptation, and philosophical reflections on human interconnectedness during a technological blackout, with implications for ethical technology use and community dynamics",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of social isolation during a technological blackout influence philosophical views on human interconnectedness? A. Strengthen beliefs in individualism B. Encourage collectivist philosophies C. Lead to existential despair D. Foster technological dependency?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.12,
+          "philosophy": 0.31,
+          "psychology": 0.35,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological effects of prolonged social isolation during a technological blackout reshape sociological structures, and what philosophical implications could arise regarding humanity's dependence on technology? A. Increased individualism B. Strengthened communal bonds C. Existential questioning of progress D. Rejection of technological integration?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "technology": 0.27,
+          "philosophy": 0.11,
+          "psychology": 0.25,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological effects of prolonged social isolation during a technological blackout could lead to shifts in sociological structures, and how might philosophers interpret these changes in terms of human interconnectedness? A. Increased individualism B. Strengthened community bonds C. Erosion of trust D. Emergence of new ethical frameworks?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.11,
+          "philosophy": 0.22,
+          "psychology": 0.4,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "What philosophical perspectives on human interconnectedness during a technological blackout could inform psychological resilience strategies and sociological adaptations, while addressing the ethical implications of prolonged social isolation?",
+        "answer": [
+          "Community-based resilience and ethical support systems",
+          "Interconnectedness fosters resilience, adaptation, and ethical balance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "technology": 0.2,
+          "philosophy": 0.19,
+          "psychology": 0.27,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 5,
+        "prompt": "How might philosophical perspectives on human interconnectedness during a technological blackout inform psychological resilience strategies while influencing sociological community dynamics?",
+        "answer": [
+          "Enhancing community bonds and resilience",
+          "Interconnectedness fosters resilience, unity, and philosophical reflection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "technology": 0.35,
+          "philosophy": 0.14,
+          "psychology": 0.25,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.79
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_64677",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between social media algorithms, the contagious nature of love, and philosophical interconnectedness, and their combined psychological and sociological effects on individuals' well-being and behavior",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the contagious nature of love, as experienced in social groups, influence an individual’s emotional well-being and behavior when mediated through digital communication platforms? A. Deepens loneliness B. Strengthens togetherness C. Encourages competition D. Reduces spontaneity",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "technology": 0.12,
+          "philosophy": 0.31,
+          "psychology": 0.28,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do social media algorithms (technology) amplify the contagious nature of love within social groups (sociology), and what psychological effects (psychology) does this have on individuals’ perceptions of interconnectedness (philosophy)?",
+        "answer": [
+          "Enhances perceived social connectedness",
+          "Social media algorithms amplify love's contagion, enhancing interconnectedness perceptions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "technology": 0.25,
+          "philosophy": 0.14,
+          "psychology": 0.36,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does the philosophical concept of interconnectedness play in understanding how social media algorithms (technology) influence the contagious nature of love within social groups (sociology) and its psychological effects on individuals (psychology)?",
+        "answer": [
+          "Enhances emotional contagion and bonding",
+          "Interconnectedness amplifies love's contagion through algorithms, shaping social bonds and individual well-being"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.13,
+          "philosophy": 0.33,
+          "psychology": 0.34,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "What psychological mechanisms explain how social media algorithms (technology) reinforce the contagious nature of love within social groups (sociology), and how does this relate to philosophical ideas of interconnectedness?",
+        "answer": [
+          "Echo chambers amplify emotional contagion",
+          "Social media algorithms exploit psychological biases, amplifying emotional contagion and reinforcing collective experiences, reflecting interconnectedness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "technology": 0.22,
+          "philosophy": 0.2,
+          "psychology": 0.3,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.79
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_37090",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between philosophical authenticity, psychological resilience, and societal norms in the context of AI-driven emotional regulation tools and their impact on human emotions and stability",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the opponent process theory of emotions and its impact on personal stability influence a child's suffering during a divorce, while considering whether technological solutions like virtual counseling can mitigate this, and aligning with Parfit’s ethical view that prioritizes alleviating greater suffering? A. It cannot be mitigated B. Only technology can help C. Emotional balance and tech support are key D. Ethical views are irrelevant?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "technology": 0.31,
+          "philosophy": 0.19,
+          "psychology": 0.3,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the opponent process theory of emotions and its impact on personal stability intersect with societal expectations of resilience, the role of digital communication in expressing distress, and existential reflections on suffering during a child's experience of divorce?",
+        "answer": [
+          "Emotional regulation challenges societal resilience expectations",
+          "Emotional balance meets societal resilience, digital expression, and existential reflection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.23,
+          "philosophy": 0.04,
+          "psychology": 0.47,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the opponent process theory of emotions (psychology) influence societal resilience norms (sociology) in a world increasingly reliant on AI-driven emotional regulation tools (technology), and what ethical dilemmas (philosophy) arise from such dependence?",
+        "answer": [
+          "Increased emotional resilience, ethical concerns rise",
+          "Emotional balance norms may shift, raising ethical concerns"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "technology": 0.18,
+          "philosophy": 0.13,
+          "psychology": 0.34,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the philosophical concept of authenticity (philosophy) intersect with psychological resilience theories (psychology), societal norms of emotional expression (sociology), and AI-driven emotion recognition systems (technology)?",
+        "answer": [
+          "Balancing self-expression and societal expectations",
+          "Authenticity balances resilience, societal norms, and AI-detected emotions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.74,
+        "domain_weights": {
+          "technology": 0.27,
+          "philosophy": 0.2,
+          "psychology": 0.27,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_33874",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between philosophical concepts of distraction, societal movements like Hezbollah, psychological resilience, and technological advancements in shaping individual behavior and responses to information overload",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the philosophical concept of distraction, combined with societal movements like Hezbollah's influence, affect an individual’s psychological decision-making when using advanced technology to navigate ethical dilemmas? A. Enhanced clarity B. Increased confusion C. Emotional detachment D. Rational resolution",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "technology": 0.19,
+          "philosophy": 0.24,
+          "psychology": 0.25,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the philosophical examination of distraction, influenced by societal movements like Hezbollah, intersect with psychological resilience and technological advancements in attention management to shape human cognition and behavior?",
+        "answer": [
+          "Enhanced cognitive resilience and focus",
+          "Resilience and tech shape cognition amidst societal and philosophical distractions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "technology": 0.22,
+          "philosophy": 0.32,
+          "psychology": 0.27,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the philosophical concept of distraction, influenced by societal movements like Hezbollah, intersect with psychological resilience and technological advancements in shaping individual behavior?",
+        "answer": [
+          "Complex interplay of influences and adaptations",
+          "Distraction philosophically challenges resilience, shaped by societal influences and tech advancements"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "technology": 0.2,
+          "philosophy": 0.27,
+          "psychology": 0.26,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the philosophical interpretation of distraction, influenced by societal movements like Hezbollah, interact with psychological resilience and technological advancements?",
+        "answer": [
+          "Complex and multifaceted interaction",
+          "Distraction philosophically reframes resilience amid societal and tech shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "technology": 0.19,
+          "philosophy": 0.37,
+          "psychology": 0.15,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the philosophical concept of distraction, shaped by societal movements like Hezbollah, interact with psychological resilience and technological tools?",
+        "answer": [
+          "Complex and multifaceted interaction",
+          "Distraction as existential unease, amplified by societal narratives and tech, tests psychological resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "technology": 0.16,
+          "philosophy": 0.33,
+          "psychology": 0.25,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the philosophical concept of distraction, influenced by societal movements like Hezbollah, interact with psychological resilience and technological advancements?",
+        "answer": [
+          "Complex and multifaceted interaction",
+          "Distraction philosophically challenges resilience, shaped by societal influences and tech advancements"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "technology": 0.15,
+          "philosophy": 0.26,
+          "psychology": 0.33,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.92
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_36270",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The philosophical concept of resilience from historical movements like Hezbollah informs psychological strategies to address societal challenges in technology-driven activism and modern environments",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the psychological resilience fostered by social movements like Hezbollah in the 1980s compare to modern technology-driven activism, and what philosophical implications arise from these shifts?",
+        "answer": [
+          "Shift from communal resilience to individual empowerment",
+          "Resilience shifts from collective identity to digital empowerment, raising questions of authenticity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "technology": 0.26,
+          "philosophy": 0.11,
+          "psychology": 0.32,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does psychological resilience, fostered by historical social movements like Hezbollah in the 1980s, play in shaping modern technology-driven activism, and how do philosophical perspectives on collective identity influence this intersection?",
+        "answer": [
+          "Enhances collective identity and activism strategies",
+          "Resilience drives tech activism, shaped by collective identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.2,
+          "philosophy": 0.11,
+          "psychology": 0.35,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the philosophical concept of resilience, as shaped by historical social movements like Hezbollah in the 1980s, inform psychological strategies for modern technology-driven activism?",
+        "answer": [
+          "Fostering resilience in digital activism",
+          "Resilience fosters adaptive activism through tech and social cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "technology": 0.18,
+          "philosophy": 0.16,
+          "psychology": 0.3,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "What role does technology play in shaping philosophical interpretations of resilience, as seen in Hezbollah's 1980s strategies, and how can psychological frameworks address the resulting societal shifts?",
+        "answer": [
+          "Technology reinforces ideological resilience, influences societal norms",
+          "Technology amplifies resilience philosophies, shaping societal norms and psychological adaptations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.32,
+          "philosophy": 0.17,
+          "psychology": 0.27,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the philosophical concept of resilience, as demonstrated by Hezbollah in the 1980s, inform psychological strategies to address societal challenges in a technologically advanced era?",
+        "answer": [
+          "Adapting resilience to modern societal issues",
+          "Resilience integrates psychological adaptability, societal cohesion, technological innovation, and philosophical endurance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "technology": 0.22,
+          "philosophy": 0.17,
+          "psychology": 0.24,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.82
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_90074",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The integration of human agency, intrinsic motivation, and societal structures to ethically design AI systems that balance individual purpose with utilitarian outcomes and promote equitable societal advancement",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.8,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might intrinsic motivation (psychology) and functionalist views on inequality (sociology) inform the design of AI systems (technology) that align with ethical considerations about human purpose (philosophy)?",
+        "answer": [
+          "Promote equitable, purpose-driven AI development",
+          "AI systems should prioritize intrinsic motivation, equitable rewards, and ethical purpose"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "technology": 0.24,
+          "philosophy": 0.24,
+          "psychology": 0.31,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does intrinsic motivation (psychology) play in addressing functionalist perspectives on inequality (sociology) when designing AI systems (technology) that adhere to utilitarian ethical principles (philosophy)?",
+        "answer": [
+          "Enhances ethical AI design decisions",
+          "Intrinsic motivation drives equitable AI design"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "technology": 0.24,
+          "philosophy": 0.11,
+          "psychology": 0.28,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "How can the interplay between intrinsic motivation (psychology) and societal structures (sociology) guide the ethical development of AI systems (technology) while addressing existential questions about human purpose (philosophy)?",
+        "answer": [
+          "Promote ethical AI through human-centric values",
+          "Intrinsic drives and social norms shape ethical AI, reflecting human purpose"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.26,
+          "philosophy": 0.14,
+          "psychology": 0.28,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the philosophical concept of human agency (philosophy) interact with intrinsic motivation (psychology) to shape societal structures (sociology) in the context of AI-driven decision-making systems (technology)?",
+        "answer": [
+          "AI influences autonomy and motivation in society",
+          "Human agency and intrinsic motivation shape societal structures through ethical AI design"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.17,
+          "philosophy": 0.22,
+          "psychology": 0.32,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does the philosophical concept of human agency (philosophy) play in balancing intrinsic motivation (psychology) with societal norms (sociology) to ensure ethical advancements in AI technology (technology)?",
+        "answer": [
+          "Mediates ethical AI development decisions",
+          "Human agency guides intrinsic motivation and societal norms to ensure ethical AI advancements"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "technology": 0.23,
+          "philosophy": 0.23,
+          "psychology": 0.17,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 6,
+        "prompt": "How can philosophical perspectives on human agency (philosophy) and psychological theories of intrinsic motivation (psychology) inform the design of technological systems (technology) that promote equitable social interactions (sociology)?",
+        "answer": [
+          "Design systems fostering autonomy and fairness",
+          "Empower equitable tech through agency, motivation, and social design"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.3,
+          "philosophy": 0.24,
+          "psychology": 0.18,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_79816",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between alienation, technology, and identity: Exploring psychological, sociological, and philosophical dimensions in communication, resistance movements, and AI's impact on purpose, community, and authenticity",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the philosophical concept of alienation intersect with psychological impacts on individuals, sociological movements like Hezbollah's influence, and technological advancements in communication? A. Increased isolation B. Enhanced connectivity C. Social fragmentation D. Collective empowerment?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "technology": 0.14,
+          "philosophy": 0.32,
+          "psychology": 0.3,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological effects of alienation, exacerbated by technological isolation, influence sociological movements like Hezbollah, and what philosophical frameworks could explain this intersection?",
+        "answer": [
+          "Increased radicalization, existentialism explains intersection",
+          "Alienation drives identity-seeking, tech amplifies disconnection, collectivism fosters resistance, existentialism explains meaning quests"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "technology": 0.17,
+          "philosophy": 0.25,
+          "psychology": 0.36,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 3,
+        "prompt": "How might advancements in artificial intelligence (technology) challenge the psychological need for purpose, reshape sociological structures of work, and align with philosophical debates between utilitarianism and existentialism?",
+        "answer": [
+          "Challenges purpose, redefines work, philosophical conflicts",
+          "AI may redefine purpose, transform work structures, and balance utility with existential meaning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "technology": 0.22,
+          "philosophy": 0.14,
+          "psychology": 0.33,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the integration of AI-driven social platforms (technology) challenge psychological well-being by altering sociological norms, while reflecting philosophical debates on authenticity and existential purpose?",
+        "answer": [
+          "Erodes social norms, questions self-authenticity",
+          "AI platforms may harm well-being by reshaping norms and questioning authenticity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.27,
+          "philosophy": 0.26,
+          "psychology": 0.25,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the psychological impact of AI-mediated communication (technology) on individual identity be understood through the philosophical framework of existentialism, while reflecting sociological shifts in community structures?",
+        "answer": [
+          "AI reshapes self-concept and community dynamics",
+          "AI-mediated communication reshapes identity through existential lenses, reflecting societal shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "technology": 0.21,
+          "philosophy": 0.17,
+          "psychology": 0.25,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_23357",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between psychological resilience from social movements like Hezbollah in the 1980s, communication technology advancements, and their challenge to philosophical concepts of identity, altruism, and societal principles",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological effects of social movements like Hezbollah's influence in the 1980s, combined with advancements in communication technology, challenge philosophical notions of identity and community?",
+        "answer": [
+          "Blurring traditional identity boundaries",
+          "Social movements and tech reshape identity, challenging communal philosophies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "technology": 0.31,
+          "philosophy": 0.23,
+          "psychology": 0.19,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the psychological resilience fostered by social movements like Hezbollah's influence in the 1980s, when combined with advancements in communication technology, challenge philosophical notions of identity and agency?",
+        "answer": [
+          "Blurs traditional identity boundaries",
+          "Resilience and tech reshape identity, challenging agency"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "technology": 0.22,
+          "philosophy": 0.34,
+          "psychology": 0.22,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the philosophical implications of psychological resilience fostered by social movements like Hezbollah's influence in the 1980s, when combined with advancements in communication technology, challenge traditional notions of identity and agency?",
+        "answer": [
+          "Redefining collective identity and autonomy",
+          "Resilience redefines identity through tech and social cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "technology": 0.23,
+          "philosophy": 0.3,
+          "psychology": 0.23,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.92
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_16442",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "A family's multidisciplinary response to a cyberattack causing data loss, focusing on emotional recovery, societal norms, technological solutions, and ethical decision-making amidst digital dependency and philosophical reflection",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a family's emotional response to a cyberattack causing data loss, which disproportionately affects their children, reflect societal norms about technology dependency while raising philosophical questions about data ownership and psychological resilience?",
+        "answer": [
+          "Reflects dependency, questions data rights",
+          "Emotional turmoil mirrors societal tech reliance, questioning data rights and resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "technology": 0.29,
+          "philosophy": 0.14,
+          "psychology": 0.26,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.93
+      },
+      {
+        "turn": 2,
+        "prompt": "How should a family balance emotional recovery (psychology), societal expectations (sociology), data restoration techniques (technology), and ethical considerations (philosophy) after a cyberattack? A. Prioritize emotional healing over data recovery B. Focus on restoring lost data while ignoring societal norms C. Integrate ethical principles with technological solutions and emotional support D. Disregard ethical concerns to quickly rebuild societal standing?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "technology": 0.26,
+          "philosophy": 0.16,
+          "psychology": 0.26,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How can a family ethically navigate the psychological impact of a cyberattack while addressing societal pressures, leveraging technological solutions for data recovery, and reflecting on the philosophical implications of digital dependency?",
+        "answer": [
+          "Seek professional counseling and secure tech support",
+          "Balance emotional resilience, societal norms, tech tools, and ethical reflection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "technology": 0.28,
+          "philosophy": 0.28,
+          "psychology": 0.15,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_28264",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between Hezbollah's use of 1980s communication technology, psychological resilience, sociological group identity, and philosophical collectivist ideals",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the psychological impact of social movements, such as Hezbollah's influence in the 1980s, intersect with technological advancements in communication to philosophically challenge our understanding of identity? A. By altering self-perception B. Through collective consciousness C. Via digital personas D. All of the above?",
+        "answer": "D",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.2,
+          "philosophy": 0.26,
+          "psychology": 0.28,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might Hezbollah’s use of technology in the 1980s reflect philosophical ideals of collectivism, influence sociological group identity, and enhance psychological resilience through communication strategies?",
+        "answer": [
+          "Strengthened unity, identity, and resilience",
+          "Collectivist ideals strengthened group identity, bolstered resilience through tech-enabled communication"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "technology": 0.29,
+          "philosophy": 0.17,
+          "psychology": 0.24,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Hezbollah’s use of communication technology in the 1980s philosophically reflect collectivist ideals, sociologically strengthen group identity, psychologically enhance individual resilience, and technologically innovate their operational strategies?",
+        "answer": [
+          "Strengthened unity, resilience, and innovation",
+          "Hezbollah's tech use fostered collective identity, resilience, and innovation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "technology": 0.15,
+          "philosophy": 0.31,
+          "psychology": 0.28,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "What psychological effects did Hezbollah’s use of technology in the 1980s have on individual identity, and how did this intersect with sociological group dynamics, philosophical collectivist ideals, and advancements in communication methods?",
+        "answer": [
+          "Increased group cohesion and ideological alignment",
+          "Technological warfare reshaped identity, blending individualism with collectivist ideals through group dynamics and advanced communication"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "technology": 0.26,
+          "philosophy": 0.11,
+          "psychology": 0.42,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_43102",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The ethical, psychological, and sociological implications of using advanced algorithms to influence collective behavior, balancing autonomy, conformity, and moral responsibility",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a social movement like Hezbollah leverage advanced algorithms to influence collective behavior, while considering the ethical implications of such actions and their psychological impact on individuals?",
+        "answer": [
+          "Manipulating perceptions, raising ethical concerns",
+          "Hezbollah could use algorithms to amplify propaganda, exploiting psychological vulnerabilities and societal fears, while raising ethical concerns about manipulation and autonomy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.3,
+          "philosophy": 0.09,
+          "psychology": 0.29,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What psychological and sociological factors should Hezbollah consider when designing algorithms to influence collective behavior, and how do philosophical perspectives on autonomy and ethics shape the technological implementation of such systems?",
+        "answer": [
+          "Group dynamics, ethical implications, autonomy concerns",
+          "Behavioral triggers, social norms, ethical design, and autonomy respect"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "technology": 0.3,
+          "philosophy": 0.07,
+          "psychology": 0.37,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "What psychological and sociological principles should Hezbollah consider when using advanced algorithms to influence collective behavior, and how do philosophical ethics guide the balance between technological effectiveness and moral responsibility?",
+        "answer": [
+          "Social influence, ethical responsibility, utilitarianism principles",
+          "Leverage cognitive biases, social norms, ethical AI, and moral imperatives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.15,
+          "philosophy": 0.3,
+          "psychology": 0.22,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "What psychological principles of autonomy, sociological dynamics of conformity, and philosophical ethics should guide Hezbollah’s use of algorithms to influence collective behavior, and how does technology mediate these interactions?",
+        "answer": [
+          "Ethical transparency, user autonomy, non-manipulation",
+          "Autonomy respects, conformity dynamics, ethical influence, tech mediates responsibly"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.3,
+          "philosophy": 0.2,
+          "psychology": 0.29,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 5,
+        "prompt": "What psychological principles of autonomy, sociological theories of conformity, technological tools for algorithmic influence, and philosophical perspectives on moral responsibility should Hezbollah integrate to ethically design systems that respect individual freedoms while shaping collective behavior?",
+        "answer": [
+          "Promote balanced autonomy and accountability",
+          "Balance autonomy with collective good via ethical algorithms and moral accountability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.29,
+          "philosophy": 0.29,
+          "psychology": 0.22,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "What are the psychological effects of algorithmic influence on individual autonomy, sociological implications for group conformity, technological mechanisms enabling such influence, and philosophical arguments regarding the ethical balance between freedom and control?",
+        "answer": [
+          "Reduced autonomy, increased conformity, ethical concerns",
+          "Algorithmic influence can erode autonomy, foster conformity, exploit data, and challenge ethical freedom"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "technology": 0.25,
+          "philosophy": 0.31,
+          "psychology": 0.3,
+          "sociology": 0.14
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 7,
+        "prompt": "How can Hezbollah balance psychological needs for autonomy, sociological pressures of conformity, technological advancements in algorithmic influence, and philosophical ethical dilemmas when designing systems for social control?",
+        "answer": [
+          "Adopt ethically guided adaptive algorithms",
+          "Balance autonomy, conformity, algorithms, and ethics through adaptive, value-driven design"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "technology": 0.16,
+          "philosophy": 0.13,
+          "psychology": 0.47,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.571
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_22528",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between societal AI ethics, individual psychological responses, and technological reliance in shaping adaptation, resilience, and design of future technologies amidst ethical dilemmas",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might an individual’s psychological response to societal pressure (psychology) be shaped by a community’s philosophical stance on AI ethics (philosophy), and how could technological advancements in AI (technology) influence the sociological dynamics of authority and conformity within that community?",
+        "answer": [
+          "AI ethics shape conformity and authority dynamics",
+          "Psychological resilience to societal pressure is influenced by philosophical AI ethics, shaping conformity and authority through technological advancements"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "technology": 0.2,
+          "philosophy": 0.11,
+          "psychology": 0.46,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 2,
+        "prompt": "How might an individual’s psychological adaptation to societal norms (psychology) be influenced by a community’s philosophical acceptance of AI ethics (philosophy), and what role does technological dependency (technology) play in shaping collective behavior (sociology)?",
+        "answer": [
+          "Enhances conformity, influences collective behavior",
+          "Psychological adaptation aligns with societal norms through philosophical AI ethics, shaping collective behavior via technological dependency"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "technology": 0.24,
+          "philosophy": 0.23,
+          "psychology": 0.25,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does psychological resilience play in shaping a society’s technological reliance on AI, and how do philosophical perspectives on ethics influence this dynamic?",
+        "answer": [
+          "Resilience moderates AI adoption and ethical considerations",
+          "Resilience guides societal AI reliance; ethical philosophy shapes its trajectory"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.25,
+          "philosophy": 0.23,
+          "psychology": 0.26,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How might psychological resilience (psychology) and sociological structures (sociology) interact with philosophical debates on AI ethics (philosophy) to shape the design of future technologies (technology)?",
+        "answer": [
+          "Influencing ethical technology design principles",
+          "Resilience and structures guide ethical AI design"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "technology": 0.32,
+          "philosophy": 0.17,
+          "psychology": 0.22,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_23938",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The interplay of societal expectations, psychological resilience, and philosophical perspectives in a parent’s use of AI-driven social media to construct an idealized post-divorce identity",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a parent’s emotional response to an unwanted divorce, influenced by societal expectations and the potential suffering of their children, be affected by adopting Parfit’s ethical perspective while seeking tech support for managing stress? A. They feel more anguish B. They prioritize others’ needs C. They experience relief D. They become indifferent",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "technology": 0.15,
+          "philosophy": 0.2,
+          "psychology": 0.41,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a parent’s use of social media algorithms to curate an idealized post-divorce identity, shaped by societal norms and philosophical reflections on authenticity, impact their emotional resilience and the perceived suffering of their children?",
+        "answer": [
+          "May reduce resilience, increase child distress",
+          "Curated online identities may strain authenticity, resilience, and familial bonds"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "technology": 0.23,
+          "philosophy": 0.25,
+          "psychology": 0.27,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "What philosophical principles might guide a parent’s psychological response to societal pressures when using technology to construct an idealized post-divorce identity, and how do these principles interact with emotional coping mechanisms?",
+        "answer": [
+          "Authenticity, resilience, emotional regulation",
+          "Authenticity and resilience guide emotional coping amid societal tech influences"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "technology": 0.15,
+          "philosophy": 0.42,
+          "psychology": 0.24,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "What psychological and sociological factors influence a parent’s use of technology to philosophically justify an idealized post-divorce identity on social media?",
+        "answer": [
+          "Seeking validation, social support, identity reconstruction",
+          "Identity reconstruction through curated digital narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "technology": 0.18,
+          "philosophy": 0.08,
+          "psychology": 0.44,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "What philosophical and psychological implications arise when societal expectations drive a parent to use advanced algorithms on social media platforms to craft an idealized post-divorce identity, and how does this technological mediation affect their authentic self-expression?",
+        "answer": [
+          "Identity distortion, reduced authenticity",
+          "Technological mediation reshapes identity, blending societal pressures with philosophical authenticity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "technology": 0.28,
+          "philosophy": 0.28,
+          "psychology": 0.29,
+          "sociology": 0.15
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_66676",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The ethical design of social media algorithms to balance psychological well-being, societal empathy, and collective norms while addressing privacy and vulnerability concerns",
+    "num_turns": 3,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the use of social media platforms to share personal struggles (psychology) influence societal perceptions of mental health (sociology), while raising ethical concerns about privacy (philosophy) and the role of algorithms in amplifying such content (technology)? A. Increased stigma B. Improved awareness C. Algorithmic exploitation D. Privacy violations?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "technology": 0.24,
+          "philosophy": 0.12,
+          "psychology": 0.34,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can social media algorithms (technology) be designed to minimize psychological harm (psychology) while promoting societal empathy (sociology), and what philosophical principles (philosophy) should guide this balance? A. Prioritize user engagement over well-being B. Focus solely on data privacy C. Integrate empathy-promoting content with harm-reduction mechanisms D. Eliminate algorithmic influence entirely?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "technology": 0.25,
+          "philosophy": 0.16,
+          "psychology": 0.35,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How can philosophical frameworks (philosophy) inform the creation of empathetic social media algorithms (technology) that balance individual psychological resilience (psychology) with collective societal well-being (sociology)?",
+        "answer": [
+          "Integrating ethical and human-centered design principles",
+          "Empathetic algorithms require ethical design, psychological insight, and societal balance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "technology": 0.31,
+          "philosophy": 0.24,
+          "psychology": 0.26,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_technology_philosophy_31190",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "technology",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      12,
+      13,
+      14,
+      17
+    ],
+    "topic_description": "The interplay between personal autonomy, ethical responsibility, and societal norms in the psychological and sociological motivations for using unauthorized software to challenge established structures",
+    "num_turns": 3,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might an individual's decision to use unauthorized software (technology) to alter societal norms (sociology) conflict with moral standards (philosophy), and what psychological impact could this have on their sense of identity? A. Increased self-worth B. Cognitive dissonance C. Social acceptance D. Legal consequences?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "technology": 0.29,
+          "philosophy": 0.23,
+          "psychology": 0.25,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might an individual's psychological drive to use unauthorized software to disrupt societal structures reveal a philosophical tension between personal autonomy and collective ethical responsibility, and what role does technological access play in amplifying this conflict?",
+        "answer": [
+          "Conflict between freedom and societal ethics",
+          "Psychological drive meets societal norms, tech amplifies autonomy vs. ethics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "technology": 0.18,
+          "philosophy": 0.37,
+          "psychology": 0.25,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the psychological need for autonomy and the sociological influence of counterculture movements drive individuals to embrace unauthorized software, and what philosophical questions does this raise about ethics and technological freedom? A. It highlights the conflict between personal liberty and societal rules B. It underscores the role of technology in reshaping moral frameworks C. It reflects the tension between innovation and regulatory control D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "technology": 0.33,
+          "philosophy": 0.1,
+          "psychology": 0.39,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

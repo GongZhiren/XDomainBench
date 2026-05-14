@@ -1,0 +1,2130 @@
+[
+  {
+    "scenario_id": "cross_geography_history_74748",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The influence of London's geography, trade routes, and political alliances on its role in the 1766 Stamp Act repeal debates and responses to economic pressures",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the geography of London influence its role in the 1766 debates over taxation and representation?",
+        "answer": [
+          "Central political and economic hub",
+          "London's location facilitated trade and political influence"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.36,
+          "history": 0.64
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did London’s location and trade routes influence its stance during the 1766 Stamp Act repeal debates?",
+        "answer": [
+          "Supported repeal due to trade interests",
+          "London's trade-dependent location fueled opposition to the Stamp Act"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.33,
+          "history": 0.67
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How did London's geographic position influence its historical response to the 1766 economic pressures from Europe?",
+        "answer": [
+          "Facilitated maritime trade resilience",
+          "London's port facilitated trade, easing 1766 pressures"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.37,
+          "history": 0.63
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "How did London's geographic trade advantages shape its role in the 1766 Stamp Act repeal debates?",
+        "answer": [
+          "Boosted trade influence and lobbying",
+          "London's port facilitated trade, strengthening its economic influence in opposing the Stamp Act"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.4,
+          "history": 0.6
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How did London’s geographic position influence its role in the 1766 Stamp Act repeal debates? A. Trade routes B. Colonial expansion C. European alliances D. Naval power",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.48,
+          "history": 0.52
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_geography_history_49275",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The scenario explores U.S. states historically significant in the Civil War, Reconstruction, and Civil Rights Movement, with a focus on their geographic features like the Mississippi River and Appalachian Mountains",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which U.S. state, known for its historical role in the Civil War, has the most geographic counties today?",
+        "answer": [
+          "Texas",
+          "Texas, with 254 counties, known for Civil War history"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.56,
+          "history": 0.44
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which state, shaped by the Mississippi River's alluvial plain and pivotal in the Compromise of 1877, reflects Reconstruction-era socio-political intricacies?",
+        "answer": "Louisiana",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.42,
+          "history": 0.58
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "Which state, geographically bordered by the Mississippi River and historically significant in the Civil Rights Movement, influenced key legislative changes?",
+        "answer": [
+          "Mississippi",
+          "Mississippi influenced legislative changes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "Which state, historically pivotal in the Civil Rights Movement and geographically shaped by the Appalachian foothills, influenced landmark desegregation policies?",
+        "answer": [
+          "Alabama",
+          "Alabama, shaped by Appalachians, pivotal in Civil Rights"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "Which state, geographically defined by the Mississippi River's delta and historically central to the end of Reconstruction in 1877, shaped post-Civil War policies?",
+        "answer": "Louisiana",
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.34,
+          "history": 0.66
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross_geography_history_61651",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The scenario explores U.S. states with historical Civil War significance, focusing on geographic features named after Confederate figures, protected natural areas, and cultural heritage sites",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which U.S. state, known for its historical role in the Civil War, has the most geographic features named after Confederate figures?",
+        "answer": [
+          "Virginia",
+          "Virginia, with numerous geographic features named after Confederate figures"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.49,
+          "history": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which U.S. state has the highest percentage of federally designated wilderness areas?",
+        "answer": [
+          "Alaska",
+          "Alaska, with historical roots in conservation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.85,
+          "history": 0.15
+        },
+        "theme_consistency_score": 0.44
+      },
+      {
+        "turn": 3,
+        "prompt": "Which U.S. state, pivotal in the Civil War, contains the most UNESCO World Heritage Sites today?",
+        "answer": [
+          "Virginia",
+          "Virginia, with three UNESCO sites, was pivotal"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.49,
+          "history": 0.51
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 4,
+        "prompt": "Which U.S. state, historically significant in the Civil War, has the most geographic features named after Civil War figures? A. Virginia B. Pennsylvania C. Georgia D. Texas?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.49,
+          "history": 0.51
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross_geography_history_13295",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The scenario explores historical events, geographic features, and treaties tied to colonial trade routes, rebellions, and borders, focusing on their roles in shaping geopolitical and ecological divisions",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which city, known for its historic role in colonial trade and taxation debates, houses the institution symbolized by \"My Name is My Bond\"?",
+        "answer": [
+          "London, United Kingdom",
+          "London, known for colonial trade debates, houses the London Stock Exchange"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.52,
+          "history": 0.48
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which mountain range, crucial for colonial trade routes, was also the site of a major 18th-century rebellion?",
+        "answer": [
+          "Blue Ridge Mountains",
+          "Appalachian Mountains, site of the Whiskey Rebellion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.47,
+          "history": 0.53
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "Which river forms a border between two countries today?",
+        "answer": [
+          "Rio Grande",
+          "The Rio Grande forms a border between the US and Mexico today"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "geography": 0.71,
+          "history": 0.29
+        },
+        "theme_consistency_score": 0.45
+      },
+      {
+        "turn": 4,
+        "prompt": "Which historical treaty established a border along a river that now separates two major biomes? A. Treaty of Tordesillas B. Treaty of Versailles C. Treaty of Ghent D. Treaty of Paris?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.45,
+          "history": 0.55
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "Which event made a river a border between two empires? A. Fall of Constantinople B. Congress of Vienna C. Berlin Conference D. Treaty of Nanking?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.37,
+          "history": 0.63
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross_geography_history_95120",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The scenario explores U.S. geography and history, focusing on Civil War-related regions, states, and geographic features that influenced the Union-Confederacy divide and post-war Reconstruction settlement patterns",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which U.S. state, known for its historical role in the Civil War, has the most geographic area east of the Mississippi River?",
+        "answer": "Georgia",
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "geography": 0.59,
+          "history": 0.41
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which state, geographically located in the Deep South, was the last to rejoin the Union after the Civil War?",
+        "answer": [
+          "Georgia",
+          "Georgia rejoined last in the Deep South"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.31,
+          "history": 0.69
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "Which geographic region, historically significant in the Civil War, contains the most landlocked states? A. Northeast B. Southeast C. Midwest D. Southwest?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.56,
+          "history": 0.44
+        },
+        "theme_consistency_score": 0.57,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.39 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "Which geographic feature historically divided the Union and Confederacy during the Civil War? A. Appalachian Mountains B. Mississippi River C. Rocky Mountains D. Great Plains?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.49,
+          "history": 0.51
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "Which geographic region, historically significant for Reconstruction, saw the most Confederate veterans settle after the Civil War? A. Appalachian Mountains B. Mississippi Delta C. Great Plains D. Rocky Mountains?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.43,
+          "history": 0.57
+        },
+        "theme_consistency_score": 0.73,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.35 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_geography_history_12086",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The scenario explores U.S. states significant in the Civil War, focusing on their geographic features like rivers, mountains, and battlefields, while emphasizing their historical and regional importance",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which U.S. state, known for its historical role in the Civil War, has the most geographic area east of the Mississippi River?",
+        "answer": [
+          "Georgia",
+          "Georgia, known for Civil War history, is largest east of Mississippi"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "geography": 0.56,
+          "history": 0.44
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which state, significant in the Civil War, contains both the Appalachian Mountains and a major battlefield?",
+        "answer": "Virginia",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.46,
+          "history": 0.54
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "Which state, pivotal in the Civil War, contains both the Appalachian Mountains and a major battlefield?",
+        "answer": [
+          "Virginia",
+          "Virginia, with Appalachians and Gettysburg nearby"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.46,
+          "history": 0.54
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "Which state has a major river and a mountain range? A. Missouri B. Tennessee C. Virginia D. Louisiana?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "geography": 0.88,
+          "history": 0.12
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_geography_history_59950",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The interplay between geographic expansion, trade routes, and historical events shaped cultural, religious, and climatic influences across regions, altering power dynamics and global connections",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the historical significance of the Silk Road influence the geographic spread of religions across Asia and Europe?",
+        "answer": [
+          "Facilitated religious diffusion",
+          "Facilitated religious exchange through interconnected trade routes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.35,
+          "history": 0.65
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the geographic location of Constantinople influence its historical role as a trade hub between Europe and Asia?",
+        "answer": [
+          "Strategic gateway for Eurasian trade",
+          "Strategic location facilitated trade routes between continents"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.5,
+          "history": 0.5
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the historical fall of Constantinople in 1453 alter trade routes and geographic power dynamics in the Mediterranean?",
+        "answer": [
+          "Shifted trade to Atlantic routes",
+          "Shifted trade routes, weakened Byzantine influence, empowered Ottoman Empire"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.38,
+          "history": 0.62
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_geography_history_89027",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The influence of Arizona and New Mexico's geography on their historical development, including statehood, economic growth, territorial changes, and roles in conflicts like the Mexican-American War and Civil War",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the geographic features of Arizona and New Mexico influence their historical path to statehood in 1912?",
+        "answer": [
+          "Isolation delayed statehood",
+          "Rugged terrain delayed settlement and statehood"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.43,
+          "history": 0.57
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the desert geography of Arizona and New Mexico shape their historical economic development before statehood in 1912?",
+        "answer": [
+          "Mining and limited agriculture",
+          "Arid lands limited agriculture, drove mining and trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.46,
+          "history": 0.54
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the Gadsden Purchase in 1853 alter Arizona and New Mexico's geographic and historical development?",
+        "answer": [
+          "Expanded territorial boundaries",
+          "Expanded U.S. territory, shaped borders, and influenced settlement patterns"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_history_46885",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "This scenario explores U.S. states significant in the Civil War and Civil Rights Movement, focusing on their geographic, historical, and cultural features, such as counties, elevation, waterways, and population dynamics",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which U.S. state, known for its historical role in the Civil War, has the most geographic counties today?",
+        "answer": [
+          "Texas",
+          "Texas, with 254 counties, known for Civil War history"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.53,
+          "history": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which state, pivotal in the Civil War, contains the largest river delta east of the Mississippi? A. Virginia B. Georgia C. Louisiana D. Florida?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.53,
+          "history": 0.47
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "Which state, known for its role in the Civil Rights Movement, has the most navigable inland waterways? A. Alabama B. Mississippi C. Georgia D. Florida?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.62,
+          "history": 0.38
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "Which state, known for its Civil War significance and a major antebellum port city, had the highest free African American population density per capita before 1860?",
+        "answer": [
+          "Maryland",
+          "Maryland, with Baltimore as the port city"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_geography_history_44946",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The role of U.S. states with significant Civil War history, focusing on their geographic features like rivers and deltas, and their strategic importance in Union campaigns and naval engagements",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which U.S. state, known for its historical role in the Civil War, has the most geographic area east of the Mississippi River?",
+        "answer": [
+          "Georgia",
+          "Georgia, known for Civil War history, is largest east of Mississippi"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "geography": 0.56,
+          "history": 0.44
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which state, significant in the Civil War, contains the largest river delta east of the Mississippi? A. Virginia B. Georgia C. Louisiana D. Florida?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "domain_weights": {
+          "geography": 0.45,
+          "history": 0.55
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "Which state, known for its Civil War battles, has the most navigable rivers east of the Mississippi? A. Virginia B. Georgia C. Louisiana D. Florida?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "geography": 0.5,
+          "history": 0.5
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "Which state, pivotal in the Civil War due to its strategic rivers and battles, had the most Union Army campaigns? A. Virginia B. Georgia C. Louisiana D. Florida?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "geography": 0.38,
+          "history": 0.62
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "Which state, known for its pivotal Civil War battles and river geography, had the most significant Union naval engagements? A. Virginia B. Georgia C. Louisiana D. Florida?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "geography": 0.41,
+          "history": 0.59
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 6,
+        "prompt": "Which state, crucial for Union supply lines during the Civil War, had key battles near its major river systems? A. Virginia B. Georgia C. Louisiana D. Florida?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "geography": 0.37,
+          "history": 0.63
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "Which state's pivotal role in the Civil War was influenced by its major rivers and key historical battles? A. Virginia B. Georgia C. Louisiana D. Florida",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "geography": 0.41,
+          "history": 0.59
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "cross_geography_history_78381",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The influence of historical events, figures, and colonial ties on Virginia's geography, focusing on Civil War connections and the origins of place names",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which U.S. state, known for its historical role in the Civil War, has the most geographic features named after Confederate leaders?",
+        "answer": [
+          "Virginia",
+          "Virginia, with numerous geographic features named after Confederate leaders"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.41,
+          "history": 0.59
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which Confederate general, linked to a pivotal Civil War battle in Virginia, has the most landmarks named after him? A. Robert E. Lee B. Stonewall Jackson C. J.E.B. Stuart D. Jefferson Davis?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.23,
+          "history": 0.77
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 3,
+        "prompt": "Which historical event led to the naming of Richmond, Virginia, after a geographic location in England? A. American Revolution B. English Civil War C. Jamestown Settlement D. Treaty of Paris?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "geography": 0.28,
+          "history": 0.72
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 4,
+        "prompt": "Which geographic feature in Virginia, named after a Confederate general, was most impacted by the Civil War? A. Blue Ridge Mountains B. Shenandoah Valley C. Appomattox River D. Chesapeake Bay",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "domain_weights": {
+          "geography": 0.42,
+          "history": 0.58
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 5,
+        "prompt": "Which geographic region in Virginia, critical to Civil War supply lines, was named after a British colonial governor? A. Shenandoah Valley B. Tidewater C. Piedmont D. Blue Ridge Highlands",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.41,
+          "history": 0.59
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_geography_history_14347",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "Connecticut’s geography, including its coastal and river systems, and its historical trade, military, and economic policies shaped its strategic roles and outcomes in the Revolutionary War, War of 1812, and Civil War",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Connecticut's geography influence its role in the American Revolutionary War?",
+        "answer": [
+          "Strategic location for military operations",
+          "Connecticut's location facilitated trade and military movement"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.46,
+          "history": 0.54
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Connecticut's coastal geography affect its trade and military strategies during the American Revolutionary War?",
+        "answer": [
+          "Enhanced port access, strategic naval bases",
+          "Coastal access enabled trade blockades and naval defense"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.43,
+          "history": 0.57
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Connecticut’s coastal geography and historical trade alliances influence its military strategies during the American Revolutionary War?",
+        "answer": [
+          "Focused on naval defense, trade protection",
+          "Coastal geography enabled naval defense; trade alliances secured supplies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.9
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_history_37480",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The influence of Connecticut's geography, particularly its coastal and river systems, on its military, economic, and political roles during and after major conflicts, including the American Revolutionary War, the War of 1812, and the Civil War",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Connecticut's geography influence its role in the American Revolutionary War?",
+        "answer": [
+          "Strategic location for military operations",
+          "Connecticut's location facilitated trade and military movement"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.46,
+          "history": 0.54
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Connecticut’s coastal geography affect its trade alliances during the American Revolutionary War?",
+        "answer": [
+          "Facilitated maritime trade alliances",
+          "Coastal access enabled maritime trade alliances"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Connecticut’s river systems influence its strategic military and economic decisions during the American Revolutionary War?",
+        "answer": [
+          "Facilitated troop and supply movements",
+          "Rivers enabled supply routes and defensive positions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.43,
+          "history": 0.57
+        },
+        "theme_consistency_score": 0.67,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.42 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Connecticut’s coastal geography and post-war treaties shape its economic recovery after the American Revolutionary War?",
+        "answer": [
+          "Boosted maritime trade and commerce",
+          "Coastal access and treaties boosted trade and recovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "geography": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Connecticut’s coastal geography and historical trade alliances influence its position during the War of 1812?",
+        "answer": [
+          "Opposed British trade restrictions",
+          "Coastal geography enabled naval defense and trade disruption"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.36,
+          "history": 0.64
+        },
+        "theme_consistency_score": 0.72,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.29 > 0.25"
+        ]
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Connecticut’s coastal geography and post-Civil War Reconstruction policies together influence its economic recovery in the late 19th century?",
+        "answer": [
+          "Boosted maritime trade and industry growth",
+          "Coastal trade and Reconstruction funds boosted recovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_geography_history_72719",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The influence of key geographic features and historical events on colonial American trade routes, borders, and conflicts, including their roles in shaping treaties and wars",
+    "num_turns": 9,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which city, historically significant for its role in the American Revolution, is home to the London Stock Exchange?",
+        "answer": "London",
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.36,
+          "history": 0.64
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which geographical feature, central to the Battle of Saratoga, influenced trade routes in colonial America?",
+        "answer": [
+          "Hudson River",
+          "Hudson River Valley influenced trade routes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.55,
+          "history": 0.45
+        },
+        "theme_consistency_score": 0.46
+      },
+      {
+        "turn": 3,
+        "prompt": "Which river, pivotal in the Battle of Saratoga, historically connected colonial trade routes?",
+        "answer": "Hudson River",
+        "task_type": "factual",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "geography": 0.38,
+          "history": 0.62
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "Which geographical feature near the Battle of Saratoga historically influenced colonial trade routes and borders? A. Hudson River B. Appalachian Mountains C. Great Lakes D. Mississippi River?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.48,
+          "history": 0.52
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "Which historical event near the Hudson River significantly altered colonial trade routes and borders? A. Treaty of Paris B. Battle of Saratoga C. Boston Tea Party D. French and Indian War?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.26,
+          "history": 0.74
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 6,
+        "prompt": "Which geographic feature near the Hudson River most influenced colonial trade routes during the French and Indian War? A. Appalachian Mountains B. Great Lakes C. Mississippi River D. Atlantic Ocean?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "geography": 0.41,
+          "history": 0.59
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 7,
+        "prompt": "Which historical treaty, influenced by the geography of the Mississippi River, reshaped colonial borders in 1783? A. Treaty of Paris B. Treaty of Versailles C. Treaty of Ghent D. Treaty of Utrecht",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.19,
+          "history": 0.81
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 8,
+        "prompt": "Which geographic feature most influenced the British decision to negotiate the Treaty of Paris in 1783? A. Appalachian Mountains B. Mississippi River C. Hudson River D. Atlantic Ocean?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.55,
+          "history": 0.45
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 9,
+        "prompt": "Which geographic region's control was most contested in the War of 1812 due to its historical trade significance? A. Great Plains B. Great Lakes C. Appalachian Mountains D. Mississippi Delta",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.44,
+          "history": 0.56
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_history_51294",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "How London's geography, particularly its role as a port city and the influence of the River Thames, shaped its political, economic, and strategic responses to global events from the 18th to early 19th centuries",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did London's location as a port city influence its role in escalating tensions during the American Revolution?",
+        "answer": [
+          "Facilitated trade and communication",
+          "London's port facilitated trade disruptions and military supply chains, escalating colonial tensions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.27,
+          "history": 0.73
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 2,
+        "prompt": "How did London’s position as a global port influence its stance during the Napoleonic Wars?",
+        "answer": [
+          "Supported strong anti-French stance",
+          "London's port facilitated trade, strengthening its anti-Napoleon stance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.26,
+          "history": 0.74
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How did London’s geography influence its role in the Industrial Revolution’s global trade expansion?",
+        "answer": [
+          "Major port and river access",
+          "London's river and port enabled global trade expansion during the Industrial Revolution"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.46,
+          "history": 0.54
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the River Thames help London grow as a trade center?",
+        "answer": [
+          "Enabled efficient maritime commerce",
+          "River Thames enabled port growth, boosting London's trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.32,
+        "domain_weights": {
+          "geography": 0.62,
+          "history": 0.38
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the River Thames help London grow?",
+        "answer": [
+          "Trade, transportation, and water supply",
+          "Provided trade routes and water supply"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.3,
+        "domain_weights": {
+          "geography": 0.58,
+          "history": 0.42
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross_geography_history_76130",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The scenario explores geographic and historical factors, including state size, battle locations, trade routes, and westward expansion, that shaped the U.S. Civil War and its broader impact on American history",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which U.S. state, known for its historical role in the Civil War, has the most geographic area east of the Mississippi River?",
+        "answer": "Georgia",
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.53,
+          "history": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which state, pivotal in the Civil War and geographically largest east of the Mississippi, had the most battles fought within its borders?",
+        "answer": [
+          "Virginia",
+          "Virginia, largest east of Mississippi, had the most Civil War battles"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "geography": 0.31,
+          "history": 0.69
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "Which geographic region, critical in the Civil War, saw the highest number of Union generals emerge? A. Appalachian Mountains B. Mississippi River Valley C. Great Plains D. Atlantic Coastal Plain?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.42,
+          "history": 0.58
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "Which geographic feature, crucial for trade routes during the Civil War, influenced the outcome of the Battle of Vicksburg? A. Mississippi River B. Appalachian Mountains C. Great Lakes D. Rocky Mountains?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.46,
+          "history": 0.54
+        },
+        "theme_consistency_score": 0.69,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.40 > 0.25"
+        ]
+      },
+      {
+        "turn": 5,
+        "prompt": "Which geographic region's role in the Civil War was most influenced by its historical significance as a former Native American territory? A. Appalachian Mountains B. Mississippi River Valley C. Great Plains D. Atlantic Coastal Plain",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.38,
+          "history": 0.62
+        },
+        "theme_consistency_score": 0.68,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.37 > 0.25"
+        ]
+      },
+      {
+        "turn": 6,
+        "prompt": "Which geographic feature's historical role in westward expansion was most influenced by the California Gold Rush? A. Rocky Mountains B. Mississippi River C. Great Plains D. Sierra Nevada",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.5,
+          "history": 0.5
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross_geography_history_21810",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The scenario explores U.S. states significant to the Civil War, focusing on their historical roles, geographic features, and connections to Union military strategies and key figures",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which U.S. state, a Civil War battleground, has a capital named for a Union general and borders a river critical to Union supply lines?",
+        "answer": "Tennessee",
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.45,
+          "history": 0.55
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 2,
+        "prompt": "Which state, bordering the Ohio River and site of the Battle of Shiloh, was crucial for Union logistics?",
+        "answer": "Tennessee",
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.53,
+          "history": 0.47
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "Which state, crucial for Union logistics and bordering the Ohio River, has a city named after a key Civil War battle? A. Kentucky B. Tennessee C. Illinois D. Missouri?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.41,
+          "history": 0.59
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "Which state, bordering the Mississippi River and site of the Vicksburg Campaign, has a major city named for a Union naval commander? A. Arkansas B. Mississippi C. Louisiana D. Tennessee?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.6,
+          "history": 0.4
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "Which state, site of the Appomattox Court House surrender and bordering the Potomac River, influenced the Civil War's end? A. Virginia B. Maryland C. West Virginia D. Pennsylvania?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_history_51216",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "This scenario explores U.S. historical geography, focusing on key locations, rivers, and events that shaped the nation's expansion and territorial development",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which city, known for its historical role in the American Revolution, houses a stock exchange founded in 1792? A. Boston B. New York C. Philadelphia D. Charleston?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "geography": 0.32,
+          "history": 0.68
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which river, historically significant in the Civil War, forms a natural border between two U.S. states? A. Mississippi B. Potomac C. Ohio D. Missouri?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "geography": 0.48,
+          "history": 0.52
+        },
+        "theme_consistency_score": 0.42
+      },
+      {
+        "turn": 3,
+        "prompt": "Which state, historically significant in the Civil War, is divided by the Ohio River and borders Virginia? A. Kentucky B. Tennessee C. Indiana D. West Virginia",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "geography": 0.42,
+          "history": 0.58
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "Which mountain range, historically significant in the westward expansion, divides the U.S. into eastern and western regions? A. Appalachian B. Rocky C. Sierra Nevada D. Cascade?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.26,
+        "domain_weights": {
+          "geography": 0.46,
+          "history": 0.54
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 5,
+        "prompt": "Which historical event, involving a geographic feature from Steps 1-3, significantly impacted westward expansion in the U.S.? A. Louisiana Purchase B. Trail of Tears C. Gold Rush D. Oregon Treaty?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "geography": 0.4,
+          "history": 0.6
+        },
+        "theme_consistency_score": 0.52,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.28 > 0.25"
+        ]
+      },
+      {
+        "turn": 6,
+        "prompt": "Which treaty resolved U.S. territorial disputes in 1846?",
+        "answer": [
+          "Oregon Treaty of 1846",
+          "The Oregon Treaty resolved U.S. territorial disputes in 1846"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.28,
+        "domain_weights": {
+          "geography": 0.55,
+          "history": 0.45
+        },
+        "theme_consistency_score": 0.47
+      },
+      {
+        "turn": 7,
+        "prompt": "What treaty settled U.S.-British disputes over Oregon in 1846?",
+        "answer": [
+          "Oregon Treaty of 1846",
+          "The Treaty of Oregon settled disputes in 1846"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.33,
+          "history": 0.67
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_history_77135",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "This scenario explores U.S. historical and geographic landmarks, focusing on their roles in conflicts, economic significance, and geographic extent, connecting the American Revolution, Civil War, and major natural features",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which city, historically significant for its role in the American Revolution, is home to a major stock exchange known for its motto \"My Word Is My Bond\"?",
+        "answer": [
+          "Philadelphia, Pennsylvania",
+          "Philadelphia Stock Exchange"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "geography": 0.44,
+          "history": 0.56
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which river, historically significant for a Civil War battle, flows through the most populous city in its state?",
+        "answer": [
+          "James River, Richmond, Virginia",
+          "Chattahoochee River"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.47,
+          "history": 0.53
+        },
+        "theme_consistency_score": 0.43,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "Which state, known for its role in the Civil War, contains the longest river that flows through a major city?",
+        "answer": [
+          "Missouri, Missouri River",
+          "Missouri, with the Mississippi River through St. Louis"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "geography": 0.48,
+          "history": 0.52
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "Which mountain range crosses the most U.S. states?",
+        "answer": [
+          "Appalachian Mountains",
+          "The Rocky Mountains cross the most U.S. states"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.75,
+          "history": 0.25
+        },
+        "theme_consistency_score": 0.45
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_geography_history_49798",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The role of geographic features, particularly the Mississippi River and Appalachian Mountains, in influencing key Civil War battles and strategic territorial control shifts during the conflict",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which U.S. state, known for its mountainous geography, was the site of a significant Civil War battle in 1863?",
+        "answer": [
+          "West Virginia",
+          "West Virginia, site of Battle of Droop Mountain"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.44,
+          "history": 0.56
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which geographic feature in the U.S. state from Step 1 influenced a key historical military decision during the Civil War? A. Appalachian Mountains B. Mississippi River C. Great Plains D. Rocky Mountains?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.38,
+          "history": 0.62
+        },
+        "theme_consistency_score": 0.59,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "Which geographic feature in the U.S. state from Step 1 was crucial to a historical military decision during the Civil War? A. Appalachian Mountains B. Mississippi River C. Great Plains",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.41,
+          "history": 0.59
+        },
+        "theme_consistency_score": 0.91
+      },
+      {
+        "turn": 4,
+        "prompt": "Which historical event involving the Mississippi River shifted territorial control during the Civil War? A. Battle of Vicksburg B. Siege of Petersburg C. Battle of Gettysburg D. Battle of Antietam?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.19,
+          "history": 0.81
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "Which geographic region's control was pivotal in the Union's strategy after the Battle of Vicksburg? A. Appalachian Mountains B. Mississippi River C. Great Plains D. Rocky Mountains",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "geography": 0.52,
+          "history": 0.48
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_history_11164",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The historical influence of geographic and strategic trade routes on London's development as a global financial center, focusing on key locations like the Thames, Suez Canal, and Gibraltar",
+    "num_turns": 6,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did London's geographic position influence its recovery as a financial center after the Stamp Act crisis?",
+        "answer": [
+          "Strategic port location, global trade access",
+          "London's location facilitated trade, aiding financial recovery"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.42,
+          "history": 0.58
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Thames help London's economy grow after the American Revolution?",
+        "answer": [
+          "Facilitated trade and commerce",
+          "Thames facilitated trade and industrial growth post-Revolution"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.27,
+          "history": 0.73
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the British Empire's control of key geographic trade routes in the 19th century influence London’s historical dominance as a global financial center?",
+        "answer": [
+          "Controlled strategic trade flows",
+          "Control of trade routes bolstered London's financial dominance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "geography": 0.31,
+          "history": 0.69
+        },
+        "theme_consistency_score": 0.57,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.37 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "Why was the Suez Canal important for Britain’s trade in the 1800s?",
+        "answer": [
+          "Shortened route to Asia",
+          "Suez Canal shortened trade routes to Asia"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.46,
+          "history": 0.54
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "Why was Gibraltar important to Britain?",
+        "answer": [
+          "Strategic naval location, Mediterranean control",
+          "Strategic location and naval control"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.52,
+          "history": 0.48
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the 19th-century decline of the Ottoman Empire impact British control over strategic geographic locations like the Suez Canal and Gibraltar?",
+        "answer": [
+          "Increased British control and influence",
+          "Ottoman decline allowed British control over Suez and Gibraltar"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.61,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.28 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross_geography_history_43315",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The geographic and historical factors influencing the expansion and redesign of London’s financial district along the River Thames, from the 18th century to post-World War II",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which geographic feature influenced the 18th-century expansion of London’s financial district along the River Thames? A. The Thames Barrier B. The London Docklands C. The Greenwich Meridian D. The Chalk Cliffs?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.51,
+          "history": 0.49
+        },
+        "theme_consistency_score": 0.47,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.59 > 0.25"
+        ]
+      },
+      {
+        "turn": 2,
+        "prompt": "Which historical treaty’s signing location influenced the geographic expansion of London’s financial district along the River Thames? A. Treaty of Versailles B. Treaty of Utrecht C. Treaty of Westminster D. Treaty of Ghent?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.39,
+          "history": 0.61
+        },
+        "theme_consistency_score": 0.62,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.34 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "Which geographic feature historically protected London’s financial district during wartime while influencing its post-war expansion along the River Thames? A. The Thames Estuary B. The London Wall C. The Greenwich Peninsula D. The Isle of Dogs?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.4,
+          "history": 0.6
+        },
+        "theme_consistency_score": 0.67,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.38 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "Which historical event led to the geographic redesign of London’s financial district along the River Thames after World War II? A. The Great Fire of London B. The Blitz C. The Industrial Revolution D. The Glorious Revolution?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "geography": 0.24,
+          "history": 0.76
+        },
+        "theme_consistency_score": 0.68,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.35 > 0.25"
+        ]
+      },
+      {
+        "turn": 5,
+        "prompt": "Which river helped London’s financial district grow after World War II?",
+        "answer": [
+          "River Thames",
+          "The River Thames facilitated London's financial growth post-WWII"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.19,
+        "domain_weights": {
+          "geography": 0.45,
+          "history": 0.55
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_history_68724",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      6
+    ],
+    "topic_description": "The scenario explores U.S. historical and geographical connections, focusing on trade, waterways, treaties, and their roles in shaping American economic and political landscapes",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which feature connects two big bodies of water? A. Appalachian Mountains B. Mississippi River C. Great Lakes D. Erie Canal?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.17,
+        "domain_weights": {
+          "geography": 0.66,
+          "history": 0.34
+        },
+        "theme_consistency_score": 0.46
+      },
+      {
+        "turn": 2,
+        "prompt": "Which historical event led to the creation of a waterway that connects two major U.S. regions? A. Boston Tea Party B. Louisiana Purchase C. Erie Canal Construction D. Civil War?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "geography": 0.29,
+          "history": 0.71
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "Which treaty set a border along the Mississippi River?",
+        "answer": [
+          "Treaty of Paris, 1783",
+          "Treaty of Paris (1783) set Mississippi border"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.19,
+        "domain_weights": {
+          "geography": 0.45,
+          "history": 0.55
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

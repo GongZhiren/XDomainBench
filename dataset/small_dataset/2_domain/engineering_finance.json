@@ -1,0 +1,2784 @@
+[
+  {
+    "scenario_id": "cross_engineering_finance_40132",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "Integrating meteorological and engineering-based risk models to optimize financial strategies, including hedging, portfolio diversification, and NPV calculations in high-uncertainty, capital-intensive projects",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does meteorological data impact financial risk assessment in insurance underwriting?",
+        "answer": "Predicts weather-related losses",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.27,
+          "finance": 0.73
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can engineering models for extreme weather events inform financial risk hedging strategies in step 2?",
+        "answer": "Predicting financial exposure risks",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.37,
+          "finance": 0.63
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How can engineering-based weather models optimize financial hedging strategies for extreme events?",
+        "answer": "Predicting and mitigating risks",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "How can engineering-based risk models (40%) inform financial portfolio diversification strategies (60%)?",
+        "answer": "Optimize risk management strategies",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.3,
+          "finance": 0.7
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How can stochastic optimization of engineering-based risk mitigation strategies (42%) enhance net present value calculations (58%) in high-uncertainty, capital-intensive projects?",
+        "answer": "Improves financial forecasting accuracy",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_73145",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The impact of engineering-driven optimizations in Houston's egg roll production on cost efficiency, financial metrics, and valuation, including ROI, NPV, IRR, WACC, and waste reduction",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the engineering design of production lines in Houston impact the cost efficiency of egg roll manufacturing?",
+        "answer": "Optimizes operational costs",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.63,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can engineering optimizations in Houston's production lines reduce manufacturing costs while maximizing ROI for egg roll production?",
+        "answer": "Automate and streamline processes",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.62,
+          "finance": 0.38
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "How can process improvements in egg roll production optimize efficiency and NPV?",
+        "answer": "Increase production speed, reduce waste",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.59,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How can engineering-driven energy savings in Houston's egg roll production impact the project's IRR and payback period?",
+        "answer": "Increases IRR, reduces payback",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.51,
+          "finance": 0.49
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How can engineering-driven automation in Houston's egg roll production affect the project's WACC and equity valuation?",
+        "answer": "Reduces WACC, increases valuation",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.22,
+          "finance": 0.78
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "How can engineering-driven quality control improvements impact the cost of capital and equity valuation in egg roll production?",
+        "answer": "Reduces production costs",
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "engineering": 0.36,
+          "finance": 0.64
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the impact of engineering-driven waste reduction on the NPV and cost of equity in egg roll production?",
+        "answer": "Increases NPV, reduces equity cost",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.38,
+          "finance": 0.62
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 8,
+        "prompt": "How does engineering-driven energy efficiency in egg roll production affect the project's IRR and debt financing costs?",
+        "answer": "Increases IRR, reduces costs",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 9,
+        "prompt": "How does engineering-driven automation in egg roll production affect the sensitivity of equity beta and optimal capital structure?",
+        "answer": "Reduces financial risk",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.25,
+          "finance": 0.75
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_72849",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The financial and engineering impacts of improving egg roll production efficiency in Houston on U.S. grocery market competitiveness, investment metrics, and financing strategies",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the engineering efficiency of egg roll production in Houston impact its financial competitiveness in U.S. grocery markets?",
+        "answer": "Increases market competitiveness",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.47,
+          "finance": 0.53
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does optimizing egg roll production efficiency in Houston affect financial metrics like NPV and IRR in U.S. grocery markets?",
+        "answer": "Improves NPV and IRR",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.4,
+          "finance": 0.6
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a 10% improvement in Houston's egg roll production efficiency alter the NPV and IRR calculations under varying discount rates?",
+        "answer": "A 10% efficiency boost raises NPV and IRR, with higher sensitivity at lower discount rates",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the engineering threshold for egg roll production efficiency in Houston that maximizes ROI under a 12% discount rate?",
+        "answer": "85% production efficiency maximizes ROI under 12% discount rate",
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.57,
+          "finance": 0.43
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How does a 15% increase in Houston's egg roll production efficiency impact the debt-to-equity ratio and cash flow projections under a 10-year financing plan?",
+        "answer": "Improved efficiency reduces costs, boosting cash flow and lowering debt-to-equity ratio over 10 years",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_14876",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The financial and operational impact of engineering-driven efficiency improvements in Houston's egg roll production, focusing on cost reduction, energy savings, automation, and profitability metrics under fluctuating market conditions",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the engineering efficiency of egg roll production in Houston impact its financial competitiveness in U.S. grocery markets?",
+        "answer": "Improves cost-effectiveness",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can optimizing thermal efficiency in egg roll production reduce operational costs and improve profit margins?",
+        "answer": "Lowers energy costs, increases margins",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How can engineering-driven energy savings in egg roll production impact Houston's financial break-even point?",
+        "answer": "Lowers break-even point",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.48,
+          "finance": 0.52
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How can engineering-driven automation in egg roll production influence Houston's financial risk exposure under fluctuating energy costs?",
+        "answer": "Reduces financial volatility",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the engineering ROI threshold for Houston's egg roll production to achieve a 15% IRR under current market conditions?",
+        "answer": "12% engineering ROI threshold for 15% IRR in Houston's egg roll production",
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.25,
+          "finance": 0.75
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 6,
+        "prompt": "How can engineering-driven energy efficiency improvements in egg roll production impact Houston's cost of capital and WACC optimization?",
+        "answer": "No direct impact",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.22,
+          "finance": 0.78
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How can Houston leverage engineering-driven automation to reduce egg roll production costs while achieving a 12% EBITDA margin improvement?",
+        "answer": "Implement automated production lines",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.51,
+          "finance": 0.49
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_83274",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The interplay between arcualia's engineering properties and financial metrics in biomimetic projects, focusing on structural integrity, stress thresholds, and optimization impacts on valuation, ROI, risk assessment, and cost-benefit analysis",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the structural integrity of arcualia impact the valuation of biomimetic engineering projects in financial markets?",
+        "answer": "Increases project attractiveness",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.5,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do material stress thresholds in arcualia designs affect project ROI calculations in biomimetic engineering?",
+        "answer": "Increases financial risk assessment",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.65,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How do engineering tolerances in arcualia designs influence financial risk assessments for biomimetic project funding?",
+        "answer": "Increases financial uncertainty",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How do arcualia load-bearing capacities impact cost-benefit analyses for scaling biomimetic engineering projects?",
+        "answer": "Increases project costs",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.65,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How does optimizing arcualia stress distribution (70.1% engineering) affect financial leverage ratios (29.9% finance) in biomimetic projects? A. Increases debt-to-equity ratio B. Reduces operational risk?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 6,
+        "prompt": "How does engineering arcualia fatigue modeling (35.5%) influence financial stress testing (64.5%) for biomimetic project loans? A. Increases default risk assumptions B. Reduces capital reserve requirements C. Enhances credit rating stability D. Lowers interest rate sensitivity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.43,
+          "finance": 0.57
+        },
+        "theme_consistency_score": 0.66,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.34 > 0.25"
+        ]
+      },
+      {
+        "turn": 7,
+        "prompt": "How does optimizing arcualia thermal efficiency (74.7% engineering) affect financial return on investment (25.3% finance) in biomimetic systems? A. Increases ROI B. Decreases ROI C. Neutral impact D. Requires recalibration?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.53,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 0.63,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.39 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_82727",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The interplay between engineering advancements in energy technologies and their financial implications, focusing on risk management, valuation, and investment strategies in energy markets",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does weather forecasting accuracy impact financial risk management in energy trading?",
+        "answer": "Reduces financial uncertainties",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.32,
+          "finance": 0.68
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do engineering-driven improvements in weather forecasting models affect the valuation of energy derivatives?",
+        "answer": "Increases derivative pricing accuracy",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.54,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How do advancements in sensor technology (engineering) impact the pricing models of weather derivatives (finance)?",
+        "answer": "Improves pricing accuracy",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.52,
+          "finance": 0.48
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How do engineering innovations in renewable energy storage influence the hedging strategies for financial risk in energy markets?",
+        "answer": "Enhances risk management strategies",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.45,
+          "finance": 0.55
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 5,
+        "prompt": "How do advancements in photovoltaic efficiency and economies of scale impact the weighted average cost of capital for utility-scale solar projects?",
+        "answer": "Reduces capital costs",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.47
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the impact of advancements in battery energy density (engineering) on the valuation models for grid-scale energy storage projects (finance)?",
+        "answer": "Increases project profitability",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.54,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the integration of smart grid technology (engineering) affect the risk-adjusted return on investment for renewable energy portfolios (finance)?",
+        "answer": "Increases financial performance",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_78242",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The interplay between structural and material performance of arcualia and its financial implications in construction projects, including risk assessment, cost optimization, and long-term economic impacts",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the structural integrity of arcualia influence financial risk assessment in construction projects?",
+        "answer": "Increases financial uncertainty",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.5,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does material stress analysis of arcualia affect cost-benefit ratios in project financing?",
+        "answer": "Improves risk management decisions",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.56,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the impact of arcualia's material fatigue on long-term financial depreciation models?",
+        "answer": "Increases maintenance costs",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.51,
+          "finance": 0.49
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How do component tolerances affect cost overruns in construction projects?",
+        "answer": "Increase construction costs",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.65,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "How does improving load distribution affect project financing costs?",
+        "answer": "Reduces financing costs",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.44,
+          "finance": 0.56
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 6,
+        "prompt": "How does improving structural resilience affect financing costs over time?",
+        "answer": "Reduces long-term costs",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.56,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 7,
+        "prompt": "How does better energy efficiency in buildings affect costs and returns over time?",
+        "answer": "Reduces operational costs",
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "engineering": 0.53,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_80872",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The financial and operational impacts of engineering-driven automation, energy efficiency, and predictive maintenance on egg roll production profitability, equipment lifecycle costs, and investment metrics like NPV, IRR, ROI, and payback periods",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the cost of automated machinery in Houston impact egg roll production efficiency and profitability?",
+        "answer": "Increases efficiency, boosts profits",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.48,
+          "finance": 0.52
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does machinery depreciation impact variable and fixed costs in egg roll production?",
+        "answer": "Increases fixed costs",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.45,
+          "finance": 0.55
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How does engineering-driven machinery efficiency impact depreciation schedules and financial profitability in egg roll production?",
+        "answer": "Improves profitability, accelerates depreciation",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.52,
+          "finance": 0.48
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the impact of engineering-driven energy efficiency improvements on the net present value (NPV) of egg roll production equipment investments?",
+        "answer": "Increases NPV significantly",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How does optimizing thermal efficiency in egg roll ovens affect the internal rate of return (IRR) for equipment upgrades?",
+        "answer": "Increases IRR significantly",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.51,
+          "finance": 0.49
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 6,
+        "prompt": "How does engineering-driven automation impact the payback period and ROI for egg roll production equipment?",
+        "answer": "Reduces payback period, increases ROI",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.54,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 7,
+        "prompt": "How do IoT sensor integration and data analytics optimize equipment lifecycle costs in automated egg roll production systems?",
+        "answer": "Enhances predictive maintenance efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.68,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 8,
+        "prompt": "How does engineering-driven energy efficiency impact the net present value (NPV) of egg roll production equipment over a 5-year period?",
+        "answer": "Engineering-driven energy efficiency increases NPV by reducing operational costs over 5 years",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.62,
+          "finance": 0.38
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 9,
+        "prompt": "How does predictive maintenance engineering impact the internal rate of return (IRR) for egg roll production systems over 10 years?",
+        "answer": "Increases IRR significantly",
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "engineering": 0.61,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 10,
+        "prompt": "How does engineering-driven automation impact the payback period and ROI of egg roll production systems over 7 years?",
+        "answer": "Reduces payback period, increases ROI",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.55,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_99036",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The interplay between engineering factors and financial risk assessment in renewable energy projects, focusing on wind turbines, and how technical variables influence investment viability and financial modeling",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does weather forecasting accuracy impact financial risk management in renewable energy investments?",
+        "answer": "Reduces financial uncertainty",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.36,
+          "finance": 0.64
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do engineering design tolerances for wind turbines affect financial risk modeling in renewable energy projects?",
+        "answer": "Increases cost uncertainty",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.45,
+          "finance": 0.55
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How do engineering-driven maintenance schedules for wind turbines influence financial risk assessment in renewable energy projects?",
+        "answer": "Reduces financial uncertainty",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.44,
+          "finance": 0.56
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How do thermodynamic efficiency gains in turbine design impact net present value calculations for renewable energy projects?",
+        "answer": "Increases project profitability",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.56,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the engineering cost of turbine blade replacement impact financial break-even analysis in renewable energy projects?",
+        "answer": "Increases payback period",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the engineering lifespan of wind turbine gearboxes affect financial depreciation models and return on investment projections?",
+        "answer": "Increases depreciation, lowers ROI",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.47,
+          "finance": 0.53
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_84226",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The impact of automated machinery costs, efficiency, depreciation, energy optimization, maintenance redesign, and IoT integration on egg roll production profitability and long-term financial sustainability in Houston",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the cost of automated machinery in Houston impact egg roll production efficiency and profitability?",
+        "answer": "Increases efficiency, profitability",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does depreciation of automated machinery in Houston affect egg roll production costs and ROI?",
+        "answer": "Increases costs, lowers ROI",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the engineering efficiency of automated machinery in Houston affect its depreciation rate and impact egg roll production ROI?",
+        "answer": "Increases ROI, accelerates depreciation",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.6,
+          "finance": 0.4
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 4,
+        "prompt": "How does optimizing the energy efficiency of automated machinery in Houston impact both production costs and long-term financial sustainability?",
+        "answer": "Reduces costs, increases sustainability",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How does redesigning automated machinery in Houston to reduce maintenance costs impact both engineering efficiency and financial ROI?",
+        "answer": "Increases efficiency, improves ROI",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How does integrating IoT sensors in Houston's machinery impact both maintenance costs and long-term financial ROI?",
+        "answer": "Reduces costs, increases ROI",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_86544",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The impact of engineering-driven conveyor speed and efficiency adjustments in Houston on egg roll manufacturing's cost efficiency, energy usage, and financial metrics like NPV, IRR, and payback period",
+    "num_turns": 10,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.222,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the engineering design of production lines in Houston impact the cost efficiency of egg roll manufacturing?",
+        "answer": "Optimizes operational expenses",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.62,
+          "finance": 0.38
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can engineering adjustments to conveyor speed in Houston reduce per-unit manufacturing costs while optimizing ROI?",
+        "answer": "Increase throughput, reduce waste",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.59,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "How can engineering-driven conveyor speed adjustments in Houston impact both production efficiency and financial metrics like NPV?",
+        "answer": "Increases efficiency, improves NPV",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.38,
+          "finance": 0.62
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How can engineering-driven changes to energy usage in Houston impact both production efficiency and financial metrics like IRR?",
+        "answer": "Increases efficiency, improves IRR",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.48,
+          "finance": 0.52
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How can engineering-driven changes to conveyor speed in Houston impact both energy costs and financial metrics like payback period?",
+        "answer": "Reduces costs, improves ROI",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.52,
+          "finance": 0.48
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 6,
+        "prompt": "How can engineering-driven conveyor speed adjustments in Houston affect both energy consumption and financial metrics like EBITDA?",
+        "answer": "Reduces costs, improves efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.47,
+          "finance": 0.53
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 7,
+        "prompt": "How can engineering-driven conveyor speed changes in Houston impact NPV calculations and energy efficiency simultaneously?",
+        "answer": "Increases costs, reduces efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.61,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the impact of a 10% increase in conveyor efficiency on IRR and energy cost savings in Houston?",
+        "answer": "A 10% conveyor efficiency boost raises IRR by 0.5-1% and cuts energy costs by 8-12%",
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.58,
+          "finance": 0.42
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 9,
+        "prompt": "How does a 15% reduction in conveyor friction impact Houston's NPV and maintenance cost forecasts?",
+        "answer": "Increases NPV, lowers costs",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.54,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 10,
+        "prompt": "How does a 20% increase in conveyor motor efficiency affect Houston's NPV and energy cost forecasts?",
+        "answer": "Increases NPV, reduces costs",
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.51,
+          "finance": 0.49
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_58348",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The impact of engineering-driven optimizations in Houston's egg roll production lines on cost-efficiency, financial metrics, and long-term profitability",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the engineering design of production lines in Houston impact the cost-efficiency of egg roll manufacturing?",
+        "answer": "Optimizes operational efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.61,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can engineering optimizations in Houston's production lines reduce manufacturing costs while maximizing ROI for egg roll production?",
+        "answer": "Automate and streamline processes",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.6,
+          "finance": 0.4
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "How can Houston's production line engineering changes impact egg roll manufacturing's NPV and payback period?",
+        "answer": "Increase NPV, reduce payback",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.54,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How can engineering-driven automation in Houston's egg roll production lines affect the project's IRR and operational cash flow?",
+        "answer": "Increases IRR and cash flow",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.5,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How can engineering-driven energy efficiency improvements in Houston's egg roll production impact the project's WACC and long-term profitability?",
+        "answer": "Decreases WACC, boosts profitability",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.42,
+          "finance": 0.58
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the impact of engineering-driven supply chain optimization on Houston's egg roll production cost structure and equity valuation?",
+        "answer": "Reduces costs, increases value",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.41,
+          "finance": 0.59
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_48846",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The financial and operational impacts of automated equipment on egg roll production costs, pricing strategies, and profitability in Houston, considering depreciation, efficiency, upgrades, and thermal optimization",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the cost of automated production in Houston impact egg roll pricing and manufacturing efficiency?",
+        "answer": "Reduces costs, increases efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.58,
+          "finance": 0.42
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does depreciation of automated equipment in Houston affect egg roll production costs and pricing strategy?",
+        "answer": "Increases production costs",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.42,
+          "finance": 0.58
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the engineering lifespan of automated equipment in Houston influence depreciation schedules and egg roll production costs?",
+        "answer": "Increases depreciation, raises costs",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.52,
+          "finance": 0.48
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the net present value of upgrading automated equipment in Houston affect egg roll production costs and ROI?",
+        "answer": "Reduces costs, increases ROI",
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.54,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the salvage value of automated equipment in Houston impact the cost of capital and egg roll production profitability?",
+        "answer": "Reduces depreciation costs",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the engineering efficiency of automated equipment in Houston affect the weighted average cost of capital and egg roll production ROI?",
+        "answer": "Improves efficiency, reduces costs",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 7,
+        "prompt": "How does optimizing the thermal efficiency of Houston's equipment impact NPV and production cost sensitivity?",
+        "answer": "Increases NPV, reduces costs",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.61,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_86003",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "Engineering-driven optimizations in Houston's production lines to enhance cost efficiency, maximize ROI, minimize capital expenditure, and balance financial metrics like cash flow, debt-to-equity ratio, and risk-adjusted returns",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the engineering design of production lines in Houston impact the cost efficiency of egg roll manufacturing?",
+        "answer": "Improves operational efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.66,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can engineering optimizations in Houston's production lines reduce manufacturing costs while ensuring a 15% return on investment?",
+        "answer": "Automate and streamline processes",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.42,
+          "finance": 0.58
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "Which engineering optimization in Houston's production lines maximizes ROI while minimizing capital expenditure?",
+        "answer": "Automated process optimization",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.5,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How can engineering-driven efficiency gains in Houston's production lines be leveraged to achieve a 20% reduction in operational costs while maintaining a stable cash flow?",
+        "answer": "Optimize automation and workflows",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.55,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How can Houston's production lines use engineering-driven cost savings to optimize a 12% debt-to-equity ratio while ensuring operational scalability?",
+        "answer": "Streamline production via lean engineering, reducing costs to maintain 12% debt-to-equity while scaling operations efficiently",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.41,
+          "finance": 0.59
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "What engineering-driven asset valuation method achieves a 55% finance-weighted risk-adjusted return in Houston's optimized production lines?",
+        "answer": "Engineering-driven discounted cash flow analysis achieves 55% finance-weighted return",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.43,
+          "finance": 0.57
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_40118",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The financial and engineering factors influencing the cost, profitability, and valuation of automated manufacturing equipment in egg roll production, including depreciation, energy efficiency, and design choices",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the cost of automated manufacturing in Houston impact the pricing of egg rolls in U.S. grocery stores?",
+        "answer": "Increases production costs",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.47,
+          "finance": 0.53
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does depreciation of automated manufacturing equipment in Houston affect egg roll pricing and profitability in U.S. grocery stores?",
+        "answer": "Increases production costs",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.24,
+          "finance": 0.76
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the impact of engineering-driven maintenance schedules on the net present value of automated manufacturing equipment used in egg roll production?",
+        "answer": "Increases equipment value",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.58,
+          "finance": 0.42
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How does optimizing energy efficiency in automated manufacturing impact the internal rate of return for egg roll production equipment?",
+        "answer": "Increases internal rate of return",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.55,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the engineering design of energy-efficient motors impact the cost of capital for financing egg roll production equipment?",
+        "answer": "Reduces financing costs",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.45,
+          "finance": 0.55
+        },
+        "theme_consistency_score": 0.69,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.41 > 0.25"
+        ]
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the engineering choice of motor insulation class affect the depreciation schedule and financial valuation of egg roll production equipment?",
+        "answer": "Increases equipment lifespan",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.48,
+          "finance": 0.52
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the engineering decision to use variable frequency drives impact the net present value of financing egg roll production equipment?",
+        "answer": "Increases net present value",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.51,
+          "finance": 0.49
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the engineering selection of motor efficiency ratings influence the internal rate of return for financing egg roll production equipment?",
+        "answer": "Increases financial returns",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.5,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the engineering design of thermal insulation impact the cost of capital for financing egg roll production equipment?",
+        "answer": "Reduces operational costs",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_96131",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The financial and engineering analysis of production line optimizations in Houston to maximize cost-efficiency, ROI, NPV, and IRR while minimizing risks and capital expenditure in egg roll manufacturing",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the engineering design of production lines in Houston impact the cost-efficiency of egg roll manufacturing?",
+        "answer": "Optimizes operational efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.68,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can engineering optimizations in Houston's production lines reduce egg roll manufacturing costs while meeting financial ROI targets?",
+        "answer": "Automate and streamline processes",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.35,
+          "finance": 0.65
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "Which engineering adjustment in Houston's production lines offers the highest NPV within a 5-year financial projection?",
+        "answer": "Automation of assembly line",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.41,
+          "finance": 0.59
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How can engineering-driven changes in Houston's production lines maximize IRR while minimizing capital expenditure risks?",
+        "answer": "Optimize automation, reduce waste",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.36,
+          "finance": 0.64
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the optimal debt-to-equity ratio for financing a $1M engineering retrofit that maximizes ROI while minimizing financial risk?",
+        "answer": "1:1 to 1.5",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.3,
+          "finance": 0.7
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the net present value of a $750,000 automation investment with a 10-year lifespan, given a 12% discount rate and $150,000 annual operational savings impacted by a",
+        "answer": "$150,000 savings",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "engineering": 0.21,
+          "finance": 0.79
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the engineering ROI threshold where a $2M project achieves a 15% IRR with $300K annual cash flows?",
+        "answer": "10 years",
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.37,
+          "finance": 0.63
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the financial impact of a 5% efficiency gain in engineering processes on a $5M project's NPV over 10 years?",
+        "answer": "$250,000 NPV increase",
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_87565",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The financial implications of technical and operational factors, such as weather forecasting accuracy, turbine efficiency degradation, maintenance costs, blade design optimization, and lifespan extension, on renewable energy investments, particularly wind farms",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does weather forecasting accuracy impact financial risk management in renewable energy investments?",
+        "answer": "Reduces financial uncertainty",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does turbine efficiency degradation over time affect the net present value of a wind farm investment?",
+        "answer": "Decreases investment value",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.4,
+          "finance": 0.6
+        },
+        "theme_consistency_score": 0.49,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.25 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the rate of turbine efficiency degradation impact the internal rate of return for a wind farm over 20 years?",
+        "answer": "Higher turbine efficiency degradation reduces energy output, lowering IRR over 20 years",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.63,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the engineering cost of turbine maintenance correlate with financial metrics like payback period in wind farm investments?",
+        "answer": "Increases payback period",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.45,
+          "finance": 0.55
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does optimizing turbine blade design impact the debt service coverage ratio for a wind farm investment?",
+        "answer": "Improves financial performance",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.42,
+          "finance": 0.58
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How does a 5% increase in turbine lifespan affect the net present value of a wind farm investment over 25 years?",
+        "answer": "Increases NPV significantly",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.34,
+          "finance": 0.66
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_59028",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The impact of engineering optimizations on cost efficiency, ROI, NPV, IRR, and WACC in Houston's egg roll manufacturing, considering production efficiency, equipment depreciation, and maintenance costs",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the engineering design of production lines in Houston impact the cost efficiency of egg roll manufacturing?",
+        "answer": "Optimizes operational costs",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.59,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can engineering optimizations in Houston's production lines reduce egg roll manufacturing costs while ensuring a 15% ROI?",
+        "answer": "Optimize equipment efficiency and reduce material waste to cut costs while maintaining 15% ROI",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.54,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "How can engineering-driven cost reductions in Houston's egg roll production lines achieve a 15% ROI while minimizing capital expenditure?",
+        "answer": "Automate and optimize processes",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.47,
+          "finance": 0.53
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How do efficiency gains in egg roll production affect NPV at a 12% discount rate?",
+        "answer": "Higher efficiency increases cash flows, raising NPV at 12% discount rate",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.55,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "How does a 12% efficiency gain in egg roll production impact IRR if equipment depreciation rises by 8%?",
+        "answer": "IRR potentially reduced",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.34,
+          "finance": 0.66
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 6,
+        "prompt": "How does a 10% reduction in equipment maintenance costs impact WACC if production output increases by 5%?",
+        "answer": "WACC potentially decreases",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.38,
+          "finance": 0.62
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_49400",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The impact of engineering-driven optimizations in Houston's egg roll production lines on cost-efficiency, financial valuation, capital costs, and investor returns",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the engineering design of production lines in Houston impact the cost-efficiency of egg roll manufacturing?",
+        "answer": "Optimizes operational costs",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.62,
+          "finance": 0.38
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can engineering optimizations in Houston's production lines reduce manufacturing costs while maintaining egg roll quality?",
+        "answer": "Automate repetitive tasks",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.66,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "How can engineering-driven cost reductions in Houston's egg roll production lines impact the company’s financial valuation?",
+        "answer": "Increases financial valuation",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.43,
+          "finance": 0.57
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How can engineering-driven efficiency gains in Houston’s egg roll production influence the company’s cost of capital and investor valuation?",
+        "answer": "Lower cost, higher valuation",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.27,
+          "finance": 0.73
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How can engineering-driven efficiency gains in Houston’s egg roll production impact dividend payout policies and investor returns?",
+        "answer": "Increased dividends, higher returns",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.23,
+          "finance": 0.77
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_20794",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The financial and operational impacts of conveyor belt design and motor efficiency on egg roll manufacturing costs, equipment ROI, and production optimization in Houston",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the engineering design of production lines in Houston impact the cost efficiency of egg roll manufacturing?",
+        "answer": "Optimizes operational costs",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.63,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can optimizing conveyor belt speed in Houston's egg roll production lines reduce manufacturing costs while balancing equipment depreciation?",
+        "answer": "Increases efficiency, reduces wear",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.68,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How does adjusting conveyor belt speed impact both production efficiency and the net present value of equipment investments in Houston's egg roll manufacturing?",
+        "answer": "Increases efficiency, improves NPV",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.48,
+          "finance": 0.52
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the impact of conveyor belt motor efficiency on the internal rate of return for Houston's egg roll production?",
+        "answer": "Increases internal rate of return",
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.54,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the financial impact of replacing conveyor motors with higher-efficiency models on Houston's egg roll production cash flow and equipment ROI?",
+        "answer": "Improved cash flow, higher ROI",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.35,
+          "finance": 0.65
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_17630",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The integration of engineering efficiencies in Houston's egg roll production to enhance financial performance, reduce costs, and optimize investment returns through strategic operational and process improvements",
+    "num_turns": 10,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.444,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the engineering efficiency of egg roll production in Houston impact its financial competitiveness in U.S. markets?",
+        "answer": "Increases market competitiveness",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.41,
+          "finance": 0.59
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can optimizing thermal efficiency in Houston's egg roll production reduce operational costs and improve profit margins?",
+        "answer": "Lower energy costs, higher profits",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.47,
+          "finance": 0.53
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How can engineering-driven energy savings in Houston's egg roll production be leveraged to maximize ROI through strategic financial planning?",
+        "answer": "Optimize production efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.47,
+          "finance": 0.53
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "What engineering process in egg roll production most directly impacts financial break-even analysis?",
+        "answer": "Automation efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.47,
+          "finance": 0.53
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "How can engineering adjustments to egg roll cooling systems impact Houston's production tax liabilities and cash flow projections?",
+        "answer": "Reduce operational costs",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.57,
+          "finance": 0.43
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "What engineering optimization in egg roll packaging can reduce material costs while improving Houston's net present value?",
+        "answer": "Biodegradable material optimization",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.55,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 7,
+        "prompt": "How can engineering-driven energy efficiency improvements in egg roll production impact Houston's weighted average cost of capital?",
+        "answer": "No direct impact",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.28,
+          "finance": 0.72
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 8,
+        "prompt": "How can engineering modifications to egg roll conveyor systems reduce maintenance costs and improve Houston's internal rate of return?",
+        "answer": "Enhanced efficiency, reduced downtime",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.64,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 9,
+        "prompt": "What engineering innovation in egg roll production most directly increases Houston's return on invested capital? A. Automated packaging systems B. Energy-efficient ovens C. High-speed conveyor belts D. Precision temperature controls?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.44,
+          "finance": 0.56
+        },
+        "theme_consistency_score": 0.67,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.30 > 0.25"
+        ]
+      },
+      {
+        "turn": 10,
+        "prompt": "How can engineering-driven automation in egg roll production optimize Houston's debt-to-equity ratio while minimizing capital expenditure?",
+        "answer": "Not directly related",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_30573",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The impact of arcualia's structural integrity, material stress, and fatigue life on bond valuation, yield calculations, pricing models, duration, and discount rate adjustments in marine engineering project financing",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the structural integrity of arcualia influence the valuation of bonds in marine engineering projects?",
+        "answer": "No direct influence",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.51,
+          "finance": 0.49
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does material stress analysis of arcualia affect bond yield calculations in marine projects?",
+        "answer": "No direct effect",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.5,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the impact of arcualia's material stress thresholds on bond pricing models in marine projects?",
+        "answer": "No significant impact",
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.44,
+          "finance": 0.56
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How do stress thresholds affect bond duration in marine projects?",
+        "answer": "Reduces bond lifespan",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.52,
+          "finance": 0.48
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How does fatigue life affect bond adjustments in marine projects?",
+        "answer": "Requires stronger materials",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.61,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 6,
+        "prompt": "How does engineering fatigue modeling influence yield curve adjustments in marine project financing?",
+        "answer": "Improves risk assessment",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.55,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 7,
+        "prompt": "How does residual stress impact the discount rate adjustment in marine project bonds?",
+        "answer": "No direct impact",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.21,
+          "finance": 0.79
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_21910",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The integration of advanced weather sensors and IoT analytics in agriculture to optimize risk management, enhance forecasting accuracy, and improve financial outcomes through engineering-driven innovations and cost-effective solutions",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does weather forecasting accuracy impact financial risk management in agriculture?",
+        "answer": "Improves risk mitigation strategies",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.31,
+          "finance": 0.69
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can advanced signal processing in weather sensors optimize agricultural risk mitigation strategies?",
+        "answer": "Enhanced predictive decision-making",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.67,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How can engineering-driven sensor accuracy improvements reduce financial losses in agriculture risk management?",
+        "answer": "Enhanced predictive decision-making",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.42,
+          "finance": 0.58
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How can engineering innovations in sensor durability optimize long-term financial returns in agriculture risk management?",
+        "answer": "Enhanced predictive maintenance",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.5,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the cost-benefit threshold for integrating precision sensors with IoT-enabled data analytics in agricultural risk management systems?",
+        "answer": "Sensor-IoT integration costs offset by 20-30% risk reduction and yield optimization",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.54,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_44786",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The impact of arcualia's structural integrity and material stress factors on bond valuation, yield calculations, pricing models, performance, and portfolio risk in financial and engineering contexts",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the structural integrity of arcualia influence the valuation of bonds in the London Stock Exchange?",
+        "answer": "No influence detected",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.2,
+          "finance": 0.8
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does material stress analysis of arcualia affect bond yield calculations in financial modeling?",
+        "answer": "No relevant connection",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.45,
+          "finance": 0.55
+        },
+        "theme_consistency_score": 0.52,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.26 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the fatigue life prediction of arcualia impact bond pricing models?",
+        "answer": "No impact on bond pricing",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.41,
+          "finance": 0.59
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "How do residual stresses impact bond performance in engineering models?",
+        "answer": "Reduce strength and durability",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.71,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does improving structural integrity affect bond portfolio risk?",
+        "answer": "No direct effect",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.14,
+          "finance": 0.86
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_74151",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The scenario explores how engineering optimizations in Houston's infrastructure impact egg roll production efficiency, cost reduction, and financial returns while ensuring compliance with quality standards",
+    "num_turns": 8,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Houston's engineering infrastructure impact the cost efficiency of egg roll production for US grocery stores?",
+        "answer": "No significant impact",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.58,
+          "finance": 0.42
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can engineering optimizations in Houston's infrastructure reduce capital expenditure for egg roll production while maintaining quality standards?",
+        "answer": "Improve logistics and automation",
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "engineering": 0.53,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "Which engineering optimization in Houston’s infrastructure offers the highest ROI for egg roll production while ensuring compliance with FDA quality standards? A. Upgrading conveyor systems B. Implementing energy-efficient HVAC systems C. Automating packaging lines D. Red?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.59,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.7,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "Which engineering upgrade in Houston’s infrastructure minimizes long-term operational costs while maximizing NPV for egg roll production? A. Conveyor system redesign B. HVAC energy optimization C. Packaging automation D. Waste heat recovery system implementation?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "engineering": 0.63,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 0.63,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.39 > 0.25"
+        ]
+      },
+      {
+        "turn": 5,
+        "prompt": "Which financial valuation method best evaluates the ROI of implementing waste heat recovery systems in egg roll production? A. NPV B. IRR C. Payback Period D. Cost-Benefit Analysis?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.31,
+          "finance": 0.69
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 6,
+        "prompt": "Which financial metric best evaluates the engineering upgrade's impact on egg roll production efficiency? A. NPV B. IRR C. Payback Period D. ROI?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.31,
+          "finance": 0.69
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 7,
+        "prompt": "Which financial model best assesses the impact of HVAC energy optimization on egg roll production costs? A. NPV B. IRR C. Payback Period D. ROI?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "engineering": 0.25,
+          "finance": 0.75
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 8,
+        "prompt": "Which model helps reduce HVAC energy costs in egg roll production? A. NPV B. IRR C. ROI D. LCOE?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "engineering": 0.5,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_finance_28761",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "finance"
+    ],
+    "cross_domain_id": [
+      5,
+      19
+    ],
+    "topic_description": "The impact of structural integrity, process efficiency, and cost optimization on biotech financial performance, risk mitigation, and ROI under fluctuating and uncertain market conditions",
+    "num_turns": 7,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the structural integrity of arcualia influence investment decisions in biotech firms?",
+        "answer": "No significant influence",
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "engineering": 0.34,
+          "finance": 0.66
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does optimizing arcualia's structural integrity impact biotech ROI under fluctuating market conditions?",
+        "answer": "Increases investment returns",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.7,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.43 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How does improving structural integrity impact biotech ROI in changing markets?",
+        "answer": "Enhances investment returns",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does improving structural integrity impact financial risk in biotech?",
+        "answer": "Reduces financial liabilities",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.41,
+          "finance": 0.59
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "How does engineering-driven risk mitigation influence financial valuation in biotech under market uncertainty?",
+        "answer": "Increases investment attractiveness",
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "engineering": 0.41,
+          "finance": 0.59
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How does cost optimization improve biotech ROI during downturns? A. Reduces inefficiencies B. Increases liabilities C. Balances capital D. Lowers competitiveness?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How does improving process efficiency in biotech affect operational cash flow?",
+        "answer": "Increases operational cash flow",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.57,
+          "finance": 0.43
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

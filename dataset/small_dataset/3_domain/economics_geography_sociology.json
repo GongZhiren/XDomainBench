@@ -1,0 +1,2778 @@
+[
+  {
+    "scenario_id": "cross3_economics_geography_sociology_37407",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay between economic policies, geographic trade routes, and social structures in shaping Burma's historical and future regional influence and resilience in the Bay of Bengal",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did social hierarchies and geographic barriers shape Burma's trade policy effectiveness in the Bay of Bengal region?",
+        "answer": [
+          "Reduced trade efficiency",
+          "Social hierarchies limited trade policy effectiveness"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.18,
+          "economics": 0.44,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 2,
+        "prompt": "How might shifts in social hierarchies and geographic trade routes influence Burma's future economic policy effectiveness in the Bay of Bengal region?",
+        "answer": [
+          "Adjust policies, enhance adaptability",
+          "Trade route shifts and social hierarchy changes could enhance economic policy adaptability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.49,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 3,
+        "prompt": "How might economic policies, geographic trade routes, and social structures interact to influence Burma's regional power dynamics in the Bay of Bengal?",
+        "answer": [
+          "Enhances strategic economic leverage",
+          "Trade routes bolster economic influence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.32,
+          "sociology": 0.4
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "What economic policy adjustments might Burma need to make in response to evolving social structures and geographic trade dynamics in the Bay of Bengal region?",
+        "answer": [
+          "Enhance trade liberalization policies",
+          "Promote regional trade agreements"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.51,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_50626",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay of economic policies, geographic factors, and social structures in shaping Burma's trade, resilience, and cultural integration within the Bay of Bengal region",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which economic policy, influenced by geographic trade routes and sociopolitical movements, shaped Burma's role in the Bay of Bengal region?",
+        "answer": [
+          "Rice export policy",
+          "Burma's trade policy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.39,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did economic incentives, geographic accessibility, and social hierarchies influence trade patterns in Burma's Bay of Bengal interactions?",
+        "answer": [
+          "Shaped regional trade dynamics",
+          "Trade flourished through economic incentives, coastal geography, and social hierarchies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.43,
+          "economics": 0.32,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How did economic policies, geographic location, and social structures shape Burma's trade dominance in the Bay of Bengal?",
+        "answer": [
+          "Strategic policies, location, structure",
+          "Trade policies, coastal access, and social hierarchies combined"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.4,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How did geographic barriers and social networks influence economic adaptation in Burma's Bay of Bengal trade?",
+        "answer": [
+          "Facilitated trade, shaped networks",
+          "Geographic barriers and social networks shaped trade adaptation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.4,
+          "economics": 0.29,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 5,
+        "prompt": "How did social networks, geographic location, and economic policies influence Burma's long-term cultural integration in the Bay of Bengal region?",
+        "answer": [
+          "Facilitated economic and cultural exchanges",
+          "Social networks fostered cultural ties, geographic proximity enabled trade, economic policies shaped integration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.27,
+          "sociology": 0.44
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_69469",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay of geography, social dynamics, and economic policies in Bay of Bengal nations, focusing on trade, regional stability, and resilience amid social unrest, border disputes, and climate change",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does social unrest in a Bay of Bengal country impact its trade routes and economic agreements with neighboring nations?",
+        "answer": [
+          "Disrupts trade, strains relations",
+          "Trade disruption from unrest impacts regional economic ties and geographic connectivity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.51,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 2,
+        "prompt": "How do border disputes in a Bay of Bengal nation affect its regional trade policies and social stability?",
+        "answer": [
+          "Disrupts trade, destabilizes society",
+          "Trade restrictions, coastal tensions, social unrest"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.4,
+          "economics": 0.39,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How might a Bay of Bengal nation's trade agreements be influenced by its social unrest and geographic location?",
+        "answer": [
+          "Disrupted, strategically influenced trade",
+          "Trade impacted by unrest and location"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.42,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How might geographic proximity in the Bay of Bengal influence economic alliances and social integration among neighboring countries?",
+        "answer": [
+          "Enhanced trade and cooperation",
+          "Bay of Bengal proximity fosters economic alliances and social integration through shared resources, cultural exchange, and trade networks"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.35,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How do coastal geography and social dynamics shape economic policies in Bay of Bengal nations?",
+        "answer": [
+          "Fisheries management, disaster resilience policies",
+          "Coastal trade and social resilience drive policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.4,
+          "economics": 0.38,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How might geographic features and social networks in the Bay of Bengal region impact economic trade routes?",
+        "answer": [
+          "Enhance trade connectivity, efficiency",
+          "Monsoon patterns and cultural ties shape trade routes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.43,
+          "economics": 0.26,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_13782",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay of economic policies, geographic migration, and social dynamics in the state bordering Idaho and Wyoming during the 1990s, particularly around its centenary year of statehood",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which state, sharing a border with Idaho and Wyoming, saw significant social changes during its centenary year of joining the Union in 1990?",
+        "answer": [
+          "Montana social changes",
+          "Montana"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.42,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did economic incentives in the 1990s alter social networks and geographic mobility near Idaho and Wyoming?",
+        "answer": [
+          "Increased migration and connectivity",
+          "Economic boom reshaped social ties and migration patterns"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.39,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How did geographic migration patterns near Idaho and Wyoming in the 1990s reflect economic pressures and reshape social hierarchies?",
+        "answer": [
+          "Economic-driven population shifts",
+          "Economic shifts drove migration, altering social structures"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.41,
+          "economics": 0.28,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How might geographic isolation near Idaho and Wyoming in the 1990s have influenced economic opportunities and social cohesion?",
+        "answer": [
+          "Limited economic growth, stronger community ties",
+          "Limited economic growth, strong community bonds"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.3,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_33830",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The economic influence of Theodore Francis International Airport on Rhode Island's urban areas, including migration, spatial distribution, social cohesion, and equity",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the economic impact of Theodore Francis International Airport influence social dynamics in Rhode Island's urban areas?",
+        "answer": [
+          "Boosts employment and spending",
+          "Boosts urban economic and social integration in Rhode Island"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.49,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Theodore Francis International Airport's economic activity affect Rhode Island's urban migration patterns and social cohesion?",
+        "answer": [
+          "Boosts urban population growth",
+          "Boosts urban migration, strains social cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.45,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Theodore Francis International Airport's economic activity influence Rhode Island's urban migration patterns and social cohesion?",
+        "answer": [
+          "Boosts urbanization, enhances cohesion",
+          "Boosts jobs, attracts migrants, fosters integration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.4,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.93
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Theodore Francis International Airport's economic activity impact Rhode Island's urban spatial distribution and social inequality?",
+        "answer": [
+          "Increases urban concentration, inequality",
+          "Boosts urban hubs, widens inequality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.43,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does Theodore Francis International Airport play in shaping Rhode Island's economic zones, geographic connectivity, and social mobility patterns?",
+        "answer": [
+          "Enhances economic connectivity",
+          "Economic hub, geographic link, social ladder"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.36,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Theodore Francis International Airport's economic influence alter Rhode Island's geographic resource distribution and social integration trends?",
+        "answer": [
+          "Boosts economic activity, integration",
+          "Boosts economy, reshapes resources, fosters integration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.33,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 7,
+        "prompt": "How does Theodore Francis International Airport's economic impact influence Rhode Island's geographic migration trends and social cohesion dynamics?",
+        "answer": [
+          "Boosts migration, enhances cohesion",
+          "Boosts jobs, attracts migrants, fosters integration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.35,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 8,
+        "prompt": "What role does Theodore Francis International Airport play in shaping Rhode Island's geographic identity, economic equity, and sociocultural diversity?",
+        "answer": [
+          "Gateway for economic diversity",
+          "Hub for trade, culture, and connectivity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.41,
+          "economics": 0.32,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.375
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_18791",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay between geographic trade routes, social movements, and hierarchies in shaping Burma's mid-20th-century economic policies and trade dependencies",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which economic policy, influenced by geographic trade routes and social movements, shaped Burma's development in the 20th century?",
+        "answer": [
+          "Burmese Socialist Programme Party",
+          "Burma's socialist policy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.41,
+          "economics": 0.3,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did geographic trade routes and social movements influence Burma's economic policy shifts in the mid-20th century?",
+        "answer": [
+          "Promoted economic liberalization",
+          "Trade routes and social movements reshaped Burma's economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.37,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 3,
+        "prompt": "How did mid-20th-century social movements in Burma, influenced by geographic trade routes, alter its economic policies?",
+        "answer": [
+          "Promoted isolationist policies",
+          "Trade-route protests reshaped policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.31,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 4,
+        "prompt": "How did geographic isolation and social hierarchies in Burma shape its mid-20th-century trade policies?",
+        "answer": [
+          "Protectionist, limited engagement",
+          "Geographic isolation and social hierarchies limited trade openness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.35,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "What role did geographic trade routes play in shaping Burma's economic policies amid mid-20th-century social reforms?",
+        "answer": [
+          "Influenced trade liberalization policies",
+          "Trade routes influenced economic reforms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.37,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.81
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_86409",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay between Mississippi's geographic diversity and social structures in shaping its economic activities and resilience, both along the Gulf Coast and inland",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Mississippi's economic reliance on the Gulf of Mexico reflect social and geographic influences?",
+        "answer": [
+          "Fishing, tourism, transportation",
+          "Mississippi's Gulf reliance reflects geographic proximity, economic fishing industries, and social coastal community traditions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.46,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do geographic features and social structures influence Mississippi's economic activities beyond the Gulf of Mexico?",
+        "answer": [
+          "Agriculture, river trade",
+          "Fertile plains and river networks support agriculture and trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.53,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "How do Mississippi's inland geographic features and social dynamics shape its non-Gulf economic activities?",
+        "answer": [
+          "Agriculture and forestry driven",
+          "Fertile plains and river networks support agriculture and trade, while social cohesion fosters local economic resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.37,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How do Mississippi's social structures and geographic diversity impact its economic resilience outside the Gulf region?",
+        "answer": [
+          "Weakens economic resilience",
+          "Diverse geography and social structures bolster economic resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.34,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How do Mississippi's geographic diversity and social networks influence its economic adaptability in non-coastal areas?",
+        "answer": [
+          "Enhances economic resilience",
+          "Diverse geography and strong social networks enhance economic adaptability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.4,
+          "economics": 0.26,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_26896",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The impact of Otto von Bismarck’s economic and trade policies on urbanization, migration, social structures, and resource distribution in 19th-century Germany",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck’s economic reforms affect migration patterns and social class structures in urbanizing German regions?",
+        "answer": [
+          "Increased urban migration, class mobility",
+          "Boosted urban migration, reshaped class structures through industrial growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.52,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s economic policies alter trade-dependent urban growth and social hierarchies in German regions?",
+        "answer": [
+          "Boosted industrialization, reshaped classes",
+          "Boosted industrial hubs, reshaped class structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.41,
+          "economics": 0.41,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s economic reforms impact geographic settlement patterns and social cohesion in rural areas?",
+        "answer": [
+          "Increased rural population stability",
+          "Boosted rural economies, reshaped settlement patterns, strengthened social cohesion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.36,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck’s trade policies affect rural migration patterns and social stratification in border regions?",
+        "answer": [
+          "Increased rural to urban migration",
+          "Boosted rural migration, reshaped social hierarchies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.37,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck’s policies influence geographic urbanization rates and socioeconomic class structures in industrial hubs?",
+        "answer": [
+          "Boosted industrialization, stratified society",
+          "Industrial hubs grew, socioeconomic classes stratified"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.35,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Bismarck’s economic reforms alter geographic resource distribution and influence social mobility in industrial regions?",
+        "answer": [
+          "Boosted industrialization, improved mobility",
+          "Industrialization redistributed resources, enabling upward mobility"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.32,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_70307",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The long-term impacts of Arizona's 1912 statehood on its economic development, geographic identity, resource distribution, cultural formation, and social integration within the Union and the Southwest",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Arizona's admission as the 48th state in 1912 influence its economic development, geographic identity, and social integration within the Union?",
+        "answer": [
+          "Boosted mining and agriculture industries",
+          "Arizona's statehood boosted economic growth, shaped its desert identity, and fostered social integration"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.27,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Arizona's statehood impact migration patterns, resource distribution, and cultural identity formation?",
+        "answer": [
+          "Increased migration, resource reallocation",
+          "Boosted migration, redistributed resources, shaped cultural identity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.24,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Arizona's statehood alter its economic policies, geographic boundaries, and social hierarchies?",
+        "answer": [
+          "Boosted infrastructure, diversified economy",
+          "Statehood boosted Arizona's economy, defined geographic borders, and reshaped social hierarchies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.32,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Arizona's statehood reshape its economic opportunities, geographic connectivity, and social cohesion in the Southwest?",
+        "answer": [
+          "Boosted economic growth, connectivity",
+          "Boosted trade, linked regions, unified communities"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.39,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Arizona's statehood influence economic development, geographic settlement patterns, and social integration in the 20th century?",
+        "answer": [
+          "Boosted economic growth, urbanization",
+          "Boosted growth, diversified settlement, unified communities"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.18,
+          "economics": 0.51,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Arizona's statehood impact social mobility, geographic resource distribution, and economic inequality in the long term?",
+        "answer": [
+          "Improved social mobility, uneven development",
+          "Improved mobility, resource shifts, reduced inequality"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.21,
+          "economics": 0.29,
+          "sociology": 0.5
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_30099",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The influence of Connecticut's geography, economic policies, and trade networks on social norms, cultural diffusion, and sociocultural dynamics in the 1970s, particularly in relation to Richard and Karen Carpenter's music",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Connecticut's economic landscape and cultural norms influence Richard and Karen Carpenter's music compared to Peggy Lee's North Dakota roots?",
+        "answer": [
+          "Pop versus jazz influences",
+          "Connecticut's affluence and suburban culture shaped the Carpenters' soft, polished pop, while North Dakota's rural simplicity influenced Peggy Lee's jazz-infused storytelling"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.44,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Connecticut's economic trade routes and geographic location influence social mobility and cultural trends in Richard and Karen Carpenter's era?",
+        "answer": [
+          "Enhanced cultural diversity",
+          "Connecticut's trade routes and coastal geography fostered economic growth, enabling social mobility and cultural exchange during the Carpenters' era"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.4,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Connecticut's coastal geography and trade networks influence social hierarchies and cultural diffusion in the 1970s?",
+        "answer": [
+          "Enhanced trade, diversified society",
+          "Coastal trade enriched elites, diffused culture"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.41,
+          "economics": 0.26,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Connecticut's geography and economic shifts in the 1970s shape sociocultural identity and community structures?",
+        "answer": [
+          "Suburbanization and industrial decline",
+          "Suburbanization altered community ties"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.26,
+          "sociology": 0.4
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_14090",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay between economic policies, geographic trade routes, resource distribution, and sociocultural integration in a state with the \"Piapa\" alphabet, focusing on sustainability and centenary historical milestones",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which state, known for its unique alphabet \"Piapa,\" shares a historical milestone with Idaho and Wyoming in celebrating their centenary of joining the Union in 1990?",
+        "answer": "Hawaii",
+        "task_type": "factual",
+        "difficulty": 0.75,
+        "domain_weights": {
+          "geography": 0.56,
+          "economics": 0.1,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the economic policies of the state with \"Piapa\" alphabet influence its geographic trade routes and sociocultural integration?",
+        "answer": [
+          "Enhanced trade, cultural exchange",
+          "Trade routes adapt socioculturally"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.31,
+          "sociology": 0.44
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the state with \"Piapa\" alphabet's geographic location and sociocultural practices influence its economic sustainability?",
+        "answer": [
+          "Enhances cultural tourism revenue",
+          "Geographic isolation and cultural cohesion hinder economic sustainability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.3,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "What economic policies could a state with \"Piapa\" alphabet adopt to balance geographic trade routes and sociocultural integration?",
+        "answer": [
+          "Infrastructure investment, cultural exchanges",
+          "Adopt trade-friendly policies, invest in infrastructure, promote cultural exchange programs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.41,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_12926",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay of economic, geographic, and social factors shaping settlement, survival, and sociocultural dynamics among Pitcairn Island's mutineer settlers",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the settlement of Pitcairn Island by Fletcher Christian and his mutineers reflect economic competition, geographic isolation, and social dynamics among diverse groups?",
+        "answer": [
+          "Resource scarcity, social cohesion",
+          "Pitcairn's isolation fueled competition and social adaptation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.49,
+          "economics": 0.37,
+          "sociology": 0.14
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did economic resource allocation on Pitcairn Island influence geographic land use and social inequality among settlers?",
+        "answer": [
+          "Increased land competition, inequality",
+          "Resource scarcity drove unequal land use and social stratification"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.36,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How did economic interdependence on Pitcairn Island affect geographic mobility and social identity among settlers?",
+        "answer": [
+          "Limited mobility, strengthened identities",
+          "Economic ties limited mobility, shaped islander identity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.33,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_22906",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The impact of Otto von Bismarck's policies on European social structures, economic interdependence, cultural integration, and regional power dynamics during the late 19th century",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck's economic reforms impact social hierarchies and regional trade networks in Europe?",
+        "answer": [
+          "Strengthened national unity",
+          "Strengthened hierarchies, expanded trade networks, unified regions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.5,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s policies reshape urban migration patterns and regional economic hubs in Europe?",
+        "answer": [
+          "Industrialization boosted urbanization",
+          "Industrialization spurred urban migration, reshaping economic hubs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.38,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s policies affect cultural integration in border regions with diverse economic dependencies?",
+        "answer": [
+          "Strengthened economic cohesion",
+          "Fostered unity through economic and geographic alignment while addressing sociocultural diversity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.3,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_42685",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay between geographic trade routes, social movements, and economic policies in shaping Burma's mid-20th century development and social integration strategies",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which economic policy, influenced by geographic trade routes and social movements, shaped Burma's development in the 20th century?",
+        "answer": [
+          "Burma Socialist Programme Party",
+          "Burma's trade policy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.49,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did geographic trade routes and social movements influence Burma's economic policy shifts in the mid-20th century?",
+        "answer": [
+          "Promoted economic nationalism",
+          "Trade routes and social movements reshaped Burma's economic policy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.44,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 3,
+        "prompt": "How did mid-20th century social movements in Burma interact with geographic trade routes to influence its economic policy shifts?",
+        "answer": [
+          "Promoted economic liberalization",
+          "Social movements disrupted trade routes, prompting economic reforms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.42,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.91
+      },
+      {
+        "turn": 4,
+        "prompt": "What geographic feature most influenced Burma's mid-20th century economic shifts amid social changes?",
+        "answer": [
+          "Irrawaddy River Valley",
+          "Irrawaddy River's trade and cultural shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.46,
+          "economics": 0.35,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_31165",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The impact of Otto von Bismarck’s policies on urbanization, migration, trade, social class structures, and regional economic disparities in late 19th-century Germany",
+    "num_turns": 7,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Otto von Bismarck’s policies influence urbanization patterns in Germany during the late 19th century?",
+        "answer": [
+          "Promoted industrialization and growth",
+          "Bismarck’s policies spurred industrial growth, centralized power, and reshaped social structures, driving urbanization"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.28,
+          "sociology": 0.46
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s economic reforms impact trade routes, regional migration, and social class mobility in late 19th-century Germany?",
+        "answer": [
+          "Boosted trade, migration, mobility",
+          "Boosted trade, migration, and mobility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.39,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s policies alter social cohesion, trade networks, and regional identities in late 19th-century Germany?",
+        "answer": [
+          "Strengthened national unity",
+          "Unified Germany, strengthened trade, reshaped identities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.29,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "What role did Bismarck’s tariffs play in shaping regional economic disparities, migration flows, and social class tensions in late 19th-century Germany?",
+        "answer": [
+          "Increased regional economic disparities",
+          "Tariffs exacerbated disparities, migration, and class tensions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.45,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck’s policies influence urbanization patterns, economic growth, and social stratification in late 19th-century Germany?",
+        "answer": [
+          "Increased industrialization and inequality",
+          "Industrialization spurred urban growth, economic shifts, and class restructuring"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.41,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Bismarck’s policies influence regional trade routes, social cohesion, and economic inequality in late 19th-century Germany?",
+        "answer": [
+          "Boosted trade, reduced inequality",
+          "Unified trade, reduced inequality, strengthened cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.43,
+          "economics": 0.28,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How did Bismarck’s policies alter regional population density, trade networks, and class mobility in late 19th-century Germany?",
+        "answer": [
+          "Increased urbanization, trade expansion",
+          "Industrialization spurred urban growth, trade expansion, and class shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.34,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.286
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_72783",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay of geographic factors, social movements, and economic policies in shaping Burma's development trajectory throughout the 20th century",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did geographic trade routes and social movements influence Burma's economic policy shifts in the mid-20th century?",
+        "answer": [
+          "Promoted economic liberalization",
+          "Trade routes and social reforms shaped Burma's mid-20th-century economic shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.31,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 2,
+        "prompt": "How did geographic isolation and social hierarchies shape Burma's economic resilience in the late 20th century?",
+        "answer": [
+          "Limited economic development",
+          "Geographic isolation limited trade, social hierarchies restricted economic mobility, fostering resilience through localized self-sufficiency"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "geography": 0.2,
+          "economics": 0.46,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How did economic reforms, geographic trade routes, and social mobility interact to shape Burma's late 20th-century development trajectory?",
+        "answer": [
+          "Stimulated economic growth",
+          "Economic reforms, trade routes, and social mobility intertwined to shape Burma's development trajectory"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.44,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_59016",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay between geography, trade, social inequality, and migration in a Bay of Bengal country, examining how these factors shape economic policies, social structures, and regional dynamics",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the coastal geography of the Bay of Bengal country shape its trade policies and social inequalities?",
+        "answer": [
+          "Enhances trade, widens inequality",
+          "Coastal trade boosts economy, widens social gaps"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.36,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the Bay of Bengal country's geography influence its economic trade routes and social migration patterns?",
+        "answer": [
+          "Enhances maritime trade, migration",
+          "Bay of Bengal geography dictates trade routes and migration patterns through economic opportunities, coastal access, and social networks"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.44,
+          "economics": 0.34,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How do social structures in the Bay of Bengal region interact with geographic features and economic trade to influence migration patterns?",
+        "answer": [
+          "Trade routes drive migration patterns",
+          "Social hierarchies, coastal geography, and trade routes shape migration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.19,
+          "economics": 0.39,
+          "sociology": 0.42
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 4,
+        "prompt": "What role do social networks play in shaping economic trade and geographic settlement patterns in the Bay of Bengal region?",
+        "answer": [
+          "Facilitate trade and migration",
+          "Social networks drive trade and settlement patterns through cultural ties, resource flows, and economic cooperation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.32,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_78905",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The impact of Arizona's statehood on its economic development, cultural identity, geographic boundaries, and social integration, including migration, trade, labor markets, and resource distribution",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Arizona's statehood alter migration patterns, trade routes, and cultural integration?",
+        "answer": [
+          "Increased migration, trade, integration",
+          "Boosted trade, diversified culture, reshaped routes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.48,
+          "economics": 0.26,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Arizona's statehood influence its economic policies, geographic boundaries, and social integration?",
+        "answer": [
+          "Boosted economic development, defined borders",
+          "Boosted trade, defined borders, united cultures"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.32,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Arizona's statehood affect its labor market, urban geography, and social class structures?",
+        "answer": [
+          "Boosted urbanization, diversified economy",
+          "Boosted labor, reshaped cities, stratified classes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.36,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Arizona's statehood impact its economic development, settlement patterns, and social identity?",
+        "answer": [
+          "Boosted economic growth, diversified society",
+          "Boosted trade, diversified settlement, unified identity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.39,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Arizona's statehood alter its economic trade routes, geographic resource distribution, and social migration patterns?",
+        "answer": [
+          "Enhanced trade, migration, resources",
+          "Boosted trade, redistributed resources, diversified migration"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.41,
+          "economics": 0.35,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_49459",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay of geographic, economic, and social factors in shaping Burma's historical trade policies, efficiency, partnerships, and long-term sustainability",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which economic policy, influenced by geographic trade routes and social movements, shaped Burma's historical development?",
+        "answer": [
+          "Colonial mercantilism policies",
+          "Colonial trade policies shaped Burma's development"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.37,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did geographic barriers and social hierarchies shape Burma's economic trade efficiency?",
+        "answer": [
+          "Reduced trade efficiency",
+          "Mountainous terrain and rigid caste systems hindered trade routes and economic integration"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.39,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How did economic incentives, geographic accessibility, and social networks influence Burma's trade partnerships in the 19th century?",
+        "answer": [
+          "Boosted trade with neighbors",
+          "Trade routes, social ties, economic gains influenced Burma's 19th-century partnerships"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.45,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How did geographic, economic, and social factors collectively influence Burma's long-term trade sustainability?",
+        "answer": [
+          "Limited and inconsistent trade growth",
+          "Geographic isolation, economic sanctions, and ethnic diversity hindered trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.44,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_29070",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "Nevada's 1998 economic policies, shaped by desert geography and urban sociology, influenced entertainment investments, celebrity-driven tourism, and long-term cultural tourism growth amid industry shifts",
+    "num_turns": 6,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which state's urban cultural dynamics in 1998, including celebrity influence like Phil Collins in Miami Vice, impacted its economic decision to renew Mike Tyson's boxing license?",
+        "answer": [
+          "Nevada",
+          "Nevada's urban culture impacted Tyson's license renewal"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.38,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Nevada's geographic features and social dynamics in 1998 affect its economic reliance on entertainment and celebrity culture?",
+        "answer": [
+          "Tourism, gambling attraction",
+          "Desert geography, social gambling acceptance, celebrity-driven tourism economy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.41,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Nevada's economic policies in 1998, influenced by its desert geography and urban social structures, affect entertainment industry investments?",
+        "answer": [
+          "Boosted entertainment investments",
+          "Boosted Vegas investments"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.44,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Nevada's economic policies in 1998, shaped by its desert geography and urban sociology, influence celebrity-driven tourism investments?",
+        "answer": [
+          "Boosted celebrity-endorsed developments",
+          "Desert-driven tax incentives attracted celebrity tourism investments"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.47,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Nevada's desert geography and urban sociology in 1998 influence its economic adaptability and cultural tourism growth?",
+        "answer": [
+          "Boosted gambling and tourism industries",
+          "Desert geography, urban sociology, and economic adaptability fueled cultural tourism growth in Nevada"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.31,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Nevada's economic policies in 1998, influenced by desert geography and urban sociology, affect long-term tourism revenue distribution?",
+        "answer": [
+          "Boosted urban tourism significantly",
+          "Boosted tourism revenue through desert-adapted policies and urban social dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.54,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_65871",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "A comparative analysis of how Rhode Island's geographic and social factors influence its economic policies, resilience, innovation, and labor market dynamics relative to South Dakota",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Rhode Island's small size and high population density impact its economic policies and social dynamics compared to South Dakota?",
+        "answer": [
+          "Urban-focused, denser policies",
+          "Rhode Island's density drives urban-centric policies, diverse social interactions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.46,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Rhode Island's geographic constraints and social structures influence its economic development compared to South Dakota?",
+        "answer": [
+          "Diverse industries, limited space",
+          "Rhode Island's limited land and dense social networks foster diverse, service-oriented economies unlike South Dakota's expansive agriculture-driven model"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.33,
+          "sociology": 0.43
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How do Rhode Island's geographic features and social networks influence its economic innovation compared to South Dakota?",
+        "answer": [
+          "Denser networks, maritime access",
+          "Rhode Island's coastal geography and dense social networks foster economic innovation more than South Dakota's inland features and sparse connections"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.35,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "What role do Rhode Island's geographic constraints and social structures play in shaping its economic policies compared to South Dakota?",
+        "answer": [
+          "Diverse economic focus and scale",
+          "Rhode Island's limited land and dense population drive urban-focused economic policies, unlike South Dakota's rural, resource-based strategies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.48,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "How do Rhode Island's social networks and geographic features affect its economic resilience compared to South Dakota?",
+        "answer": [
+          "Diverse networks, limited space",
+          "Rhode Island's dense social networks and coastal geography enhance economic resilience compared to South Dakota's rural isolation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.2,
+          "economics": 0.36,
+          "sociology": 0.44
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_70783",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay between geographic factors, social dynamics, and economic policies shaping Burma's trade relationships and resilience in the Bay of Bengal region",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which economic policy, influenced by geographic trade routes and social movements, shaped Burma's role in the Bay of Bengal region?",
+        "answer": [
+          "Rice export policy",
+          "Burma's trade policy shaped by geography and social movements"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.45,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did social movements and geographic factors influence Burma's economic trade policies in the Bay of Bengal region?",
+        "answer": [
+          "Promoted restrictive policies",
+          "Social movements and geographic isolation shaped Burma's trade policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.36,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 3,
+        "prompt": "How did geographic accessibility and social structures impact Burma's economic trade decisions in the Bay of Bengal region?",
+        "answer": [
+          "Facilitated regional trade dynamics",
+          "Geographic isolation and social hierarchies limited trade expansion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.32,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "How did geographic features and social hierarchies influence Burma's economic trade policies in the Bay of Bengal region?",
+        "answer": [
+          "Strategic trade control, hierarchical access",
+          "Geography and hierarchies shaped trade policies through resource access and social control"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.35,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 5,
+        "prompt": "How did social hierarchies and geographic barriers affect Burma's trade policy sustainability in the Bay of Bengal region?",
+        "answer": [
+          "Limited trade development",
+          "Social hierarchies limited trade inclusivity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.37,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 6,
+        "prompt": "How might changes in social trade networks and geographic accessibility impact Burma's economic resilience in the Bay of Bengal region?",
+        "answer": [
+          "Enhances economic stability",
+          "Enhanced trade networks boost resilience through socio-economic integration and geographic connectivity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.3,
+          "sociology": 0.48
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 7,
+        "prompt": "How could economic incentives and geographic connectivity reshape social trade relationships in Burma's Bay of Bengal context?",
+        "answer": [
+          "Enhanced regional trade integration",
+          "Boost trade via incentives, connectivity, and social networks"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.44,
+          "economics": 0.4,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.714
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_86972",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay of population density, geographic features, economic policies, and social structures in Rhode Island and South Dakota shapes disparities, mobility, cohesion, identity, and regional resilience",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does population density in Rhode Island compared to South Dakota influence social structures and economic opportunities?",
+        "answer": [
+          "More diverse opportunities",
+          "Rhode Island's density fosters economic opportunities and social connectivity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.42,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do geographic features play in shaping economic disparities and social hierarchies between Rhode Island and South Dakota?",
+        "answer": [
+          "Influences economic activities, populations",
+          "Geography drives economic and social divides"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.43,
+          "economics": 0.34,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How do geographic features and economic policies in Rhode Island and South Dakota affect social mobility and wealth distribution?",
+        "answer": [
+          "Varied impacts on mobility",
+          "Geographic constraints and economic policies shape social mobility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.37,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How do geographic features and economic policies in Rhode Island and South Dakota impact social identity formation and cultural integration?",
+        "answer": [
+          "Diverse economic integration",
+          "Geography shapes identity; economics drives integration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.21,
+          "sociology": 0.44
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "How do economic policies, geographic connectivity, and social networks in Rhode Island and South Dakota affect regional resilience to economic shocks?",
+        "answer": [
+          "Enhances economic adaptability",
+          "Economic policies, geographic connectivity, and social networks collectively determine resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.4,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_22674",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay of geographic trade routes, social movements, and economic policies in shaping Burma's trade dynamics and resilience in the Bay of Bengal region",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which economic policy, influenced by geographic trade routes and social movements, shaped Burma's role in the Bay of Bengal region?",
+        "answer": [
+          "Rice export policy",
+          "Burma's trade policy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.45,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did geographic trade routes and social movements influence Burma's economic policy in the Bay of Bengal region?",
+        "answer": [
+          "Enhanced regional trade integration",
+          "Trade routes and social movements shaped Burma's economic policy through geographic connectivity and sociopolitical influence"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.49,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.91
+      },
+      {
+        "turn": 3,
+        "prompt": "How did geographic factors and social structures shape Burma's trade policy evolution in the Bay of Bengal region?",
+        "answer": [
+          "Strategic ports, hierarchical society",
+          "Geography and social structures shaped Burma's trade policy evolution in the Bay of Bengal through strategic location, ethnic diversity, and economic adaptation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.35,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 4,
+        "prompt": "How did social structures and geographic factors influence Burma's economic resilience in the Bay of Bengal region?",
+        "answer": [
+          "Enhanced trade, strategic location",
+          "Ethnic diversity and coastal geography bolstered trade resilience"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.21,
+          "economics": 0.36,
+          "sociology": 0.43
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 5,
+        "prompt": "How might geographic trade routes and social structures impact Burma's economic growth in the Bay of Bengal region?",
+        "answer": [
+          "Enhances trade, economic integration",
+          "Trade routes and social hierarchies shape economic opportunities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.43,
+          "economics": 0.38,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 6,
+        "prompt": "How might economic policies, geographic location, and social dynamics together affect Burma's future trade partnerships in the Bay of Bengal region?",
+        "answer": [
+          "Enhanced regional trade opportunities",
+          "Trade growth through policy, location, and cultural ties"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.42,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 7,
+        "prompt": "What role do social networks and geographic proximity play in shaping Burma's economic trade policies within the Bay of Bengal region?",
+        "answer": [
+          "Facilitate regional cooperation",
+          "Proximity and networks shape trade policies through regional ties and economic cooperation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.4,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.714
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_14033",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay of sociopolitical dynamics, geographic features, and economic policies in Bay of Bengal nations and their impact on trade routes, migration, resource distribution, and regional stability",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.571,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does social unrest in a Bay of Bengal country affect its trade routes and economic agreements with neighboring nations?",
+        "answer": [
+          "Disrupts trade, strains relations",
+          "Trade disruption, economic sanctions, regional instability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.43,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 2,
+        "prompt": "How do geographic features and social movements in a Bay of Bengal nation impact its trade agreements and economic policies with neighboring countries?",
+        "answer": [
+          "Influences trade and policy decisions",
+          "Geographic barriers and social activism shape trade policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.42,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How do social movements in a Bay of Bengal nation influence its economic policies and geographic trade routes?",
+        "answer": [
+          "Influence policies, redirect trade",
+          "Social movements reshape trade routes and economic policies through geographic and societal pressures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.28,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "What economic policies have Bay of Bengal nations adopted to mitigate geographic trade barriers amid sociopolitical tensions?",
+        "answer": [
+          "Regional trade agreements, infrastructure development",
+          "Trade agreements and infrastructure development amid regional cooperation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.45,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How do sociopolitical dynamics in Bay of Bengal nations alter geographic trade dependencies and economic stability?",
+        "answer": [
+          "Shifts trade routes, impacts stability",
+          "Sociopolitical shifts reshape trade routes and economic stability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.36,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How do sociopolitical shifts in Bay of Bengal nations affect geographic trade efficiency and economic equity?",
+        "answer": [
+          "Increases inefficiency and inequality",
+          "Sociopolitical shifts alter trade routes and economic access"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.39,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 7,
+        "prompt": "What geographic features in Bay of Bengal nations most significantly impact economic trade routes amid sociopolitical instability?",
+        "answer": [
+          "Strategic maritime chokepoints",
+          "Strategic islands and ports hinder trade amid unrest"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.44,
+          "economics": 0.34,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 8,
+        "prompt": "How do sociopolitical tensions in Bay of Bengal nations reshape geographic migration patterns and economic labor markets?",
+        "answer": [
+          "Increased labor migration, economic shifts",
+          "Migrant labor shifts due to sociopolitical instability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.29,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross3_economics_geography_sociology_47603",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      17
+    ],
+    "topic_description": "The interplay between Bavaria's geography, social structures, and economic policies during Bismarck's era and their lasting impact on trade, industrial growth, and cultural identity",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Otto von Bismarck's social policies reflect the cultural and economic conditions of Bavaria during his era?",
+        "answer": [
+          "Industrialization-driven welfare initiatives",
+          "Bismarck's policies addressed Bavaria's industrial growth, cultural conservatism, and social welfare needs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.19,
+          "economics": 0.34,
+          "sociology": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bavaria's geographic features and social structures influence its economic resilience during Bismarck's reforms?",
+        "answer": [
+          "Agriculture and decentralized governance",
+          "Bavaria's geography and social cohesion bolstered economic resilience"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.44,
+          "economics": 0.39,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bavaria's geographic isolation and social cohesion influence its economic adaptation during Bismarck's unification efforts?",
+        "answer": [
+          "Promoted regional economic resilience",
+          "Bavaria's isolation and cohesion fostered economic resilience"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.34,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bavaria's economic reliance on agriculture, geographic constraints, and social hierarchies influence its trade policies in the late 19th century?",
+        "answer": [
+          "Protectionist agricultural policies",
+          "Agriculture-dependent, geographically-constrained, hierarchy-influenced trade policies emerged"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.41,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bavaria's social resilience, geographic adaptability, and economic shifts influence its cultural identity by the 20th century?",
+        "answer": [
+          "Enhanced regional cultural identity",
+          "Diversified traditional economic identity",
+          "Bavaria's resilience shaped identity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.23,
+          "economics": 0.27,
+          "sociology": 0.5
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  }
+]

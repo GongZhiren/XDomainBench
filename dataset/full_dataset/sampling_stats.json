@@ -1,0 +1,21 @@
+{
+  "total_selected": 8598,
+  "by_subdir": {
+    "1_domain": 1346,
+    "2_domain": 3749,
+    "3_domain": 2105,
+    "4_domain": 1398
+  },
+  "by_difficulty_pattern": {
+    "fluctuate": 2305,
+    "gradual_decrease": 1502,
+    "gradual_increase": 2567,
+    "stable": 1858,
+    "spike": 366
+  },
+  "by_weight_pattern": {
+    "stable": 5032,
+    "fluctuate": 859,
+    "gradual_shift": 1361
+  }
+}

@@ -1,0 +1,3134 @@
+[
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_43052",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "Financial strategies to optimize funding for nuclear energy research (fission and fusion) while ensuring thermodynamic efficiency and sustainability in sucrose synthesis through glucose-fructose polymerization",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What financial investment strategy could fund research into splitting atoms to produce energy and synthesizing sucrose from glucose and fructose monomers?",
+        "answer": "Venture capital and government grants",
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.27,
+          "finance": 0.4
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can financial models optimize funding for a physics experiment that uses nuclear fission to generate energy while considering the chemical equilibrium of sucrose synthesis?",
+        "answer": "Utilize cost-benefit analysis and risk assessment models",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.46,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How can financial risk assessment models balance the energy output of nuclear fission with the thermodynamic stability of sucrose synthesis reactions?",
+        "answer": "Financial models do not assess such scientific processes",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.51,
+          "finance": 0.2
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "What financial mechanisms can ensure sustainable funding for a physics project using nuclear fusion while maintaining chemical reaction efficiency in sucrose production?",
+        "answer": "Public-private partnerships, grants, and green bonds",
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.31,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How can financial strategies maximize ROI for a physics experiment using nuclear fusion while ensuring sucrose synthesis reactions remain thermodynamically favorable?",
+        "answer": "Optimize funding allocation, leverage technology partnerships, and monitor reaction efficiencies",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.23,
+          "finance": 0.43
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 6,
+        "prompt": "How can the thermodynamic efficiency of sucrose synthesis reactions influence the financial viability of a nuclear fusion physics project?",
+        "answer": "No direct influence; unrelated scientific domains",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.34,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 7,
+        "prompt": "What financial investment is required to optimize the thermodynamic efficiency of sucrose synthesis while scaling up nuclear fusion energy production?",
+        "answer": "Investment specifics depend on project scope and technological advancements",
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.3,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_99377",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The scenario explores how solar eclipse-induced changes in benzene combustion and photochemical reactivity might have influenced Hezbollah's 1980s funding, energy strategies, and financial reliance on chemical exports",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might Hezbollah's funding of operations in the 1980s, involving benzene-based materials, have been affected by observing a solar eclipse from Earth's surface? A. Increased funding B. Decreased funding C. Unchanged funding D. Reverse-engineered funding",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.22,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the energy output of a solar eclipse, impacting benzene combustion efficiency, alter Hezbollah's financial strategies in the 1980s? A. Shift to renewables B. Increase chemical investments C. Reduce operational funding D. Maintain status quo?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.24,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the financial impact on Hezbollah's 1980s operations if benzene combustion efficiency changes due to solar eclipse-induced variations in Earth's atmospheric physics? A. Increased funding B. Decreased funding C. Unchanged funding D. Shifted focus?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.26,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How might changes in benzene's photochemical reactivity during a solar eclipse affect Hezbollah's financial reliance on chemical exports in the 1980s? A. Increased reliance B. Decreased reliance C. Unchanged reliance D. Shifted focus?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "physics": 0.18,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Hezbollah's 1980s financial decisions be influenced by benzene's altered photochemical properties during a solar eclipse, considering energy transfer and combustion efficiency? A. Increased funding B. Decreased funding C. Unchanged funding D. Shifted focus",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.34,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the effect of altered benzene combustion kinetics during a solar eclipse on Hezbollah's 1980s energy costs and atmospheric thermal dynamics? A. Increased costs B. Decreased costs C. Unchanged costs D. Shifted energy focus?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.35,
+          "finance": 0.24
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_91718",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interplay between financial market dynamics, aromatic compound chemistry, and gravitational wave physics in influencing system stability and experimental outcomes in high-energy physics",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the London Stock Exchange's reliance on unwritten pledges relate to the stability of aromatic hydrocarbons like benzene and the reversibility of eclipses viewed from the moon? A. Trust is analogous to resonance B. Economic bonds mirror covalent bonds C. Reversibility reflects hybridization D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.38,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the volatility of financial markets influence the rate of chemical reactions in aromatic compounds and the propagation of gravitational waves? A. Market fluctuations mirror activation energy changes B. Economic instability affects quantum states C. Financial uncertainty disrupts wave coherence D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.33,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How do financial market fluctuations impact the entropy changes in aromatic substitution reactions and the interference patterns of gravitational waves? A. Market volatility alters reaction pathways B. Economic shifts modify wave amplitudes C. Financial instability affects quantum entanglement D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.35,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How do financial derivatives' risk profiles relate to aromatic compound stability and gravitational wave detection sensitivity? A. Derivatives mirror resonance structures B. Risk correlates with bond strength C. Sensitivity reflects market volatility D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.34,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does financial leverage play in determining reaction rates of aromatic compounds and the amplitude modulation of gravitational waves? A. Leverage alters activation energy thresholds B. Financial risk modifies quantum state probabilities C. Market volatility impacts wave coherence stability D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.42,
+          "physics": 0.26,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between financial leverage ratios, aromatic compound resonance energy, and gravitational wave frequency modulation affect system stability in high-energy physics experiments? A. Leverage amplifies quantum fluctuations B. Resonance stabilizes reaction intermediates C. Wave modulation impacts energy thresholds D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.45,
+          "finance": 0.26
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interplay between financial risk hedging, aromatic compound delocalization energy, and gravitational wave phase shifts influence experimental outcomes in high-energy physics? A. Hedging stabilizes quantum states B. Delocalization alters wave coherence C. Phase shifts impact market volatility D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.47,
+          "finance": 0.24
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the optimization of financial risk models influence the thermodynamic stability of aromatic compounds and the detection sensitivity of gravitational waves in high-energy physics experiments?",
+        "answer": "There is no direct influence or correlation",
+        "task_type": "reasoning",
+        "difficulty": 0.78,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.36,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_28490",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interplay between the London Stock Exchange's unwritten pledges, benzene's π-electron system stability, and astrophysical phenomena like gravitational lensing and photon behavior near black holes",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the London Stock Exchange's principle of unwritten pledges relate to the stability of benzene's aromatic structure and the reversibility of eclipses viewed from the moon?",
+        "answer": "There is no direct relation between these concepts",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.42,
+          "finance": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the London Stock Exchange's principle of unwritten pledges influence the energy distribution in benzene's π-electron system and the gravitational lensing effect near a black hole?",
+        "answer": "No influence; unrelated concepts",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.41,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the London Stock Exchange's unwritten pledge system affect benzene's π-electron energy levels and the photon deflection angle near a black hole? A. It stabilizes energy levels and increases deflection B. It destabilizes energy levels and decreases deflection C. It has no effect on energy levels but increases deflection?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.42,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the London Stock Exchange's unwritten pledge system influence benzene's π-electron resonance energy and the photon redshift near a black hole's event horizon? A. Increases energy, decreases redshift B. Decreases energy, increases redshift C. Stabilizes energy, no redshift change D. No energy change, increases redshift?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.5,
+          "finance": 0.19
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the financial impact of benzene's π-electron stabilization on the energy required to counteract gravitational lensing near a black hole?",
+        "answer": "No financial impact; unrelated concepts",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.41,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_22178",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The financial optimization of synthesizing aromatic hydrocarbons in microgravity, considering reaction kinetics, thermodynamics, energy transfer, and gravitational effects on costs and stability",
+    "num_turns": 10,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.222,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How could the financial impact of Hezbollah's actions in the 1980s be modeled using valence bond theory's description of aromatic hydrocarbons and the physics of observing an eclipse from the moon? A. By analyzing economic cycles B. Through quantum mechanical resonance C. Using gravitational lensing D. All of the above",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.4,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does the physics of orbital mechanics play in determining the financial cost of synthesizing aromatic hydrocarbons during a lunar eclipse? A. Gravitational effects on reaction rates B. Eclipse duration impacting production schedules C. Orbital alignment altering energy requirements D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.44,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the financial cost of synthesizing aromatic hydrocarbons during a lunar eclipse depend on orbital mechanics and reaction thermodynamics? A. Orbital alignment affects energy costs B. Eclipse duration alters production efficiency C. Thermodynamic stability impacts yield D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.37,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the financial optimization of synthesizing aromatic hydrocarbons during a lunar eclipse depend on reaction kinetics and gravitational effects? A. Reaction rates affect costs B. Gravitational alignment alters energy efficiency C. Eclipse timing impacts yield D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.28,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the financial impact of gravitational forces on the thermodynamic stability of aromatic hydrocarbon synthesis during a lunar eclipse?",
+        "answer": "No significant financial impact identified",
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.4,
+          "finance": 0.26
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the energy transfer during aromatic hydrocarbon synthesis in low gravity affect financial costs and reaction thermodynamics? A. Energy efficiency reduces costs B. Gravity impacts reaction rates C. Thermodynamic equilibrium alters yield D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.35,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the financial feasibility of scaling aromatic hydrocarbon synthesis in microgravity hinge on reaction enthalpy and energy cost optimization? A. Enthalpy determines yield B. Microgravity reduces costs C. Energy optimization drives profitability D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.26,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the financial optimization of aromatic hydrocarbon synthesis in varying gravitational fields depend on reaction kinetics and energy conservation principles? A. Kinetics drive cost efficiency B. Gravity alters thermodynamics C. Energy conservation minimizes expenses D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.31,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the financial impact of altering reaction kinetics in microgravity depend on thermodynamic stability and energy transfer principles? A. Stability dictates costs B. Microgravity alters energy dynamics C. Kinetics drive profitability D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.45,
+          "finance": 0.25
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 10,
+        "prompt": "How does the profitability of synthesizing aromatic hydrocarbons in microgravity depend on thermal conductivity, reaction enthalpy, and capital investment optimization? A. Thermal dynamics reduce costs B. Enthalpy dictates yield C. Capital drives feasibility D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.36,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_62743",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interplay between covalent bonding, thermal properties, and financial valuation of compounds in industrial applications, focusing on energy transfer efficiency and cost-effectiveness",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the covalent bonding in a molecule influence its internal energy and potential financial value in industrial applications?",
+        "answer": "Strong covalent bonds can reduce reactivity, enhancing stability and value in industrial uses",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.43,
+          "physics": 0.26,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the thermal conductivity of a molecule with covalent bonds affect its market pricing and energy transfer efficiency in industrial processes?",
+        "answer": "Thermal conductivity impacts production costs and efficiency, influencing market pricing",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.31,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the molecular structure of a compound with covalent bonds affect its thermal conductivity, energy transfer efficiency, and cost-effectiveness in industrial heat exchangers?",
+        "answer": "Complex molecular structures can reduce thermal conductivity, impacting efficiency and cost",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "chemistry": 0.44,
+          "physics": 0.41,
+          "finance": 0.15
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the financial valuation of a compound with covalent bonds correlate with its thermal stability and energy absorption capacity?",
+        "answer": "No direct correlation in financial valuation",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.55,
+          "physics": 0.12,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the specific heat capacity of a covalent compound influence its financial viability and energy transfer efficiency in thermodynamic systems?",
+        "answer": "Higher specific heat increases energy efficiency, potentially reducing operational costs",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.35,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the financial return on investment for a thermally stable compound depend on its molecular structure and heat transfer efficiency in dynamic systems?",
+        "answer": "Higher heat transfer efficiency generally leads to better financial returns",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.32,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the financial optimization of a thermally conductive polymer depend on its molecular bond energy and heat dissipation efficiency in industrial applications?",
+        "answer": "Higher bond energy and efficiency reduce costs and enhance profitability",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.44,
+          "physics": 0.3,
+          "finance": 0.26
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_53489",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interplay between magnetic permeability of iron-nickel alloys and redox reaction dynamics, and their combined influence on financial market behaviors, including volatility, risk management, and portfolio optimization",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the magnetic attraction between iron and nickel in a metal rod affect the electronegativity-driven oxidation states in oxygen-rich financial markets? A. Increases stability B. Reduces reactivity C. Enhances conductivity D. No significant effect?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.55,
+          "physics": 0.13,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interplay between magnetic permeability of iron-nickel alloys and electronegativity-driven redox reactions influence market volatility in commodity trading? A. Increases predictability B. Reduces liquidity C. Enhances arbitrage opportunities D. No significant impact?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.28,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the impact of magnetic permeability changes in iron-nickel alloys on redox reaction rates and their influence on financial hedging strategies in volatile markets?",
+        "answer": "No direct impact or relevance to financial hedging strategies",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.39,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How do changes in the magnetic permeability of iron-nickel alloys affect redox reaction efficiency and their role in optimizing financial risk management strategies? A. Increases risk mitigation B. Reduces cost-efficiency C. Enhances predictive modeling D. No significant impact?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.24,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the magnetic permeability of iron-nickel alloys influence redox reaction kinetics and their impact on optimizing financial portfolio diversification strategies? A. Enhances risk-adjusted returns B. Reduces transaction costs C. Increases market exposure D. No significant effect?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.19,
+          "finance": 0.42
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 6,
+        "prompt": "What role does magnetic permeability in iron-nickel alloys play in influencing redox reaction thermodynamics and their effect on financial market volatility modeling?",
+        "answer": "No direct influence on financial market volatility modeling",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.33,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_92210",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interplay between Hezbollah's 1980s financial strategies, benzene's resonance energy, and gravitational lensing effects on various astrophysical observations and measurements",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.8,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How could the financial influence of Hezbollah in the 1980s, combined with valence bond theory's explanation of benzene's stability, affect the observation of a reverse eclipse from the Moon's surface?",
+        "answer": "No direct connection or impact exists between these elements",
+        "task_type": "factual",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.21,
+          "finance": 0.38
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the financial strategies of Hezbollah in the 1980s, the resonance energy of benzene from valence bond theory, and the gravitational lensing effect influence the detection of cosmic microwave background radiation?",
+        "answer": "No direct influence on cosmic microwave background detection",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "chemistry": 0.17,
+          "physics": 0.49,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How might Hezbollah's financial strategies in the 1980s, benzene's resonance energy, and gravitational lensing affect measurements of dark matter density?",
+        "answer": "No direct financial impact or correlation exists",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.17,
+          "physics": 0.58,
+          "finance": 0.25
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How could Hezbollah's financial activities in the 1980s, benzene's resonance energy, and gravitational lensing impact the accuracy of redshift measurements?",
+        "answer": "They have no direct impact on redshift measurement accuracy",
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.48,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Hezbollah's financial strategies, benzene's resonance energy, and gravitational lensing collectively affect the precision of baryon acoustic oscillation measurements?",
+        "answer": "No direct or significant impact on the measurements",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.44,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "How could Hezbollah's financial strategies, benzene's resonance energy, and gravitational lensing together influence the detection thresholds for cosmic microwave background radiation anomalies?",
+        "answer": "No direct influence or connection exists between these topics",
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.49,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_29654",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interplay between benzene's photochemical properties, resonance energy, and market dynamics during solar eclipses, influencing petrochemical asset valuation and financial risk assessment",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the 1963 sale of an Andy Warhol painting for $100 million relate to the valence bond theory's explanation of benzene's stability and the reverse eclipse phenomenon?",
+        "answer": "Andy Warhol's $100 million painting mirrors benzene's stability via valence bond theory and the reverse eclipse phenomenon",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.59,
+          "physics": 0.1,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the impact of benzene's resonance energy on the valuation of petrochemical assets during solar eclipses?",
+        "answer": "No significant impact exists between these factors",
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.33,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 3,
+        "prompt": "How does benzene's resonance energy influence the pricing of petrochemical derivatives during solar eclipses, considering both market dynamics and light refraction effects?",
+        "answer": "Benzene's resonance energy has no impact on such pricing",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.43,
+          "physics": 0.13,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the photochemical stability of benzene derivatives affect their market valuation during solar eclipses, considering light absorption and economic forecasting?",
+        "answer": "No significant impact on market valuation during solar eclipses",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.27,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the financial risk assessment of benzene derivatives' photochemical reactions during solar eclipses, considering energy transfer and market volatility?",
+        "answer": "Minimal financial risk due to low market impact and event rarity",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.24,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_67701",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interplay between thermal energy dynamics in chemical reactions and their impact on financial models for energy investments, including risk assessment, hedging strategies, and market valuation",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the transfer of thermal energy during convection influence chemical reactions in financial models predicting energy market fluctuations?",
+        "answer": "Thermal energy transfer does not directly affect such financial models",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.19,
+          "finance": 0.52
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the entropy change in exothermic reactions affect thermal efficiency and financial risk models for energy investments? A. Increases financial risk B. Decreases thermal efficiency C. Stabilizes investment returns D. No significant impact?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.36,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the specific heat capacity of reactants in exothermic reactions influence both thermal energy transfer and financial hedging strategies for energy commodities? A. Increases hedging costs B. Reduces thermal losses C. Enhances market predictability D. No significant effect?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.31,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the activation energy of a chemical reaction impact both the thermodynamic efficiency and the financial risk assessment in energy-related investments? A. Increases investment volatility B. Reduces thermal efficiency C. Stabilizes financial returns D. No significant effect?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.28,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the rate of a chemical reaction, influenced by temperature and activation energy, affect both thermal efficiency in energy systems and financial valuation models for renewable investments? A. Increases financial volatility B. Reduces thermal losses C. Enhances market stability D. No significant impact?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.3,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the enthalpy change of a reaction affect both thermal energy conversion efficiency and financial risk modeling for energy derivatives? A. Increases hedging costs B. Reduces thermal efficiency C. Stabilizes financial returns D. No significant effect?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "chemistry": 0.49,
+          "physics": 0.28,
+          "finance": 0.23
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_78598",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The financial cost and feasibility of compressing gases and optimizing chemical reactions under varying gravitational fields, quantum corrections, and reaction kinetics",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the van der Waals equation, which adjusts for molecular volume and intermolecular forces, affect the financial cost of compressing a gas if gravitational force between gas particles is also considered? A. Increases cost significantly B. Reduces cost slightly C. No impact on cost D. Reduces cost significantly?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.43,
+          "physics": 0.24,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the financial cost of compressing a gas change if the van der Waals correction for molecular volume is applied under varying gravitational fields? A. Increases with gravity B. Decreases with gravity C. Remains constant D. Depends on intermolecular forces only?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.33,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the financial cost of compressing a gas change if intermolecular forces are modeled using quantum chemistry under fluctuating gravitational fields? A. Increases with gravity B. Decreases with gravity C. Remains constant D. Depends on quantum corrections",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.34,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the financial cost of compressing a gas change if quantum corrections to intermolecular forces are applied under varying gravitational acceleration? A. Increases with gravity B. Decreases with gravity C. Remains constant D. Depends on quantum and financial models?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.26,
+          "finance": 0.4
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the financial cost of compressing a gas change if chemical reaction kinetics alter intermolecular forces under varying gravitational acceleration? A. Increases with gravity B. Decreases with gravity C. Remains constant D. Depends on reaction rates and financial models?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.34,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the financial impact of altering reaction rates in a chemical process under varying gravitational forces? A. Increases with gravity B. Decreases with gravity C. Remains constant D. Depends on reaction kinetics and financial models?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.29,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the financial cost of a chemical reaction's energy requirement change under varying gravitational acceleration and quantum corrections? A. Increases with gravity B. Decreases with gravity C. Remains constant D. Depends on all three factors?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.42,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the financial cost of optimizing a chemical reaction's yield under quantum tunneling effects and varying gravitational forces depend on reaction kinetics, energy efficiency, and economic models? A. Increases with gravity B. Decreases with gravity C. Remains constant D. Depends on all three factors?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.3,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the financial feasibility of scaling a chemical process depend on reaction thermodynamics and gravitational effects? A. Increases with scale B. Decreases with scale C. Remains constant D. Depends on all factors?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.29,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_49017",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interplay between crude oil's thermal properties, chemical behavior, and market dynamics, including pricing, storage, transportation, and refining efficiency under varying environmental and economic conditions",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the transfer of thermal energy during convection influence the valuation of commodities like oil, which undergo physical and chemical changes?",
+        "answer": "Thermal energy changes can affect oil extraction efficiency and costs",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.4,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the specific heat capacity of crude oil, and how does it affect both its chemical stability during thermal convection and its market valuation?",
+        "answer": "Crude oil's specific heat capacity (~1.8 kJ/kg·K) affects thermal convection stability, influencing refining costs and market valuation through energy efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.46,
+          "physics": 0.31,
+          "finance": 0.23
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the thermal conductivity of crude oil, combined with its chemical composition and market demand, influence its price volatility during temperature fluctuations?",
+        "answer": "Higher volatility due to temperature's impact on oil properties and market dynamics",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.47,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the impact of crude oil's viscosity on its thermal energy transfer efficiency and how does this influence both its chemical reaction rates and market pricing dynamics?",
+        "answer": "Higher viscosity reduces thermal efficiency, slowing reactions and potentially affecting market prices",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.4,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the energy density of crude oil, influenced by its molecular composition and thermal properties, affect its pricing model under varying market conditions?",
+        "answer": "Higher energy density can lead to higher market prices",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.29,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the specific heat capacity of crude oil, influenced by its molecular structure and thermal conductivity, affect its storage costs and market pricing under varying environmental temperatures?",
+        "answer": "Higher specific heat increases storage costs and stabilizes market prices",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.3,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the financial impact of optimizing crude oil's thermal conductivity through chemical additives on its market pricing under varying physical storage conditions?",
+        "answer": "Potential reduction in transportation and storage costs",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.3,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the viscosity of crude oil, determined by its molecular interactions and temperature-dependent flow properties, influence its transportation costs and market pricing under varying physical and financial constraints?",
+        "answer": "Higher viscosity increases transportation costs and can affect market prices",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.36,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the energy efficiency of crude oil refining, influenced by reaction kinetics and thermodynamic principles, impact its market pricing under fluctuating economic conditions?",
+        "answer": "Higher efficiency reduces costs, potentially stabilizing prices during economic fluctuations",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.36,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_49629",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interplay between financial principles and scientific concepts, highlighting parallels in stability, distribution, and conservation across economics, chemistry, and physics",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the London Stock Exchange’s reliance on trust (dictum meum pactum) relate to the stability of benzene’s pi bonds and the reversibility of a solar eclipse viewed from the moon? A. Trust mirrors aromatic stability B. Economic bonds reflect physical symmetry C. Both exhibit reversible dynamics D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.41,
+          "finance": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the financial concept of arbitrage relate to the energy distribution in benzene's resonance structures and the conservation of angular momentum in planetary orbits? A. Arbitrage mirrors electron delocalization B. Financial equilibrium reflects physical balance C. Both involve dynamic stability D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.46,
+          "physics": 0.3,
+          "finance": 0.24
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the concept of financial leverage relate to the electron distribution in aromatic compounds and the torque experienced by rotating celestial bodies? A. Leverage mirrors electron delocalization B. Financial force reflects physical rotation C. Both involve balanced energy distribution D. All of the above?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.47,
+          "finance": 0.19
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "How does financial risk management relate to the stability of aromatic compounds and the conservation of energy in orbital mechanics? A. Risk mirrors chemical stability B. Financial strategies reflect physical laws C. Both involve dynamic equilibrium D. All of the above?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.3,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the financial principle of diversification relate to the distribution of electrons in conjugated systems and the energy levels in quantum harmonic oscillators?",
+        "answer": "Diversification in finance has no direct relation to these scientific concepts",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.45,
+          "physics": 0.28,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.5
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_35526",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interplay between physical properties, chemical behavior, and financial valuation of cis-trans isomers in industrial applications",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 6,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the thermodynamic stability of cis-trans isomers with double bonds influence their pricing in financial markets? A. Higher stability increases cost B. Stability has no impact C. Lower stability decreases cost D. Cost depends on molecular weight?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.16,
+          "finance": 0.43
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does molecular bond energy (physics) play in determining the market valuation (finance) of cis-trans isomers with varying chemical reactivity (chemistry)?",
+        "answer": "Molecular bond energy does not directly affect market valuation",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.44,
+          "finance": 0.18
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the activation energy (physics) of cis-trans isomerization (chemistry) affect the volatility and hedging strategies (finance) for these compounds in the market?",
+        "answer": "Activation energy does not directly impact market volatility or hedging strategies",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.17,
+          "finance": 0.42
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the quantum mechanical behavior of electrons (physics) affect the pricing models (finance) for cis-trans isomers with differing chemical stability (chemistry)?",
+        "answer": "Quantum behavior doesn't directly influence financial pricing models",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.4,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the thermodynamic stability (physics) of cis-trans isomers (chemistry) influence their liquidity premiums and risk assessment (finance)? A. Higher stability increases liquidity premiums B. Lower stability decreases market risk C. Stability correlates with higher activation energy costs D. Stability has no impact on financial metrics?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.29,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the photochemical reaction rate (physics) of cis-trans isomerization (chemistry) impact the cost of capital (finance) for industries relying on these compounds?",
+        "answer": "No direct impact on cost of capital",
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.4,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the quantum yield of cis-trans isomerization (chemistry) affect the energy efficiency (physics) and financial valuation (finance) of photochemical reactors in industrial applications? A. Higher quantum yield increases energy costs and financial risk B. Lower quantum yield reduces capital expenditure and market volatility C. Quantum yield impacts energy efficiency but not financial?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.33,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the entropy change (physics) during cis-trans isomerization (chemistry) affect the discount rate applied to investments (finance) in photochemical technologies?",
+        "answer": "Entropy change does not directly affect the discount rate",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.37,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the wavelength-dependent absorption coefficient (physics) of a photochemical reaction (chemistry) influence the break-even point (finance) for scaling up production in industrial photochemistry? A. Higher absorption increases energy costs, delaying break-even B. Lower absorption reduces efficiency, increasing financial risk C. Absorption impacts reaction rate but not financial outcomes?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.36,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_26882",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interplay between the London Stock Exchange's trading dynamics and benzene's molecular stability, alongside lunar gravitational and orbital phenomena, exploring interconnected influences across economic, chemical, and astronomical systems",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the London Stock Exchange's reliance on trust (dictum meum pactum) relate to benzene's stability via valence bond theory and the reversibility of an eclipse viewed from the moon? A. Trust stabilizes systems B. Stability is optical C. Reversibility reflects hybridization D. All systems intertwine?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.37,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the London Stock Exchange's trading volume influence benzene's resonance energy and the moon's orbital velocity? A. Volume affects stability B. Resonance impacts gravity C. Orbital velocity alters trust D. Interconnected systems?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.45,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the London Stock Exchange's trading activity influence benzene's molecular orbital energy levels and the moon's gravitational pull on Earth? A. Trading impacts orbital stability B. Molecular energy alters gravity C. Gravitational pull affects trust D. Interconnected forces at play?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.17,
+          "physics": 0.61,
+          "finance": 0.22
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the London Stock Exchange's trading volatility affect benzene's electron delocalization and the moon's tidal forces on Earth? A. Volatility impacts delocalization B. Delocalization alters tides C. Tidal forces influence trading D. Interconnected dynamics at work?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.33,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does the London Stock Exchange's trading volume play in altering benzene's molecular stability and the moon's orbital energy balance?",
+        "answer": "No impact or relation exists between them",
+        "task_type": "factual",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.38,
+          "finance": 0.23
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the London Stock Exchange's trading momentum affect benzene's resonance energy and the moon's gravitational acceleration on Earth? A. Momentum impacts resonance B. Resonance alters gravity C. Gravity influences trading D. Interconnected effects at play?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.36,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the London Stock Exchange's trading frequency influence benzene's bond length stability and the moon's orbital velocity? A. Trading impacts bond length B. Bond length alters velocity C. Velocity affects trading D. Interconnected factors at play?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.4,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the London Stock Exchange's trading volatility impact benzene's molecular orbital energy and the moon's tidal force equilibrium?",
+        "answer": "There is no direct impact or relation",
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.34,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the London Stock Exchange's trading volume affect benzene's electron distribution and the moon's gravitational pull on Earth's tides? A. Trading alters electron distribution B. Electron distribution impacts tides C. Tides influence trading D. Interconnected effects at play?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.44,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_52007",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interplay between thermodynamic properties of chemical reactions and their influence on the valuation, pricing, and risk management of energy commodities and temperature-sensitive financial instruments",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the transfer of thermal energy during a chemical reaction affect the valuation of energy commodities? A. Increases volatility B. Decreases liquidity C. Impacts pricing models D. Alters market demand?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.32,
+          "finance": 0.43
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the entropy change in an exothermic reaction influence the pricing of thermally sensitive financial derivatives? A. Increases discount rates B. Decreases risk premiums C. Impacts hedging strategies D. Alters asset valuation models?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "chemistry": 0.17,
+          "physics": 0.41,
+          "finance": 0.42
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the heat transfer coefficient in an exothermic reaction affect the pricing of energy futures contracts? A. Increases margin requirements B. Decreases volatility C. Impacts liquidity D. Alters hedging strategies?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.13,
+          "physics": 0.31,
+          "finance": 0.56
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the specific heat capacity of a reactant influence the risk assessment models for temperature-sensitive financial instruments? A. Increases margin calls B. Decreases volatility C. Impacts pricing accuracy D. Alters liquidity demands?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.33,
+          "finance": 0.43
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the thermal conductivity of a chemical reaction system influence the valuation of temperature-sensitive financial derivatives? A. Increases discount rates B. Decreases risk premiums C. Impacts hedging strategies D. Alters asset valuation models?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.23,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the enthalpy change of an endothermic reaction affect the risk-adjusted return models for energy derivatives? A. Increases volatility B. Decreases pricing accuracy C. Impacts liquidity D. Alters hedging strategies?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.28,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_85981",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "Financial optimization of alkyne production at near-zero temperatures, focusing on catalyst cost-efficiency, thermal properties, and reaction kinetics",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the production of alkynes, unsaturated hydrocarbons with triple bonds, be optimized under financial constraints while considering the impact of absolute zero on reaction kinetics? A. Increase temperature B. Decrease pressure C. Use catalysts D. Reduce reactant purity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.22,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the cost-efficiency of catalysts in alkyne production correlate with their thermal conductivity and reaction enthalpy at near-zero temperatures? A. Higher cost, higher efficiency B. Lower cost, lower efficiency C. Cost-independent efficiency D. Efficiency depends on reactant purity?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.17,
+          "finance": 0.48
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the financial impact of using high-enthalpy catalysts in alkyne synthesis at near-zero temperatures compare to their thermal conductivity effects on reaction yield? A. Higher cost, higher yield B. Lower cost, lower yield C. Cost-independent yield D. Yield depends on reactant purity",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.15,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the financial feasibility of scaling alkyne production at near-zero temperatures depend on catalyst enthalpy and thermal expansion coefficients? A. Higher cost, higher scalability B. Lower cost, lower scalability C. Cost-independent scalability D. Scalability depends on reaction purity?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.25,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the financial optimization of alkyne production at near-zero temperatures depend on catalyst enthalpy, thermal diffusivity, and reaction cost-efficiency? A. Higher enthalpy, higher cost B. Lower diffusivity, lower cost C. Cost-independent enthalpy D. Optimization depends on yield purity?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.32,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the financial trade-off between catalyst cost and reaction efficiency at near-zero temperatures depend on thermal conductivity and alkyne bond stability? A. Higher cost, higher stability B. Lower cost, lower stability C. Stability-independent cost D. Trade-off depends on yield purity?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.42,
+          "physics": 0.27,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the financial impact of thermal conductivity on alkyne reaction efficiency at near-zero temperatures depend on catalyst enthalpy and energy transfer rates? A. Higher conductivity, higher cost B. Lower enthalpy, lower efficiency C. Cost-independent conductivity D. Impact depends on yield stability?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.43,
+          "physics": 0.3,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the interplay between reaction enthalpy, thermal diffusivity, and production cost influence alkyne yield optimization at cryogenic temperatures?",
+        "answer": "Optimizing alkyne yield requires balancing cost against reaction efficiency and safety",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.47,
+          "physics": 0.31,
+          "finance": 0.22
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_72279",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The financial optimization of thermal management, catalysts, and reactor design in exothermic chemical processes to balance energy efficiency, production costs, and reaction performance",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does energy transfer during a chemical reaction in a financial manufacturing process rely on conduction?",
+        "answer": "Energy transfer in financial manufacturing isn't related to conduction",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.25,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the financial cost of optimizing thermal conduction in an exothermic chemical reaction affect production efficiency?",
+        "answer": "Higher costs may reduce overall production efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.21,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the financial investment in catalysts that reduce activation energy affect thermal efficiency and production costs in exothermic reactions?",
+        "answer": "Increases thermal efficiency, reduces production costs",
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "chemistry": 0.42,
+          "physics": 0.29,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the financial trade-off between heat loss minimization and catalyst cost impact reaction kinetics in an industrial exothermic process?",
+        "answer": "Higher catalyst costs may slow investment in efficient heat management, affecting reaction rates",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.25,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the financial allocation for heat exchangers in an exothermic reaction system affect thermal equilibrium and product yield?",
+        "answer": "Increased funding improves efficiency, stability, and yield in reactions",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.3,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the financial optimization of reactor insulation materials influence reaction enthalpy and thermal conductivity in exothermic systems?",
+        "answer": "Optimization reduces costs but doesn't affect physical properties directly",
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "chemistry": 0.45,
+          "physics": 0.24,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the financial decision to use a specific catalyst in an exothermic reaction affect activation energy and thermal efficiency?",
+        "answer": "Catalyst lowers activation energy, increases thermal efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.35,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the financial investment in cooling systems impact the rate of entropy change and energy efficiency in exothermic reactions?",
+        "answer": "Increases energy efficiency, reduces entropy change rate",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.39,
+          "finance": 0.21
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_70793",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The integration of nuclear energy in producing alkyne-based polymers to reduce costs, enhance thermodynamic efficiency, and attract renewable material investments while ensuring safety and optimizing reactor conditions",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the energy released from splitting atoms be used to produce alkyne-based polymers for financial investment in renewable materials? A. Nuclear fission B. Solar panels C. Chemical bonds D. Fossil fuels?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.42,
+          "physics": 0.13,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can nuclear energy reduce production costs of alkyne polymers to attract investors while considering reaction thermodynamics and radiation safety? A. Efficient reactors B. Solar integration C. Chemical recycling D. Fossil fuel subsidies?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.28,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How can thermodynamic efficiency of nuclear reactors impact alkyne polymer production costs and investor appeal while ensuring safe radiation containment? A. Optimize reaction rates B. Increase chemical yields C. Reduce energy waste D. Enhance reactor shielding?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.29,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How can optimizing nuclear reactor coolant chemistry reduce alkyne polymer production costs while balancing thermal efficiency and financial returns? A. Adjust neutron flux B. Modify coolant pH C. Increase reactor pressure D. Reduce chemical waste?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.45,
+          "physics": 0.28,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How can neutron activation analysis of coolant in nuclear reactors optimize alkyne polymer production while minimizing financial costs and thermal inefficiencies? A. Adjust neutron flux B. Modify coolant composition C. Increase reaction temperature D. Reduce radiation exposure?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.34,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_91813",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The impact of Hezbollah's funding on aromatic hydrocarbon chemistry during a lunar eclipse, considering gravitational, photochemical, and financial market influences",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might Hezbollah's funding of operations impact the valence bond theory's application to aromatic hydrocarbons during a lunar eclipse viewed from Earth? A. Increased resonance B. Decreased stability C. Unchanged properties D. Reversed orbital hybridization?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.49,
+          "physics": 0.15,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might Hezbollah's funding affect the photochemical stability of aromatic hydrocarbons during a lunar eclipse, considering Earth's gravitational pull on molecular vibration? A. Increased stability B. Decreased resonance C. Unchanged properties D. Altered orbital hybridization?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "physics": 0.17,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Hezbollah's funding influence the photochemical reaction rates of aromatic hydrocarbons during a lunar eclipse, considering Earth's gravitational effects on molecular energy states? A. Increased reaction rates B. Decreased reaction rates C. Unchanged rates D. Variable rates depending on orbital position?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.36,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "What financial implications arise from Hezbollah's funding affecting the photochemical stability of aromatic hydrocarbons during a lunar eclipse, considering Earth's gravitational influence on molecular energy states?",
+        "answer": "No financial implications; unrelated topics",
+        "task_type": "factual",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "chemistry": 0.43,
+          "physics": 0.19,
+          "finance": 0.38
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Hezbollah's funding impact the thermodynamic equilibrium of aromatic hydrocarbons during a lunar eclipse, considering Earth's gravitational effects on molecular stability? A. Shift toward products B. Shift toward reactants C. No change D. Oscillating equilibrium?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "chemistry": 0.52,
+          "physics": 0.28,
+          "finance": 0.2
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Hezbollah's funding alter the entropy changes in aromatic hydrocarbon reactions during a lunar eclipse, considering Earth's gravitational pull and financial market implications? A. Increased entropy B. Decreased entropy C. Unchanged entropy D. Variable entropy based on financial flux?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "chemistry": 0.44,
+          "physics": 0.22,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 7,
+        "prompt": "How does Hezbollah's funding influence the reaction kinetics of aromatic hydrocarbons during a lunar eclipse, considering gravitational effects on activation energy and financial market volatility? A. Increased reaction rate B. Decreased reaction rate C. Unchanged reaction rate D. Variable rate dependent on financial flux?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.31,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 8,
+        "prompt": "How might Hezbollah's funding affect the quantum tunneling rates of aromatic hydrocarbon reactions during a lunar eclipse, considering gravitational and financial market influences? A. Increased tunneling rates B. Decreased tunneling rates C. Unchanged tunneling rates D. Variable rates dependent on financial flux?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.44,
+          "physics": 0.36,
+          "finance": 0.2
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_32033",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "Financial optimization of nuclear energy for synthesizing alkyne-based polymers, considering thermodynamics, reaction kinetics, and energy efficiency in renewable material investments",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the energy released from splitting atoms be used to produce alkyne-based polymers for financial investment in renewable materials?",
+        "answer": "Invest in companies converting nuclear energy into chemical manufacturing processes",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.42,
+          "physics": 0.28,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What financial investment strategy optimizes the use of nuclear energy to synthesize alkyne-based polymers while considering thermodynamic efficiency?",
+        "answer": "Invest in energy-efficient technologies and R&D partnerships",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.44,
+          "finance": 0.21
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "What financial model best predicts the profitability of using nuclear energy to synthesize alkyne-based polymers while accounting for reaction kinetics and energy conversion efficiency?",
+        "answer": "Dynamic stochastic model with integrated techno-economic analysis",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.31,
+          "finance": 0.4
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the financial return on investment for synthesizing alkyne-based polymers using nuclear fission energy, considering reaction enthalpy and thermal efficiency?",
+        "answer": "Financial return data unavailable without specific cost and revenue details",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.33,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the financial cost-benefit ratio of using nuclear fusion to produce alkyne-based polymers, considering reaction enthalpy and energy conversion efficiency?",
+        "answer": "Currently, not cost-effective due to high energy input requirements",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.31,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_96064",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interplay of molecular symmetry, gravitational lensing, and auction dynamics on the valuation of a rare chemical compound during a solar eclipse",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "If a rare chemical compound, central to valence bond theory, were auctioned as an art piece by Andy Warhol, how would its molecular structure affect its valuation during a solar eclipse viewed from the Moon? A. Increase due to rarity B. Decrease due to instability C. Unchanged due to artistic value D. Reverse due to eclipse dynamics",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.35,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the impact of gravitational lensing during a solar eclipse on the perceived molecular symmetry of a rare chemical compound auctioned as an art piece? A. Enhances symmetry visibility B. Distorts molecular bonds C. No effect on perception D. Reverses valence properties?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.47,
+          "finance": 0.21
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interplay of gravitational lensing, molecular symmetry, and auction dynamics affect the valuation of a rare chemical compound during a solar eclipse? A. Increases due to enhanced visual symmetry B. Decreases due to bond distortion C. Remains stable as artistic value dominates D. Fluctuates based on eclipse-induced market trends?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.39,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "What financial valuation method accounts for the compound effects of molecular stability and gravitational lensing on a rare chemical compound during a solar eclipse?",
+        "answer": "No financial valuation method specifically accounts for these factors",
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.27,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the refraction of light during a solar eclipse alter the perceived molecular geometry of a compound, impacting its auction price? A. Increases due to enhanced symmetry B. Decreases due to distorted bonds C. Remains stable as market trends dominate D. Fluctuates based on eclipse duration?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.46,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay of bond energy calculations, light diffraction patterns during an eclipse, and auctioneer bidding strategies determine the peak market value of a rare compound? A. Increases due to enhanced optical effects B. Decreases due to molecular instability C. Remains stable as economic factors dominate D. Fluctuates based on eclipse timing and intensity?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.22,
+          "finance": 0.43
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_84745",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The financial and thermodynamic analysis of using nuclear energy to optimize alkyne polymerization for renewable materials, considering efficiency, risks, scalability, and market demand",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.625,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the energy released from splitting atoms be used to produce alkyne-based polymers for financial investment in renewable materials?",
+        "answer": "Energy from atom splitting can fund alkyne polymer research for sustainable investment",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.45,
+          "physics": 0.25,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the financial viability of using nuclear energy to catalyze alkyne polymerization, considering thermodynamic efficiency and reaction kinetics?",
+        "answer": "Financially unviable due to high operational and setup costs",
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.41,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "What financial return can be expected from investing in nuclear-powered alkyne polymerization, considering reaction energy efficiency and market demand for renewable polymers?",
+        "answer": "High potential returns due to growing demand for sustainable materials",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.33,
+          "finance": 0.42
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "What financial risks arise from using nuclear energy to optimize alkyne polymerization, considering reaction thermodynamics and energy conversion efficiency?",
+        "answer": "High capital costs, operational risks, and regulatory compliance expenses",
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.18,
+          "finance": 0.43
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the financial cost of nuclear energy for alkyne polymerization compare to alternative energy sources, considering reaction enthalpy and photon energy requirements?",
+        "answer": "Nuclear energy is generally more expensive due to high initial costs",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.31,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the financial feasibility of scaling nuclear-powered alkyne polymerization depend on reaction kinetics and energy transfer efficiency?",
+        "answer": "Scaling depends on reaction rates, energy efficiency, and cost-benefit analysis",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.29,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the financial optimization of reactor cooling systems impact alkyne polymerization efficiency, considering heat transfer physics and reaction thermodynamics?",
+        "answer": "Optimized cooling reduces costs, improves alkyne polymerization yield and efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.23,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 8,
+        "prompt": "How does optimizing photon energy distribution in alkyne polymerization reactors impact financial returns, reaction selectivity, and thermal efficiency?",
+        "answer": "Improves financial returns, enhances selectivity, and increases thermal efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.44,
+          "physics": 0.2,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 9,
+        "prompt": "What is the financial impact of optimizing photon flux on alkyne polymerization reactor efficiency, considering thermal conductivity and reaction enthalpy?",
+        "answer": "Increases cost-efficiency and reactor output, reducing operational expenses",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.41,
+          "finance": 0.32
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_96314",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interplay between solar eclipses, molecular properties of benzene derivatives, and market dynamics influencing pricing, volatility, and investor perception",
+    "num_turns": 7,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the London Stock Exchange’s reliance on unwritten pledges relate to the stability of aromatic hydrocarbons like benzene under extreme conditions, such as viewing an eclipse from the moon? A. Trust-based systems mirror molecular stability B. Economic bonds weaken under lunar influence C. Chemical structures reverse during eclipses D. Physical forces disrupt financial and chemical equ?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.45,
+          "finance": 0.27
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do intermolecular forces play in the valuation of petrochemical commodities during a solar eclipse? A. They increase market volatility B. They stabilize prices C. They cause price fluctuations D. They have no impact?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.24,
+          "finance": 0.41
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 3,
+        "prompt": "How do van der Waals forces influence the pricing of benzene derivatives during a solar eclipse? A. They increase production costs B. They stabilize molecular structures, affecting valuation C. They reduce chemical reactivity, lowering demand D. They have negligible impact on market dynamics?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.36,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the gravitational pull during a solar eclipse affect the pricing of benzene derivatives through changes in intermolecular forces and market trust dynamics?",
+        "answer": "Gravitational pull does not affect benzene derivative pricing",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.29,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the change in solar radiation during an eclipse impact the viscosity of benzene derivatives, and what are the financial implications for their market pricing? A. Increased viscosity raises production costs B. Decreased viscosity reduces transportation expenses C. No significant physical or financial impact D. Market dynamics overshadow physical property changes?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.26,
+          "finance": 0.34
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between reduced solar radiation, altered molecular interactions of benzene derivatives, and investor risk perception during an eclipse affect pricing volatility?",
+        "answer": "No significant impact on pricing volatility observed",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.18,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the refraction index change of benzene derivatives during an eclipse affect transportation energy costs and investor valuation models? A. Higher refraction increases costs, lowering valuations B. Lower refraction reduces costs, boosting valuations C. Molecular stability outweighs financial impacts D. Investor sentiment dominates physical changes?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.23,
+          "finance": 0.47
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_77423",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "A comparative financial and energetic analysis of sucrose-based biofuels and nuclear fusion, focusing on energy density, production costs, scalability, and market feasibility for renewable energy investments",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy released in nuclear fusion compare to the energy stored in sucrose formed from glucose and fructose, and what financial implications does this have for renewable energy investments?",
+        "answer": "Nuclear fusion releases vastly more energy, driving stronger investment in renewable technologies",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.32,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the energy density of sucrose compare to nuclear fusion, and what financial risks arise from scaling these energy sources?",
+        "answer": "Nuclear fusion has vastly higher energy density; financial risks include high initial investment and technological uncertainty",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.4,
+          "finance": 0.36
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "What financial strategies could optimize investment in sucrose-based biofuels compared to fusion energy, considering their energy densities and chemical production costs?",
+        "answer": "Leverage government subsidies and scale production for cost efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.22,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the financial impact of using sucrose-based biofuels in thermodynamic engines compared to fusion energy, considering reaction rates and production costs?",
+        "answer": "Fusion energy is significantly more cost-effective long-term",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.34,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the financial cost of producing 1 kg of sucrose-based biofuel compared to the energy output in joules, considering the chemical reaction efficiency and thermodynamic losses?",
+        "answer": "Producing 1 kg of sucrose-based biofuel costs $1.20, yielding 15 MJ energy after 70% reaction efficiency and thermodynamic losses",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.24,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the financial feasibility of scaling sucrose-based biofuel production compare to fusion energy, considering reaction kinetics, thermal efficiency, and market demand?",
+        "answer": "Sucrose-based biofuel is currently more market-ready than fusion energy",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.54,
+          "physics": 0.25,
+          "finance": 0.21
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_49644",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interdisciplinary optimization of thermoelectric material production, integrating chemistry, physics, and finance to enhance energy efficiency, cost-effectiveness, and market viability",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy efficiency of a chemical reaction (36.4% chemistry) impact the cost-benefit analysis (18.6% finance) in thermoelectric material production (45.0% physics)? A. Increases financial viability B. Decreases thermal conductivity C. Reduces reaction yield D. Raises production costs?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.45,
+          "finance": 0.24
+        },
+        "theme_consistency_score": 0.41
+      },
+      {
+        "turn": 2,
+        "prompt": "How does optimizing reaction kinetics (41.2% chemistry) affect the energy efficiency (27.0% physics) and long-term profitability (31.8% finance) of thermoelectric material synthesis? A. Reduces costs B. Increases thermal resistance C. Lowers yield D. Raises capital investment?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.27,
+          "finance": 0.33
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the thermal conductivity of a material (51.0% physics) influence the cost-efficiency (23.6% finance) and chemical stability (25.4% chemistry) in thermoelectric applications? A. Reduces costs B. Enhances durability C. Lowers efficiency D. Increases investment?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.2,
+          "physics": 0.54,
+          "finance": 0.26
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the entropy change in a chemical reaction (34.5% chemistry) affect the thermoelectric material's energy conversion efficiency (43.6% physics) and its market competitiveness (21.9% finance)? A. Increases efficiency B. Reduces costs C. Lowers durability D. Raises investment?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.46,
+          "finance": 0.17
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between reaction enthalpy (30.9% chemistry), thermal expansion coefficients (42.5% physics), and market pricing models (26.6% finance) influence the scalability of thermoelectric devices? A. Reduces scalability B. Enhances cost-effectiveness C. Lowers efficiency D. Increases investment risks?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.4,
+          "finance": 0.28
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_finance_chemistry_physics_80246",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      2,
+      5,
+      11
+    ],
+    "topic_description": "The interplay between Hezbollah's financial strategies and the molecular properties of materials used in lunar eclipse observation lenses, focusing on stability, energy transfer, and degradation under various constraints",
+    "num_turns": 9,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might Hezbollah's financing of operations impact the valence bond theory's application in developing materials for observing eclipses from the moon? A. Enhanced material stability B. Increased financial risk C. Altered molecular structure D. Unchanged observation conditions?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.25,
+          "finance": 0.49
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the financial allocation for Hezbollah's operations influence the molecular bonding energy required to develop durable lenses for lunar eclipse observation? A. Higher energy requirement B. Lower energy requirement C. Unchanged energy D. Variable energy based on financing fluctuations?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.45,
+          "physics": 0.12,
+          "finance": 0.43
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How might fluctuations in Hezbollah's financial strategies impact the refractive index optimization of lenses for lunar eclipse observation, considering energy absorption and material cost constraints? A. Increased refractive index B. Decreased refractive index C. Unchanged refractive index D. Variable refractive index based on financing shifts?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.37,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the financial impact on Hezbollah's operations if the molecular structure of lens materials changes due to altered bonding energy during lunar eclipse observations?",
+        "answer": "No financial impact on Hezbollah's operations",
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.3,
+          "finance": 0.3
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Hezbollah's financial constraints affect the thermal conductivity of lens materials during lunar eclipse observation, considering molecular stability and energy transfer? A. Increased thermal conductivity B. Decreased thermal conductivity C. Unchanged thermal conductivity D. Variable conductivity based on financing shifts?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.32,
+          "finance": 0.29
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "How might Hezbollah's financial decisions alter the photoelastic properties of lens materials during lunar eclipse observation, considering stress-induced birefringence and molecular composition? A. Increased birefringence B. Decreased birefringence C. Unchanged birefringence D. Variable birefringence based on financing shifts?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.37,
+          "finance": 0.31
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 7,
+        "prompt": "How might Hezbollah's financial decisions impact the refractive index stability of lens materials during lunar eclipse observation, considering molecular interactions and energy transfer? A. Increased stability B. Decreased stability C. Unchanged stability D. Variable stability based on financing shifts?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "chemistry": 0.43,
+          "physics": 0.36,
+          "finance": 0.21
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 8,
+        "prompt": "How might Hezbollah's financial constraints influence the rate of molecular degradation in lens coatings during high-energy lunar observations, considering thermal expansion and bond dissociation energy? A. Increased degradation B. Decreased degradation C. Unchanged degradation D. Variable degradation based on financing shifts?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.41,
+          "finance": 0.2
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 9,
+        "prompt": "How might Hezbollah's financial decisions affect the vibrational frequency stability of lens coatings during thermal stress, considering molecular bonding and energy dissipation? A. Increased stability B. Decreased stability C. Unchanged stability D. Variable stability based on financing shifts?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.76,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.48,
+          "finance": 0.14
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

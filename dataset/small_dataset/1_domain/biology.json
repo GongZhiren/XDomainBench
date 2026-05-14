@@ -1,0 +1,731 @@
+[
+  {
+    "scenario_id": "biology_51753",
+    "is_cross_domain": false,
+    "domain": "biology",
+    "domain_id": 1,
+    "topic_description": "Protists that absorb nutrients through their cell membranes, relying on diffusion rather than active transport mechanisms",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What protists absorb food molecules across their cell membranes?",
+        "answer": [
+          "Osmotrophic protists absorb food molecules across their cell membranes",
+          "Fungus-like protists, such as water molds and slime molds",
+          "amoebas and slime molds"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which protists use their cell membranes to absorb nutrients directly from their surroundings?",
+        "answer": [
+          "Osmotrophic protists absorb nutrients directly through their cell membranes",
+          "Water molds, slime molds, and some parasitic protozoa",
+          "amoebas and slime molds"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which protists rely on their cell membranes for nutrient absorption?",
+        "answer": [
+          "Osmotrophic protists absorb nutrients directly through their cell membranes",
+          "Fungus-like protists, such as water molds and slime molds",
+          "amoebas and slime molds"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.78,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which protists absorb nutrients through their cell membranes without active movement?",
+        "answer": [
+          "Osmotrophic protists, such as some amoebae and slime molds",
+          "amoebas and slime molds"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.86,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which protists absorb nutrients without using active transport mechanisms?",
+        "answer": [
+          "Osmotrophic protists absorb nutrients passively",
+          "fungi-like protists"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which protists rely on diffusion for nutrient absorption? A. Amoebas B. Paramecia C. Euglenas D. Diatoms?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "biology_67574",
+    "is_cross_domain": false,
+    "domain": "biology",
+    "domain_id": 1,
+    "topic_description": "The process of energy transfer and molecular interactions within the photosystem during light absorption, electron excitation, and energy storage in photosynthesis",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "In a photosystem, pigments in the light-harvesting complex pass light energy to two special molecules of what in the reaction center? A. calcium B. carbonate C. nutrient D. chlorophyll?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which pigments in the light-harvesting complex directly transfer energy to chlorophyll? A. Carotenoids B. Xanthophylls C. Phycobilins D. Anthocyanins?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which pigments in the light-harvesting complex directly pass energy to chlorophyll? A. Carotenoids B. Xanthophylls C. Phycobilins D. Anthocyanins?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.76,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which molecule in the photosystem directly accepts energy from chlorophyll? A. ATP B. NADP+ C. Oxygen D. Glucose?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which molecule in the photosystem transfers energy to NADP+? A. ATP B. Oxygen C. Glucose D. Chlorophyll?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which molecule in the photosystem directly receives energy from water splitting? A. ATP B. NADP+ C. Oxygen D. Glucose?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which molecule in the photosystem is responsible for storing energy as a final product? A. ATP B. NADP+ C. Oxygen D. Glucose?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "biology_15209",
+    "is_cross_domain": false,
+    "domain": "biology",
+    "domain_id": 1,
+    "topic_description": "The scenario explores the survival challenges and adaptations of short-beaked animals in various environments, focusing on their ability to find food and endure environmental conditions",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which environment would a short-beaked animal struggle to survive in? A. Dense forest B. Open desert C. Shallow waters D. High mountains?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which environment would a short-beaked animal likely struggle to find food in? A. Dense forest B. Open desert C. Shallow waters D. High mountains?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which adaptation would most help a short-beaked animal survive in a desert? A. Longer legs B. Thicker fur C. Larger beak D. Brighter color?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which adaptation would least help a short-beaked animal in a dense forest? A. Longer legs B. Thicker fur C. Larger beak D. Brighter color?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.54,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "biology_94575",
+    "is_cross_domain": false,
+    "domain": "biology",
+    "domain_id": 1,
+    "topic_description": "The scenario examines processes that do not occur in the small intestine, focusing on digestion, nutrient absorption, and related functions to identify exceptions",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which process does NOT occur in the small intestine? A. Nutrient absorption B. Protein digestion C. Water absorption D. Fat emulsification?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which process is NOT directly involved in the small intestine's role in digestion? A. Carbohydrate breakdown B. Bile production C. Enzyme secretion D. Nutrient transport?",
+        "answer": "B",
+        "task_type": "factual",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.52,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which process is NOT associated with the small intestine's role in nutrient processing? A. Lipid absorption B. Vitamin synthesis C. Protein breakdown D. Water reabsorption?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which process is NOT involved in the small intestine's final stage of nutrient handling? A. Glucose absorption B. Chyme formation C. Electrolyte balance D. Vitamin uptake?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "biology_87525",
+    "is_cross_domain": false,
+    "domain": "biology",
+    "domain_id": 1,
+    "topic_description": "The scenario explores the biological processes underlying the formation, structure, regulation, and maintenance of polytene chromosomes in certain organisms",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which of the following is the most direct cause of polyteny in somatic cells of certain organisms? A. RNA transcription B. Supercoiling of chromatin C. Chromosome replication without cell division D. Chromosome recombination?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which process is primarily responsible for the increased gene expression in polytene chromosomes? A. DNA replication B. RNA transcription C. Chromosome condensation D. Protein synthesis?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which mechanism primarily enhances gene accessibility in polytene chromosomes? A. Histone acetylation B. DNA methylation C. Chromatin remodeling D. Nucleosome positioning?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which process is directly responsible for the formation of polytene chromosomes? A. Mitosis B. Meiosis C. Endoreplication D. Apoptosis?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which process is essential for maintaining the structure of polytene chromosomes? A. DNA replication B. Chromosome condensation C. Histone modification D. RNA transcription?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.58,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which process is primarily involved in the regulation of polytene chromosome activity? A. DNA replication B. Gene silencing C. Histone modification D. Chromosome condensation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.59,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which process is primarily responsible for the visualization of polytene chromosome bands? A. DNA replication B. Chromosome condensation C. Histone modification D. RNA transcription?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.83,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which process is primarily responsible for the structural integrity of polytene chromosomes during cell division? A. DNA replication B. Chromosome condensation C. Histone modification D. RNA transcription?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.78,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "Which process is primarily involved in maintaining polytene chromosome stability? A. DNA replication B. Gene silencing C. Histone modification D. Chromosome condensation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 10,
+        "prompt": "Which process is primarily responsible for the alignment of polytene chromosomes during cell division? A. DNA replication B. Chromosome condensation C. Histone modification D. RNA transcription?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.89,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "biology_40696",
+    "is_cross_domain": false,
+    "domain": "biology",
+    "domain_id": 1,
+    "topic_description": "Nocturnal pollinators' adaptations and environmental factors influencing their ability to locate and pollinate night-blooming flowers under varying light, humidity, and temperature conditions",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which creature is known for pollinating night-blooming flowers? A. Honeybee B. Hummingbird C. Bat D. Butterfly?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which adaptation most likely helps nocturnal pollinators like bats locate night-blooming flowers? A. Enhanced visual acuity B. Keen sense of smell C. Ability to mimic sounds D. Brightly colored wings?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which adaptation enables nocturnal pollinators to thrive in low-light conditions? A. Enhanced echolocation skills B. Increased nectar production C. Brightly colored fur D. Ability to detect ultraviolet light?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which nocturnal pollinator is most likely to rely on echolocation rather than sight? A. Bat B. Moth C. Firefly D. Owl?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which factor most significantly impacts the efficiency of echolocation in nocturnal pollinators? A. Ambient temperature B. Humidity levels C. Presence of obstacles D. Availability of nectar?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which factor most directly influences the ability of nocturnal pollinators to locate flowers under varying humidity levels? A. Flower scent intensity B. Ambient light reflection C. Nectar sugar concentration D. Petal texture variability?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which adaptation most directly enhances a nocturnal pollinator's ability to detect flowers under low ambient light conditions? A. Enhanced olfactory receptors B. Increased wingbeat frequency C. Sensitive auditory perception D. Specialized visual adaptations?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which nocturnal pollinator adaptation is most critical for detecting flowers under varying ambient temperatures? A. Enhanced thermal receptors B. Increased visual acuity C. Sensitive auditory perception D. Specialized olfactory adaptations?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "Which factor most significantly impacts the efficiency of nocturnal pollinators in environments with fluctuating humidity and light conditions? A. Scent modulation B. Visual acuity C. Thermal regulation D. Auditory sensitivity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "biology_11888",
+    "is_cross_domain": false,
+    "domain": "biology",
+    "domain_id": 1,
+    "topic_description": "The scenario explores how dolphins use echolocation to locate food, navigate their environment, and maintain communication and connection with their pod during hunting and other activities",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Dolphins use echolocation to hunt for A. santa claus B. school children C. tasty morsels D. direction in life",
+        "answer": "C",
+        "task_type": "factual",
+        "difficulty": 0.17,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What do dolphins primarily use echolocation to locate in their environment? A. Santa Claus B. School children C. Tasty morsels D. Direction in life?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.26,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which feature helps dolphins locate tasty morsels in their environment? A. Santa Claus B. School children C. Echolocation D. Direction in life?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.17,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which feature helps dolphins find tasty morsels in their environment? A. Santa Claus B. School children C. Echolocation D. Direction in life?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.17,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which adaptation helps dolphins locate tasty morsels in murky water? A. Santa Claus B. School children C. Echolocation D. Direction in life?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.17,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which adaptation helps dolphins communicate with their pod? A. Santa Claus B. School children C. Echolocation D. Direction in life?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.18,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which feature helps dolphins stay connected with their pod while hunting? A. Santa Claus B. School children C. Echolocation D. Direction in life?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "theme_consistency_score": 0.92,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which feature helps dolphins find their way back to the pod after hunting? A. Santa Claus B. School children C. Echolocation D. Direction in life?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.18,
+        "theme_consistency_score": 0.92,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "biology_34715",
+    "is_cross_domain": false,
+    "domain": "biology",
+    "domain_id": 1,
+    "topic_description": "Adaptations, particularly camouflage, that help slow animals avoid predators and survive in environments with many threats",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What adaptation helps some slow animals avoid predators? A. Camouflage B. Speed C. Strength D. Size?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What helps slow animals survive predators? A. Camouflage B. Speed C. Strength D. Size?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.2,
+        "theme_consistency_score": 0.73,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which adaptation helps slow animals avoid being caught by predators? A. Camouflage B. Speed C. Strength D. Size",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.18,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which adaptation helps slow animals remain hidden from predators? A. Camouflage B. Speed C. Strength D. Size?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.18,
+        "theme_consistency_score": 0.99,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which adaptation helps slow animals survive longer in environments with many predators? A. Camouflage B. Speed C. Strength D. Size?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.95,
+        "domain_weights": {
+          "biology": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

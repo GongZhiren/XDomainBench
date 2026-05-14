@@ -1,0 +1,2926 @@
+[
+  {
+    "scenario_id": "cross_finance_geography_92669",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The influence of Portugal's abolition of capital punishment on its financial diplomacy and trade dominance with Brazil, shaped by geographic factors and economic adaptations in the 19th century",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country's early abolition of capital punishment most significantly impacted its financial diplomacy?",
+        "answer": [
+          "San Marino's early abolition influenced its ethical financial image",
+          "Norway's early abolition of capital punishment bolstered its ethical financial diplomacy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.34,
+          "finance": 0.66
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Portugal's abolition of capital punishment affect its financial trade routes with Brazil and Argentina?",
+        "answer": [
+          "No significant impact on financial trade routes",
+          "Portugal's abolition of capital punishment had minimal direct impact on its financial trade routes with Brazil and Argentina, as trade primarily depended on economic policies and geographic proximity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.74
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Portugal's geographic position influence its financial trade dominance with Brazil post-abolition?",
+        "answer": [
+          "Proximity facilitated trade, reducing transportation costs and time",
+          "Portugal's Atlantic location facilitated maritime trade, sustaining financial ties with Brazil post-abolition through established shipping routes and economic interdependence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.74
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Portugal's coastal geography influence its financial trade dominance with Brazil post-abolition?",
+        "answer": [
+          "Portugal's strategic ports facilitated efficient trade routes to Brazil",
+          "Portugal's coastal access facilitated maritime trade, boosting financial ties with Brazil post-abolition"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.31,
+          "finance": 0.69
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Portugal's geographic proximity to key shipping lanes impact its financial trade efficiency with Brazil in the 19th century?",
+        "answer": [
+          "Enhanced trade efficiency and reduced shipping costs",
+          "Portugal's proximity to shipping lanes enhanced trade efficiency with Brazil by reducing transport costs and time"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.36,
+          "finance": 0.64
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How did geographic features like river systems in Brazil influence Portugal's financial trade routes and economic strategies in the late 19th century?",
+        "answer": [
+          "River systems facilitated trade expansion, enhancing export of commodities like coffee and rubber",
+          "Brazil's river systems enabled efficient transport, boosting Portugal's trade routes and economic strategies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.37,
+          "finance": 0.63
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_finance_geography_28396",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The influence of European countries' geographic and historical factors on their financial, trade, humanitarian aid, and monetary policy frameworks",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country's early abolition of capital punishment most influenced its current financial humanitarian policies?",
+        "answer": [
+          "Sweden's early abolition significantly shaped its humanitarian financial policies",
+          "Norway's early abolition of capital punishment influenced its humanitarian financial policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.27,
+          "finance": 0.73
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which European country’s mountainous geography most influenced its financial humanitarian aid distribution policies?",
+        "answer": [
+          "Switzerland's mountainous terrain significantly shapes its aid policies",
+          "Switzerland's mountainous terrain significantly shaped its decentralized aid policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "Which European country's mountainous terrain most limits its central bank's ability to implement monetary policy across all regions? A. Switzerland B. Austria C. Norway D. Spain?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.32,
+          "finance": 0.68
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_finance_geography_33813",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "Analysis of wealthy European countries' sovereign wealth fund investments in renewable energy, infrastructure, and desalination projects near strategic geographic locations like the Arctic Circle and tectonic plate boundaries",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country was the first to abolish capital punishment and has a GDP per capita above $60,000?",
+        "answer": [
+          "San Marino abolished capital punishment in 1865 and has a GDP per capita above $60,000",
+          "Norway, with GDP per capita above $60,000, was first"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.38,
+          "finance": 0.62
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which European country with a GDP per capita exceeding $60,000, calculated using PPP, is geographically nearest to the Arctic Circle and has a sovereign wealth fund exceeding $1 trillion?",
+        "answer": "Norway",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "Which country with a GDP per capita over $60,000 has the largest share of its sovereign wealth fund invested in renewable energy projects located within 1,000 km of the Arctic Circle?",
+        "answer": [
+          "Norway through its Government Pension Fund Global",
+          "Norway, with its sovereign wealth fund prioritizing renewable energy near the Arctic Circle"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.35,
+          "finance": 0.65
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "Which country with a GDP per capita above $60,000 allocates the largest percentage of its sovereign wealth fund to renewable energy projects within 500 km of its northernmost point?",
+        "answer": [
+          "Norway allocates the largest percentage to renewable energy projects",
+          "Norway allocates the largest percentage to renewables near its north"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.46,
+          "finance": 0.54
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 5,
+        "prompt": "Which country with a GDP per capita above $60,000 allocates the most sovereign wealth fund assets to geothermal energy projects within 300 km of tectonic plate boundaries?",
+        "answer": [
+          "Norway allocates the most to geothermal projects near tectonic boundaries",
+          "Iceland allocates the most sovereign wealth fund assets to geothermal energy near tectonic boundaries"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.32,
+          "finance": 0.68
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "Which country with a GDP per capita above $60,000 invests the most in desalination plants within 200 km of arid coastal regions? A. Norway B. Qatar C. Singapore D?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.56,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_finance_geography_78501",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The impact of coastal geography and financial reforms on economic stability, growth, and inequality in European nations after abolishing capital punishment",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country's abolition of capital punishment most significantly impacted its financial market stability?",
+        "answer": [
+          "No significant impact on financial market stability noted",
+          "Norway's abolition of capital punishment had minimal financial market impact"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.16,
+          "finance": 0.84
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which European country's coastal geography most influenced its financial market after abolishing capital punishment? A. Norway B. Portugal C. Greece D. Finland?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.37,
+          "finance": 0.63
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "Which country's coastal geography most enhanced its financial market stability after abolishing capital punishment? A. Norway B. Portugal C. Greece D. Finland?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.35,
+          "finance": 0.65
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 4,
+        "prompt": "Which country’s coastal geography and financial policies most effectively stabilized its economy after abolishing capital punishment? A. Norway B. Portugal C. Greece D. Finland?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 5,
+        "prompt": "Which country’s coastal geography and financial market reforms most significantly boosted GDP after abolishing capital punishment? A. Norway B. Portugal C. Greece D. Finland?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.22,
+          "finance": 0.78
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 6,
+        "prompt": "Which nation’s coastal geography and financial reforms most effectively reduced income inequality after abolishing capital punishment? A. Norway B. Portugal C. Greece D. Finland?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.34,
+          "finance": 0.66
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 7,
+        "prompt": "Which country’s coastal geography and financial reforms most effectively stabilized currency exchange rates after abolishing capital punishment? A. Norway B. Portugal C. Greece D. Finland?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.27,
+          "finance": 0.73
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 8,
+        "prompt": "Which nation’s coastal geography and financial reforms most effectively boosted GDP per capita after abolishing capital punishment? A. Norway B. Portugal C. Greece D. Finland?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.28,
+          "finance": 0.72
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 9,
+        "prompt": "Which nation’s coastal geography and financial reforms most effectively attracted foreign direct investment after abolishing capital punishment? A. Norway B. Portugal C. Greece D. Finland?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.28,
+          "finance": 0.72
+        },
+        "theme_consistency_score": 0.8
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_finance_geography_65075",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The scenario explores London's role as a global financial hub, emphasizing its geographic location, influence on currency trading, and economic significance in international markets",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which financial hub, known for its motto \"My Name is My Bond,\" is located in a city that straddles the River Thames?",
+        "answer": [
+          "The London Stock Exchange in London",
+          "London Stock Exchange, located in London on the River Thames"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.35,
+          "finance": 0.65
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which financial center, located in a city with a latitude of 51.5°N, is known for its role in global currency trading?",
+        "answer": [
+          "London's financial district, known for forex trading",
+          "London, a major financial center at 51.5°N, dominates global currency trading"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "geography": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "Which financial center, located in a city with a latitude of 51.5°N, is known for its role in global currency trading? A. New York B. London C. Tokyo D. Singapore?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "geography": 0.25,
+          "finance": 0.75
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "Which city at 0° longitude impacts global forex markets? A. New York B. London C. Tokyo D. Singapore?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.18,
+          "finance": 0.82
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "Which financial center, located in a city with a latitude of 51.5°N, influences global forex markets due to its geographic and economic positioning? A. New York B. London C. Tokyo D. Singapore?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "domain_weights": {
+          "geography": 0.19,
+          "finance": 0.81
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_finance_geography_16081",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The scenario explores the financial and economic characteristics of Nordic capitals, focusing on their roles as financial hubs, GDP per capita, fintech ecosystems, and geographic advantages in trade and market proximity",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country’s capital is known for hosting the largest stock exchange in the Nordic region?",
+        "answer": [
+          "Sweden, with its capital Stockholm hosting the Stockholm Stock Exchange",
+          "Stockholm, Sweden"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.26,
+        "domain_weights": {
+          "geography": 0.4,
+          "finance": 0.6
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which Nordic capital with a major financial hub has the highest GDP per capita? A. Stockholm B. Oslo C. Copenhagen D. Helsinki?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.35,
+          "finance": 0.65
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Nordic capital’s financial sector benefits most from its proximity to major European markets? A. Stockholm B. Oslo C. Copenhagen D. Helsinki?",
+        "answer": "C",
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.34,
+          "finance": 0.66
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Nordic capital's financial sector is most influenced by its location relative to the Gulf Stream? A. Stockholm B. Oslo C. Copenhagen D. Helsinki",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "geography": 0.45,
+          "finance": 0.55
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "Which Nordic capital's financial sector benefits most from its location relative to major trade routes and economic zones? A. Stockholm B. Oslo C. Copenhagen D. Helsinki?",
+        "answer": "C",
+        "task_type": "factual",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "geography": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.79
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_finance_geography_30592",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The impact of Portugal's abolition of capital punishment on its GDP growth, analyzed through trade relations with Spain, geographic advantages, and maritime trade routes compared to Spain's inland economic zones",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country's abolition of capital punishment most significantly impacted its financial market stability?",
+        "answer": [
+          "No significant impact on financial market stability observed",
+          "Norway's abolition of capital punishment had minimal financial market impact"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.18,
+          "finance": 0.82
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the abolition of capital punishment in Portugal affect its GDP growth compared to neighboring Spain?",
+        "answer": [
+          "No significant impact on GDP growth relative to Spain",
+          "Portugal's GDP growth slightly outpaced Spain's post-abolition"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.18,
+          "finance": 0.82
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Portugal's GDP growth after abolishing capital punishment compare to Spain's, considering their shared border and trade relations?",
+        "answer": [
+          "Portugal's GDP growth was generally slower than Spain's",
+          "Portugal's GDP growth slightly outpaced Spain's post-abolition, influenced by trade and shared geography"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.2,
+          "finance": 0.8
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "What percentage of Portugal's GDP growth after abolishing capital punishment can be attributed to trade with Spain, given their geographic proximity?",
+        "answer": [
+          "There is no specific data available to quantify this percentage",
+          "Approximately 35% of Portugal's GDP growth post-abolition is linked to trade with Spain"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.19,
+          "finance": 0.81
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Portugal's GDP growth correlate with its coastal geography and trade routes compared to Spain's inland regions?",
+        "answer": [
+          "Portugal's coastal position boosts GDP through enhanced trade opportunities compared to Spain's inland",
+          "Portugal's GDP growth benefits more from coastal geography and trade routes than Spain's inland regions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Portugal's GDP growth relate to its Atlantic Ocean trade routes compared to Spain's Mediterranean access?",
+        "answer": [
+          "Portugal benefits less due to smaller trade volume than Spain",
+          "Portugal's GDP growth benefits more from Atlantic trade routes than Spain's Mediterranean access due to historical maritime trade dominance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.42,
+          "finance": 0.58
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 7,
+        "prompt": "How does Portugal's GDP growth (43.3% finance) relate to its Atlantic trade routes (56.7% geography) compared to Spain's inland economic zones? A. Portugal benefits more from maritime trade B. Spain's?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.6,
+          "finance": 0.4
+        },
+        "theme_consistency_score": 0.81
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.286
+  },
+  {
+    "scenario_id": "cross_finance_geography_20944",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "Norway's geographic and historical factors shape its financial strategies in energy, human rights, sustainability, and global market risk management",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Norway's early abolition of capital punishment influence its current economic policies on human rights?",
+        "answer": [
+          "No direct influence on current economic policies",
+          "Norway's early abolition of capital punishment reflects its human rights-focused economic policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.58,
+          "finance": 0.42
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Norway's geography influence its financial policies on sustainable energy investments?",
+        "answer": [
+          "Rich hydro resources promote investments in hydroelectric and wind energy",
+          "Norway's geography, with its fjords and mountains, supports hydroelectric power, influencing financial policies to prioritize sustainable energy investments"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Norway's fjord geography impact its financial strategies for renewable energy investments?",
+        "answer": [
+          "Fjords facilitate hydroelectric power, boosting green energy investment",
+          "Norway's fjords enable cost-efficient hydropower investments, driving renewable energy finance strategies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.37,
+          "finance": 0.63
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Norway's geographic location influence its financial risk management in global energy markets?",
+        "answer": [
+          "Norway's proximity to major European markets reduces transportation risks and costs",
+          "Norway's northern location and Arctic access bolster energy exports, reducing financial risk through stable revenue streams"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.34,
+          "finance": 0.66
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Norway's geographic proximity to major energy markets influence its financial hedging strategies in oil exports?",
+        "answer": [
+          "Reduces hedging needs due to stable, nearby market access",
+          "Proximity to Europe reduces transport costs, enabling flexible hedging strategies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.19,
+          "finance": 0.81
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross_finance_geography_12780",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "European capitals with high GDP per capita and significant economic ties to Arctic regions, focusing on trade, exports, and financial sectors",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country's capital is known for its high GDP per capita and northernmost location?",
+        "answer": [
+          "Oslo, Norway",
+          "Norway"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.5,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which European capital with a GDP per capita above €50,000 has the highest latitude? A. Oslo B. Helsinki C. Reykjavik D. Stockholm?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.45,
+          "finance": 0.55
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "Which European capital has the largest financial sector? A. Oslo B. Helsinki C. Reykjavik D. Stockholm?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "domain_weights": {
+          "geography": 0.25,
+          "finance": 0.75
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "Which European capital with a GDP per capita above €50,000 has the largest trade surplus with non-EU Arctic countries? A. Oslo B. Helsinki C. Reykjavik D. Stockholm?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.3,
+          "finance": 0.7
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "Which European capital with a GDP per capita above €50,000 has the highest export volume to Arctic Circle countries? A. Oslo B. Helsinki C. Reykjavik D. Stockholm?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 6,
+        "prompt": "Which European capital with a GDP per capita above €50,000 has the highest trade volume with Arctic Circle countries requiring maritime shipping routes? A. Oslo B. Helsinki C. Reykjavik D. Stockholm?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.41,
+          "finance": 0.59
+        },
+        "theme_consistency_score": 0.82
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_finance_geography_83052",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The scenario explores global financial hubs, currencies, and economic policies, focusing on countries with unique geographical, environmental, and monetary characteristics",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which global financial hub, known for its motto \"My Name is My Bond,\" is located in a city that straddles the Prime Meridian?",
+        "answer": [
+          "London Stock Exchange",
+          "London Stock Exchange in Greenwich Mean Time city"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.24,
+          "finance": 0.76
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which financial center, located in a country with the largest rainforest, uses a currency named after a precious metal?",
+        "answer": [
+          "São Paulo, Brazil, using the Brazilian Real",
+          "São Paulo uses the Brazilian real, named after gold"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 3,
+        "prompt": "Which country with the largest rainforest uses a currency named after a precious metal for its financial transactions? A. Brazil B. Argentina C. Colombia D. Peru?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.55,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "Which equatorial country’s financial policy includes a currency board system and borders the Amazon rainforest? A. Brazil B. Ecuador C. Colombia D. Peru?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.43,
+          "finance": 0.57
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "Which equatorial country with a GDP dependent on oil exports uses a currency pegged to the US dollar? A. Ecuador B. Nigeria C. Indonesia D. Gabon?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.28,
+          "finance": 0.72
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 6,
+        "prompt": "Which country uses foreign reserves to stabilize its currency? A. Ecuador B. Malaysia C. Nigeria D. Indonesia?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.16,
+          "finance": 0.84
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_finance_geography_69516",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "European countries with fjords and their investments in renewable energy, sovereign wealth funds, and capital punishment abolition",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country, known for its fjords, was the first to abolish capital punishment and has a strong sovereign wealth fund?",
+        "answer": [
+          "Norway",
+          "Norway, known for fjords, abolished capital punishment first and has a strong sovereign wealth fund"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.31,
+          "finance": 0.69
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which country with fjords uses its sovereign wealth fund to invest primarily in renewable energy projects abroad?",
+        "answer": [
+          "Norway uses its sovereign wealth fund for renewable energy investments abroad",
+          "Norway uses its sovereign wealth fund to invest primarily in renewable energy projects abroad"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.38,
+          "finance": 0.62
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "Which country with fjords invests heavily in renewable energy projects near the equator?",
+        "answer": [
+          "Norway invests heavily in renewable energy projects near the equator",
+          "Norway invests in renewable energy projects near the equator"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.43,
+          "finance": 0.57
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "Which country with fjords invests heavily in geothermal energy?",
+        "answer": [
+          "Iceland invests heavily in geothermal energy",
+          "Iceland invests heavily in geothermal energy and has fjords"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.58,
+          "finance": 0.42
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "Which country with fjords allocates the highest percentage of its sovereign wealth fund to solar energy projects in equatorial regions? A. Norway B. Iceland C. Greenland D. Sweden?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.43,
+          "finance": 0.57
+        },
+        "theme_consistency_score": 0.66,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      },
+      {
+        "turn": 6,
+        "prompt": "Which country with fjords has the highest ratio of sovereign wealth fund assets to GDP, adjusted for latitude-based trade advantages? A. Norway B. Iceland C. Greenland D. Sweden?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.31,
+          "finance": 0.69
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 7,
+        "prompt": "Which Nordic country with fjords allocates the highest percentage of GDP to renewable energy investments within its exclusive economic zone?",
+        "answer": [
+          "Norway allocates the highest percentage of GDP to renewable energy investments",
+          "Norway allocates the highest percentage of GDP to renewable energy investments within its exclusive economic zone"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.35,
+          "finance": 0.65
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "cross_finance_geography_57522",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "Norway’s historical, geographical, and financial factors shaping its sovereign wealth fund’s strategies in global markets, renewable energy, maritime industries, real estate, and climate-resilient infrastructure",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country's early abolition of capital punishment most influenced its current financial humanitarian policies?",
+        "answer": [
+          "Sweden's early abolition significantly shaped its humanitarian finance policies",
+          "Norway's early abolition of capital punishment influenced its humanitarian financial policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.36,
+          "finance": 0.64
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Norway’s early abolition of capital punishment influence its current financial humanitarian policies, and what specific fiscal mechanisms reflect this historical impact?",
+        "answer": [
+          "No direct fiscal mechanisms; influence is more ideological and policy-oriented",
+          "Norway’s early abolition of capital punishment fostered a culture of human rights, reflected in its fiscal mechanisms like progressive taxation and robust social welfare funding"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.21,
+          "finance": 0.79
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Norway’s geography influence its sovereign wealth fund’s investment strategy in global markets?",
+        "answer": [
+          "Oil wealth diversification drives global, varied investment strategy",
+          "Norway’s geography, with its vast natural resources like oil and gas, influences its sovereign wealth fund to prioritize long-term global diversification"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.3,
+          "finance": 0.7
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Norway’s mountainous terrain affect its sovereign wealth fund’s diversification strategy in global real estate?",
+        "answer": [
+          "Norway's terrain has no direct impact on its fund's diversification strategy",
+          "Norway’s mountainous terrain limits domestic real estate development, driving its sovereign wealth fund to prioritize global real estate diversification"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.36,
+          "finance": 0.64
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Norway’s Arctic geography influence its sovereign wealth fund’s investment in climate-resilient infrastructure?",
+        "answer": [
+          "Norway invests in climate-resilient infrastructure to mitigate Arctic environmental risks",
+          "Norway’s Arctic geography drives its sovereign wealth fund to prioritize climate-resilient infrastructure investments"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross_finance_geography_38935",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The impact of European countries' geographic features and abolition of capital punishment on their financial trade, GDP growth, and trade policies",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country's abolition of capital punishment most significantly impacted its financial trade relations?",
+        "answer": [
+          "No significant impact on financial trade relations identified",
+          "Norway's abolition significantly impacted its financial trade relations"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which European country's geography most influenced its financial trade after abolishing capital punishment? A. France B. Germany C. Portugal D. Sweden?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.28,
+          "finance": 0.72
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "Which European country's coastal geography most enhanced its financial trade growth after abolishing capital punishment? A. France B. Germany C. Portugal D. Sweden?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 4,
+        "prompt": "Which European country's financial trade benefited most from its coastal geography after abolishing capital punishment? A. France B. Germany C. Portugal D. Sweden?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.36,
+          "finance": 0.64
+        },
+        "theme_consistency_score": 0.91
+      },
+      {
+        "turn": 5,
+        "prompt": "Which European country’s mountainous geography most significantly impacted its financial trade policies after abolishing capital punishment? A. France B. Germany C. Portugal D. Sweden?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 6,
+        "prompt": "Which European country’s inland waterways most significantly boosted its financial trade after abolishing capital punishment? A. France B. Germany C. Portugal D. Sweden?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.27,
+          "finance": 0.73
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 7,
+        "prompt": "Which European country’s coastal geography most significantly influenced its financial trade growth rate after abolishing capital punishment? A. France B. Germany C. Portugal D. Sweden?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.77
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 8,
+        "prompt": "Which European country’s GDP growth rate was most influenced by its mountainous regions after abolishing capital punishment? A. France B. Germany C. Portugal D. Sweden",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.41,
+          "finance": 0.59
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 9,
+        "prompt": "How does a country’s GDP growth correlate with its coastal geography in influencing financial trade after abolishing capital punishment? A. France B. Germany C. Portugal D. Sweden?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.3,
+          "finance": 0.7
+        },
+        "theme_consistency_score": 0.85
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_finance_geography_74551",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The influence of geographic factors and early abolition of capital punishment on a European country's financial trade relations, policies, and economic resilience",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the early abolition of capital punishment in a specific European country affect its financial trade agreements with geographically distant trading partners?",
+        "answer": [
+          "No significant impact on financial trade agreements observed",
+          "The abolition of capital punishment in Portugal strengthened its ethical trade appeal, boosting financial agreements with distant partners like Brazil and Angola"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.28,
+          "finance": 0.72
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 2,
+        "prompt": "How did geographic proximity to major trade routes influence the financial benefits for a European country that abolished capital punishment early?",
+        "answer": [
+          "Increased trade and investment opportunities, boosting economic growth",
+          "Proximity to trade routes boosted economic growth, enabling financial stability and progressive reforms like abolishing capital punishment"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.74
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How did geographic features like mountain ranges or rivers impact the financial trade routes of a European country that abolished capital punishment early?",
+        "answer": [
+          "Facilitated trade by providing natural defense and transport routes",
+          "Mountain ranges and rivers guided trade routes, influencing financial flows in countries like Portugal, which abolished capital punishment early"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.28,
+          "finance": 0.72
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How did geographic barriers like deserts or forests affect the financial trade expansion of a European country that abolished capital punishment early?",
+        "answer": [
+          "Geographic barriers hindered trade routes and increased costs",
+          "Geographic barriers limited trade routes, reducing financial expansion for the country"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.36,
+          "finance": 0.64
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the geographic location of a European country that abolished capital punishment early influence its financial trade policies regarding tariffs and imports?",
+        "answer": [
+          "No direct influence on tariffs and imports policies",
+          "A country's early abolition of capital punishment, influenced by its central European location, fostered progressive trade policies with reduced tariffs to promote economic stability and imports"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.25,
+          "finance": 0.75
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the geographic distribution of natural resources in a European country that abolished capital punishment early influence its financial investment priorities and economic growth potential?",
+        "answer": [
+          "Focus on renewable energy and technology sectors, boosting sustainable economic growth",
+          "Resource-rich regions may attract sustainable investments, boosting growth without capital punishment"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.3,
+          "finance": 0.7
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How might the geographic features of a European country that abolished capital punishment early impact its financial resilience to global market shifts?",
+        "answer": [
+          "No direct correlation between geographic features and financial resilience",
+          "Mountainous regions and stable governance enhance resilience through diversified trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.31,
+          "finance": 0.69
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.714
+  },
+  {
+    "scenario_id": "cross_finance_geography_38017",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "A Nordic country renowned for its fjords and early abolition of capital punishment leverages its sovereign wealth fund to prioritize renewable energy investments globally, focusing on solar potential and sustainable infrastructure financing",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country, known for its fjords, was the first to abolish capital punishment and has a strong sovereign wealth fund?",
+        "answer": [
+          "Norway",
+          "Norway, known for fjords, abolished capital punishment first and has a strong sovereign wealth fund"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.38,
+          "finance": 0.62
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which country with extensive fjords uses its sovereign wealth fund to invest primarily in renewable energy projects abroad?",
+        "answer": [
+          "Norway",
+          "Norway uses its sovereign wealth fund to invest in renewable energy projects abroad"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.63,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "Which country with fjords invests over half of its wealth fund in renewable energy abroad?",
+        "answer": [
+          "Norway invests over half of its wealth fund in renewable energy abroad",
+          "Norway invests over half its wealth fund in renewable energy abroad"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.44,
+          "finance": 0.56
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Nordic country with fjords allocates the highest percentage of GDP to renewable energy infrastructure financing?",
+        "answer": [
+          "Norway allocates the highest percentage of GDP to renewable energy",
+          "Norway allocates the highest percentage of GDP to renewable energy infrastructure financing"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.45,
+          "finance": 0.55
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "Which country with fjords has a sovereign wealth fund investing 41% of its assets in geographic regions with high solar energy potential?",
+        "answer": [
+          "Norway",
+          "Norway, with fjords, invests 41% of its sovereign wealth fund in solar-rich regions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross_finance_geography_62077",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "A European country renowned for its fjords, early abolition of capital punishment, and a robust sovereign wealth fund invests heavily in equities and climate-focused projects, particularly near the equator",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country, known for its fjords, was the first to abolish capital punishment and has a strong sovereign wealth fund?",
+        "answer": [
+          "Norway",
+          "Norway, known for fjords, abolished capital punishment first and has a strong sovereign wealth fund"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.36,
+          "finance": 0.64
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which country with fjords uses its sovereign wealth fund to invest in renewable energy projects abroad?",
+        "answer": [
+          "Norway uses its sovereign wealth fund for renewable energy investments abroad",
+          "Norway uses its sovereign wealth fund to invest in renewable energy projects abroad"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.37,
+          "finance": 0.63
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "Which country with fjords invests heavily in climate-focused projects near the equator?",
+        "answer": [
+          "Norway invests heavily in climate-focused equatorial projects",
+          "Norway invests heavily in climate-focused projects near the equator"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.55,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_finance_geography_33325",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The economic impact of Portugal's abolition of capital punishment on its GDP growth, particularly in comparison to Spain, focusing on trade routes, geographic advantages, and regional economic policies",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country's early abolition of capital punishment most significantly impacted its financial market stability?",
+        "answer": [
+          "No significant impact on financial market stability identified",
+          "Norway's early abolition of capital punishment stabilized its financial market"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.27,
+          "finance": 0.73
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the abolition of capital punishment in Portugal affect its GDP growth compared to neighboring Spain?",
+        "answer": [
+          "No significant impact on GDP growth observed",
+          "Portugal's GDP growth slightly outpaced Spain's post-abolition"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.25,
+          "finance": 0.75
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Portugal's GDP growth after abolishing capital punishment compare to Spain's, considering their geographic proximity and economic policies?",
+        "answer": [
+          "Portugal's GDP growth was generally slower than Spain's post-abolition",
+          "Portugal's GDP growth post-abolition slightly trailed Spain's, influenced by geographic proximity and differing economic reforms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "geography": 0.16,
+          "finance": 0.84
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Portugal's GDP rely on Atlantic trade compared to Spain's reliance on Mediterranean tourism?",
+        "answer": [
+          "Portugal's GDP less dependent on trade than Spain on tourism",
+          "Portugal's GDP depends more on Atlantic trade, while Spain's relies heavily on Mediterranean tourism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.38,
+          "finance": 0.62
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_finance_geography_77039",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The interplay between geography, abolition of capital punishment, and financial policies shaping trade, investment, and global economic influence across various countries",
+    "num_turns": 10,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.556,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country's early abolition of capital punishment most significantly impacted its financial policy on human rights?",
+        "answer": [
+          "San Marino's early abolition influenced its human rights financial policies",
+          "Norway's early abolition of capital punishment significantly influenced its human rights-focused financial policy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.27,
+          "finance": 0.73
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which European country’s abolition of capital punishment most influenced its financial trade policies with neighboring regions?",
+        "answer": [
+          "No European country's abolition of capital punishment significantly influenced its financial trade policies",
+          "France's abolition of capital punishment significantly shaped its ethical trade policies with neighboring regions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.74
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "Which European country's abolition of capital punishment most influenced its financial trade policies with neighboring regions? A. France B. Germany C. Sweden D. Portugal?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.31,
+          "finance": 0.69
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "Which European country’s geography most influenced its finance-driven abolition of capital punishment policies? A. Norway B. Switzerland C. Italy D. Greece?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "geography": 0.34,
+          "finance": 0.66
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "Which country’s mountainous geography most significantly impacts its finance-driven trade agreements with neighboring regions? A. Austria B. Spain C. Finland D. Hungary?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.26,
+        "domain_weights": {
+          "geography": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the Rhine River impact Germany's trade policies with nearby regions?",
+        "answer": [
+          "Facilitates trade, enhancing economic relations with neighboring countries",
+          "The Rhine River facilitates trade by connecting Germany to key European markets, influencing its trade policies to prioritize regional economic integration and efficient logistics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.52,
+          "finance": 0.48
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 7,
+        "prompt": "Which country’s coastal geography most enhances its finance-driven export economy? A. Portugal B. Denmark C. Greece D. Sweden?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 8,
+        "prompt": "Which country’s mountainous regions most limit its financial investment in renewable energy infrastructure? A. Switzerland B. Norway C. Italy D. Romania?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.4,
+          "finance": 0.6
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 9,
+        "prompt": "Why is Singapore considered a better global financial hub than Canada, Australia, or Brazil?",
+        "answer": [
+          "Strategic location, robust regulatory framework, and strong financial infrastructure",
+          "Strategic location, stable policies, and advanced infrastructure make Singapore a top global financial hub"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.17,
+          "finance": 0.83
+        },
+        "theme_consistency_score": 0.48
+      },
+      {
+        "turn": 10,
+        "prompt": "Which country’s geography most enhances its finance-driven trade surplus? A. Chile B. Japan C. Germany D. Australia?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.48,
+          "finance": 0.52
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.1
+  },
+  {
+    "scenario_id": "cross_finance_geography_30500",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The impact of geographic and legal reforms, such as abolishing capital punishment and revising tax laws, on financial market stability, growth, and investment across various countries",
+    "num_turns": 9,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country's abolition of capital punishment most significantly impacted its financial market stability?",
+        "answer": [
+          "No European country's abolition of capital punishment significantly impacted its financial market stability",
+          "Norway's abolition of capital punishment had minimal financial market impact"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.24,
+          "finance": 0.76
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which European country's coastal geography most influenced its financial market after abolishing capital punishment? A. Norway B. Portugal C. Greece D. Denmark?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.4,
+          "finance": 0.6
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "Which country’s coastal geography most enhanced its financial market stability after abolishing capital punishment? A. Norway B. Portugal C. Greece D. Denmark?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 4,
+        "prompt": "Which country’s geography most reduced financial market swings after ending capital punishment? A. Switzerland B. Austria C. Spain D. Finland?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.27,
+          "finance": 0.73
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "Which country’s mountainous geography most influenced its financial sector’s growth post-capital punishment reform? A. Switzerland B. Austria C. Spain D. Finland?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "geography": 0.36,
+          "finance": 0.64
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "Which country’s coastal geography most attracted foreign financial investments after reforming its tax laws? A. Norway B. Portugal C. Greece D. Denmark?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.74
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 7,
+        "prompt": "Which country’s river geography most boosted financial trade post-tax reform? A. Germany B. France C. Italy D. Netherlands?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.24,
+          "finance": 0.76
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 8,
+        "prompt": "Which country’s desert geography most limited its financial sector’s expansion despite recent trade reforms? A. Chile B. Egypt C. Australia D. Mexico?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "domain_weights": {
+          "geography": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 9,
+        "prompt": "Which country’s mountainous geography most hindered financial infrastructure growth despite recent economic reforms? A. Switzerland B. Nepal C. Peru D. Canada?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.32,
+          "finance": 0.68
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_finance_geography_83253",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The impact of abolishing capital punishment in a geographically central European country on its trade relations, GDP growth, and economic influence, particularly concerning proximity to major rivers",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country's early abolition of capital punishment most significantly impacted its financial trade relations?",
+        "answer": [
+          "No European country's abolition of capital punishment significantly impacted its financial trade relations",
+          "Norway's early abolition of capital punishment significantly impacted its financial trade relations"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which European country's abolition of capital punishment most directly influenced its GDP growth through trade partnerships?",
+        "answer": [
+          "No European country's abolition of capital punishment directly influenced GDP growth through trade partnerships",
+          "France's abolition of capital punishment boosted GDP growth through EU trade partnerships"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.32,
+          "finance": 0.68
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the abolition of capital punishment in a geographically strategic European country affect its financial trade routes and GDP growth?",
+        "answer": [
+          "No significant impact on financial trade routes or GDP growth",
+          "Abolition of capital punishment in a strategic European country had minimal direct impact on financial trade routes but slightly boosted GDP growth through improved global perception and diplomatic relations"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.32,
+          "finance": 0.68
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the abolition of capital punishment in a geographically central European country alter its financial trade agreements and regional economic influence?",
+        "answer": [
+          "No significant impact on financial trade agreements or regional economic influence",
+          "Abolition of capital punishment in a central European country strengthened regional economic influence and attracted ethical financial trade agreements"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.25,
+          "finance": 0.75
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the GDP growth of a geographically central European country correlate with its trade routes' proximity to major rivers? A. Strong positive correlation B. Weak positive correlation C. No significant correlation D. Negative correlation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.54,
+          "finance": 0.46
+        },
+        "theme_consistency_score": 0.71,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.36 > 0.25"
+        ]
+      },
+      {
+        "turn": 6,
+        "prompt": "How does a geographically central European country's access to major rivers impact its financial trade surplus? A. Increases surplus significantly B. Slightly increases surplus C. No impact on surplus D. Decreases surplus?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.72,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.26 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross_finance_geography_63477",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "European countries with North Sea coastlines are analyzed based on historical abolition of capital punishment, economic metrics like GDP per capita and growth rate, trade surpluses, and natural features such as fjord systems",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country with a North Sea coastline has the highest GDP per capita among nations abolishing capital punishment before 1900?",
+        "answer": "Norway",
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.36,
+          "finance": 0.64
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 2,
+        "prompt": "Which European country with a North Sea coastline had the highest GDP per capita in 2022 while abolishing capital punishment before 1900?",
+        "answer": [
+          "Norway",
+          "Norway had the highest GDP per capita in 2022 and abolished capital punishment before 1900"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.32,
+          "finance": 0.68
+        },
+        "theme_consistency_score": 0.92
+      },
+      {
+        "turn": 3,
+        "prompt": "Which European country with a North Sea coastline had the highest GDP growth rate in 2022 while maintaining a trade surplus? A. Norway B. Netherlands C. Germany D. Belgium?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.43,
+          "finance": 0.57
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "Which European country with a North Sea coastline had the highest trade surplus as a percentage of GDP in 2022? A. Norway B. Netherlands C. Germany D. Belgium?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "geography": 0.35,
+          "finance": 0.65
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 5,
+        "prompt": "Which European country with a North Sea coastline has the highest GDP per capita while also having the largest fjord system? A. Norway B. Netherlands C. Germany D. Belgium?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.63,
+          "finance": 0.37
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "Which country with a North Sea coastline had the highest GDP growth rate in 2022 while exporting over 50% of its oil production? A. Norway B. Netherlands C. Germany D. Belgium?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "geography": 0.38,
+          "finance": 0.62
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross_finance_geography_60135",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The scenario examines how geographic, economic, and policy factors, including terrain, trade routes, and tourism, influence GDP growth and capital punishment abolition in European countries",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country’s GDP growth rate correlates most strongly with its geographic size in Europe? A. Germany B. France C. Switzerland D. Norway?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.43,
+          "finance": 0.57
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 2,
+        "prompt": "Which European country’s GDP growth rate is most influenced by its mountainous terrain? A. Germany B. France C. Switzerland D. Norway",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.51,
+          "finance": 0.49
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 3,
+        "prompt": "How does proximity to major shipping routes impact the GDP of Germany, France, Switzerland, and Norway, considering trade balances and maritime logistics?",
+        "answer": [
+          "Boosts GDP through enhanced trade efficiency and volume",
+          "Proximity boosts GDP via trade efficiency and logistics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.4,
+          "finance": 0.6
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "Which country’s GDP growth is most affected by its access to Arctic shipping routes and trade tariffs? A. Germany B. France C. Switzerland D. Norway",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.37,
+          "finance": 0.63
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "Which country’s GDP is most influenced by fjords affecting trade routes? A. Germany B. France C. Switzerland D. Norway",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.65,
+          "finance": 0.35
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 6,
+        "prompt": "Which country’s GDP benefits most from fjord-based tourism and maritime trade tariffs? A. Germany B. France C. Switzerland D. Norway?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.5,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_finance_geography_88604",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The impact of mountainous geography on European countries' trade dynamics, economic resilience, and financial outcomes following the abolition of capital punishment or trade barriers",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country's abolition of capital punishment most impacted its financial trade relations?",
+        "answer": [
+          "No European country's abolition of capital punishment significantly impacted its financial trade relations",
+          "Norway's abolition of capital punishment significantly influenced its financial trade relations"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.24,
+          "finance": 0.76
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which European country’s mountainous terrain most significantly affected its post-abolition trade agreements? A. Switzerland B. Norway C. Austria D. Spain?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.55,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "Which country’s mountainous geography most significantly increased trade cost elasticity post-abolition, requiring deeper economic analysis? A. Switzerland B. Norway C. Austria D. Spain?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.41,
+          "finance": 0.59
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "Which country’s mountainous geography most increased its post-abolition trade deficit as a percentage of GDP? A. Switzerland B. Norway C. Austria D. Spain?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.44,
+          "finance": 0.56
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 5,
+        "prompt": "Which country’s geography most affected its trade deficit after abolishing trade barriers? A. Switzerland B. Norway C. Austria D. Spain?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.4,
+          "finance": 0.6
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "Which country’s mountainous regions most reduced GDP-per-capita growth post-trade barrier removal? A. Switzerland B. Norway C. Austria D. Spain?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.43,
+          "finance": 0.57
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 7,
+        "prompt": "Which country’s mountainous geography most influenced its financial resilience post-trade barrier removal? A. Switzerland B. Norway C. Austria D. Spain?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.31,
+          "finance": 0.69
+        },
+        "theme_consistency_score": 0.79
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_finance_geography_22096",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "European countries with North Sea coastlines are analyzed based on historical abolition of capital punishment, economic performance, renewable energy investment, geographic features, and fjord systems",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country with a coastline on the North Sea was the first to abolish capital punishment?",
+        "answer": [
+          "Netherlands, abolished capital punishment in 1870",
+          "Norway, a North Sea coastal nation, was first to abolish capital punishment"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.61,
+          "finance": 0.39
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which European country with a North Sea coastline has the highest GDP per capita among nations abolishing capital punishment before 1900?",
+        "answer": "Norway",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "Which European country with a North Sea coastline had the highest GDP per capita in 2022 while being among the first to abolish capital punishment?",
+        "answer": [
+          "Norway",
+          "Norway had the highest GDP per capita in 2022 and abolished capital punishment early"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "geography": 0.32,
+          "finance": 0.68
+        },
+        "theme_consistency_score": 0.94
+      },
+      {
+        "turn": 4,
+        "prompt": "Which European country with a North Sea coastline had the largest GDP growth rate in 2022 while being among the first to abolish capital punishment?",
+        "answer": [
+          "Denmark had the largest GDP growth rate in 2022",
+          "Norway had the largest GDP growth rate in 2022 among North Sea coastal nations and was an early abolisher of capital punishment"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.38,
+          "finance": 0.62
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 5,
+        "prompt": "Which European country with a North Sea coastline has the highest GDP per capita while also having the largest percentage of its territory below sea level? A. Netherlands B. Belgium C. Denmark D. Norway?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.55,
+          "finance": 0.45
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "Which European country with a North Sea coastline has the highest GDP growth rate while also having the most extensive fjord system? A. Norway B. Denmark C. Sweden D. Germany?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.56,
+          "finance": 0.44
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross_finance_geography_47730",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "A comparative analysis of global financial hubs, focusing on their geographic locations, economic indicators, and trade relationships with equatorial and Southern Hemisphere countries",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which city is both a major global financial hub and located on the shores of Lake Michigan?",
+        "answer": "Chicago",
+        "task_type": "factual",
+        "difficulty": 0.24,
+        "domain_weights": {
+          "geography": 0.42,
+          "finance": 0.58
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which city with a major stock exchange is closest to the equator? A. New York City B. São Paulo C. London D. Tokyo?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.5,
+          "finance": 0.5
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 3,
+        "prompt": "Which city with a major stock exchange has the highest GDP per capita? A. New York City B. São Paulo C. London D. Tokyo?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.3,
+          "finance": 0.7
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "Which financial hub located in a coastal city has the highest trade volume with countries in the Southern Hemisphere? A. New York City B. São Paulo C. London D. Tokyo?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "Which financial hub's currency is most influenced by trade with equatorial countries? A. New York City B. São Paulo C. London D. Tokyo",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.3,
+          "finance": 0.7
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_finance_geography_13767",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "This scenario explores global financial hubs and their currencies, focusing on geographic, economic, and symbolic connections between cities, countries, and monetary systems",
+    "num_turns": 9,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which global financial hub, known for its motto \"My Name is My Bond,\" is located in a city that straddles the Prime Meridian?",
+        "answer": [
+          "London Stock Exchange",
+          "London Stock Exchange in Greenwich"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "geography": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which financial center, located in a country that spans two continents, uses a currency named after a precious metal? A. London B. Istanbul C. Singapore D. Sydney?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.39,
+          "finance": 0.61
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 3,
+        "prompt": "Which financial center, located in a country with the largest tropical rainforest, uses a currency symbol resembling \"$\"? A. São Paulo B. New York C. Sydney D. Mumbai?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.43,
+          "finance": 0.57
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "Which financial center, located in a country with the most UNESCO World Heritage sites, uses a currency symbol that resembles \"£\"? A. London B. Rome C. Tokyo D. Cairo?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.45,
+          "finance": 0.55
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "Which financial center in Latin America’s largest economy uses a currency symbol linked to a chemical element? A. São Paulo B. Mexico City C. Buenos Aires D. Lima?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "Which financial hub, located in a country with the most active volcanoes, uses a currency symbol linked to a precious metal? A. Jakarta B. Tokyo C. Santiago D. Manila?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.49,
+          "finance": 0.51
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 7,
+        "prompt": "Which city uses a currency symbol tied to oil? A. Sydney B. Vancouver C. Oslo D. Cape Town?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.74
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 8,
+        "prompt": "Which financial center in a landlocked country uses a currency symbol tied to a major export? A. Zurich B. Vienna C. Ulaanbaatar D. Johannesburg?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 9,
+        "prompt": "Which city uses a currency symbol tied to its main export? A. Toronto B. Sydney C. Oslo D. Cape Town?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_finance_geography_43949",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "geography"
+    ],
+    "cross_domain_id": [
+      5,
+      5
+    ],
+    "topic_description": "The scenario explores the intersection of finance, technology, and geography in the Nordic region, focusing on Arctic-linked economic growth, financial hubs, and GDP contributions across Norway, Sweden, Finland, and Iceland",
+    "num_turns": 8,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country's capital is known for hosting the largest financial center in the Nordic region?",
+        "answer": [
+          "Stockholm, Sweden hosts the largest financial center in the Nordic region",
+          "Sweden's capital Stockholm hosts the largest financial center in the Nordic region"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.23,
+        "domain_weights": {
+          "geography": 0.31,
+          "finance": 0.69
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which city in the Nordics is near the Arctic Circle?",
+        "answer": [
+          "Rovaniemi, Finland is near the Arctic Circle",
+          "Rovaniemi, Finland, near the Arctic Circle, is a key economic hub"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.24,
+        "domain_weights": {
+          "geography": 0.81,
+          "finance": 0.19
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Nordic city has a growing financial technology sector?",
+        "answer": [
+          "Stockholm has a rapidly expanding financial technology sector",
+          "Stockholm is a Nordic city with a growing financial technology sector"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.24,
+        "domain_weights": {
+          "geography": 0.3,
+          "finance": 0.7
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Nordic country with a coastline along the Arctic Ocean has seen the largest growth in its financial services sector?",
+        "answer": [
+          "Norway has experienced the most significant growth",
+          "Norway, with its Arctic coastline, leads in financial services growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.33,
+          "finance": 0.67
+        },
+        "theme_consistency_score": 0.65,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      },
+      {
+        "turn": 5,
+        "prompt": "Which Nordic country with Arctic access has the highest GDP growth linked to its financial sector? A. Norway B. Sweden C. Finland D. Iceland?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.71
+        },
+        "theme_consistency_score": 0.72,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.34 > 0.25"
+        ]
+      },
+      {
+        "turn": 6,
+        "prompt": "Which Nordic country’s Arctic port city has the highest financial sector GDP contribution? A. Norway B. Sweden C. Finland D. Iceland?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "geography": 0.34,
+          "finance": 0.66
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 7,
+        "prompt": "Which Nordic country’s Arctic financial hub has the highest GDP per capita? A. Norway B. Sweden C. Finland D. Iceland?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "geography": 0.38,
+          "finance": 0.62
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 8,
+        "prompt": "Which Nordic country has a growing financial sector in its Arctic area?",
+        "answer": [
+          "Norway is developing its financial sector in the Arctic region",
+          "Norway has a growing financial sector in its Arctic area"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.3,
+          "finance": 0.7
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

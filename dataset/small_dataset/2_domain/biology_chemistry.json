@@ -1,0 +1,1758 @@
+[
+  {
+    "scenario_id": "cross_biology_chemistry_38370",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The role of sucrase enzyme in catalyzing sucrose hydrolysis, including its active site interactions, pH and temperature effects, and molecular mechanisms influencing reaction efficiency and specificity",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What role do enzymes play in the chemical reaction that joins glucose and fructose to form sucrose?",
+        "answer": "Enzymes catalyze the reaction by lowering its activation energy",
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Sucrase breaks down sucrose into glucose and fructose using its active site. How does this process work efficiently in the body?",
+        "answer": "The active site lowers the activation energy for the hydrolysis reaction",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.42,
+          "biology": 0.58
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the pH level in the small intestine affect sucrase activity and the chemical equilibrium of sucrose hydrolysis into glucose and fructose?",
+        "answer": "The small intestine's pH optimizes sucrase activity but does not affect chemical equilibrium",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the activation energy required for sucrose hydrolysis change with temperature, and what biological implications does this have on sucrase efficiency in the small intestine?",
+        "answer": "Activation energy decreases with temperature, increasing sucrase efficiency in digestion",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the presence of specific amino acids in sucrase’s active site influence the enzyme’s ability to catalyze sucrose hydrolysis, and what role do hydrogen bonds play in stabilizing the transition state? A. Amino acids determine substrate specificity; hydrogen bonds lower activation energy B. Amino acids provide structural support; hydrogen bonds increase reaction rate C. Amino acids alter pH levels; hydrogen bonds have no?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interaction between sucrase’s tertiary structure and sucrose’s molecular geometry affect reaction specificity, considering hydrogen bonding and enzyme kinetics?",
+        "answer": "Sucrase's active site complements sucrose's shape, ensuring specific hydrogen bonding and reaction efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_chemistry_30445",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The role of benzene's chemical structure, aromatic stability, and substituent effects in its interactions with cytochrome P450 enzymes during metabolic detoxification processes",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the chemical structure of benzene relate to its role as a metabolic intermediate in biological pathways? A. It acts as an enzyme cofactor B. It stabilizes cell membranes C. It participates in electron transport chains D. It serves as a precursor for amino acids?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "chemistry": 0.59,
+          "biology": 0.41
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the aromatic stability of benzene influence its interaction with cytochrome P450 enzymes during detoxification processes?",
+        "answer": "Aromatic stability resists oxidation, requiring CYP450 to form a reactive epoxide for metabolism",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.58,
+          "biology": 0.42
+        },
+        "theme_consistency_score": 0.57,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.35 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the electron density distribution in benzene's aromatic system affect its binding affinity to cytochrome P450 enzymes during detoxification? A. Increases hydrophobic interactions B. Enhances hydrogen bonding C. Reduces enzyme specificity D. Stabilizes transition states?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.6,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the resonance stabilization energy of benzene influence its metabolic conversion rate by cytochrome P450 enzymes? A. Increases reaction spontaneity B. Decreases activation energy C. Enhances enzyme turnover D. Reduces substrate specificity",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.6,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How does a hydroxyl group on benzene affect cytochrome P450's activity? A. Increases steric hindrance B. Enhances substrate binding C. Reduces enzyme flexibility D. Disrupts heme coordination?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.62,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 6,
+        "prompt": "How does a nitro group on benzene affect cytochrome P450's activity? A. Increases steric hindrance B. Reduces electron density C. Enhances substrate affinity D. Disrupts heme coordination?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.63,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.8
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_chemistry_34264",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The interplay between ATP's phosphate chemistry, ionization states, and hexokinase's active site biology in glycolysis, focusing on phosphorylation mechanisms, pH effects, and metabolic efficiency",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the enzyme hexokinase, which catalyzes the phosphorylation of glucose in glycolysis, utilize ATP's high-energy phosphate bonds to facilitate this reaction?",
+        "answer": "Hexokinase transfers a phosphate group from ATP to glucose, forming glucose-6-phosphate",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does the ionization state of ATP play in hexokinase's ability to transfer a phosphate group to glucose? A. ATP's negative charge repels glucose, preventing phosphorylation B. ATP's partial neutralization enhances binding affinity with hexokinase C. ATP's fully ionized state stabilizes the transition state for phosphorylation D. ATP's hydrophobic interactions drive the enzymatic reaction forward?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.52,
+          "biology": 0.48
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the pH-dependent protonation state of ATP's phosphate groups affect hexokinase's active site geometry and catalytic rate in glycolysis?",
+        "answer": "Lower pH increases protonation, stabilizing ATP binding and enhancing catalysis",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.56,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between ATP's phosphate chemistry and hexokinase's active site biology determine reaction specificity in glycolysis?",
+        "answer": "Induced fit excludes water, positioning glucose's C6-hydroxyl to attack ATP's terminal phosphate",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "chemistry": 0.56,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the chemical equilibrium of ATP hydrolysis in glycolysis, influenced by pH and metal ion cofactors, alter hexokinase's biological efficiency and metabolic flux?",
+        "answer": "Lower pH and metal ions stabilize ATP, enhancing hexokinase activity and glycolytic flux",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.63,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_chemistry_65485",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The role of enzyme structure, active site geometry, and environmental factors in catalyzing sucrose formation and hydrolysis, focusing on activation energy, stereochemistry, and proton transfer mechanisms",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the enzyme-catalyzed dehydration reaction contribute to the formation of sucrose from glucose and fructose in cellular metabolism?",
+        "answer": "It forms a glycosidic bond by removing water between molecules",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the enzyme's active site geometry, influenced by biological factors, affect the dehydration reaction's activation energy in sucrose formation?",
+        "answer": "The geometry lowers activation energy by stabilizing the transition state",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.62,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the enzyme's active site geometry, stabilized by hydrogen bonds and hydrophobic interactions, lower the activation energy in sucrose formation?",
+        "answer": "It orients substrates and stabilizes the transition state",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.63,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the pH-dependent protonation state of amino acids in the enzyme's active site affect sucrose formation kinetics?",
+        "answer": "Alters enzyme activity by affecting substrate binding and catalysis rates",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.61,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the enzyme's tertiary structure, stabilized by disulfide bonds and ionic interactions, influence the stereochemistry of sucrose synthesis during glycosidic bond formation?",
+        "answer": "Stabilizes enzyme conformation, ensuring correct orientation for bond formation",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the role of enzyme cofactors, such as metal ions or coenzymes, in stabilizing the transition state during sucrose hydrolysis, and how do their chemical properties influence reaction specificity?",
+        "answer": "Cofactors stabilize the transition state, enhancing enzyme specificity and reaction rate",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.62,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the chemical mechanism by which the enzyme's active site, rich in histidine residues, facilitates proton transfer during sucrose hydrolysis?",
+        "answer": "Histidine residues donate and accept protons, facilitating sucrose cleavage",
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "chemistry": 0.64,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the pH-dependent protonation of histidine residues in the enzyme's active site affect the rate of sucrose hydrolysis, and what chemical properties of the buffer system stabilize this process?",
+        "answer": "Protonation enhances catalytic activity; buffer maintains optimal pH for enzyme function",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.6,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the enzyme's tertiary structure, stabilized by disulfide bonds and hydrophobic interactions, influence the ionization state of catalytic histidine residues during sucrose hydrolysis?",
+        "answer": "Stabilization maintains optimal pH and orientation for histidine to function effectively",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.52,
+          "biology": 0.48
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_chemistry_99557",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The interplay between benzene ring chemistry and biological processes, focusing on how electronic and structural properties influence enzyme activity, metabolic pathways, and protein interactions in aromatic amino acid systems",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the resonance stabilization of the benzene ring (chemistry) influence the metabolic pathways involving aromatic amino acids (biology)? A. Increases enzyme specificity B. Reduces metabolic stability C. Enhances electron transfer efficiency D. Prevents substrate binding?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.63,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the enzyme-catalyzed hydroxylation of aromatic amino acids (biology) depend on the electron distribution within the benzene ring (chemistry)? A. Increases reaction rate B. Decreases substrate affinity C. Stabilizes transition state D. Prevents enzyme denaturation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "chemistry": 0.72,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the structure of the benzene ring affect enzyme binding during amino acid metabolism? A. Increases specificity B. Reduces efficiency C. Enhances binding D. Stabilizes intermediates?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the electron density of the benzene ring (chemistry) influence the rate of enzymatic reactions in aromatic amino acid metabolism (biology)? A. Increases reaction rate B. Decreases substrate affinity C. Stabilizes intermediates D. Prevents enzyme denaturation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.62,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the pH-dependent protonation of amino acid side chains (biology) affect the resonance stabilization of the benzene ring during enzyme-catalyzed reactions (chemistry)? A. Increases reaction rate B. Decreases substrate affinity C. Stabilizes intermediates D. Prevents enzyme denaturation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.69,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the electron-withdrawing effect of a nitro group (chemistry) influence the enzymatic activity of cytochrome P450 in metabolizing aromatic compounds (biology)? A. Increases reaction rate B. Decreases substrate affinity C. Stabilizes intermediates D. Prevents enzyme denaturation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the hydrophobic effect (chemistry) influence membrane protein folding (biology) in aromatic amino acid environments? A. Enhances stability B. Reduces solubility C. Disrupts ionic bonds D. Increases enzymatic activity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.53,
+          "biology": 0.47
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the interaction between hydrophobic amino acids (biology) and nonpolar solvents (chemistry) affect enzyme specificity in lipid metabolism? A. Increases substrate selectivity B. Reduces reaction efficiency C. Enhances cofactor binding D. Disrupts active site geometry?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.56,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 0.6,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.30 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_chemistry_42524",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The role of histidine-mediated acid-base catalysis in glycolysis, focusing on triose phosphate isomerase's mechanism, intermediate stabilization, and enzyme efficiency influenced by histidine's protonation and interaction with phosphate groups",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the biological process of glycolysis involve chemical reactions that utilize sp2-hybridized carbon atoms in intermediate compounds?",
+        "answer": "Keto-enol tautomerization and reactions at carbonyl groups involve sp2-hybridized carbons",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.65,
+          "biology": 0.35
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "In glycolysis, how does the enzyme triose phosphate isomerase facilitate the conversion of dihydroxyacetone phosphate to glyceraldehyde-3-phosphate using acid-base catalysis?",
+        "answer": "Triose phosphate isomerase uses acid-base catalysis to interconvert dihydroxyacetone phosphate and glyceraldehyde-3-phosphate by transferring protons",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.58,
+          "biology": 0.42
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the role of histidine residues in the active site of triose phosphate isomerase during acid-base catalysis in glycolysis?",
+        "answer": "Acts as a general acid catalyst to protonate the carbonyl oxygen",
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "chemistry": 0.57,
+          "biology": 0.43
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the pKa of histidine in triose phosphate isomerase influence its activity?",
+        "answer": "Its pKa allows it to donate a proton, stabilizing the enediolate intermediate",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.45,
+          "biology": 0.55
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interaction between histidine's imidazole side chain and phosphate groups in glycolysis intermediates affect reaction energetics and enzyme efficiency? A. Histidine donates a proton, stabilizing intermediates B. Phosphate binding shifts histidine's pKa, altering catalytic activity C. Histidine forms covalent bonds with phosphates, reducing activation energy D. Phosphate groups repel histidine, slowing gly?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.66,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the protonation state of histidine's imidazole ring affect the acid-base equilibrium and catalytic efficiency in triose phosphate isomerase? A. Protonation stabilizes intermediates, enhancing activity B. Deprotonation disrupts enzyme-substrate binding C. Protonation shifts pKa, altering reaction energetics D. Deprotonation increases intermediate stability?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.71,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_chemistry_34467",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The chemical structure and hydrolysis of ATP, including its high-energy phosphate bonds and ionization states, enable its role as the primary energy carrier in biological systems, influencing enzyme activity, transition state stabilization, and cellular energy transfer",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the chemical structure of ATP, with its high-energy phosphate bonds, support its role as the primary energy currency in biological systems?",
+        "answer": "ATP releases energy quickly when phosphate bonds are broken",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.56,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do enzymes in biological systems utilize ATP's phosphate bond energy to catalyze endergonic reactions, and what role does the ionization state of ATP play in stabilizing transition states?",
+        "answer": "ATP phosphorylates substrates, coupling reactions. Its ionized phosphates stabilize the transition state",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.5,
+          "biology": 0.5
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "What specific chemical interactions between ATP's phosphate groups and an enzyme's active site facilitate the stabilization of transition states in biological reactions?",
+        "answer": "Electrostatic and hydrogen bonding between phosphate oxygens and enzyme residues",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.57,
+          "biology": 0.43
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "Explain how changes in pH affect the charge of ATP's phosphate groups and influence enzyme activity in cells?",
+        "answer": "pH alters ATP's phosphate charge, disrupting enzyme binding and activity",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.53,
+          "biology": 0.47
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the hydrolysis of ATP involve both the chemical mechanism of phosphate bond cleavage and the biological role of released energy in cellular processes?",
+        "answer": "ATP hydrolysis breaks phosphate bonds, releasing energy for cellular functions",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.57,
+          "biology": 0.43
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the chemical structure of ATP influence its biological role as an energy carrier during metabolic reactions? A. ATP's ribose sugar stabilizes enzymes in glycolysis B. The high-energy phosphate bonds release energy upon hydrolysis C. ATP's adenine base directly activates cellular respiration D. The negative charge of phosphate groups repels water molecules?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "chemistry": 0.48,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 7,
+        "prompt": "ATP hydrolysis in cells depends on which factor? A. Enzyme activity B. Cellular pH C. Gibbs free energy D. Water levels?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "domain_weights": {
+          "chemistry": 0.55,
+          "biology": 0.45
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_chemistry_30897",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The interplay between sucrose synthase activity, pH-dependent enzyme behavior, and biochemical energetics in plant metabolic pathways highlights the integration of enzyme kinetics, substrate specificity, and chemical equilibrium",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the enzyme-catalyzed dehydration reaction that forms sucrose from glucose and fructose contribute to energy storage in plants?",
+        "answer": "Sucrose synthesis stores energy as a stable carbohydrate",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the pH-dependent activity of sucrose synthase influence the equilibrium between sucrose synthesis and degradation in plant cells?",
+        "answer": "At low pH, sucrose synthase favors sucrose synthesis; at high pH, degradation",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the pH-dependent protonation state of sucrose synthase’s active site residues affect its catalytic efficiency in plant cells?",
+        "answer": "Altered protonation affects enzyme binding and reaction speed",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interaction between sucrose synthase’s active site and its substrate involve both hydrogen bonding (chemistry) and enzyme-substrate specificity (biology)? A. Hydrogen bonding stabilizes the transition state, while enzyme-substrate specificity ensures correct substrate alignment B. Hydrogen bonding increases substrate concentration, while enzyme-substrate specificity reduces activation energy C. Hydrogen bonding decreases pH, while enzyme-substrate specificity increases reaction rate D?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does pH affect the activity of sucrose synthase in plant metabolic pathways?",
+        "answer": "Alkaline pH favors synthesis, while acidic pH favors cleavage",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "biology": 0.62
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the chemical equilibrium of sucrose hydrolysis in plant cells depend on both enzyme kinetics (biology) and Gibbs free energy changes (chemistry)? A. Enzyme kinetics determine reaction speed, while Gibbs free energy predicts spontaneity B. Enzyme kinetics alter substrate concentration, while Gibbs free energy changes pH C. Enzyme kinetics increase activation energy, while Gibbs free energy stabilizes the transition state D?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "chemistry": 0.57,
+          "biology": 0.43
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the role of metal ion cofactors in sucrose synthase activity demonstrate the interplay between enzyme structure (biology) and redox chemistry (chemistry)? A. Metal ions stabilize enzyme conformation while facilitating electron transfer B. Metal ions increase substrate affinity while reducing activation energy C. Metal ions alter pH levels while promoting ionic bonding D. Metal ions decrease reaction spontaneity while enhancing substrate orientation?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the pH-dependent protonation of metal ion cofactors in sucrose synthase affect enzyme activity and reaction energetics? A. Protonation alters metal ion charge, impacting substrate binding and transition state stabilization B. Protonation changes enzyme conformation, reducing activation energy and reaction spontaneity C. Protonation increases substrate affinity while decreasing reaction rate D. Protonation stabilizes enzyme structure but disrupts redox equilibrium?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_chemistry_48533",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The interplay between hexokinase's active site chemistry, ATP's molecular structure, and pH-dependent effects on enzyme activity and glycolysis efficiency",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the enzyme hexokinase, which catalyzes the phosphorylation of glucose in glycolysis, achieve its specificity for ATP as a cofactor based on molecular interactions? A. Hydrogen bonding only B. Ionic interactions only C. Both hydrogen bonding and ionic interactions D. Covalent bonding?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "chemistry": 0.59,
+          "biology": 0.41
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the pH-dependent ionization of amino acid residues in hexokinase’s active site affect its ability to bind ATP, and what specific chemical interactions are involved? A. Hydrogen bonding decreases B. Ionic interactions increase C. Both hydrogen bonding and ionic interactions change D. Covalent bonding stabilizes the complex?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.6,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the chemical structure of ATP, particularly its phosphate groups, influence hexokinase’s catalytic efficiency through both ionic interactions and enzyme conformational changes? A. Increased ionic repulsion decreases activity B. Phosphate geometry stabilizes transition state C. Both ionic interactions and geometry optimize binding D. Conformational changes reduce affinity",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How do changes in hexokinase shape and ATP's phosphate groups affect reaction speed at normal body pH?",
+        "answer": "Induced fit and phosphate repulsion increase reaction speed by optimizing substrate orientation and energy",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "chemistry": 0.53,
+          "biology": 0.47
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between hexokinase's active site chemistry and ATP's molecular structure affect reaction kinetics at varying pH levels? A. Ionic interactions dominate at low pH B. Hydrogen bonding increases activity at high pH C. Optimal activity occurs at neutral pH due to balanced interactions D. pH changes have no effect on kinetics?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.58,
+          "biology": 0.42
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "How does pH affect glycolysis by influencing enzyme activity and ATP production? A. Low pH always stops the process B. High pH increases reaction speed C. Optimal pH maximizes enzyme efficiency D. pH changes have no impact",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "chemistry": 0.6,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 7,
+        "prompt": "How does pH affect enzyme activity in glycolysis and ATP production? A. Enzymes work best at neutral pH B. High pH stops enzymes from functioning C. Low pH increases reaction speed D. pH changes alter enzyme binding ability?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_chemistry_13138",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The interplay between biological processes and chemical principles in sucrose metabolism, focusing on enzyme specificity, active site chemistry, cofactor roles, and molecular mechanisms influencing plant metabolic pathways and transport efficiency",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.375,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the enzyme-catalyzed dehydration reaction that forms sucrose from glucose and fructose illustrate the interplay between biological processes and chemical bonding?",
+        "answer": "Enzymes facilitate covalent bond formation by removing water, a chemical reaction",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the specificity of sucrose synthase for glucose and fructose substrates demonstrate the interplay between enzyme structure (biology) and substrate molecular geometry (chemistry)? A. Enzyme shape matches substrate polarity B. Hydrogen bonding dictates reaction rate C. Active site geometry complements substrate stereochemistry D. pH levels solely determine binding efficiency?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the pH-dependent protonation state of sucrose synthase's active site residues (chemistry) affect its ability to bind glucose and fructose (biology)? A. Alters enzyme charge distribution B. Changes substrate solubility C. Disrupts hydrogen bonding networks D. Prevents substrate diffusion into the cell?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the chemical equilibrium of sucrose hydrolysis in biological systems depend on both enzyme kinetics (biology) and thermodynamic stability (chemistry)? A. Enzyme lowers activation energy B. Temperature alters reaction spontaneity C. pH shifts equilibrium position D. Substrate concentration determines rate constant?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the role of metal cofactors in sucrose synthase (chemistry) influence enzyme activity and substrate binding efficiency in plant metabolic pathways (biology)? A. Cofactors stabilize transition states B. Metal ions alter enzyme conformation C. Substrate affinity depends on cofactor charge D. pH changes affect cofactor availability?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "The interaction between sucrose's glycosidic bond configuration and the selective permeability of plant cell membranes influences transport efficiency by affecting which specific molecular mechanisms?",
+        "answer": "Affects sucrose transporters and aquaporin activity",
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the pH-dependent protonation of amino acid residues in sucrose synthase (chemistry) affect enzyme-substrate binding affinity and metabolic flux in plant cells (biology)? A. Alters active site geometry B. Changes substrate orientation C. Disrupts hydrogen bonding D. Modifies cofactor interaction?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the redox state of metal cofactors in sucrose synthase (chemistry) influence glycolytic flux and energy production in plant cells under hypoxic conditions (biology)? A. Enhances enzyme stability B. Alters electron transfer rates C. Modulates substrate channeling D. Disrupts ATP synthesis pathways?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the chemical structure of sucrose influence its enzymatic hydrolysis rate in plant cells under varying pH levels? A. Alters enzyme active site charge B. Changes substrate solubility C. Disrupts ionic bonding D. Modifies reaction enthalpy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_chemistry_69270",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The interplay between sucrase's active site chemistry, protonation states, and environmental factors like pH, ionic strength, and solvent properties in regulating sucrose formation and hydrolysis in biological energy metabolism",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the enzyme-catalyzed dehydration reaction that forms sucrose from glucose and fructose relate to energy storage in biological systems?",
+        "answer": "Sucrose formation stores energy as a stable carbohydrate",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.47,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the pH-dependent activity of sucrase, the enzyme catalyzing sucrose formation, affect the thermodynamics of the dehydration reaction and its role in cellular energy metabolism?",
+        "answer": "Optimal pH enhances enzyme efficiency, affecting reaction rate and energy production",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "What specific amino acid residues in sucrase's active site are most sensitive to pH changes, and how do their protonation states alter the enzyme's catalytic efficiency in sucrose formation?",
+        "answer": "Histidine and aspartic acid; protonation affects binding and catalysis",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interaction between sucrase's active site histidine residues and sucrose's glycosidic bond (biology: 63.8%) depend on the ionization state of phosphate buffer (chemistry: 36.2%) at pH 6.0? A. Histidine remains protonated, preventing catalysis B. Histidine deprotonates, stabilizing the transition state C. Ph?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.46,
+          "biology": 0.54
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the enzyme sucrase's binding affinity for sucrose change with variations in ionic strength of the solution (chemistry: 54.3%), and how do these changes affect the enzyme's active site conformation and catalytic efficiency (biology: 45.7%)?",
+        "answer": "Altered ionic strength changes active site conformation, reducing binding affinity and catalytic efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.58,
+          "biology": 0.42
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the enzyme sucrase's active site geometry (biology: 74.6%) influence the proton transfer rate during sucrose hydrolysis, and what role does the solvent's dielectric constant (chemistry: 25.4%) play in stabilizing the transition state? A. Geometry enhances proton transfer; high dielectric stabilizes B. Geometry hinders proton transfer; low dielectric stabilizes C. Geometry irrelevant?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "biology": 0.65
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the enzyme sucrase's active site histidine protonation state (biology: 75.6%) affect sucrose hydrolysis rate, and how does solvent polarity (chemistry: 24.4%) influence this interaction? A. Protonated histidine slows reaction; high polarity stabilizes B. Deprotonated histidine accelerates reaction; low polarity destabilizes C. Histidine state irrelevant; polarity determines rate D. Both states equally effective; polarity has no effect?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "biology": 0.66
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_chemistry_40614",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The role of benzene's chemical structure, cytochrome P450's iron-mediated oxidation, and phenol's resonance stabilization in liver cell metabolism, highlighting enzymatic mechanisms and metabolic reactivity under varying pH conditions",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the chemical structure of benzene relate to its role as a metabolic intermediate in biological pathways? A. It acts as an enzyme cofactor B. Its aromaticity stabilizes key intermediates C. It directly phosphorylates glucose D. Benzene is not involved in metabolism?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.79,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the enzyme cytochrome P450 use its heme group's iron ion to catalyze the oxidation of benzene into phenol in liver cells?",
+        "answer": "Cytochrome P450's heme iron activates oxygen to oxidize benzene into phenol in liver cells",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.61,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 0.52,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.37 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the electronic configuration of iron in cytochrome P450 influence its ability to activate molecular oxygen for benzene oxidation in liver cells?",
+        "answer": "Iron's d-electron configuration in cytochrome P450 enables reversible oxygen binding and activation through redox cycling, facilitating benzene oxidation in liver cells",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.63,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the resonance stabilization of the phenol product from benzene oxidation in liver cells affect its subsequent metabolic reactivity? A. It increases nucleophilic attack B. It enhances electrophilic substitution C. It prevents further oxidation D. It stabilizes the molecule, halting metabolism?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.71,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the pH level affect cytochrome P450’s activity in liver cells during phenol formation?",
+        "answer": "pH affects cytochrome P450’s ionization state, altering phenol formation efficiency in liver cells",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.52,
+          "biology": 0.48
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_chemistry_12717",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The scenario explores how cholesterol's chemical structure and modifications influence membrane properties, including fluidity, ion permeability, lipid raft stability, and signaling pathways in eukaryotic cells",
+    "num_turns": 7,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the lipid bilayer's chemical structure affect the rate of passive transport of ions across a cell membrane? A. It increases ion solubility B. It creates a hydrophobic barrier C. It facilitates active transport D. It reduces molecular weight requirements?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "chemistry": 0.59,
+          "biology": 0.41
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the presence of cholesterol in the lipid bilayer influence membrane fluidity and ion permeability at different temperatures? A. It increases fluidity and decreases permeability B. It decreases fluidity and increases permeability C. It stabilizes fluidity and reduces permeability D. It destabilizes fluidity and increases permeability?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "chemistry": 0.51,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How does cholesterol's chemical structure, specifically its hydroxyl group and steroid rings, affect its interaction with phospholipids to modulate membrane fluidity and ion permeability?",
+        "answer": "Hydroxyl group stabilizes membranes; steroid rings limit ion permeability",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.58,
+          "biology": 0.42
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the pH level of the extracellular environment chemically alter cholesterol's hydroxyl group, thereby affecting its interaction with phospholipids and the membrane's permeability to ions? A. It protonates the hydroxyl group, increasing rigidity B. It deprotonates the hydroxyl group, reducing rigidity C. It forms hydrogen bonds, stabilizing fluidity D. It disrupts hydrophobic interactions?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.67,
+          "biology": 0.33
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the oxidation of cholesterol's hydroxyl group by reactive oxygen species influence membrane fluidity, lipid raft stability, and phospholipid interactions through altered hydrogen bonding and hydrophobic effects?",
+        "answer": "Increases membrane rigidity, destabilizes lipid rafts, disrupts phospholipid interactions",
+        "task_type": "reasoning",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "chemistry": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "How does lecithin-cholesterol acyltransferase-mediated esterification of cholesterol with fatty acids alter membrane microdomain organization, lipid raft stability, and downstream signaling pathway modulation in eukaryotic cells?",
+        "answer": "Enhances lipid raft stability, modulates cell signaling pathways",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.49,
+          "biology": 0.51
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the chemical structure of cholesterol esters, formed via lecithin-cholesterol acyltransferase, influence membrane curvature and signaling in eukaryotic cells?",
+        "answer": "Cholesterol esters promote tighter packing, reducing membrane curvature and modulating signaling",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.52,
+          "biology": 0.48
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_chemistry_53688",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The scenario explores how chemical structures and properties, such as benzene's aromaticity and hydrophobicity, influence enzyme interactions and metabolic pathways, alongside factors like pH, drugs, and carbon monoxide affecting hemoglobin's oxygen transport",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the chemical structure of benzene relate to its role as a metabolic intermediate in biological pathways? A. It stabilizes enzymes B. It acts as an electron carrier C. It disrupts cell membranes D. It serves as a precursor for amino acids?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.58,
+          "biology": 0.42
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the resonance stabilization of benzene's chemical structure influence its interaction with enzymes in metabolic pathways? A. Enhances enzyme binding B. Prevents enzyme binding C. Disrupts enzyme function D. Has no effect on enzymes?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.7,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the aromaticity of benzene affect its solubility in biological fluids and subsequent enzyme activity? A. Increases solubility, enhances activity B. Decreases solubility, inhibits activity C. No effect on solubility or activity D. Increases solubility, inhibits activity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.77,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the hydrophobicity of benzene derivatives, based on their chemical substituents, influence their ability to cross cell membranes and affect enzyme kinetics? A. Increases permeability, enhances kinetics B. Decreases permeability, inhibits kinetics C. No effect on permeability or kinetics D. Increases permeability, inhibits kinetics?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.61,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How does pH affect hemoglobin's ability to bind oxygen? A. Improves binding B. Reduces binding C. No change D. Stops binding?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.53,
+          "biology": 0.47
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 6,
+        "prompt": "How do drug molecules affect hemoglobin's ability to carry oxygen? A. Improve B. Reduce C. No change D. Block?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "chemistry": 0.55,
+          "biology": 0.45
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 7,
+        "prompt": "Carbon monoxide binds hemoglobin more strongly than oxygen, blocking oxygen delivery. What happens to hemoglobin's ability to carry oxygen?",
+        "answer": "Hemoglobin's oxygen-carrying capacity is reduced",
+        "task_type": "factual",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "chemistry": 0.55,
+          "biology": 0.45
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 8,
+        "prompt": "Carbon monoxide binds to hemoglobin more strongly than oxygen, reducing oxygen transport in the blood. What is the main effect of this on the body?",
+        "answer": "Decreased oxygen delivery to tissues, leading to hypoxia",
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "biology": 0.59
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_chemistry_64741",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The role of hexokinase in glucose phosphorylation, focusing on ATP's chemical interactions, Mg²⁺ stabilization, pH effects, and enzymatic regulation in cellular energy metabolism",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the enzyme hexokinase, which catalyzes the phosphorylation of glucose in glycolysis, utilize ATP's high-energy phosphate bonds to facilitate this reaction?",
+        "answer": "Hexokinase transfers a phosphate group from ATP to glucose, forming glucose-6-phosphate",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.52,
+          "biology": 0.48
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the role of magnesium ions (Mg²⁺) in stabilizing the transition state during hexokinase's catalysis of glucose phosphorylation, and how does this relate to ATP's chemical structure?",
+        "answer": "Magnesium ions stabilize ATP's negatively charged phosphate groups during phosphorylation",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.69,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the coordination of Mg²⁺ with ATP influence hexokinase activity, and what biological role does this interaction play in cellular energy metabolism?",
+        "answer": "Mg²⁺-ATP is the true substrate for hexokinase, initiating glycolysis by phosphorylating glucose",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the pH-dependent protonation state of ATP's phosphate groups affect hexokinase's catalytic efficiency, and what biological consequences arise from this chemically mediated regulation?",
+        "answer": "Low pH reduces Mg-ATP²⁻ substrate, inhibiting hexokinase and preventing excessive cellular acidosis",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.56,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the enzyme hexokinase's binding affinity for glucose change with varying Mg²⁺ concentrations, and what chemical interactions stabilize this biological process?",
+        "answer": "Mg²⁺ increases affinity by ionically stabilizing the ATP phosphate groups",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.56,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the chemical structure of ATP influence its biological role as an allosteric regulator of hexokinase, and what specific molecular interactions stabilize this regulation?",
+        "answer": "ATP binds to hexokinase, altering its shape and activity, enhancing glucose phosphorylation",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.53,
+          "biology": 0.47
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 7,
+        "prompt": "How does Mg²⁺ help hexokinase work better by interacting with ATP's phosphate groups?",
+        "answer": "Mg²⁺ stabilizes ATP, enhancing substrate binding and enzyme activity",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.54,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 8,
+        "prompt": "How does pH influence hexokinase activity?",
+        "answer": "Optimal pH enhances enzyme-substrate binding and catalytic efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "biology": 0.69
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the enzyme hexokinase's active site geometry, stabilized by Mg²⁺, influence the transition state of ATP hydrolysis in glycolysis?",
+        "answer": "It orients the γ-phosphate and stabilizes the negatively charged transition state",
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "chemistry": 0.6,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 0.63,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.43 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_biology_chemistry_35878",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry"
+    ],
+    "cross_domain_id": [
+      1,
+      2
+    ],
+    "topic_description": "The interplay between hexokinase's biochemical properties and environmental factors like pH, metal ions, and substrate concentration in regulating glycolysis and cellular energy production",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What is the chemical process called when glucose undergoes enzymatic breakdown to produce energy in cells? A. Fermentation B. Glycolysis C. Photosynthesis D. Hydrolysis?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.46,
+          "biology": 0.54
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the enzyme hexokinase, central to glycolysis (biology), catalyze the phosphorylation of glucose using ATP (chemistry)?",
+        "answer": "Hexokinase transfers a phosphate group from ATP to glucose, forming glucose-6-phosphate",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.61,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the pH level (chemistry) affect the activity of hexokinase (biology) during glycolysis?",
+        "answer": "Optimal pH enhances hexokinase activity, increasing glycolysis efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "biology": 0.59
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interaction between hexokinase (biology) and metal ion cofactors like Mg²⁺ (chemistry) influence the enzyme's catalytic efficiency in glycolysis?",
+        "answer": "Mg²⁺ stabilizes the hexokinase structure, enhancing substrate binding and catalysis",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.6,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does the enzyme hexokinase (biology) play in maintaining redox balance during glycolysis, and how do changes in substrate concentration (chemistry) affect its activity?",
+        "answer": "It has no direct redox role; activity increases with substrate until saturation",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.55,
+          "biology": 0.45
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the ionization state of amino acid residues in hexokinase (biology) affect its binding affinity for glucose (chemistry) at varying pH levels?",
+        "answer": "Ionization alters residue charge, affecting glucose binding affinity",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.52,
+          "biology": 0.48
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the pH-dependent protonation of amino acids in hexokinase (biology) alter its catalytic site's affinity for ATP (chemistry) during glycolysis?",
+        "answer": "Protonation changes enzyme conformation, increasing ATP binding affinity",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.58,
+          "biology": 0.42
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

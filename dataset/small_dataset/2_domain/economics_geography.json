@@ -1,0 +1,1823 @@
+[
+  {
+    "scenario_id": "cross_economics_geography_59574",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The impact of Nevada's economic policies on its urban geography, trade competitiveness, and regional development from the 1990s to the 2010s",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Nevada's economic policies in 1998 impact its geographic role in boxing?",
+        "answer": [
+          "Boosted boxing industry prominence",
+          "Reinforced its boxing dominance",
+          "Nevada's 1998 economic policies boosted its role as a boxing hub"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.62
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Nevada's 1998 economic incentives for tourism reshape its regional geography and attract international visitors?",
+        "answer": [
+          "Boosted tourism and visibility",
+          "Spurred luxury resort development",
+          "Boosted tourism hubs, diversified attractions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Nevada's 1998 tourism incentives alter its urban geography and economic competitiveness?",
+        "answer": [
+          "Boosted tourism, economic growth",
+          "Spurred mega-resort development",
+          "Boosted tourism, reshaped urban centers, enhanced economic competitiveness"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Nevada's 1998 economic policies influence its urban spatial patterns and regional economic hubs?",
+        "answer": [
+          "Boosted Las Vegas growth",
+          "Accelerated urban hub concentration",
+          "Urban growth concentrated in Las Vegas and Reno due to tax incentives and deregulation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Nevada's economic policies in the late 1990s impact its urban geography and global trade competitiveness?",
+        "answer": [
+          "Boosted trade, urban expansion",
+          "Fueled growth and logistics",
+          "Boosted urban growth, enhanced trade hubs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Nevada's economic policies in the late 1990s affect its urban spatial patterns and trade competitiveness?",
+        "answer": [
+          "Increased urbanization, enhanced competitiveness",
+          "Promoted sprawl, increased competitiveness",
+          "Boosted urban growth, enhanced trade competitiveness through deregulation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 7,
+        "prompt": "How did Nevada's economic policies affect its cities and trade in the 1990s?",
+        "answer": [
+          "Boosted tourism and investment",
+          "Stimulated gaming, urban growth",
+          "Boosted urban growth, diversified trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.68
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 8,
+        "prompt": "How did Nevada's economic policies in the 1990s influence its urban spatial patterns and trade competitiveness?",
+        "answer": [
+          "Boosted urban growth, enhanced trade",
+          "Drove sprawl, specialized trade",
+          "Diversified growth expanded urban hubs and trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 9,
+        "prompt": "How did Nevada's trade policies in the 2000s impact its economic growth and regional urbanization patterns?",
+        "answer": [
+          "Boosted urban economic growth",
+          "Limited direct policy impact",
+          "Boosted growth, reshaped urbanization"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.62
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 10,
+        "prompt": "How did Nevada's geographic features influence its economic resilience in the 2010s?",
+        "answer": [
+          "Tourism and mining growth",
+          "Enabled mining and renewable energy",
+          "Diverse landscapes supported tourism and mining resilience"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.48,
+          "economics": 0.52
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 10,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_geography_93652",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The impact of Nevada's late 1990s economic policies, particularly casino tax incentives, on its regional geography, urban development, trade patterns, and industry distribution",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Nevada's economic policies in 1998 impact its geographic role in boxing?",
+        "answer": [
+          "Boosted boxing's economic appeal",
+          "Reinforced its boxing hub status",
+          "Nevada's 1998 economic policies boosted its role as a boxing hub"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.62
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Nevada's 1998 tax incentives for casinos affect its regional economic geography?",
+        "answer": [
+          "Boosted casino development",
+          "Increased industry geographic concentration",
+          "Boosted casino hubs, reshaped urban centers"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Nevada's 1998 casino tax incentives alter its economic geography and regional development patterns?",
+        "answer": [
+          "Boosted urban casino growth",
+          "Concentrated development on the Strip",
+          "Shifted growth to urban hubs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Nevada's 1998 economic policies influence its population distribution and urban growth patterns?",
+        "answer": [
+          "Boosted Las Vegas growth",
+          "Accelerated urban population concentration",
+          "Urban growth accelerated due to economic incentives"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Nevada's economic policies in the late 1990s impact its regional geography and trade patterns?",
+        "answer": [
+          "Boosted tourism and trade",
+          "Created distribution hubs, urban sprawl",
+          "Boosted tourism, diversified trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Nevada's late 1990s economic policies alter its urban geography and trade route efficiency?",
+        "answer": [
+          "Boosted urban expansion, improved logistics",
+          "Spurred sprawl, enhanced logistics",
+          "Urban sprawl increased trade efficiency"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 7,
+        "prompt": "How did Nevada's late 1990s economic policies influence its current urban sprawl and regional trade dependencies?",
+        "answer": [
+          "Increased sprawl, greater dependencies",
+          "Fueled sprawl, deepened dependencies",
+          "Tax incentives drove sprawl, trade reliance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 8,
+        "prompt": "How did Nevada's late 1990s economic policies influence its current geographic distribution of industries?",
+        "answer": [
+          "Diversified urban economic centers",
+          "Spurred concentrated urban growth",
+          "Diversified growth patterns"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 8,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_geography_17346",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "Myanmar's geographic position on the Bay of Bengal and its economic policies shape trade balances, maritime reliance, partner dependencies, and tariff-based relationships with regional coastal nations",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Myanmar's strategic location on the Bay of Bengal impact its trade balance with neighboring countries?",
+        "answer": [
+          "Enhances regional trade opportunities",
+          "Creates strategic trade corridor",
+          "Boosts trade with neighbors"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Myanmar's access to the Bay of Bengal influence its economic reliance on maritime trade routes?",
+        "answer": [
+          "Enhances maritime trade dependency",
+          "Creates high trade dependence",
+          "Boosts trade, reduces isolation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Myanmar's economic policy on tariffs affect its trade relationships with Bay of Bengal coastal nations?",
+        "answer": [
+          "Restricts trade growth",
+          "Promotes regional trade integration",
+          "Tariff policies strain trade ties with Bay of Bengal nations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.67
+        },
+        "theme_consistency_score": 0.74,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.25 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Myanmar's geographic location relative to the Bay of Bengal influence its economic policy decisions on trade tariffs with regional partners?",
+        "answer": [
+          "Promotes lower trade tariffs",
+          "Encourages lower trade tariffs",
+          "Bay of Bengal proximity drives trade tariff adjustments for regional partnerships"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.62
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_geography_77192",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between Nevada's geographic features, economic policies, and incentives in shaping its capacity to host and sustain global sporting events, particularly boxing, and the broader implications for resource allocation and long-term viability",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Nevada's economic policies in 1998 impact its role as a global boxing hub?",
+        "answer": [
+          "Boosted boxing's global prominence",
+          "Reinforced its global dominance",
+          "Nevada's 1998 economic policies boosted its global boxing hub status by renewing Tyson's license"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.67
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Nevada's geographic location and economic incentives in 1998 influence its dominance in hosting international boxing events?",
+        "answer": [
+          "Tax breaks, strategic location",
+          "Legalized gambling, tourism destination",
+          "Economic incentives and central location attracted boxing events"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.47,
+          "economics": 0.53
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How do geographic features and economic policies in Nevada influence its global sporting event hosting potential?",
+        "answer": [
+          "Enhanced accessibility, favorable policies",
+          "Favorable policies, entertainment infrastructure",
+          "Desert landscapes and tax incentives attract global events"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.41,
+          "economics": 0.59
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How do geographic constraints and economic trade-offs affect Nevada's long-term hosting viability for global events?",
+        "answer": [
+          "Limits expansion, increases costs",
+          "Resource scarcity creates sustainability challenges",
+          "Geographic isolation and high costs limit viability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.39,
+          "economics": 0.61
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "Which geographic region's economic policies most significantly impact Nevada's global event hosting potential?",
+        "answer": [
+          "Western United States policies",
+          "North America's economic policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.46,
+          "economics": 0.54
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "How do geographic trade routes and economic policies in Nevada impact its global event revenue distribution?",
+        "answer": [
+          "Boosts international participation",
+          "Accessibility and policies concentrate revenue",
+          "Trade routes and policies shape revenue distribution"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How do geographic features and economic incentives in Nevada influence global event sustainability?",
+        "answer": [
+          "Attracts sustainable tourism investments",
+          "Solar incentives versus water scarcity",
+          "Desert landscapes and tax incentives shape sustainable event planning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.44,
+          "economics": 0.56
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 8,
+        "prompt": "How do Nevada's geography and policies impact its ability to host global events?",
+        "answer": [
+          "Favorable climate, strategic location",
+          "Favorable policies, vast infrastructure",
+          "Desert landscape and tax incentives enhance global event hosting"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.62,
+          "economics": 0.38
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 7,
+    "open_world_ratio": 0.875
+  },
+  {
+    "scenario_id": "cross_economics_geography_15165",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The influence of U.S. state geography and economic policies on Mike Tyson's 1998 boxing activities, including license renewal, training camp location, and fight venue selection",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which U.S. state's geography and economic policies enabled Mike Tyson's 1998 boxing license renewal?",
+        "answer": [
+          "Nevada's economic policies",
+          "The State of Nevada",
+          "Nevada's geography and economic policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.43,
+          "economics": 0.57
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which U.S. state's mountainous terrain and tax incentives attracted Mike Tyson's 1998 training camp? A. Nevada B. Colorado C. Montana D. Arizona?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.54,
+          "economics": 0.46
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "Which U.S. state's tax policies and mountainous terrain attracted Mike Tyson's 1998 training camp? A. Nevada B. Colorado C. Montana D. Arizona?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "geography": 0.51,
+          "economics": 0.49
+        },
+        "theme_consistency_score": 0.88
+      },
+      {
+        "turn": 4,
+        "prompt": "Which U.S. state's geographic features and economic policies most influenced Mike Tyson's 1998 fight location choice? A. Nevada B. Colorado C. Montana D. Arizona?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.4,
+          "economics": 0.6
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "Which geographic feature and economic policy combination in Nevada influenced Tyson's 1998 fight location? A. Deserts and low taxes B. Mountains and tax incentives C. Rivers and trade policies D. Plains and subsidies?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.66,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.26 > 0.25"
+        ]
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Nevada's economic incentives and geographic location influence Tyson's 1998 fight revenue? A. Tax breaks and desert climate B. Proximity to California and low taxes C. Mountainous terrain and trade policies D. Urban infrastructure and subsidies",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.71,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.28 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross_economics_geography_13994",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The influence of geographic and economic factors on U.S. state growth during the 1990s, focusing on trade, resources, urban proximity, and policy effectiveness",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which state's economic policies most influenced its population growth in the 1990s? A. Nevada B. Texas C. Florida D. California?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.62
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which state's economic growth in the 1990s was most influenced by its geographic proximity to major trade routes? A. Nevada B. Texas C. Florida D. California",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.48,
+          "economics": 0.52
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "Which state's 1990s economic boom was most driven by its geographic access to international shipping routes? A. Nevada B. Texas C. Florida D. California",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.48,
+          "economics": 0.52
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "Which state's 1990s economic diversification most benefited from its geographic location near major urban centers? A. Nevada B. Texas C. Florida D. California?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "Which state's 1990s economic resilience was most influenced by its geographic diversity in natural resources? A. Nevada B. Texas C. Florida D. California",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "Which state's 1990s growth relied most on trade hubs and resources? A. Nevada B. Texas C. Florida D. California?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.62
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 7,
+        "prompt": "Which state's 1990s economic policies most effectively leveraged its geographic proximity to international markets? A. Nevada B. Texas C. Florida D. California?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_economics_geography_45308",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "Rhode Island's coastal geography and economic reliance on tourism, fisheries, and trade shape its policies on taxation, resource-sharing, marine conservation, and long-term planning amidst climate vulnerabilities",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Rhode Island's economic reliance on tourism compare to its geographic appeal as a destination?",
+        "answer": [
+          "Moderately dependent, highly appealing",
+          "Strongly correlated with appeal",
+          "Tourism-dependent, geographically compact"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Rhode Island's geographic features influence its economic policies on tourism taxation?",
+        "answer": [
+          "Promotes coastal tourism taxes",
+          "Leveraging coastal tourism assets",
+          "Coastal attractions drive tourism taxation policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How do Rhode Island's coastal geography and economic policies jointly affect its tourism revenue distribution?",
+        "answer": [
+          "Enhances coastal tourism income",
+          "Concentrates revenue in coastal areas",
+          "Coastal attractions drive tourism revenue"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Rhode Island's geographic location and coastal economic structure influence its trade policy alignment with neighboring states amidst regional resource-sharing dynamics?",
+        "answer": [
+          "Promotes regional cooperation",
+          "Necessitates cooperative resource management",
+          "Coastal trade aligns with regional"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Rhode Island's coastal geography and economic reliance on fisheries influence its policy decisions on marine conservation?",
+        "answer": [
+          "Promotes strict regulations",
+          "Balances conservation with economic interests",
+          "Coastal geography and fisheries drive marine conservation policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Rhode Island's geographic vulnerability to sea-level rise (60% geography) impact its long-term economic planning for coastal industries (40% economics)?",
+        "answer": [
+          "Enhanced coastal infrastructure investment",
+          "Requires costly adaptation strategies",
+          "Coastal adaptation prioritized"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "geography": 0.55,
+          "economics": 0.45
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_geography_18132",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "Rhode Island's coastal geography and its economic interplay with tourism, trade, and policy decisions shape regional resilience, investment strategies, and comparative advantage in global markets",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Rhode Island's geographic location influence its economic policies on tourism taxation?",
+        "answer": [
+          "Higher coastal tourism taxes",
+          "Creates regional tax competition",
+          "Coastal location boosts tourism tax revenue"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Rhode Island's geographic proximity to major urban centers affect its economic strategies for attracting tourism investment?",
+        "answer": [
+          "Enhances regional tourism appeal",
+          "Leverages drive-market accessibility",
+          "Proximity boosts tourism investment"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Rhode Island's geographic diversity, including its coastal and inland topographies, interact with macroeconomic factors to influence tourism-based economic resilience?",
+        "answer": [
+          "Enhances seasonal tourism appeal",
+          "Diversification mitigates economic shocks",
+          "Coastal charm boosts resilient tourism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Rhode Island's coastal geography influence its economic elasticity in trade-dependent industries?",
+        "answer": [
+          "Enhances trade flexibility",
+          "Increases supply side elasticity",
+          "Coastal access boosts trade adaptability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Rhode Island's coastal geography affect its trade elasticity and economic resilience in global markets?",
+        "answer": [
+          "Enhances trade flexibility",
+          "Increases elasticity and vulnerability",
+          "Coastal access boosts trade resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "How do Rhode Island's coastal geography and economic policy decisions regarding trade tariffs interact to influence regional comparative advantage?",
+        "answer": [
+          "Enhances maritime trade competitiveness",
+          "Tariffs determine port competitiveness",
+          "Coastal access boosts trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_geography_59680",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay between Nevada's geographic advantages and economic policies in shaping its tourism, boxing prominence, and regional competitiveness over time",
+    "num_turns": 10,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.222,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Nevada's economic policies in 1998 impact its geographic role in boxing?",
+        "answer": [
+          "Boosted boxing's economic appeal",
+          "Solidified its boxing dominance",
+          "Nevada's 1998 economic policies boosted its role as a boxing hub"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.62
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Nevada's 1998 tax incentives influence its regional dominance in hosting international boxing events?",
+        "answer": [
+          "Increased international event hosting",
+          "Reduced promoter tax liability",
+          "Tax incentives boosted Vegas boxing hubs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.66
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Nevada’s 1998 tax policies (economics) and its geographic location influence its ability to attract international boxing events?",
+        "answer": [
+          "Low taxes, strategic location",
+          "Favorable tax policies, location",
+          "Tax incentives and central location attracted boxing events"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Nevada's geographic advantages and 1998 economic policies sustain its global boxing prominence?",
+        "answer": [
+          "Tax incentives, strategic location",
+          "Favorable regulation, tourism infrastructure",
+          "Nevada's central location and tax-friendly policies attracted global boxing events"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.43,
+          "economics": 0.57
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Nevada's economic policies and geographic location influence its global boxing market share in 2005?",
+        "answer": [
+          "Tax incentives, strategic location",
+          "Favorable regulation, tourism infrastructure",
+          "Nevada's tax incentives and central location boosted its global boxing market share in 2005"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.63
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Nevada’s 2005 tax abatements and geographic endowments interact to influence tourism elasticity relative to neighboring states?",
+        "answer": [
+          "Enhanced tourism competitiveness",
+          "Decreased relative price elasticity",
+          "Tax abatements boosted tourism elasticity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.77,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.62
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 7,
+        "prompt": "How did Nevada's geographic features and 2010 economic incentives jointly influence its regional tourism dominance compared to Arizona and Utah?",
+        "answer": [
+          "Tax incentives, unique landscapes",
+          "Aggressive incentives boosted gaming hubs",
+          "Nevada's desert landscapes and 2010 tax incentives boosted tourism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.46,
+          "economics": 0.54
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 8,
+        "prompt": "How did Nevada's 2015 economic diversification policies and geographic climate resilience jointly affect its tourism revenue compared to California and Arizona?",
+        "answer": [
+          "Increased relative to peers",
+          "Increased relative tourism revenue",
+          "Boosted tourism revenue resiliently"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 9,
+        "prompt": "How did Nevada’s 2020 geographic adaptability and economic stimulus measures jointly influence its tourism recovery rate compared to Colorado and Utah?",
+        "answer": [
+          "Faster recovery than Colorado, Utah",
+          "Hindered its relative recovery",
+          "Nevada's adaptability and stimulus boosted tourism recovery faster than Colorado and Utah"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.43,
+          "economics": 0.57
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 10,
+        "prompt": "What percentage of Nevada's 2023 tourism GDP growth can be attributed to its geographic proximity to major urban centers and economic trade routes?",
+        "answer": [
+          "30% growth attributed",
+          "Cannot be precisely determined",
+          "35% growth from proximity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 10,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_geography_68738",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "Rhode Island's economic resilience and trade competitiveness are analyzed through the interplay of its coastal geography, port infrastructure, trade policies, and global supply chain dynamics, with a focus on maritime GDP and spatial econometric modeling",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Rhode Island's economic reliance on tourism compare to its geographical advantages for trade?",
+        "answer": [
+          "Tourism outweighs trade benefits",
+          "Tourism reliance outweighs trade",
+          "Tourism-dependent, geographically strategic for trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Rhode Island's coastal geography and economic policies together influence its trade competitiveness?",
+        "answer": [
+          "Enhances maritime trade efficiency",
+          "Strengthens its blue economy",
+          "Coastal access boosts trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Rhode Island's coastal geography and trade policies interact to influence its GDP percentage through maritime trade and economic externalities?",
+        "answer": [
+          "Boosts maritime economic activity",
+          "Coastal advantage shaped by policy",
+          "Coastal geography and trade policies boost GDP through maritime trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.62
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Rhode Island's geography-driven port accessibility (58.5%) interact with its economic trade policies (41.5%) to affect regional maritime GDP?",
+        "answer": [
+          "Boosts maritime economic growth",
+          "Policies amplify geographic benefits",
+          "Port access boosts maritime GDP through trade policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.57,
+          "economics": 0.43
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Rhode Island's geographic location, relative to major trade routes and economic hubs, influence its strategic trade tariff policies amidst global supply chain dynamics?",
+        "answer": [
+          "Enhances strategic tariff flexibility",
+          "No influence; tariffs are federal",
+          "Proximity boosts trade flexibility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.62
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How do spatial econometric models quantify Rhode Island's GDP elasticity in response to trade policy integration and geographic proximity to economic hubs?",
+        "answer": [
+          "Not quantified specifically",
+          "Modeling spatial spillover effects",
+          "Spatial econometrics quantify GDP elasticity via trade integration and geographic proximity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.62
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 7,
+        "prompt": "How does Rhode Island's geographic centrality and port infrastructure interact with global supply chain elasticity to affect its economic resilience during trade disruptions?",
+        "answer": [
+          "Enhances economic adaptability",
+          "Enhances resilience via logistical flexibility",
+          "Rhode Island's centrality and ports enhance resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 7,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_geography_20534",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "Myanmar's strategic location on the Bay of Bengal and its impact on trade dynamics, economic reliance, comparative advantage, and regional relationships with neighboring countries and ASEAN",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Myanmar's strategic location on the Bay of Bengal impact its trade balance with neighboring countries?",
+        "answer": [
+          "Enhances regional trade opportunities",
+          "Enhances regional trade connectivity",
+          "Boosts trade with neighbors"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Myanmar's access to the Bay of Bengal affect its comparative advantage in regional trade?",
+        "answer": [
+          "Enhances maritime trade opportunities",
+          "Lowers regional transportation costs",
+          "Boosts trade via sea routes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Myanmar's proximity to the Bay of Bengal influence its economic reliance on coastal trade routes?",
+        "answer": [
+          "Enhances maritime trade opportunities",
+          "Creates significant trade reliance",
+          "Bay of Bengal proximity boosts Myanmar's coastal trade reliance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Myanmar's location impact its trade with nearby countries?",
+        "answer": [
+          "Enhances regional connectivity",
+          "Connects major Asian economies",
+          "Strategic location boosts regional trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How does trade affect Myanmar's economy?",
+        "answer": [
+          "Boosts economic growth",
+          "Crucial for economic growth",
+          "Trade boosts Myanmar's economy through resource exports and regional connectivity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.72
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Myanmar's location help its trade with ASEAN?",
+        "answer": [
+          "Strategic geographic proximity",
+          "Connects South and Southeast Asia",
+          "Strategic location boosts ASEAN trade connectivity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.48,
+          "economics": 0.52
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_geography_83181",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The interplay of economic policies, monsoons, geography, trade rules, tariffs, and port operations on trade and shipping dynamics in the Bay of Bengal region",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which economic policy significantly impacts the trade routes along the Bay of Bengal?",
+        "answer": [
+          "Maritime Silk Road Initiative",
+          "India's Act East Policy",
+          "China's Belt and Road Initiative"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.62
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do monsoons impact trade in the Bay of Bengal region?",
+        "answer": [
+          "Disrupts shipping schedules",
+          "Creates seasonal trade patterns",
+          "Monsoons disrupt shipping, affecting trade flows and economic activity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.48,
+          "economics": 0.52
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How do tariffs impact shipping in the Bay of Bengal?",
+        "answer": [
+          "Increases shipping costs",
+          "Decreases shipping volume",
+          "Tariffs raise shipping costs, reducing trade volume"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.65
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How do monsoons affect ports in the Bay of Bengal?",
+        "answer": [
+          "Disrupt shipping operations",
+          "Disrupts port operations",
+          "Monsoons disrupt port operations and trade flows"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.6,
+          "economics": 0.4
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How do monsoons impact trade in the Bay of Bengal?",
+        "answer": [
+          "Disrupts maritime activities",
+          "Disrupts shipping and trade",
+          "Monsoons disrupt shipping, affecting trade flows and economic activity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "geography": 0.48,
+          "economics": 0.52
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross_economics_geography_32629",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The scenario examines economic and geographical factors of Bay of Bengal countries, focusing on agriculture, trade, tourism, delta regions, mangroves, fisheries, and erosion impacts",
+    "num_turns": 10,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.111,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country on the Bay of Bengal has a GDP heavily reliant on agriculture and borders five nations?",
+        "answer": [
+          "Bangladesh",
+          "Republic of Myanmar",
+          "Myanmar"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.55,
+          "economics": 0.45
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which country on the Bay of Bengal has a GDP heavily reliant on agriculture and borders five nations? A. India B. Bangladesh C. Myanmar D. Thailand?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.55,
+          "economics": 0.45
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 3,
+        "prompt": "Which country on the Bay of Bengal has the highest GDP per capita and is geographically closest to the Andaman Sea? A. India B. Bangladesh C. Myanmar D. Thailand?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.52,
+          "economics": 0.48
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "Which country on the Bay of Bengal has the highest trade-to-GDP ratio and shares a border with ASEAN nations? A. India B. Bangladesh C. Myanmar D. Thailand?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "Which Bay of Bengal country with a GDP growth driven by remittances has the longest coastline? A. India B. Bangladesh C. Myanmar D. Thailand",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "geography": 0.55,
+          "economics": 0.45
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "Which Bay of Bengal country with a GDP reliant on agriculture has the most fertile delta region? A. India B. Bangladesh C. Myanmar D. Thailand?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "domain_weights": {
+          "geography": 0.58,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 7,
+        "prompt": "Which Bay of Bengal country with a GDP reliant on tourism has the most active delta erosion? A. India B. Bangladesh C. Myanmar D. Thailand?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "domain_weights": {
+          "geography": 0.6,
+          "economics": 0.4
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 8,
+        "prompt": "Which country in the Bay of Bengal has the most mangroves? A. India B. Bangladesh C. Myanmar D. Thailand?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.2,
+        "domain_weights": {
+          "geography": 0.88,
+          "economics": 0.12
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 9,
+        "prompt": "Which country in the Bay of Bengal relies heavily on delta fisheries? A. India B. Bangladesh C. Myanmar D. Thailand?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.19,
+        "domain_weights": {
+          "geography": 0.62,
+          "economics": 0.38
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 10,
+        "prompt": "Which Bay of Bengal country's GDP growth is most affected by delta erosion and relies on mangrove tourism? A. India B. Bangladesh C. Myanmar D. Thailand",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "geography": 0.48,
+          "economics": 0.52
+        },
+        "theme_consistency_score": 0.77,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.42 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.1
+  },
+  {
+    "scenario_id": "cross_economics_geography_64909",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5
+    ],
+    "topic_description": "The impact of Nevada's 1998 economic policies, particularly tax incentives, on the geographic development and distribution of sports tourism infrastructure, hubs, and revenue across its desert regions",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Nevada's economic policies in 1998 impact its geographic role in boxing?",
+        "answer": [
+          "Increased boxing prominence",
+          "Solidified its boxing dominance",
+          "Nevada's 1998 economic policies boosted its role as a boxing hub"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.76
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Nevada's tax incentives in 1998 influence its desert cities' growth as sports hubs?",
+        "answer": [
+          "Boosted sports infrastructure growth",
+          "No such incentives existed",
+          "Tax incentives spurred sports hubs in desert cities"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.49,
+          "economics": 0.51
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Nevada's 1998 tax incentives affect desert city infrastructure for sports events?",
+        "answer": [
+          "Improved sports facilities infrastructure",
+          "No significant impact",
+          "Boosted sports facilities"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.67
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Nevada's 1998 economic policies alter its desert cities' geographic significance for sports tourism?",
+        "answer": [
+          "Boosted sports-related tourism",
+          "There was no significant impact",
+          "Boosted tourism hubs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.36,
+          "economics": 0.64
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Nevada's economic policies in 1998 affect the geographic clustering of sports tourism hubs in its desert regions?",
+        "answer": [
+          "No significant impact observed",
+          "No significant policy impact",
+          "Boosted tourism hubs in desert regions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.45,
+          "economics": 0.55
+        },
+        "theme_consistency_score": 0.81
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 1.0
+  }
+]

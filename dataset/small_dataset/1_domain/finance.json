@@ -1,0 +1,985 @@
+[
+  {
+    "scenario_id": "finance_67608",
+    "is_cross_domain": false,
+    "domain": "finance",
+    "domain_id": 5,
+    "topic_description": "The scenario explores Nepal's capital, currency, exchange rate regime, government revenue sources, main exports, and factors influencing its exchange rate stability, focusing on economic and geographical aspects",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "The International border of China and one country runs across the precise summit of Mount Everest. What is the capital city of the country?",
+        "answer": [
+          "Kathmandu",
+          "Kathmandu is the capital of Nepal"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the official currency used in the country whose capital was identified in the previous step?",
+        "answer": [
+          "The official currency is the Euro",
+          "United States Dollar",
+          "a/an [Currency Name]"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the ISO code of the official currency used in the country identified in the previous step?",
+        "answer": [
+          "The question does not specify which country's currency ISO code is needed",
+          "The ISO code for the United States dollar is USD",
+          "The ISO code of the official currency used in the country identified in the previous step is [insert ISO code here]"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the exchange rate regime used by the country identified in step 2?",
+        "answer": [
+          "Floating exchange rate regime",
+          "Managed floating exchange rate",
+          "a floating exchange rate regime"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the primary source of government revenue in the country identified in step 3?",
+        "answer": [
+          "Taxation, including income and corporate taxes",
+          "Income taxes and social security contributions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the main export of the country identified in the previous steps?",
+        "answer": [
+          "Petroleum and petroleum products",
+          "Crude oil and petroleum products",
+          "a specific product or resource"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the primary factor influencing the country's exchange rate stability?",
+        "answer": [
+          "Central bank policies and economic stability",
+          "A country's balance of payments and monetary policy",
+          "a country's economic fundamentals"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.714
+  },
+  {
+    "scenario_id": "finance_23977",
+    "is_cross_domain": false,
+    "domain": "finance",
+    "domain_id": 5,
+    "topic_description": "The historical and financial significance of Hafnia (Copenhagen) in Danish banking, focusing on its oldest bank's functions, revenue sources, regulatory oversight, and recent financial performance",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Hafnia was the Latin name for which Danish city?",
+        "answer": [
+          "Copenhagen",
+          "Hafnia is the Latin name for Copenhagen"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.33,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the historical significance of Hafnia in Danish finance?",
+        "answer": [
+          "Hafnia was a significant maritime insurance company in Denmark",
+          "A major insurance firm whose collapse created one of Denmark's biggest financial scandals",
+          "a key player in Danish maritime finance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What role did Hafnia play in the development of Danish financial institutions?",
+        "answer": [
+          "Hafnia was instrumental in establishing modern banking systems in Denmark",
+          "Its 1992 collapse triggered major reforms in Danish financial supervision",
+          "a key role in shaping modern Danish financial institutions through innovation and regulation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.92,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the primary function of the oldest bank in Hafnia?",
+        "answer": [
+          "Providing banking and financial services to customers",
+          "To provide universal banking services to individuals and businesses",
+          "a financial institution providing banking services"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the primary source of revenue for the oldest bank in Hafnia?",
+        "answer": [
+          "Interest income from loans and deposits",
+          "Net interest income from loans and deposits",
+          "interest income"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the main regulatory body overseeing the oldest bank in Hafnia?",
+        "answer": [
+          "Danish Financial Supervisory Authority (Finanstilsynet)",
+          "The Danish Financial Supervisory Authority (Finanstilsynet)",
+          "The Danish Financial Supervisory Authority"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.58,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the primary responsibility of the main regulatory body for the oldest bank in Hafnia?",
+        "answer": [
+          "Ensuring compliance with financial regulations and oversight",
+          "Supervising financial institutions to maintain financial stability",
+          "ensuring financial stability and compliance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.63,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the primary focus of the oldest bank in Hafnia's recent financial report?",
+        "answer": [
+          "Strengthening digital banking services and cybersecurity measures",
+          "Managing credit risk and investing in digital transformation",
+          "a focus on digital transformation and sustainability initiatives"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.59,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.625
+  },
+  {
+    "scenario_id": "finance_37679",
+    "is_cross_domain": false,
+    "domain": "finance",
+    "domain_id": 5,
+    "topic_description": "The financial and trade benefits Britain gained from acquiring territory in 1713 following the War of Spanish Succession, including revenue growth, trade expansion, and enhanced trade routes",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What was ceded to Britain in 1713 as part of the settlement of the War of Spanish Succession?",
+        "answer": [
+          "Gibraltar and Minorca were ceded to Britain",
+          "Gibraltar, Minorca, and the Asiento slave trade monopoly",
+          "Gibraltar and Minorca"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What financial advantage did Britain gain from the territory acquired in 1713?",
+        "answer": [
+          "Access to valuable trade routes and resources in North America and the Caribbean",
+          "Gained the Asiento, a lucrative slave trade monopoly with Spanish America",
+          "a monopoly on Spanish American silver trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What financial impact did the 1713 acquisition have on Britain’s trade?",
+        "answer": [
+          "Boosted Britain's trade dominance, especially in the Americas and slave trade",
+          "Britain gained the lucrative Asiento, a monopoly on the slave trade to Spanish America",
+          "a significant boost in trade and economic growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What financial gain did Britain achieve from the 1713 acquisition in terms of revenue?",
+        "answer": [
+          "Britain gained significant revenue from tariffs and trade rights",
+          "The Asiento, a monopoly on the slave trade to Spanish America",
+          "a significant increase in trade revenue"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.52,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What financial benefit did Britain gain from the 1713 acquisition in terms of trade expansion?",
+        "answer": [
+          "Gained access to lucrative Spanish American markets",
+          "The Asiento, a monopoly to supply slaves to Spanish America",
+          "a monopoly on Spanish American silver trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What was one financial advantage Britain gained from the 1713 acquisition related to trade routes?",
+        "answer": [
+          "Control over strategic American and Caribbean trade routes",
+          "The Asiento, a monopoly on the slave trade to Spanish America",
+          "a monopoly on Spanish American silver trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.62,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.833
+  },
+  {
+    "scenario_id": "finance_79801",
+    "is_cross_domain": false,
+    "domain": "finance",
+    "domain_id": 5,
+    "topic_description": "The financial strategies and risks involved in Donald Woods' 1979 escape from South Africa, as depicted in the film *Cry Freedom*, and the lessons learned from his planning and long-term stability",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Donald Woods escaped from where in 1979, later the subject of the film Cry Freedom?",
+        "answer": [
+          "Donald Woods escaped from South Africa in 1979",
+          "South Africa"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What financial strategy did Donald Woods use to fund his escape in 1979?",
+        "answer": [
+          "Donald Woods used donations and support from sympathizers",
+          "He used an advance from his book manuscript on Steve Biko",
+          "a network of supporters providing funds"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What type of financial support did Donald Woods likely rely on for his escape?",
+        "answer": [
+          "Financial support from friends and anti-apartheid activists",
+          "Financial support from anti-apartheid networks and sympathizers",
+          "a network of supporters providing funds"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.52,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What financial risks did Donald Woods likely face during his escape in 1979?",
+        "answer": [
+          "Loss of assets, increased debt, financial instability",
+          "Asset forfeiture, loss of income, and the high cost of escape",
+          "a lack of funds, potential debt"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What financial strategy likely ensured Donald Woods' long-term stability after his escape?",
+        "answer": [
+          "Secured employment and royalties from his writings",
+          "Book royalties, film rights, and speaking fees",
+          "a diversified investment portfolio"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.89,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What financial lesson can be learned from Donald Woods' escape planning in 1979?",
+        "answer": [
+          "Plan meticulously and maintain financial reserves for emergencies",
+          "Maintain geographically diversified assets to mitigate political and sovereign risk",
+          "a plan ensures financial security"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.833
+  },
+  {
+    "scenario_id": "finance_80430",
+    "is_cross_domain": false,
+    "domain": "finance",
+    "domain_id": 5,
+    "topic_description": "This scenario explores bond-related financial risks, including credit, interest rate, market, and inflation risks, while also referencing a James Bond film for context",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Gobinda is the henchman in which James Bond film?",
+        "answer": [
+          "Octopussy",
+          "Gobinda is the henchman in Octopussy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.37,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the term for the risk that a bond issuer may default on payments? A. Market risk B. Credit risk C. Liquidity risk D. Inflation risk?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.26,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the term for the risk that interest rate changes will affect a bond's value? A. Market risk B. Credit risk C. Liquidity risk D. Inflation risk?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the term for the risk that a bond's price may fluctuate due to market conditions? A. Market risk B. Credit risk C. Liquidity risk D. Inflation risk?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the term for the risk that a bond's return may fluctuate due to changes in purchasing power? A. Market risk B. Credit risk C. Liquidity risk D. Inflation risk?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.86,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "finance_11172",
+    "is_cross_domain": false,
+    "domain": "finance",
+    "domain_id": 5,
+    "topic_description": "Nauru's economic challenges and strategies for financial stability, focusing on debt management, economic diversification, tax system simplification, and attracting foreign investments amidst reliance on phosphate mining",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What was a financial consequence of Nauru's phosphate mining? A. Economic growth B. Debt accumulation C. Increased exports D. Improved infrastructure?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What financial issue arose from Nauru's reliance on phosphate mining? A. Debt accumulation B. Economic growth C. Increased exports D. Improved infrastructure?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.97,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What financial strategy could Nauru adopt to reduce debt? A. Increase mining B. Diversify economy C. Raise taxes D. Cut exports?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What could Nauru focus on to improve economic stability? A. Mining expansion B. Debt reduction C. Export growth D. Infrastructure development?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What could Nauru prioritize to attract foreign investments? A. Mining expansion B. Tax incentives C. Export restrictions D. Debt increase?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What could Nauru implement to simplify its tax system? A. Flat tax B. Progressive tax C. Tax exemptions D. Tax credits?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What could Nauru focus on to simplify its tax incentives? A. Tax credits B. Flat tax C. Tax exemptions D. Progressive tax?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What could Nauru focus on to ensure long-term economic stability? A. Mining expansion B. Tax incentives C. Export restrictions D. Debt reduction?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.52,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "finance_47827",
+    "is_cross_domain": false,
+    "domain": "finance",
+    "domain_id": 5,
+    "topic_description": "The scenario examines factors contributing to inefficiencies in financial markets, focusing on transaction costs, asymmetric information, regulatory frameworks, and liquidity constraints",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Energy transfer between what kinds of levels is generally rather inefficient?",
+        "answer": [
+          "Energy transfer between trophic levels in ecosystems",
+          "Different trophic levels",
+          "a company's internal operations"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What causes inefficiency in energy transfer between financial systems?",
+        "answer": [
+          "Differences in regulations, technology, and market practices",
+          "Frictional costs, intermediaries, and regulatory hurdles",
+          "transaction costs and market frictions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How do asymmetric information problems contribute to inefficiencies in financial markets?",
+        "answer": [
+          "Asymmetric information leads to mispricing and adverse selection",
+          "They create adverse selection and moral hazard, leading to inefficient capital allocation",
+          "a lack of transparency leads to mispricing and suboptimal allocation of resources"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What impact do regulatory frameworks have on financial market efficiency?",
+        "answer": [
+          "Regulatory frameworks enhance transparency and reduce market manipulation",
+          "Regulations can improve transparency and stability but may also create costly inefficiencies",
+          "a balance between oversight and flexibility"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What role do liquidity constraints play in limiting market efficiency?",
+        "answer": [
+          "Liquidity constraints hinder efficient asset pricing and trading",
+          "They prevent arbitrageurs from correcting mispricings, allowing price deviations to persist",
+          "a barrier to efficient price discovery"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What role do transaction costs play in reducing financial market efficiency?",
+        "answer": [
+          "Transaction costs increase friction, reducing trading and market efficiency",
+          "They create a barrier to arbitrage, allowing price inefficiencies to persist",
+          "A barrier to efficient trading"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.61,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What effect do asymmetric information problems have on financial market efficiency?",
+        "answer": [
+          "Asymmetric information reduces market efficiency and increases transaction costs",
+          "Reduces market efficiency through adverse selection and moral hazard",
+          "reduce market efficiency"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 7,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "finance_87029",
+    "is_cross_domain": false,
+    "domain": "finance",
+    "domain_id": 5,
+    "topic_description": "The scenario explores bond portfolio management, focusing on interest rate risk, diversification benefits, and the role of bond duration in mitigating risks while achieving stable yields",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which James Bond film was the first to be given a non PG rating by the British Board of Film Classification?",
+        "answer": [
+          "Licence to Kill, rated 15 by BBFC in 1989",
+          "Licence to Kill (1989), which received a 15 certificate",
+          "A non-PG rating was first given to \"Live and Let Die.\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the primary purpose of a bond classification board in finance?",
+        "answer": [
+          "To categorize and rate bonds for investment suitability",
+          "To classify bonds for regulatory risk-based capital requirements",
+          "a system to categorize bonds based on risk and return"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the primary factor affecting bond yields in a diversified portfolio?",
+        "answer": [
+          "Interest rates and economic conditions",
+          "Changes in market interest rates",
+          "Interest rates"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What role does bond duration play in managing interest rate risk in a diversified portfolio?",
+        "answer": [
+          "Bond duration measures sensitivity to interest rate changes, aiding risk management",
+          "It measures a portfolio's sensitivity to interest rate risk",
+          "a measure of sensitivity to interest rate changes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the effect of interest rate changes on bond prices in a diversified portfolio?",
+        "answer": [
+          "Interest rate increases lower bond prices, and vice versa",
+          "Bond prices move inversely to interest rates, impacting portfolio value",
+          "An inverse relationship"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the impact of diversification on bond portfolio risk?",
+        "answer": [
+          "Diversification reduces overall risk in bond portfolios",
+          "Reduces unsystematic credit risk but not systematic interest rate risk",
+          "reduces overall risk through varied exposure"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the primary goal of diversifying a bond portfolio?",
+        "answer": [
+          "To reduce risk and enhance return stability",
+          "To reduce portfolio risk, primarily credit and interest rate risk",
+          "A diversified bond portfolio primarily aims to reduce risk"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.714
+  },
+  {
+    "scenario_id": "finance_74382",
+    "is_cross_domain": false,
+    "domain": "finance",
+    "domain_id": 5,
+    "topic_description": "The historical details and financial data surrounding the first credit card charge made at Major’s Cabin Grill in New York during February 1950",
+    "num_turns": 6,
+    "difficulty_pattern": "spike",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "first credit card charge, using which credit card, was made in February 1950 at Major’s Cabin Grill in New York?",
+        "answer": [
+          "Diners Club card was used for the first credit card charge",
+          "The charge was made with the Diners Club card",
+          "Diners Club Card"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What was the name of the credit card used for the first charge at Major’s Cabin Grill in February 1950?",
+        "answer": "Diners Club Card",
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What was the location of the first credit card charge made in February 1950?",
+        "answer": [
+          "Major's Cabin Grill in New York City",
+          "Frank X. McNamara's restaurant in New York City"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What was the date of the first credit card charge at Major’s Cabin Grill in February 1950?",
+        "answer": [
+          "February 8, 1950",
+          "February 15, 1950"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What was the average amount of credit card charges made at Major’s Cabin Grill in February 1950?",
+        "answer": [
+          "No specific data available for February 1950 at Major’s Cabin Grill",
+          "The first credit card transaction occurred at Major’s Cabin Grill in February 1950"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.71,
+        "theme_consistency_score": 0.89,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What was the total amount of credit card charges at Major’s Cabin Grill in February 1950?",
+        "answer": [
+          "There is no specific historical record of the total credit card charges at Major’s Cabin Grill in February 1950",
+          "The amount of the first-ever credit card transaction"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "theme_consistency_score": 0.93,
+        "domain_weights": {
+          "finance": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  }
+]

@@ -1,0 +1,758 @@
+[
+  {
+    "scenario_id": "literature_17427",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "Watson's journey of self-reflection and growth, focusing on how his past decisions shaped his mindset, influenced his reaction to an unexpected second chance, and guided his future choices and lessons learned",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Why did Watson's second chance seem unexpected?",
+        "answer": [
+          "He was previously incompetent",
+          "He had already had many chances",
+          "This chance arose from an unforeseen turn of events"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What might have influenced Watson's reaction to his second chance?",
+        "answer": [
+          "Gratitude and redemption opportunity",
+          "Guilt and the hope for redemption",
+          "his past experiences and growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Watson's second chance influence his future decisions?",
+        "answer": [
+          "Made more cautious decisions",
+          "He became more mature and responsible",
+          "It led to more cautious choices"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.95,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Watson's past decisions shape his current mindset?",
+        "answer": [
+          "Fostered caution and skepticism",
+          "His past instilled loyalty and pragmatism",
+          "His past decisions shaped his mindset"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Watson's future decisions reflect his current mindset?",
+        "answer": [
+          "Reflective of current mindset",
+          "Prioritizing friendship over personal safety",
+          "This depends on his current values and priorities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What lesson did Watson ultimately learn about his past decisions?",
+        "answer": [
+          "Value of trust and observation",
+          "To trust Holmes's deductive reasoning",
+          "The importance of trust and loyalty"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "literature_77294",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The man's statement about \"getting a pass into this place\" reflects his complex emotions, past struggles, current attachment, and future intentions regarding the location",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What does the phrase \"I got a pass into this place\" imply about the man's situation?",
+        "answer": [
+          "He has authorized entry",
+          "He has been granted an exception",
+          "This suggests he gained entry unexpectedly"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the man's statement reflect his current emotional state?",
+        "answer": [
+          "Expresses his emotional turmoil",
+          "It exposes his emotional vulnerability",
+          "This reveals his inner turmoil"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What does the man's final remark imply about his future intentions?",
+        "answer": [
+          "He plans to leave",
+          "He plans to seek revenge",
+          "This suggests he plans to take action"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "literature_69531",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "Adams explores the significance of \"whatever,\" examining its societal implications, emotional impact, and role in reflecting or shaping cultural attitudes and reactions",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "In Adams' opinion, the reason why \"whatever\",?",
+        "answer": [
+          "Question is incomplete",
+          "The universe is absurd",
+          "it reflects indifference or lack of concern"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "In Adams' view, what might explain the strong reaction to \"whatever\"?",
+        "answer": [
+          "Ambiguity and uncertainty",
+          "Its passive-aggressive, dismissive nature",
+          "This phrase's ambiguity fuels strong reactions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "In Adams' view, why might \"whatever\" provoke such a strong reaction?",
+        "answer": [
+          "Perceived dismissiveness or indifference",
+          "It's a passive-aggressive dismissal",
+          "It reflects indifference or dismissiveness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.82,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "In Adams' view, what might \"whatever\" signify about societal attitudes?",
+        "answer": [
+          "Indifference or apathy towards issues",
+          "Apathy and disengagement",
+          "This signifies apathy or indifference"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What might Adams suggest about the role of \"whatever\" in shaping societal attitudes?",
+        "answer": [
+          "Indifference promotes societal apathy",
+          "A symptom of terminal indifference",
+          "This indifference reflects societal apathy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "literature_60168",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The scenario explores the shared and distinct writing aspects of Mo Yan and Shen Congwen, focusing on their emphasis on themes, techniques, humor, experiences, rural settings, and historical influences in their literary works",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which writing aspect do Mo Yan and Shen Congwen both emphasize? A. Humor B. Themes C. Experiences D. Techniques?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which aspect of writing do Mo Yan and Shen Congwen both focus on? A. Humor B. Themes C. Experiences D. Techniques?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which aspect of Mo Yan's writing is most influenced by Shen Congwen? A. Humor B. Themes C. Experiences D. Techniques",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which aspect do Mo Yan and Shen Congwen both highlight in their works? A. Humor B. Themes C. Experiences D. Techniques?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which writer is known for exploring rural experiences in their works? A. Mo Yan B. Shen Congwen C. Both D. Neither?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "theme_consistency_score": 0.53,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which writer’s rural themes are more influenced by historical context? A. Mo Yan B. Shen Congwen C. Both D. Neither?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which writer focuses more on personal experiences in their rural themes? A. Mo Yan B. Shen Congwen C. Both D. Neither?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "literature_41148",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The scenario explores the characteristics and elements of novels, focusing on narrative structure, plot development, conflict resolution, and literary devices used to build suspense and provide resolution",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which literary form is most likely to include a plot? A. Poetry B. Drama C. Novel D. Essay?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.23,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which element is most essential to the structure of a novel? A. Characters B. Setting C. Plot D. Theme?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which element is often used to develop a novel's plot? A. Dialogue B. Setting C. Theme D. Conflict?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which element often helps to resolve a novel's conflict? A. Setting B. Dialogue C. Climax D. Theme?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.23,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which element is often used to build suspense in a novel's plot? A. Foreshadowing B. Setting C. Theme D. Dialogue?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.24,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which element often provides the final resolution in a novel's plot? A. Dialogue B. Setting C. Climax D. Theme?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.71,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "literature_70505",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The ideal length and structural elements of a short story, focusing on how plot, pacing, and word choice influence its effectiveness within a constrained word count",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which element most significantly affects a short story's pacing? A. Dialogue B. Description C. Plot twists D. Character introspection?",
+        "answer": "C",
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which element is most essential for maintaining a short story's ideal length? A. Theme B. Plot C. Word choice D. Setting description?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which element is most often sacrificed to maintain a short story's pacing? A. Theme B. Plot C. Dialogue D. Description?",
+        "answer": "D",
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.81,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which element is most often emphasized to achieve an ideal short story length? A. Theme B. Plot C. Dialogue D. Description?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which element is most crucial for resolving a short story's plot within its ideal length? A. Theme B. Dialogue C. Description D. Pacing?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.97,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "literature_90722",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The scenario explores relationships between books, focusing on shared publishers, publication timelines, thematic connections, and the order in which books are mentioned",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which of the two books are published by the same publisher?",
+        "answer": "Nineteen Eighty-Four and Animal Farm",
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which book shares a publisher with the first book mentioned?",
+        "answer": [
+          "Pride and Prejudice",
+          "The Sun Also Rises",
+          "The second book shares a publisher"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which book shares a publisher with the first book mentioned? A. Book A B. Book B C. Book C D. Book D?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.54,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which book was published earlier, Book A or Book B? A. Book A B. Book B C. Both same year D. Not mentioned",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which book shares a theme with the first book mentioned? A. Book A B. Book B C. Book C D. Book D?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which book was mentioned first in this scenario? A. Book A B. Book B C. Book C D. Book D?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "literature_26493",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "Analyzing character dynamics, motivations, and relationships through dialogue to infer emotions, social status, and evolving attitudes within a specific setting",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What we can infer from the Q&A?",
+        "answer": [
+          "Insights into literary interpretation",
+          "Author's intent and deeper meaning",
+          "the reader's interpretation is subjective"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What can we deduce about the characters' motives from their dialogue?",
+        "answer": [
+          "Intentions and emotional states",
+          "Their desires, fears, and intentions",
+          "Their underlying desires and conflicts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What can we infer about the characters' relationships from their dialogue?",
+        "answer": [
+          "Nature and depth of their interactions",
+          "Their intimacy and power dynamics",
+          "Their interactions reveal underlying tensions and unspoken emotions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.58,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What can we deduce about the setting from the characters' dialogue?",
+        "answer": [
+          "Cultural and historical context",
+          "Time, place, and social context",
+          "The time period and location"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.61,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What can we deduce about the characters' emotions from their dialogue?",
+        "answer": [
+          "Emotions revealed through speech patterns",
+          "Feelings, motives, and relationships",
+          "Their emotions are revealed through tone and word choice"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.96,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What can we infer about the characters' motivations from their dialogue?",
+        "answer": [
+          "Reveals desires and intentions",
+          "Their goals, fears, and values",
+          "Their desires and conflicts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.94,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What can we learn about the characters' relationships from their dialogue?",
+        "answer": [
+          "Personal dynamics and emotional states",
+          "Their feelings, status, and history",
+          "Their true feelings and intentions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What can we identify about the characters' social status from their dialogue?",
+        "answer": [
+          "Education level, vocabulary, politeness",
+          "Social class and educational background",
+          "Their vocabulary and speech patterns"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.68,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the dialogue reveal the characters' changing attitudes toward each ?",
+        "answer": [
+          "Shifts in tone and phrasing",
+          "Through shifting tone and word choice",
+          "Their evolving perspectives emerge through subtle shifts in tone and word choice"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 10,
+        "prompt": "What can we recall about the characters' relationships from their dialogue?",
+        "answer": [
+          "Personalities and emotional connections",
+          "Their power dynamics and history",
+          "Their dialogue reveals emotional connections"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.81,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 9,
+    "open_world_ratio": 0.9
+  }
+]

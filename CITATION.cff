@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+title: "XDomainBench: Diagnosing Reasoning Collapse in High-Dimensional Scientific Knowledge Composition"
+message: "If you use this benchmark, please cite the following work."
+type: software
+authors:
+  - family-names: Gong
+    given-names: Zhiren
+  - family-names: Wu
+    given-names: Tiantong
+  - family-names: Zhang
+    given-names: Jiaming
+  - family-names: Zhang
+    given-names: Fuyao
+  - family-names: Wang
+    given-names: Che
+  - family-names: Hao
+    given-names: Yurong
+  - family-names: Hou
+    given-names: Yikun
+  - family-names: Foo
+    given-names: Ping
+  - family-names: Zhao
+    given-names: Yilei
+  - family-names: Huang
+    given-names: Fei
+  - family-names: Yuen
+    given-names: Chau
+  - family-names: Lim
+    given-names: Wei Yang Bryan
+year: 2026
+url: "https://openreview.net/forum?id=U8x5SYtT5b"
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: Gong
+      given-names: Zhiren
+    - family-names: Wu
+      given-names: Tiantong
+    - family-names: Zhang
+      given-names: Jiaming
+    - family-names: Zhang
+      given-names: Fuyao
+    - family-names: Wang
+      given-names: Che
+    - family-names: Hao
+      given-names: Yurong
+    - family-names: Hou
+      given-names: Yikun
+    - family-names: Foo
+      given-names: Ping
+    - family-names: Zhao
+      given-names: Yilei
+    - family-names: Huang
+      given-names: Fei
+    - family-names: Yuen
+      given-names: Chau
+    - family-names: Lim
+      given-names: Wei Yang Bryan
+  title: "XDomainBench: Diagnosing Reasoning Collapse in High-Dimensional Scientific Knowledge Composition"
+  booktitle: "Forty-third International Conference on Machine Learning"
+  year: 2026
+  url: "https://openreview.net/forum?id=U8x5SYtT5b"

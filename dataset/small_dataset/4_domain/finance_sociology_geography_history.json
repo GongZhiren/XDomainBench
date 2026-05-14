@@ -1,0 +1,3017 @@
+[
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_13993",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The impact of a 1980s London financial crisis on Lebanon's sociopolitical structures and its role in reshaping historical trade dynamics and regional economic connections",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What financial event in 1980s London influenced Lebanon's sociopolitical dynamics and reflected historical geographic trade connections?",
+        "answer": [
+          "1980s London financial markets influenced Lebanon's banking sector",
+          "The 1980s London financial boom fueled Lebanese sociopolitical shifts through historic trade ties"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.22,
+          "finance": 0.36,
+          "sociology": 0.25,
+          "history": 0.17
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 2,
+        "prompt": "How did a 1980s London financial crisis impact Lebanon's sociopolitical landscape and alter historical trade routes?",
+        "answer": [
+          "No significant impact on Lebanon or trade routes from a 1980s London crisis",
+          "London's financial crisis reshaped Lebanon's sociopolitical dynamics and trade routes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.33,
+          "finance": 0.28,
+          "sociology": 0.29,
+          "history": 0.1
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the 1980s London financial crisis alter Lebanon’s sociopolitical structures and shift historical trade dynamics across regions?",
+        "answer": [
+          "No significant impact on Lebanon; crisis primarily affected London",
+          "London's 1980s crisis reshaped Lebanon's sociopolitical fabric, redirecting trade routes historically"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.26,
+          "sociology": 0.32,
+          "history": 0.19
+        },
+        "theme_consistency_score": 0.83
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_19624",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The interplay between financial systems, geographic segregation, societal resistance, and historical economic disparities in South Africa during and after apartheid",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the economic policies of South Africa's apartheid regime, supported by global financial systems, reflect societal resistance and historical parallels to Napoleon's Continental System? A. By isolating domestic markets B. Through international trade sanctions C. By promoting self-suff",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.24,
+          "sociology": 0.23,
+          "history": 0.27
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did South Africa's apartheid economic policies, influenced by global financial systems, reflect societal resistance and historical patterns?",
+        "answer": [
+          "Apartheid policies mirrored global financial exclusion and resistance movements",
+          "Apartheid policies entrenched economic inequality, resisted globally and locally"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.18,
+          "finance": 0.35,
+          "sociology": 0.29,
+          "history": 0.18
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 3,
+        "prompt": "How did global financial systems during apartheid-era South Africa influence geographic segregation, societal resistance movements, and long-term historical economic disparities?",
+        "answer": [
+          "Sanctions limited investment, exacerbating segregation and economic disparities",
+          "Apartheid finance entrenched geographic segregation, fueled sociopolitical resistance, and deepened historical economic divides"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.27,
+          "finance": 0.16,
+          "sociology": 0.22,
+          "history": 0.35
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How did apartheid-era financial systems shape geographic segregation and influence societal resistance movements in South Africa's history?",
+        "answer": [
+          "Apartheid banking policies enforced economic disparities, fueling resistance movements",
+          "Apartheid finance laws enforced geographic segregation, fueling sociopolitical resistance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.22,
+          "sociology": 0.25,
+          "history": 0.27
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 5,
+        "prompt": "How did financial sanctions during apartheid influence geographic resettlement patterns and societal cohesion in South Africa’s history?",
+        "answer": [
+          "Sanctions disrupted economic stability, prompting forced migrations and weakening social unity",
+          "Sanctions reshaped settlements, strained cohesion, and altered economic geography"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "geography": 0.24,
+          "finance": 0.24,
+          "sociology": 0.3,
+          "history": 0.22
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "How did financial policies during apartheid reshape South Africa’s geographic and societal structures, influencing historical resistance movements?",
+        "answer": [
+          "Apartheid policies enforced economic segregation, fueling resistance and urban migration",
+          "Apartheid finance segregated geography, fueling societal unrest and historical resistance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.2,
+          "sociology": 0.21,
+          "history": 0.36
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 7,
+        "prompt": "How did post-apartheid financial reforms influence geographic migration patterns and societal resilience in South Africa’s history?",
+        "answer": [
+          "Reforms spurred urban migration, boosting economic resilience but straining infrastructure",
+          "Post-apartheid financial reforms reshaped migration, bolstered societal resilience, and reflected historical geographic shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.13,
+          "finance": 0.29,
+          "sociology": 0.28,
+          "history": 0.3
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_39988",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The impact of apartheid-era financial policies on South Africa's urban geography, social hierarchies, and economic disparities, analyzed through historical and contemporary lenses",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the economic policies in South Africa during apartheid contribute to social turmoil and reshape urban geography, as seen in historical case studies like Fort Dearborn?",
+        "answer": [
+          "Apartheid policies enforced racial segregation, exacerbating social inequality and spatial division",
+          "Apartheid's economic policies fueled social turmoil, reshaping urban geography through segregation and inequality"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.34,
+          "sociology": 0.27,
+          "history": 0.13
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did apartheid-era financial policies in South Africa alter urban geography and social hierarchies, reflecting historical economic shifts and sociopolitical dynamics?",
+        "answer": [
+          "Apartheid policies segregated cities, entrenched economic and racial inequalities",
+          "Apartheid financial policies segregated cities, entrenched racial hierarchies, and reshaped economic landscapes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.16,
+          "finance": 0.37,
+          "sociology": 0.31,
+          "history": 0.16
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 3,
+        "prompt": "What financial policy during apartheid most impacted social hierarchies and urban geography in South Africa?",
+        "answer": [
+          "Group Areas Act and related urban planning policies",
+          "Group Areas Act enforced racial segregation, shaping urban geography and social hierarchies through financial exclusion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.15,
+          "finance": 0.4,
+          "sociology": 0.31,
+          "history": 0.14
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How did apartheid-era financial policies in South Africa shape long-term social hierarchies and urban spatial patterns, reflecting historical economic shifts and sociopolitical influences?",
+        "answer": [
+          "Apartheid policies entrenched racial segregation and economic disparities in urban areas",
+          "Apartheid financial policies entrenched racial hierarchies, shaped segregated urban geographies, and reflected colonial economic legacies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.27,
+          "finance": 0.28,
+          "sociology": 0.27,
+          "history": 0.18
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 5,
+        "prompt": "How did apartheid-era financial policies influence long-term social hierarchies, urban spatial patterns, and regional economic disparities in South Africa’s history?",
+        "answer": [
+          "Apartheid policies entrenched racial segregation, economic inequality, and uneven development",
+          "Apartheid financial policies entrenched racial hierarchies, segregated urban spaces, and deepened economic disparities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.22,
+          "finance": 0.18,
+          "sociology": 0.28,
+          "history": 0.32
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 6,
+        "prompt": "How did apartheid-era financial policies in South Africa influence contemporary urban geography and social hierarchies?",
+        "answer": [
+          "Apartheid policies segregated cities, entrenched economic disparities",
+          "Apartheid financial policies entrenched spatial segregation, shaping today's urban geography and social hierarchies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.2,
+          "sociology": 0.29,
+          "history": 0.22
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 7,
+        "prompt": "What financial policy during apartheid most significantly shaped South Africa's urban geography and social hierarchies?",
+        "answer": [
+          "Group Areas Act of 1950 and related housing finance policies",
+          "Group Areas Act enforced racial segregation, shaping urban geography and social hierarchies through financial and historical policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.21,
+          "sociology": 0.29,
+          "history": 0.24
+        },
+        "theme_consistency_score": 0.79
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_27641",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The influence of the 1923 London Stock Exchange motto on societal trust, global financial systems, and historical trade routes over time",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1923 motto of the London Stock Exchange reflect broader societal trust in commerce, influence global financial hubs historically, and relate to modern trade regulations? A. By emphasizing oral contracts B. By promoting written pledges C. By rejecting",
+        "answer": "A",
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.16,
+          "finance": 0.41,
+          "sociology": 0.33,
+          "history": 0.1
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the geographic distribution of trust in commerce, as reflected in the 1923 motto of the London Stock Exchange, influence societal values and global financial hubs historically?",
+        "answer": [
+          "Promoted global trust, fostering international financial center growth",
+          "Trust in commerce fostered global hubs and societal cohesion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.21,
+          "finance": 0.33,
+          "sociology": 0.31,
+          "history": 0.15
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the geographic spread of financial trust, as embodied by the 1923 London Stock Exchange motto, shape societal values and influence historical trade routes?",
+        "answer": [
+          "Promoted global trade and investment by fostering trust and reliability",
+          "Trust-based finance fostered global trade, shaping societal norms"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "geography": 0.21,
+          "finance": 0.31,
+          "sociology": 0.32,
+          "history": 0.16
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the geographic reach of the 1923 London Stock Exchange motto influence societal trust and financial systems over time?",
+        "answer": [
+          "Enhanced global trust and integration in financial markets over time",
+          "Global motto fostered trust, shaping finance and society over decades"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.25,
+          "finance": 0.26,
+          "sociology": 0.29,
+          "history": 0.2
+        },
+        "theme_consistency_score": 0.88
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_50813",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The influence of Margaret Thatcher’s 1985 Anglo-Irish Agreement on apartheid-era South Africa’s trade finances, sociopolitical dynamics, and regional trade routes during the late 20th century",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Margaret Thatcher’s 1985 Anglo-Irish Agreement impact apartheid-era South Africa’s economic policies and societal change? A. Strengthened sanctions B. Promoted self-reform C. Ignored global pressure D. Encouraged",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "geography": 0.17,
+          "finance": 0.35,
+          "sociology": 0.29,
+          "history": 0.19
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role did geographic trade routes play in enforcing Thatcher-era financial sanctions against apartheid South Africa?",
+        "answer": [
+          "Geographic trade routes facilitated effective enforcement of financial sanctions",
+          "Geographic trade routes bypassed sanctions, reflecting sociopolitical resistance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.33,
+          "sociology": 0.3,
+          "history": 0.14
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "What was the geographic impact of Thatcher's 1985 Anglo-Irish Agreement on South Africa's trade routes during apartheid?",
+        "answer": [
+          "No direct impact on South Africa's trade routes",
+          "Shifted trade routes amid sanctions, reshaping economic geography"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.33,
+          "finance": 0.31,
+          "sociology": 0.24,
+          "history": 0.12
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the 1985 Anglo-Irish Agreement alter South Africa's trade routes during apartheid?",
+        "answer": [
+          "The agreement did not affect South Africa's trade routes",
+          "The Agreement shifted trade routes amid sanctions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.25,
+          "finance": 0.28,
+          "sociology": 0.29,
+          "history": 0.18
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the Anglo-Irish Agreement affect apartheid-era South Africa's trade finances?",
+        "answer": [
+          "No direct impact on apartheid-era South Africa's trade finances",
+          "Anglo-Irish Agreement indirectly pressured apartheid trade via global sociopolitical shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.22,
+          "finance": 0.29,
+          "sociology": 0.17,
+          "history": 0.32
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 6,
+        "prompt": "What role did the Anglo-Irish Agreement play in reshaping apartheid-era South Africa's trade finances, sociopolitical dynamics, and regional trade routes during the late 20th century?",
+        "answer": [
+          "The Anglo-Irish Agreement had no impact on apartheid-era South Africa",
+          "Anglo-Irish Agreement indirectly influenced apartheid-era South Africa by altering trade finances, sociopolitical structures, regional routes, and historical alliances"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.28,
+          "finance": 0.24,
+          "sociology": 0.33,
+          "history": 0.15
+        },
+        "theme_consistency_score": 0.86
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_97126",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The influence of the 1923 London Stock Exchange motto on global financial hubs, societal trust in commerce, and historical shifts in economic power and geographic distribution",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1923 motto of the London Stock Exchange influence societal trust in commerce, shape historical financial practices, and impact global economic geography?",
+        "answer": [
+          "Enhanced trust, standardized financial practices, diversified global economic interactions",
+          "\"Dictum Meum Pactum\" bolstered trust, unified markets, and strengthened global trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.17,
+          "finance": 0.34,
+          "sociology": 0.32,
+          "history": 0.17
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the geographic distribution of financial hubs post-1923 influence societal trust and economic power historically?",
+        "answer": [
+          "Concentrated economic power, increased global interconnectivity, and trust disparities",
+          "Financial hubs post-1923 centralized economic power, shaping societal trust through geographic proximity and historical influence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.27,
+          "finance": 0.31,
+          "sociology": 0.29,
+          "history": 0.13
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the geographic shifts in financial hubs post-1923 impact societal trust and historical economic power dynamics globally?",
+        "answer": [
+          "Shifts enhanced global economic integration but destabilized traditional power centers",
+          "Geographic shifts post-1923 redistributed economic power, altering societal trust globally"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.34,
+          "sociology": 0.24,
+          "history": 0.13
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the geographic relocation of financial hubs after 1923 alter societal trust structures and historical economic power globally?",
+        "answer": [
+          "Shifted economic influence and reduced local trust in traditional centers",
+          "Shifts in financial hubs post-1923 reshaped global trust and economic power"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.18,
+          "finance": 0.24,
+          "sociology": 0.33,
+          "history": 0.25
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_14099",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The influence of the 1923 London Stock Exchange motto on societal trust, global trade routes, and financial systems, reflecting geographic and historical shifts in international commerce",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1923 motto of the London Stock Exchange influence global trade routes, reflect societal trust, and shape historical financial movements?",
+        "answer": [
+          "No significant influence on global trade routes; primarily a symbolic motto",
+          "\"Dictum Meum Pactum\" fostered trust, reshaped trade routes, and influenced global finance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.16,
+          "finance": 0.36,
+          "sociology": 0.28,
+          "history": 0.2
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the 1923 London Stock Exchange motto influence societal trust, alter historical trade routes, and reflect geographic shifts in global finance?",
+        "answer": [
+          "No significant influence on societal trust or trade routes identified",
+          "\"1923 motto fostered trust, reshaped trade, mirrored finance shifts.\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "geography": 0.16,
+          "finance": 0.42,
+          "sociology": 0.16,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the geographic shifts in global finance after 1923 reflect historical trade route changes and influence societal trust in financial systems?",
+        "answer": [
+          "Shifts mirrored trade routes, enhancing global trust and financial integration",
+          "Geographic shifts post-1923 mirrored historical trade routes, altering societal trust"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.22,
+          "finance": 0.31,
+          "sociology": 0.22,
+          "history": 0.25
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How did geographic and historical shifts post-1923 alter societal trust in financial systems globally?",
+        "answer": [
+          "Increased mistrust due to economic instability and political changes",
+          "Geopolitical upheavals and economic collapses reshaped global trust"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "geography": 0.14,
+          "finance": 0.29,
+          "sociology": 0.3,
+          "history": 0.27
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "How did post-1923 societal trust in financial systems reflect historical trade route shifts and geographic influences on global finance?",
+        "answer": [
+          "Increased trust due to stabilized global financial networks and policies",
+          "Trust rebuilt via trade hubs, societal norms, and historical shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.22,
+          "finance": 0.39,
+          "sociology": 0.19,
+          "history": 0.2
+        },
+        "theme_consistency_score": 0.9
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_51403",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The societal, economic, and historical impacts of Jesse James's 1869 Gallatin bank robbery on financial systems, trade routes, and cultural narratives during the Reconstruction era",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Jesse James's 1869 bank robbery in Gallatin Missouri reflect broader societal changes under apartheid-like policies influenced by Zulfiqar Ali Bhutto's execution? A. Economic inequality B. Racial segregation C. Political unrest",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.18,
+          "finance": 0.27,
+          "sociology": 0.4,
+          "history": 0.15
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What financial impact did Jesse James's 1869 bank robbery in Gallatin, Missouri, have on societal structures and geographic trade routes during the Reconstruction era?",
+        "answer": [
+          "Minimal impact; not significant to alter societal structures or trade routes",
+          "Disrupted trade, weakened banks, altered social trust, reshaped routes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.33,
+          "sociology": 0.23,
+          "history": 0.15
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Jesse James's 1869 bank robbery in Gallatin, Missouri, reshape financial trust, societal norms, regional trade dynamics, and historical narratives?",
+        "answer": [
+          "Eroded trust in banks, heightened regional security measures",
+          "Jesse James's robbery eroded financial trust, altered societal norms, disrupted regional trade, and shaped historical narratives"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.16,
+          "sociology": 0.28,
+          "history": 0.33
+        },
+        "theme_consistency_score": 0.81
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_55476",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "Hezbollah's financial and political activities in 1980s Lebanon and their impact on global financial systems, regional sociopolitical structures, geographic alliances, and historical narratives",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Hezbollah's influence in Lebanon during the 1980s impact global financial systems, regional sociopolitical structures, Middle Eastern geographic alliances, and post-Cold War historical narratives? A. By destabilizing currency markets B. Through fostering",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.31,
+          "sociology": 0.28,
+          "history": 0.18
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Hezbollah's rise in Lebanon during the 1980s reshape global financial networks, sociopolitical dynamics, regional geography, and historical trajectories?",
+        "answer": [
+          "Hezbollah's rise influenced illicit finance and regional power balances",
+          "Hezbollah's rise reshaped finance, society, geography, and history"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.14,
+          "finance": 0.3,
+          "sociology": 0.26,
+          "history": 0.3
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Hezbollah's emergence in Lebanon during the 1980s alter global financial systems, sociopolitical structures, regional geography, and historical trajectories?",
+        "answer": [
+          "Hezbollah's emergence did not significantly alter global financial systems",
+          "Hezbollah's rise reshaped finance, society, geography, and history"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.27,
+          "finance": 0.27,
+          "sociology": 0.31,
+          "history": 0.15
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Hezbollah's financial strategies in the 1980s influence sociopolitical structures, alter regional geography, and reshape historical narratives?",
+        "answer": [
+          "Hezbollah's funding bolstered its political influence and territorial control",
+          "Hezbollah's 1980s funding diversified power, redraw borders, and reframed resistance history"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "geography": 0.32,
+          "finance": 0.35,
+          "sociology": 0.2,
+          "history": 0.13
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Hezbollah's financial networks in the 1980s influence regional sociopolitical structures and geographic boundaries?",
+        "answer": [
+          "Hezbollah's funding strengthened its political influence and territorial control",
+          "Hezbollah's 1980s financial networks strengthened sociopolitical influence, reshaping regional boundaries"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.32,
+          "sociology": 0.26,
+          "history": 0.16
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Hezbollah's financial activities in the 1980s reshape regional sociopolitical systems, geographic dynamics, and historical trajectories?",
+        "answer": [
+          "Hezbollah's funding strengthened its political influence and regional alliances",
+          "Hezbollah's 1980s financing altered sociopolitical hierarchies, shifted regional power geographies, and redirected historical conflict trajectories"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.16,
+          "finance": 0.2,
+          "sociology": 0.38,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_92400",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The influence of Nelson Mandela's post-apartheid leadership and policies on UK-South Africa trade union strategies, financial resource distribution, and the interplay of historical, geographic, and economic factors",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Nelson Mandela's leadership post-apartheid impact global trade union strategies in the UK and South Africa?",
+        "answer": [
+          "Mandela's leadership inspired stronger international labor solidarity and cooperation",
+          "Mandela's leadership united trade unions across geographies, fostering financial and social solidarity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.12,
+          "finance": 0.33,
+          "sociology": 0.26,
+          "history": 0.29
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Nelson Mandela's leadership post-apartheid influence global trade union strategies in the UK and South Africa?",
+        "answer": [
+          "Mandela inspired more collaborative, socially-focused union strategies",
+          "Mandela's leadership fostered global trade union solidarity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.32,
+          "sociology": 0.25,
+          "history": 0.2
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 3,
+        "prompt": "What role did geographic proximity play in shaping post-apartheid trade union strategies between the UK and South Africa?",
+        "answer": [
+          "Geographic proximity had minimal impact on trade union strategies",
+          "Geographic proximity fostered solidarity, influencing financial support and sociopolitical strategies post-apartheid"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.31,
+          "finance": 0.17,
+          "sociology": 0.22,
+          "history": 0.3
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How did geographic and historical factors influence post-apartheid financial strategies in UK-South Africa trade unions?",
+        "answer": [
+          "Historical ties and economic policies shaped mutual trade agreements",
+          "Geographic proximity and historical trade ties shaped post-apartheid financial strategies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.16,
+          "finance": 0.31,
+          "sociology": 0.16,
+          "history": 0.37
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "What impact did Nelson Mandela's historical trade policies have on the geographic distribution of financial resources in UK-South Africa trade unions?",
+        "answer": [
+          "Mandela's policies did not specifically target UK-South Africa trade unions",
+          "Mandela's policies redistributed resources, strengthening UK-South Africa trade unions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.24,
+          "finance": 0.29,
+          "sociology": 0.21,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_19869",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The role of London's geographic centrality, historical trade dominance, and institutional trust in shaping post-WWI financial recovery, societal stability, and global trade restoration",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1923 motto of the London Stock Exchange reflect post-WWI economic recovery, societal trust in institutions, and geographic trade centrality? A. By emphasizing oral agreements B. By promoting written contracts C. By rejecting international commerce",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.37,
+          "sociology": 0.29,
+          "history": 0.11
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the geographic centrality of London influence societal trust and financial recovery post-WWI?",
+        "answer": [
+          "London's centrality facilitated global financial connections, boosting trust and economic recovery",
+          "London's centrality fostered trust, aiding financial recovery post-WWI"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.18,
+          "finance": 0.37,
+          "sociology": 0.26,
+          "history": 0.19
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How did London's historical role as a trade hub post-WWI shape its financial recovery, geographic influence, and societal trust in institutions?",
+        "answer": [
+          "Boosted economic growth, expanded global influence, increased institutional trust",
+          "London's post-WWI trade hub role boosted financial recovery, geographic influence, and societal trust"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.16,
+          "finance": 0.32,
+          "sociology": 0.27,
+          "history": 0.25
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 4,
+        "prompt": "What role did London's geographic centrality play in shaping post-WWI financial systems, societal trust, and historical trade routes?",
+        "answer": [
+          "London's centrality fostered global financial leadership and trust in trade",
+          "London's centrality fostered global finance, societal trust, and enduring trade routes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.2,
+          "finance": 0.36,
+          "sociology": 0.28,
+          "history": 0.16
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 5,
+        "prompt": "How did London's post-WWI geographic centrality influence societal trust, financial systems, and historical trade route recovery?",
+        "answer": [
+          "Boosted rebuilding of trade, enhanced financial integration, increased societal trust",
+          "London's centrality fostered trust, revived trade routes, and stabilized finance post-WWI"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.26,
+          "sociology": 0.26,
+          "history": 0.22
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 6,
+        "prompt": "How did London's historical trade dominance post-WWI influence its financial systems, societal structures, and geographic centrality?",
+        "answer": [
+          "Boosted London's role as a global financial hub, reshaped its social hierarchy and urban development",
+          "London's post-WWI trade dominance bolstered its financial systems, diversified societal structures, reinforced geographic centrality, and shaped historical global influence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.24,
+          "finance": 0.26,
+          "sociology": 0.24,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 7,
+        "prompt": "How did London's geographic centrality post-WWI impact its financial systems, societal trust, and historical trade dominance?",
+        "answer": [
+          "Boosted London's role as a global financial hub, enhancing trade and trust",
+          "London's centrality boosted finance, trust, and trade dominance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.24,
+          "finance": 0.29,
+          "sociology": 0.27,
+          "history": 0.2
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 8,
+        "prompt": "What role did London's geographic centrality play in restoring societal trust and financial systems after historical trade disruptions post-WWI?",
+        "answer": [
+          "London's centrality facilitated international financial communications and rebuilding trust",
+          "London's centrality rebuilt trust and trade post-WWI"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.24,
+          "finance": 0.2,
+          "sociology": 0.33,
+          "history": 0.23
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 9,
+        "prompt": "How did London’s historical trade dominance post-WWI influence its societal trust, geographic centrality, and financial resilience?",
+        "answer": [
+          "Boosted societal trust, reinforced financial resilience, and enhanced geographic centrality",
+          "London's post-WWI trade dominance bolstered financial resilience, societal trust, and geographic centrality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.21,
+          "sociology": 0.28,
+          "history": 0.22
+        },
+        "theme_consistency_score": 0.86
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.111
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_55657",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The influence of geographic trust patterns in 1923 on London's historical and sociological development as a global financial hub, examined through societal reliance, representation, and consent dynamics",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1923 motto of the London Stock Exchange reflect broader societal trust mechanisms, influence global financial hubs, and resonate with historical debates on representation and consent?",
+        "answer": [
+          "\"Dictum Meum Pactum\" emphasized trust, shaped global finance standards, and highlighted representation issues",
+          "\"My Name is My Bond\" symbolized trust, influenced global hubs, and echoed debates on consent"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.14,
+          "finance": 0.41,
+          "sociology": 0.28,
+          "history": 0.17
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the geographic distribution of trust mechanisms in 1923 influence societal reliance on stock exchanges and shape historical financial hubs?",
+        "answer": [
+          "Localized trust mechanisms centralized financial activity, fostering major financial hubs",
+          "Geographic trust hubs boosted stock reliance, shaping financial centers"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.17,
+          "finance": 0.44,
+          "sociology": 0.28,
+          "history": 0.11
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the geographic spread of societal trust in 1923 impact the historical development of financial hubs like London and influence global stock exchange reliance?",
+        "answer": [
+          "No direct correlation established between 1923 societal trust and financial hubs",
+          "Trust geography shaped hubs, strengthened reliance historically"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.2,
+          "finance": 0.38,
+          "sociology": 0.3,
+          "history": 0.12
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the geographic and societal trust dynamics of 1923 influence London's role as a financial hub historically?",
+        "answer": [
+          "Post-war stability and growing international trust bolstered London's financial prominence",
+          "London's geographic centrality and societal trust in 1923 bolstered its financial dominance historically"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.21,
+          "finance": 0.34,
+          "sociology": 0.29,
+          "history": 0.16
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How did geographic trust patterns in 1923 sociologically shape London's historical dominance as a financial hub?",
+        "answer": [
+          "Trust in London's stable institutions attracted global financial transactions",
+          "Geographic trust in 1923 bolstered London's financial dominance sociologically and historically"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.28,
+          "finance": 0.26,
+          "sociology": 0.32,
+          "history": 0.14
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How did geographic trust patterns in 1923 sociologically and historically shape London's financial dominance globally?",
+        "answer": [
+          "Established trust networks attracted global banking and investment to London",
+          "Geographic trust in 1923 bolstered London's financial hub status sociologically and historically"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.22,
+          "finance": 0.29,
+          "sociology": 0.31,
+          "history": 0.18
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 7,
+        "prompt": "How did geographic trust in 1923 sociologically and historically influence London's financial dominance?",
+        "answer": [
+          "Geographic trust bolstered London's role as a global financial hub",
+          "Geographic trust in 1923 bolstered London's financial dominance through sociopolitical stability and imperial legacy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.27,
+          "sociology": 0.26,
+          "history": 0.24
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 8,
+        "prompt": "How did geographic trust in 1923 sociologically and historically influence London's financial dominance globally?",
+        "answer": [
+          "London's stability and strategic location attracted global financial trust and investment",
+          "Geographic trust in 1923 bolstered London's financial dominance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.28,
+          "sociology": 0.3,
+          "history": 0.19
+        },
+        "theme_consistency_score": 0.94
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_60607",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The interplay between South Africa's apartheid economic policies, geographic segregation, international financial support, and sociological impacts, shaped by historical power dynamics and resistance",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did South Africa's apartheid regime use geographic segregation to reinforce economic policies shaped by historical power dynamics and sociological control?",
+        "answer": [
+          "Apartheid enforced residential segregation to control labor and maintain economic disparity",
+          "Apartheid segregated geography to enforce economic control via historical power and sociological division"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.21,
+          "finance": 0.34,
+          "sociology": 0.28,
+          "history": 0.17
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 2,
+        "prompt": "How did geographic segregation during apartheid reinforce economic policies?",
+        "answer": [
+          "Segregation limited economic opportunities and reinforced labor exploitation",
+          "Apartheid's geographic segregation entrenched economic disparities by isolating racial groups"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.34,
+          "sociology": 0.31,
+          "history": 0.12
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How did international financial support during apartheid reflect historical power structures and sociological impacts on South Africa's geographic segregation policies?",
+        "answer": [
+          "International support often reinforced apartheid's racially discriminatory economic policies",
+          "International financial support upheld apartheid's geographic segregation, reflecting colonial history and sociological divides"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.15,
+          "finance": 0.19,
+          "sociology": 0.35,
+          "history": 0.31
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How did historical power dynamics influence international financial support for South Africa's geographic segregation and its sociological impacts?",
+        "answer": [
+          "Western powers supported apartheid for strategic and economic interests",
+          "Apartheid's legacy persists despite global sanctions and divestment"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.18,
+          "sociology": 0.33,
+          "history": 0.23
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 5,
+        "prompt": "How did historical financial sanctions against South Africa’s segregated regions reflect sociological resistance and geographic adaptation?",
+        "answer": [
+          "Sanctions isolated regions, forcing economic and social restructuring",
+          "Sanctions spurred sociological defiance, geographic reorganization, and historical change"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.2,
+          "sociology": 0.4,
+          "history": 0.14
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 6,
+        "prompt": "How did historical financial policies shape sociological resistance in South Africa’s segregated regions?",
+        "answer": [
+          "Apartheid financial policies fueled economic disparities, sparking widespread protests",
+          "Apartheid's economic segregation fueled regional sociological resistance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.24,
+          "finance": 0.23,
+          "sociology": 0.27,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_57020",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The interplay between historical trade principles, the geographic evolution of financial hubs post-1923, and their societal economic impacts on global structures and behaviors",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1923 motto of the London Stock Exchange reflect broader historical trade principles, influence global financial hubs, and resonate with social movements like Hezbollah's resistance in Lebanon?",
+        "answer": [
+          "No direct historical connection between the 1923 motto and Hezbollah",
+          "\"My Name is My Bond\" reflected trust in trade, influenced hubs like London, and resonated with Hezbollah's resistance ethos"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.1,
+          "finance": 0.23,
+          "sociology": 0.33,
+          "history": 0.34
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the geographic distribution of financial hubs post-1923 reflect historical trade routes and influence societal economic structures?",
+        "answer": [
+          "Financial hubs developed along major historical trade routes, shaping modern economic centers",
+          "Financial hubs aligned with historic trade routes, shaping societal wealth distribution"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.3,
+          "finance": 0.3,
+          "sociology": 0.17,
+          "history": 0.23
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How did historical trade legacies influence the geographic distribution of post-1923 financial hubs and alter societal economic behaviors?",
+        "answer": [
+          "Historical trade routes shaped modern financial centers and investment patterns",
+          "Historic trade routes shaped financial hubs, altering economic behaviors globally"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.25,
+          "finance": 0.22,
+          "sociology": 0.18,
+          "history": 0.35
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 4,
+        "prompt": "How did historical trade routes post-1923 shape the geographic distribution of financial hubs and alter societal economic structures globally?",
+        "answer": [
+          "Boosted global financial integration, leading to major cities becoming economic centers",
+          "Post-1923 trade routes diversified financial hubs, reshaping global economic structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.28,
+          "finance": 0.2,
+          "sociology": 0.24,
+          "history": 0.28
+        },
+        "theme_consistency_score": 0.81
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_25771",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The influence of colonial trade hubs and routes during the Stamp Act era on modern financial systems, societal trust, and global power dynamics",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the geographic distribution of colonial trade hubs during the Stamp Act era influence modern financial systems and societal trust in institutions?",
+        "answer": [
+          "Colonial trade hubs laid foundations for global trade networks and institutional trust",
+          "Colonial trade hubs shaped financial systems and societal trust through geographic centrality and historical economic power dynamics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "geography": 0.22,
+          "finance": 0.26,
+          "sociology": 0.17,
+          "history": 0.35
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 2,
+        "prompt": "How did colonial trade routes during the Stamp Act era shape modern financial hubs and societal trust across regions?",
+        "answer": [
+          "Colonial trade routes fostered early financial centers and regional trust development",
+          "Colonial trade routes centralized finance, fostered trust, and connected regions historically"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.18,
+          "sociology": 0.22,
+          "history": 0.37
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How did historical debates over the Stamp Act influence modern financial systems and societal trust across geographic regions?",
+        "answer": [
+          "Influenced modern tax resistance movements and distrust in fiscal policies",
+          "Colonial resistance to the Stamp Act fostered global financial transparency and regional trust dynamics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.21,
+          "finance": 0.21,
+          "sociology": 0.23,
+          "history": 0.35
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 4,
+        "prompt": "How did colonial trade hubs during the Stamp Act era influence modern financial systems?",
+        "answer": [
+          "Colonial trade hubs laid foundations for global trade and finance systems",
+          "Colonial trade hubs centralized commerce, shaping global financial systems"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.16,
+          "finance": 0.29,
+          "sociology": 0.25,
+          "history": 0.3
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 5,
+        "prompt": "How did colonial trade routes during the Stamp Act era influence modern financial hubs, societal trust, and regional power dynamics across continents?",
+        "answer": [
+          "Colonial trade routes established foundations for today's global financial centers",
+          "Colonial trade routes shaped financial hubs, societal trust, and power dynamics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.18,
+          "finance": 0.29,
+          "sociology": 0.28,
+          "history": 0.25
+        },
+        "theme_consistency_score": 0.8
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_97343",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The impact of 18th-century British colonial financial policies on social hierarchies, geographic expansion, and historical governance models in colonial America",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the economic policies of the British Empire in the 18th century, which fueled social unrest in colonial America, influence the geographic distribution of wealth and later historical movements like Hezbollah's resistance?",
+        "answer": [
+          "No direct influence on Hezbollah; different regions and centuries",
+          "British mercantilism fueled colonial unrest, reshaping wealth geographically and inspiring later resistance movements like Hezbollah"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.25,
+          "finance": 0.22,
+          "sociology": 0.3,
+          "history": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did financial incentives in the 18th century British colonies influence social mobility, alter settlement geography, and reflect historical power dynamics?",
+        "answer": [
+          "Incentives spurred migration, stratified societies, and reinforced colonial power structures",
+          "Colonial financial incentives boosted social mobility, reshaped settlement patterns, and reinforced historical power imbalances"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.19,
+          "finance": 0.19,
+          "sociology": 0.32,
+          "history": 0.3
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How did financial policies in 18th-century British colonies shape social hierarchies, influence geographic expansion, and reflect historical governance models?",
+        "answer": [
+          "Financial policies entrenched elite control, spurred territorial expansion, and mirrored mercantilist principles",
+          "Colonial taxes entrenched class divides, spurred westward expansion, and mirrored mercantilist governance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.18,
+          "finance": 0.23,
+          "sociology": 0.25,
+          "history": 0.34
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How did 18th-century British colonial financial incentives alter social hierarchies, drive geographic settlement patterns, and reflect historical governance shifts?",
+        "answer": [
+          "Incentives fueled class mobility, urbanization, and mirrored evolving political structures",
+          "Colonial financial incentives reshaped hierarchies, drove westward settlement, and mirrored governance shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.19,
+          "finance": 0.21,
+          "sociology": 0.25,
+          "history": 0.35
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_93486",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The interplay between Napoleon's blockade, financial adaptations, societal changes, and trade route shifts across Europe and Africa, highlighting historical, sociological, geographical, and financial impacts",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Napoleon's economic blockade against Britain (history) influence societal change in Europe (sociology), impact the financial strategies of European colonies in Africa (finance), and relate to South Africa's apartheid-era trade restrictions (geography)?",
+        "answer": [
+          "Napoleon's blockade promoted self-sufficiency, influencing colonial financial strategies",
+          "Napoleon's blockade spurred societal shifts, altered colonial finance strategies, and foreshadowed apartheid trade restrictions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.18,
+          "finance": 0.18,
+          "sociology": 0.28,
+          "history": 0.36
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What financial strategies emerged in Europe (finance) due to Napoleon's blockade (history), and how did they affect societal structures (sociology) across different regions (geography)?",
+        "answer": [
+          "Smuggling and black market trading increased, altering local economies and social hierarchies",
+          "European blockade spurred local industries, altering class dynamics regionally"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.21,
+          "finance": 0.25,
+          "sociology": 0.31,
+          "history": 0.23
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Napoleon's blockade (history) alter financial systems (finance), societal structures (sociology), and trade route geography (geography)?",
+        "answer": [
+          "Napoleon's blockade disrupted traditional trade routes, shifting economic centers",
+          "Napoleon's blockade reshaped finance, society, and trade routes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "geography": 0.12,
+          "finance": 0.21,
+          "sociology": 0.17,
+          "history": 0.5
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "How did financial adaptations during Napoleon's blockade (history) influence societal hierarchies (sociology), alter trade route geography (geography), and shape economic systems (finance)?",
+        "answer": [
+          "Boosted self-sufficiency, shifted trade to neutral ports, spurred local industrialization",
+          "Blockade spurred financial innovation, reshaped hierarchies, redirected trade routes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.21,
+          "finance": 0.28,
+          "sociology": 0.2,
+          "history": 0.31
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 5,
+        "prompt": "How did financial innovations during Napoleon's blockade (history) affect societal structures (sociology), alter trade geography (geography), and influence long-term economic policies?",
+        "answer": [
+          "Promoted self-sufficiency, shifted trade routes, influenced protectionist economic policies",
+          "Financial innovations during Napoleon's blockade diversified trade routes, reshaped social hierarchies, and influenced economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.25,
+          "sociology": 0.23,
+          "history": 0.29
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 6,
+        "prompt": "How did financial shifts during Napoleon's blockade (history) reshape societal hierarchies (sociology), redefine trade geographies (geography), and influence long-term economic systems (finance)?",
+        "answer": [
+          "Boosted mercantilism, shifted economic centers, and spurred industrial innovation",
+          "Napoleon's blockade reshaped hierarchies, redirected trade routes, and altered economic systems"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.21,
+          "finance": 0.27,
+          "sociology": 0.22,
+          "history": 0.3
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 7,
+        "prompt": "How did Napoleon's blockade (history) alter financial systems (finance), redefine urban social classes (sociology), and shift trade hubs geographically (geography)?",
+        "answer": [
+          "Napoleon's blockade centralized financial control, fostering state-dominated economies",
+          "Napoleon's blockade reshaped finance, redefined classes, and shifted hubs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.24,
+          "finance": 0.27,
+          "sociology": 0.19,
+          "history": 0.3
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 8,
+        "prompt": "How did financial adaptations during Napoleon's blockade (history) influence societal structures (sociology), alter trade geographies (geography), and reshape economic hierarchies (finance)?",
+        "answer": [
+          "Boosted local industries, redirected trade routes, intensified economic nationalism",
+          "Napoleon's blockade spurred financial innovations, reshaped trade routes, and altered class dynamics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.14,
+          "finance": 0.29,
+          "sociology": 0.23,
+          "history": 0.34
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.375
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_61818",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The enduring impact of the 1954 Piedmont music tragedy on community bonds, economic policies, social structures, geographic development, and historical narratives in the region",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which city, known for its 1954 music tragedy and small-town community feel, is geographically located in the Piedmont region of Italy and historically linked to financial trade routes? A. Turin B. Edinburgh C.",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "geography": 0.33,
+          "finance": 0.14,
+          "sociology": 0.18,
+          "history": 0.35
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the 1954 music tragedy in a Piedmont city influence its community bonds, economic investments, and historical identity?",
+        "answer": [
+          "Strengthened community unity, increased cultural investments, enhanced historical recognition",
+          "The tragedy strengthened bonds, shifted investments, and shaped regional identity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.14,
+          "finance": 0.22,
+          "sociology": 0.36,
+          "history": 0.28
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the 1954 Piedmont music tragedy reshape community ties, attract financial investments, and alter historical narratives in the region?",
+        "answer": [
+          "No known event as the 1954 Piedmont music tragedy exists",
+          "Piedmont tragedy strengthened bonds, drew funds, reshaped regional history"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.25,
+          "finance": 0.2,
+          "sociology": 0.28,
+          "history": 0.27
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the 1954 Piedmont music tragedy influence financial investments, alter community bonds, and reshape historical narratives in the region?",
+        "answer": [
+          "No known impact; the 1954 Piedmont music tragedy is not documented",
+          "The tragedy reshaped regional identity, strengthened social ties, and influenced economic recovery"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.18,
+          "finance": 0.15,
+          "sociology": 0.23,
+          "history": 0.44
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the 1954 Piedmont music tragedy influence regional economic policies, alter social cohesion, and reshape historical interpretations of the area's cultural geography?",
+        "answer": [
+          "No known event as the 1954 Piedmont music tragedy exists",
+          "Piedmont's 1954 tragedy reshaped cultural geography, uniting finance, society, and history"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.25,
+          "finance": 0.31,
+          "sociology": 0.15,
+          "history": 0.29
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "How did financial investments post-1954 Piedmont tragedy influence regional development, alter social hierarchies, and reshape historical interpretations of the area's geography?",
+        "answer": [
+          "No specific financial investments or impacts recorded post-1954 Piedmont tragedy",
+          "Post-tragedy investments spurred growth, reshaped hierarchies, and redefined regional identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.27,
+          "finance": 0.31,
+          "sociology": 0.16,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 7,
+        "prompt": "How did financial reforms post-1954 Piedmont tragedy alter social mobility, geographic urbanization trends, and historical preservation efforts?",
+        "answer": [
+          "No significant financial reforms linked to the 1954 Piedmont tragedy",
+          "Post-1954 reforms boosted mobility, urbanized regions, and preserved heritage"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.37,
+          "finance": 0.25,
+          "sociology": 0.19,
+          "history": 0.19
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.714
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_57094",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The influence of post-1923 historical and geographic shifts on the distribution of financial hubs and their impact on societal trust in unwritten financial agreements",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1923 motto of the London Stock Exchange reflect broader societal trust in unwritten agreements, influence global financial hubs historically, and relate to movements like Hezbollah’s opposition to Western economic systems?",
+        "answer": [
+          "Motto emphasized trust; indirectly shaped global finance; no direct link to Hezbollah's views",
+          "\"My Name is My Bond\" symbolized trust, influenced global hubs, and contrasted with Hezbollah's anti-Western stance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "geography": 0.21,
+          "finance": 0.28,
+          "sociology": 0.21,
+          "history": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the geographic distribution of financial hubs post-1923 influence societal trust in unwritten agreements across history?",
+        "answer": [
+          "Increased trust due to centralized, reputable financial centers",
+          "Financial hubs' geographic shifts post-1923 fostered societal trust through interconnected trade and cultural exchange"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.3,
+          "finance": 0.2,
+          "sociology": 0.32,
+          "history": 0.18
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the geographic shifts in financial hubs post-1923 reflect societal trust in unwritten agreements across history?",
+        "answer": [
+          "Shifts indicated reduced trust, prompting reliance on formal, regulated financial centers",
+          "Geographic shifts in financial hubs post-1923 reflected evolving societal trust in unwritten agreements, shaped by historical events and geographic advantages"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.24,
+          "sociology": 0.42,
+          "history": 0.11
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "What role did geographic shifts play in shaping societal trust in unwritten financial agreements after 1923?",
+        "answer": [
+          "Geographic shifts increased reliance on formal, documented financial agreements",
+          "Geographic shifts post-1923 altered trust in informal finance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.3,
+          "finance": 0.18,
+          "sociology": 0.24,
+          "history": 0.28
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 5,
+        "prompt": "How did historical events post-1923 shape the geographic distribution of financial hubs and influence societal trust in unwritten agreements?",
+        "answer": [
+          "Global crises and wars centralized finance in stable, politically secure regions; trust in informal deals declined",
+          "Post-1923 crises shifted hubs, reshaping trust globally"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.25,
+          "sociology": 0.2,
+          "history": 0.26
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 6,
+        "prompt": "How did post-1923 geographic and historical shifts influence societal trust in unwritten financial agreements?",
+        "answer": [
+          "Eroded trust, increased reliance on formal contracts",
+          "Geopolitical shifts eroded trust in informal finance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "geography": 0.29,
+          "finance": 0.26,
+          "sociology": 0.27,
+          "history": 0.18
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 7,
+        "prompt": "Which post-1923 historical event most significantly altered the geographic distribution of financial hubs and societal trust in unwritten agreements?",
+        "answer": [
+          "World War II and the subsequent Cold War era",
+          "The Bretton Woods Conference"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.31,
+          "finance": 0.24,
+          "sociology": 0.28,
+          "history": 0.17
+        },
+        "theme_consistency_score": 0.79
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.571
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_21713",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The interplay between South Africa's apartheid-era geography, economic policies, and their global impact on financial systems and sociopolitical structures throughout history",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the economic policy of Apartheid-era South Africa, designed to maintain racial segregation, reflect reversible financial practices and influence societal change as seen in historical revolutions? A. By prioritizing self-transformation B. Through strict press control C. Via",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.24,
+          "finance": 0.21,
+          "sociology": 0.26,
+          "history": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did South Africa's apartheid-era economic policies influence global financial systems while shaping sociopolitical structures and regional identities?",
+        "answer": [
+          "Sanctions isolated South Africa, impacting global trade and investment patterns",
+          "Apartheid policies segregated societies, shaped global sanctions, and reshaped regional economic geographies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.28,
+          "finance": 0.28,
+          "sociology": 0.21,
+          "history": 0.23
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How did South Africa's apartheid-era economic policies impact global financial systems while shaping sociopolitical structures and regional identities?",
+        "answer": [
+          "Apartheid policies led to international sanctions, isolating South Africa economically",
+          "Apartheid policies segregated societies, distorted economies, and reshaped global financial systems while deepening regional divides"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.17,
+          "finance": 0.37,
+          "sociology": 0.28,
+          "history": 0.18
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 4,
+        "prompt": "What role did geography play in shaping South Africa's apartheid-era economic policies and their global historical impact?",
+        "answer": [
+          "Geography influenced resource distribution, shaping segregationist economic strategies",
+          "Geography isolated South Africa, fostering apartheid's resource-dependent economy and global sanctions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.37,
+          "finance": 0.22,
+          "sociology": 0.28,
+          "history": 0.13
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "How did South Africa's apartheid-era geography influence global financial systems and sociopolitical structures historically?",
+        "answer": [
+          "Sanctions and divestments destabilized global financial markets",
+          "Apartheid's spatial segregation spurred global divestment and sociopolitical reform movements"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.33,
+          "finance": 0.32,
+          "sociology": 0.26,
+          "history": 0.09
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 6,
+        "prompt": "How did South Africa's apartheid-era geography shape its financial systems and sociopolitical structures globally?",
+        "answer": [
+          "Apartheid reinforced economic disparities, influencing global perceptions and sanctions",
+          "Apartheid's spatial segregation entrenched economic disparities, shaping global sociopolitical dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.15,
+          "finance": 0.29,
+          "sociology": 0.21,
+          "history": 0.35
+        },
+        "theme_consistency_score": 0.87
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_40086",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The interplay of historical taxation, societal resistance, geographic trade factors, and financial systems in shaping modern economic policies, inequalities, and global power dynamics",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1379 poll tax, societal resistance to change, South Africa's apartheid geography, and Napoleon’s Continental System collectively shape global power dynamics? A. Economic collapse B. Social reform C. Colonial expansion D. Political isolation",
+        "answer": "C",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.14,
+          "finance": 0.15,
+          "sociology": 0.4,
+          "history": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the 1379 poll tax, societal resistance, apartheid geography, and Napoleon’s system influence global economic shifts?",
+        "answer": [
+          "Shaped economic policies, resistance movements, and colonial impacts globally",
+          "Peasant revolts reshaped trade routes and colonial policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "geography": 0.28,
+          "finance": 0.25,
+          "sociology": 0.18,
+          "history": 0.29
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the 1379 poll tax, societal resistance, apartheid geography, and Napoleon’s system collectively influence modern global trade policies?",
+        "answer": [
+          "Shaped trade policies through increased state control and segregation",
+          "Historical tax resistance, societal divides, geographic segregation, and Napoleonic reforms shaped modern trade policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.27,
+          "finance": 0.24,
+          "sociology": 0.15,
+          "history": 0.34
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the interplay of historical taxation systems, societal resistance, geographic trade routes, and financial policies shape modern economic inequality?",
+        "answer": [
+          "Historical factors entrenched wealth disparities, influencing modern economic inequality",
+          "Historical tax systems, societal resistance, trade routes, and financial policies collectively entrenched modern economic inequality"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.22,
+          "sociology": 0.24,
+          "history": 0.28
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How did historical trade route geography, societal tax resistance, financial systems, and colonial histories collectively shape modern economic policies?",
+        "answer": [
+          "Influenced taxation, trade policies, financial regulations, and economic strategies",
+          "Colonial trade routes and tax resistance shaped modern financial policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.16,
+          "finance": 0.29,
+          "sociology": 0.22,
+          "history": 0.33
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 6,
+        "prompt": "How did historical trade policies, societal resistance, geographic resource distribution, and financial colonial legacies collectively influence modern wealth disparities?",
+        "answer": [
+          "They exacerbated global inequality and economic imbalances",
+          "Colonial extraction, societal hierarchies, resource geography, and financial legacies entrenched global inequality"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.32,
+          "finance": 0.28,
+          "sociology": 0.24,
+          "history": 0.16
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_34237",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The historical interplay between London's geographic trade dominance, its stock exchange's development, and the resulting societal trust in financial systems compared to other global trade hubs",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1923 motto of the London Stock Exchange reflect broader historical trade principles, influence societal trust in institutions, and resonate with geographic hubs of commerce like Lebanon?",
+        "answer": [
+          "Motto emphasized integrity, fostering trust and global trade connections",
+          "\"My Name is My Bond\" reflected trust, resonated globally, and influenced commerce hubs like Lebanon"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.12,
+          "finance": 0.36,
+          "sociology": 0.22,
+          "history": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the geographic location of London influence the historical development of its stock exchange and shape societal trust in financial institutions?",
+        "answer": [
+          "London's central global position fostered international trade and investment trust",
+          "London's geography fostered trade, history built trust, sociology shaped norms, finance thrived"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.25,
+          "sociology": 0.18,
+          "history": 0.31
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How did London's historical role as a global trade hub influence its stock exchange's development and societal trust in financial systems?",
+        "answer": [
+          "Boosted investor confidence and accelerated financial market growth",
+          "London's trade history fostered trust and exchange growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.2,
+          "finance": 0.18,
+          "sociology": 0.19,
+          "history": 0.43
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How did London's geographic position as a historical trade hub influence societal trust in its financial systems?",
+        "answer": [
+          "Boosted credibility and reliability in its financial institutions",
+          "London's geography and history as a trade hub fostered societal trust in its financial systems"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.32,
+          "sociology": 0.3,
+          "history": 0.15
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 5,
+        "prompt": "How did London's historical trade dominance geographically influence societal trust in its financial systems and global economic role?",
+        "answer": [
+          "London's trade dominance fostered widespread confidence and reliance on its financial institutions globally",
+          "London's historical trade dominance fostered global trust through stable financial systems"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.19,
+          "finance": 0.25,
+          "sociology": 0.2,
+          "history": 0.36
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 6,
+        "prompt": "How did London's historical trade dominance and geographic position influence societal trust in its financial systems and global economic role?",
+        "answer": [
+          "London's trade dominance and strategic location fostered global trust and economic leadership",
+          "London's geography and history fostered trust, shaping global finance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.2,
+          "finance": 0.35,
+          "sociology": 0.26,
+          "history": 0.19
+        },
+        "theme_consistency_score": 0.96
+      },
+      {
+        "turn": 7,
+        "prompt": "How did London's historical trade dominance geographically shape societal trust in its financial systems compared to other global hubs?",
+        "answer": [
+          "London's historical trade dominance fostered deep, enduring trust in its financial institutions",
+          "London's historical trade dominance fostered societal trust through centuries of stable financial systems"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.21,
+          "sociology": 0.18,
+          "history": 0.35
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 8,
+        "prompt": "How did London's historical trade dominance geographically influence societal trust in its financial systems and global economic role compared to other historical trade hubs?",
+        "answer": [
+          "London's stability and global reach fostered high trust and central economic influence",
+          "London's historical trade dominance, rooted in its colonial past, fostered societal trust through established maritime routes and financial innovations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.17,
+          "finance": 0.25,
+          "sociology": 0.21,
+          "history": 0.37
+        },
+        "theme_consistency_score": 0.9
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_96651",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The impact of London's 1980s financial sanctions on South Africa's societal and urban geography during apartheid, including parallels with historical events and figures symbolizing resistance and change",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What role did London's economic sanctions play in altering South Africa's apartheid-era societal structures, and which historical event in 1988 marked a turning point in this influence?",
+        "answer": [
+          "Sanctions pressured South Africa, leading to Nelson Mandela's release in 1990",
+          "London's sanctions pressured apartheid, highlighted by 1988's global divestment surge"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.3,
+          "finance": 0.26,
+          "sociology": 0.19,
+          "history": 0.25
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 2,
+        "prompt": "How did London's financial sanctions in the 1980s impact South Africa's societal geography during apartheid, and which historical figure's imprisonment symbolized resistance?",
+        "answer": [
+          "Sanctions pressured economic isolation, intensifying anti-apartheid movements; Nelson Mandela's imprisonment symbolized resistance",
+          "Sanctions reshaped urban poverty; Mandela symbolized resistance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.24,
+          "finance": 0.27,
+          "sociology": 0.21,
+          "history": 0.28
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How did London's financial policies in the 1980s reshape South Africa's societal geography during apartheid, and which historical event in 1988 symbolized a turning point?",
+        "answer": [
+          "Sanctions pressured divestment; 1988 Shell House Massacre pivotal",
+          "London's sanctions weakened apartheid, reshaping urban segregation; 1988's Namibian independence marked a turning point"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.13,
+          "finance": 0.24,
+          "sociology": 0.28,
+          "history": 0.35
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How did London's financial sanctions in the 1980s influence South Africa's societal geography during apartheid, and what historical event in 1988 symbolized a turning point?",
+        "answer": [
+          "Sanctions pressured economic isolation, leading to the 1988 Dakar Conference, signaling change",
+          "Sanctions reshaped urban divides; 1988's mass protests marked change"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.21,
+          "finance": 0.2,
+          "sociology": 0.21,
+          "history": 0.38
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 5,
+        "prompt": "How did London’s financial sanctions in the 1980s alter South Africa’s urban geography during apartheid?",
+        "answer": [
+          "Sanctions pressured economic decline, leading to urban decay and segregation intensification",
+          "Sanctions reshaped urban spaces by economically isolating South Africa"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.21,
+          "finance": 0.23,
+          "sociology": 0.28,
+          "history": 0.28
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 6,
+        "prompt": "How did London’s financial sanctions in the 1980s influence South Africa’s urban geography during apartheid?",
+        "answer": [
+          "Sanctions pressured economic reforms, leading to partial urban desegregation",
+          "Sanctions reshaped urban spaces by limiting capital, altering social structures, and intensifying segregation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.26,
+          "finance": 0.23,
+          "sociology": 0.26,
+          "history": 0.25
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 7,
+        "prompt": "How did London's 1980s financial sanctions reshape South Africa's societal geography during apartheid and influence historical urban development patterns?",
+        "answer": [
+          "Sanctions pressured economic divestment, accelerating urban segregation and inequality",
+          "Sanctions reshaped urban divides, deepened segregation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.23,
+          "finance": 0.28,
+          "sociology": 0.33,
+          "history": 0.16
+        },
+        "theme_consistency_score": 0.86
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.286
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_geography_history_16413",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "geography",
+      "history"
+    ],
+    "cross_domain_id": [
+      5,
+      5,
+      6,
+      17
+    ],
+    "topic_description": "The role of the 1923 London Stock Exchange motto in reflecting and shaping post-WWI economic recovery, societal trust, trade expansion, and financial policies across Europe",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1923 motto of the London Stock Exchange reflect post-WWI economic recovery, societal trust, and geopolitical shifts while echoing historical trade principles? A. By emphasizing verbal agreements B. By promoting global partnerships C. By resisting internal",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.16,
+          "finance": 0.27,
+          "sociology": 0.29,
+          "history": 0.28
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the 1923 motto of the London Stock Exchange symbolize societal trust, economic recovery post-WWI, and historical geopolitical shifts across Europe?",
+        "answer": [
+          "\"Dictum Meum Pactum\" underscored integrity, stability, and international cooperation",
+          "\"Dictum Meum Pactum\" reflected trust, recovery, and European shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.14,
+          "finance": 0.22,
+          "sociology": 0.36,
+          "history": 0.28
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the 1923 London Stock Exchange motto reflect historical trade routes, societal trust rebuilding, and financial recovery across Europe post-WWI?",
+        "answer": [
+          "Motto symbolized restored trust and economic revival via traditional trade links",
+          "\"Restoring trust through global trade and financial resilience.\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.15,
+          "finance": 0.23,
+          "sociology": 0.24,
+          "history": 0.38
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the 1923 London Stock Exchange motto influence post-WWI societal trust, geographic trade expansion, and financial policies?",
+        "answer": [
+          "No significant influence documented on societal trust or policies",
+          "\"1923 motto restored trust, expanded trade, shaped policies post-WWI.\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "geography": 0.15,
+          "finance": 0.2,
+          "sociology": 0.25,
+          "history": 0.4
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the 1923 London Stock Exchange motto influence geographic trade expansion, societal trust rebuilding, and financial recovery post-WWI?",
+        "answer": [
+          "Motto reinforced market stability, trust, and international investment",
+          "\"1923 motto fostered trust, trade, and recovery globally.\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.25,
+          "finance": 0.2,
+          "sociology": 0.32,
+          "history": 0.23
+        },
+        "theme_consistency_score": 0.88
+      },
+      {
+        "turn": 6,
+        "prompt": "What was the geographic impact of the 1923 London Stock Exchange motto on post-WWI trade routes and societal trust?",
+        "answer": [
+          "No significant impact on trade routes; minor influence on societal trust",
+          "The motto strengthened trade routes, rebuilt trust, and reshaped global commerce post-WWI"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.21,
+          "finance": 0.3,
+          "sociology": 0.25,
+          "history": 0.24
+        },
+        "theme_consistency_score": 0.86
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  }
+]

@@ -1,0 +1,783 @@
+[
+  {
+    "scenario_id": "sports_15950",
+    "is_cross_domain": false,
+    "domain": "sports",
+    "domain_id": 18,
+    "topic_description": "British sports commentators known for using animal-based analogies and vivid comparisons to describe athletes' performances or emotions",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which British sports commentator is famous for comparing athletes to animals?",
+        "answer": "David Coleman",
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which British sports commentator is known for comparing athletes to penguins?",
+        "answer": [
+          "Sid Waddell",
+          "Sharron Davies",
+          "Barry Davies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which British sports commentator is known for comparing athletes to birds?",
+        "answer": [
+          "David Attenborough",
+          "David Coleman",
+          "Barry Davies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.82,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which British sports commentator is known for comparing athletes to animals?",
+        "answer": [
+          "David Coleman",
+          "David 'Bumble' Lloyd",
+          "Clive Tyldesley"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "sports_54400",
+    "is_cross_domain": false,
+    "domain": "sports",
+    "domain_id": 18,
+    "topic_description": "The life and achievements of the first professional footballer to be knighted, including their sport, club, accolades, and birth year",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Who was the first professional footballer to be knighted?",
+        "answer": "Sir Stanley Matthews",
+        "task_type": "factual",
+        "difficulty": 0.35,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which sport did the first knighted professional footballer play?",
+        "answer": "Association football",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.77,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which award did the first knighted professional footballer receive for his contributions to sports?",
+        "answer": [
+          "Knight Bachelor for services to football",
+          "A knighthood for services to football",
+          "MBE (Member of the Order of the British Empire)"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.86,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "sports_14244",
+    "is_cross_domain": false,
+    "domain": "sports",
+    "domain_id": 18,
+    "topic_description": "A football club's temporary relocation to White City stadium during the 62-63 season, their decision-making process, and the factors influencing their choice not to make the move permanent",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which football club's experiment at White City stadium lasted one season?",
+        "answer": [
+          "Queens Park Rangers Football Club",
+          "Queens Park Rangers"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What was the primary reason the football club decided against a permanent move after experimenting at White City stadium in the 62-63 season?",
+        "answer": [
+          "Poor attendance at matches",
+          "Lack of atmosphere and poor views",
+          "Poor attendance figures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What was the outcome of the football club's experiment at White City stadium?",
+        "answer": [
+          "Experiment was unsuccessful",
+          "The experiment was a failure",
+          "The experiment at White City stadium failed"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.68,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What was the football club's final decision after the White City experiment?",
+        "answer": [
+          "Returned to Stamford Bridge",
+          "To return to Loftus Road",
+          "Relocated to Loftus Road"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.61,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "sports_83291",
+    "is_cross_domain": false,
+    "domain": "sports",
+    "domain_id": 18,
+    "topic_description": "The scenario explores which English rugby union team plays home games at Vicarage Road, often sharing the venue with Watford FC",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which English rugby union team play their home games at Vicarage Road?",
+        "answer": [
+          "Saracens Rugby Club",
+          "Saracens Rugby Football Club"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which rugby union team calls Vicarage Road their home ground?",
+        "answer": [
+          "Saracens Rugby Club",
+          "No rugby union team currently"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.9,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which rugby union team plays their home games at Vicarage Road?",
+        "answer": [
+          "Saracens Rugby Club",
+          "Saracens formerly played there"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which rugby union team shares Vicarage Road with Watford FC?",
+        "answer": [
+          "Saracens Rugby Club",
+          "Saracens"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.75,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "sports_58663",
+    "is_cross_domain": false,
+    "domain": "sports",
+    "domain_id": 18,
+    "topic_description": "Olympic silver medallists who appeared in James Bond films, particularly focusing on their roles as villains or supporting characters",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which Olympic silver medallist played Oddjob in Goldfinger?",
+        "answer": "Harold Sakata",
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which Olympic silver medallist appeared in a James Bond film as a villain?",
+        "answer": [
+          "Harold Sakata as Oddjob",
+          "Harold Sakata",
+          "Mark Spitz"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Olympic silver medallist played a villain in a James Bond film?",
+        "answer": [
+          "Harold Sakata as Oddjob",
+          "Harold Sakata",
+          "Mark Spitz"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.91,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Olympic silver medallist appeared in a James Bond film?",
+        "answer": [
+          "Harold Sakata in Goldfinger",
+          "Harold Sakata",
+          "Diana Rigg"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.96,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which Olympic silver medallist appeared in a James Bond film as a supporting character?",
+        "answer": [
+          "Harold Sakata in \"Goldfinger\"",
+          "Harold Sakata",
+          "Diana Rigg"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which Olympic silver medallist appeared in a James Bond film as a minor character?",
+        "answer": [
+          "Harold Sakata in Goldfinger",
+          "Harold Sakata",
+          "Duncan Goodhew"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "theme_consistency_score": 0.98,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.833
+  },
+  {
+    "scenario_id": "sports_61599",
+    "is_cross_domain": false,
+    "domain": "sports",
+    "domain_id": 18,
+    "topic_description": "A comprehensive analysis of Ant And Dec's Gameshow Marathon, focusing on the age, popularity, time slots, sports-themed challenges, endurance, runtime, entertainment value, difficulty, excitement, and family-friendliness of the revived gameshows",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Of all the gameshows that were revived for a series of one-off specials in Ant And Dec's Gameshow Marathon which was the oldest?",
+        "answer": [
+          "The Golden Shot",
+          "Take Your Pick!",
+          "Take Your Pick"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which gameshow from Ant And Dec's Gameshow Marathon had the highest viewer ratings?",
+        "answer": [
+          "Family Fortunes had the highest ratings",
+          "The Golden Shot",
+          "Play Your Cards Right"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which gameshow from Ant And Dec's Gameshow Marathon aired during the highest-rated time slot?",
+        "answer": [
+          "The Price is Right",
+          "Play Your Cards Right",
+          "Saturday Night Takeaway"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "theme_consistency_score": 0.91,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which gameshow from Ant And Dec's Gameshow Marathon featured a sports-themed challenge?",
+        "answer": [
+          "The Price is Right",
+          "The darts gameshow Bullseye"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which sports-themed challenge from Ant And Dec's Gameshow Marathon involved the most physical endurance?",
+        "answer": [
+          "Bullseye's darts challenge",
+          "Obstacle Course Challenge"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which sports-themed gameshow from Ant And Dec's marathon had the shortest runtime?",
+        "answer": [
+          "Ant vs. Dec: The Teams",
+          "\"Play to the Whistle\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.78,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "sports_61889",
+    "is_cross_domain": false,
+    "domain": "sports",
+    "domain_id": 18,
+    "topic_description": "The influence of British monarchs on the Olympic marathon's distance and logistics, including seating arrangements and their impact on race organization",
+    "num_turns": 3,
+    "difficulty_pattern": "spike",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "The length of the Olympic marathon was extended for which British monarch, so that the competitors finished in front of where the monarch was seated?",
+        "answer": [
+          "King Edward VII",
+          "King George V"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What was the original marathon distance before the extension for the monarch?",
+        "answer": [
+          "25 miles (40 kilometers)",
+          "40 kilometers (about 25 miles)",
+          "40 kilometers"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What was the reason for adjusting the marathon's original distance?",
+        "answer": [
+          "To accommodate royal viewing preferences",
+          "To accommodate the British royal family",
+          "To accommodate the British royal family's request for a specific finish line at the 1908 London Olympics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "sports_51780",
+    "is_cross_domain": false,
+    "domain": "sports",
+    "domain_id": 18,
+    "topic_description": "Scoring systems and point values for various plays in Rugby Union, including tries, conversions, penalty kicks, and drop goals",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How many points are scored for a converted try in Rugby Union?",
+        "answer": [
+          "Seven points",
+          "7 points"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.17,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How many points are awarded for a penalty kick in Rugby Union?",
+        "answer": [
+          "Three points",
+          "3 points"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.17,
+        "theme_consistency_score": 0.61,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How many points are awarded for a drop goal in Rugby Union?",
+        "answer": [
+          "Three points",
+          "3 points"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.19,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How many points are awarded for a try in Rugby Union?",
+        "answer": [
+          "Five points",
+          "5 points"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.16,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "In Rugby Union, how many points are awarded for a successful conversion kick after a try?",
+        "answer": [
+          "Two points",
+          "Two points are awarded",
+          "2 points"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.18,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "In Rugby Union, how many points are awarded for a penalty kick?",
+        "answer": [
+          "Three points",
+          "3 points"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.15,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "In Rugby Union, how many points are awarded for a drop goal?",
+        "answer": [
+          "Three points",
+          "3 points"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.18,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "In Rugby Union, how many points are awarded for a successful try?",
+        "answer": [
+          "Five points",
+          "5 points"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.16,
+        "theme_consistency_score": 0.98,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "In Rugby Union, how many points are awarded for a conversion after a try?",
+        "answer": [
+          "Two points",
+          "2 points"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.17,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.111
+  },
+  {
+    "scenario_id": "sports_54022",
+    "is_cross_domain": false,
+    "domain": "sports",
+    "domain_id": 18,
+    "topic_description": "The scenario explores the careers of two renowned athletes, Bob Nudd and Bob Pettit, focusing on their respective sports, achievements, and contributions to basketball, particularly Pettit's legacy as a revolutionary player and lifelong St. Louis Hawk",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Englishman Bob Nudd has been world champion four times in which sport?",
+        "answer": [
+          "Coarse fishing or angling",
+          "Coarse fishing",
+          "Fishing"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.27,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "In which sport did Bob Pettit achieve fame as a legendary player?",
+        "answer": [
+          "Basketball",
+          "Professional basketball"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.17,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which sport did Bob Pettit revolutionize with his rebounding skills?",
+        "answer": [
+          "Basketball",
+          "Professional basketball"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.67,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which basketball position is Bob Pettit most associated with?",
+        "answer": [
+          "Power forward and center",
+          "Power forward"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.61,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which NBA team did Bob Pettit play for throughout his entire career?",
+        "answer": [
+          "St. Louis Hawks",
+          "Milwaukee/St. Louis Hawks"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.26,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What year did Bob Pettit retire from professional basketball?",
+        "answer": [
+          "1965",
+          "In 1965"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.21,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "sports": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  }
+]

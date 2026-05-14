@@ -1,0 +1,3136 @@
+[
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_20484",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay between quantum mechanical effects, electron behavior in sp2-hybridized systems, and enzyme dynamics in biological redox reactions and ATP synthesis efficiency",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the hybridization of carbon atoms in aromatic molecules like benzene relate to the energy levels of electrons and their role in cellular respiration? A. sp3 hybridization drives electron transport B. sp2 hybridization enables delocalized electron resonance C. sp hybridization directly phosphorylates ADP D. Hybridization is irrelevant to electron transfer?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.43,
+          "physics": 0.24,
+          "biology": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the resonance energy of benzene's sp2-hybridized carbons influence electron transfer rates in biological redox reactions and what role do quantum tunneling effects play? A. Resonance stabilizes intermediates, enhancing tunneling B. Resonance destabilizes intermediates, reducing tunneling C. Hybridization prevents tunneling entirely D. Tunneling overrides resonance effects?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.32,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interplay between benzene's resonance energy, electron tunneling probabilities, and enzyme-catalyzed redox reactions affect metabolic efficiency? A. Resonance enhances tunneling, boosting efficiency B. Resonance inhibits tunneling, reducing efficiency C. Tunneling dominates regardless of resonance D. Enzymes negate both resonance and tunneling effects?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.26,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the quantum mechanical behavior of electrons in sp2-hybridized systems like benzene influence reaction kinetics and thermodynamic stability in enzyme-catalyzed phosphorylation? A. Quantum effects enhance stability and speed B. Quantum effects destabilize intermediates C. Hybridization overrides quantum effects D. Enzymes suppress all quantum contributions?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.35,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between quantum tunneling, enzyme kinetics, and molecular orbital symmetry in sp2-hybridized systems affect ATP synthesis efficiency? A. Tunneling enhances orbital overlap, boosting ATP yield B. Enzyme kinetics dominate, negating tunneling effects C. Symmetry mismatches reduce efficiency D. Hybridization overrides all factors?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.42,
+          "physics": 0.32,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between enzyme conformational dynamics, electron orbital overlap in sp2-hybridized systems, and quantum mechanical tunneling probabilities influence the thermodynamic efficiency of ATP hydrolysis? A. Enzyme dynamics enhance orbital overlap, improving efficiency B. Tunneling dominates, overriding enzyme effects C. Orbital mismatch limits efficiency despite enzyme optimization D. Quantum effects are negligible compared to enzyme kinetics?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.42,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 7,
+        "prompt": "What role does hydrogen bonding in enzyme active sites play in stabilizing transition states during ATP hydrolysis, considering quantum tunneling effects and molecular orbital interactions?",
+        "answer": "Hydrogen bonds stabilize transition states, enhancing quantum tunneling and orbital interactions",
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.32,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the interplay between enzyme flexibility, electron density redistribution in sp2-hybridized systems, and quantum decoherence impact the rate of ATP synthesis under varying thermal conditions? A. Enzyme rigidity limits electron redistribution B. Decoherence disrupts orbital interactions C. Thermal fluctuations enhance all factors equally D. Electron density overrides thermal effects?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.3,
+          "biology": 0.33
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the interplay between enzyme-induced proton gradients, redox potential shifts in electron carriers, and quantum tunneling probabilities influence ATP synthesis efficiency under non-equilibrium thermal conditions? A. Proton gradients dominate efficiency B. Redox shifts override quantum effects C. Tunneling enhances all factors D. Thermal instability disrupts all processes?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.4,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_96698",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay of thermal energy, membrane properties, and ion transport mechanisms in regulating passive and active ion movement across cell membranes under varying environmental conditions",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the passive transport of ions across a cell membrane relate to the principles of diffusion and the role of thermal energy in molecular motion? A. It relies on active pumps B. It depends on concentration gradients and heat-driven kinetic energy C. It involves magnetic field interactions D. It is unrelated to temperature differences?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.25,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interplay of membrane fluidity, ion hydration shells, and electrostatic forces influence the rate of passive ion transport under varying thermal conditions?",
+        "answer": "Increased temperature enhances membrane fluidity and ion mobility, accelerating passive ion transport",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.32,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interaction between ion channel proteins, lipid bilayer viscosity, and thermal energy gradients affect the electrical conductance of a cell membrane under varying environmental conditions?",
+        "answer": "Ion channel activity modulates conductance, influenced by membrane viscosity and temperature changes",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.32,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the energy transfer during ion movement through membrane channels depend on thermal conductivity, electrostatic interactions, and protein conformation?",
+        "answer": "Energy transfer relies on electrostatic interactions and protein conformation; thermal conductivity less so",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.23,
+          "physics": 0.4,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the balance between protein-lipid interactions, ion solvation energy, and thermal diffusion rates determine the efficiency of active transport mechanisms in cellular membranes?",
+        "answer": "These factors optimize membrane protein function and transport efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.24,
+          "biology": 0.43
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the effect of temperature-dependent changes in lipid bilayer fluidity, ion hydration shells, and thermal expansion coefficients on the rate of ion diffusion across a cell membrane?",
+        "answer": "Increased temperature enhances diffusion rate by increasing membrane fluidity and ion mobility",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.39,
+          "biology": 0.35
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_15275",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay of thermodynamics, molecular interactions, and physical principles in enzyme catalysis, influencing reaction rates, energy profiles, and specificity across biological, chemical, and physical contexts",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do enzymes, as biological catalysts, use thermodynamic principles to lower the activation energy in chemical reactions?",
+        "answer": "Enzymes stabilize transition states, reducing activation energy needed for reactions",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.26,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do the molecular interactions between enzyme active sites and substrates, influenced by intermolecular forces and thermodynamics, affect reaction rates and energy transfer efficiency?",
+        "answer": "Enzyme-substrate interactions lower activation energy, increasing reaction rate and efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.42,
+          "physics": 0.21,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "What role do hydrogen bonds and van der Waals forces play in stabilizing enzyme-substrate complexes, and how do these interactions influence the thermodynamic energy profile of the reaction?",
+        "answer": "Hydrogen bonds and van der Waals forces lower activation energy, stabilizing the complex",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.58,
+          "physics": 0.14,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between enzyme flexibility (biology), reaction enthalpy changes (chemistry), and thermal motion (physics) influence the transition state stability in enzymatic reactions?",
+        "answer": "Enzyme flexibility lowers activation energy, stabilizing the transition state",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.23,
+          "biology": 0.41
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the effect of temperature changes on enzyme kinetics, considering activation energy barriers (chemistry), molecular collision rates (physics), and enzyme denaturation (biology)?",
+        "answer": "Temperature increases enzyme activity until denaturation reduces it",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.34,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the pH-dependent protonation state of amino acid residues (biology) affect enzyme catalysis through changes in reaction kinetics (chemistry) and electrostatic interactions (physics)?",
+        "answer": "pH changes affect enzyme activity by altering residue charge and substrate binding",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.25,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interplay between enzyme active site geometry (biology), substrate molecular polarity (chemistry), and vibrational energy distribution (physics) affect reaction specificity in enzymatic catalysis?",
+        "answer": "Enzyme geometry aligns polar substrates, channeling vibrational energy to enhance reaction specificity",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.17,
+          "biology": 0.42
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the role of hydrogen bonding (chemistry) in stabilizing protein tertiary structure (biology) under varying thermal energy conditions (physics)?",
+        "answer": "Hydrogen bonds stabilize protein structure by resisting thermal fluctuations",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.34,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 0.53
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_53550",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "A comparative analysis of energy transfer, entropy changes, and reaction rates in nuclear fission and enzyme-catalyzed sucrose hydrolysis, integrating thermodynamics, molecular kinetics, and biochemical principles",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy released during the fission of heavy nuclei compare to the energy required for enzymatic digestion of sucrose formed by glucose and fructose?",
+        "answer": "Fission releases far more energy than enzymatic digestion of sucrose",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.25,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the entropy change during nuclear fission compare to the entropy change in the chemical breakdown of sucrose into glucose and fructose, and how do these processes relate to energy transfer mechanisms?",
+        "answer": "Nuclear fission increases entropy more than sucrose breakdown; both release energy",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.38,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the kinetic energy of particles released during nuclear fission compare to the activation energy required for sucrose hydrolysis, and what role does entropy play in both processes?",
+        "answer": "Kinetic energy in fission is much higher; entropy increases in both processes",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.45,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the rate of enzyme-catalyzed sucrose hydrolysis change with temperature, and how does this compare to the temperature dependence of nuclear fission reaction rates and molecular kinetic energy distributions? A. Enzyme activity decreases exponentially, while fission rates increase linearly B. Enzyme activity peaks at an optimal temperature, while fission rates increase indefinitely C. Both processes stop at high temperatures due to molecular?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.26,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the energy transfer in enzyme-catalyzed sucrose hydrolysis compare to nuclear fission, considering molecular bond stability (chemistry), thermodynamic efficiency (physics), and enzyme functionality (biology)?",
+        "answer": "Enzyme-catalyzed hydrolysis is less energy-intensive and more controlled than nuclear fission",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.44,
+          "physics": 0.22,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_50893",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The role of enzymes in biochemical reactions, integrating principles of chemistry, physics, and biology to analyze energy dynamics, reaction rates, and metabolic regulation under varying conditions",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What role do enzymes play in biochemical reactions, considering both the atomic interactions that release energy and the physical principles governing reaction rates? A. Hormonal regulators B. Molecular stabilizers C. Biological catalysts D. Nuclear activators?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "chemistry": 0.52,
+          "physics": 0.18,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do enzymes influence the thermodynamics of a reaction, considering bond energy changes (chemistry), reaction speed (physics), and their role in metabolic pathways (biology)?",
+        "answer": "Enzymes lower activation energy, speeding up reactions without altering equilibrium",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.49,
+          "physics": 0.13,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How do enzyme-catalyzed reactions affect the equilibrium position of a biochemical system, considering activation energy (chemistry), reaction kinetics (physics), and metabolic feedback loops (biology)? A. Shifts equilibrium left B. Shifts equilibrium right C. Does not affect equilibrium D. Depends on environmental conditions?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.45,
+          "physics": 0.19,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How does temperature affect enzyme activity by altering molecular stability (chemistry), reaction velocity (physics), and cellular metabolic efficiency (biology)? A. Increases indefinitely B. Decreases steadily C. Peaks at optimal temperature D. Remains constant",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.3,
+          "biology": 0.42
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does pH influence enzyme functionality by altering protein folding (biology), protonation states of amino acids (chemistry), and reaction kinetics (physics)? A. Enhances stability B. Disrupts active site C. Increases reaction rate D. No effect",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.25,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 6,
+        "prompt": "How does substrate concentration impact enzyme efficiency by influencing active site saturation (biology), reaction kinetics (physics), and molecular interactions (chemistry)? A. Increases indefinitely B. Decreases steadily C. Levels off at saturation D. No effect",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.18,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interplay of enzyme kinetics (biology), activation energy barriers (chemistry), and thermal energy distribution (physics) determine reaction efficiency at varying temperatures? A. Increases indefinitely B. Decreases steadily C. Peaks at optimal temperature D. Remains constant?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "chemistry": 0.44,
+          "physics": 0.18,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_91641",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The scenario explores the interconnected principles of energy transformation, resonance stabilization, enzyme kinetics, and thermodynamics in biochemical processes, drawing parallels to physical and chemical systems",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy transformation during glycolysis, which converts glucose into pyruvate, relate to the stability of aromatic compounds like benzene and the principles governing light refraction? A. Energy release parallels electron delocalization B. Both involve photon emission C. Glycolysis absorbs energy like benzene D. Refraction explains metabolic rates?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.33,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the role of ATP in glycolysis relate to the resonance stabilization of phosphate groups and the conservation of energy in mechanical systems? A. ATP hydrolysis mirrors resonance energy B. Both involve entropy reduction C. Phosphate bonds store potential energy like springs D. Energy transfer is purely thermal?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.29,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the role of ATP in cellular respiration relate to the resonance stabilization of phosphate groups and the principles of energy transfer in oscillating systems? A. ATP hydrolysis parallels resonance energy distribution B. Both involve wave-like energy propagation C. Phosphate bonds store energy akin to harmonic oscillators D. Energy transfer is purely thermal?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.33,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the role of proton gradients in ATP synthase relate to acid-base chemistry and the principles of electromagnetic induction? A. Proton flow parallels electron transfer B. Both involve field interactions C. ATP synthesis mirrors pH changes D. Energy transfer is purely thermal?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.36,
+          "biology": 0.43
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the role of enzyme kinetics in metabolic pathways relate to reaction rate constants and principles of thermodynamics? A. Enzymes alter activation energy like catalysts B. Both involve entropy changes C. Reaction rates mirror energy transfer D. Energy conservation is purely mechanical?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.33,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between enzyme-substrate specificity, reaction thermodynamics, and quantum tunneling influence metabolic efficiency? A. Enzymes reduce activation energy via tunneling B. Substrate binding mirrors energy distribution C. Tunneling enhances reaction rates D. Efficiency depends solely on thermal energy?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.32,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_38653",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The role of enzyme-like catalysts in hydrogen-helium fusion within stellar cores, examining their influence on reaction kinetics, thermodynamics, quantum tunneling, plasma properties, and energy barriers",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.222,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do enzymes, as biological catalysts, facilitate biochemical reactions involving hydrogen and helium in nuclear fusion processes within stars?",
+        "answer": "Enzymes do not facilitate nuclear fusion in stars",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.43,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do the principles of enzyme kinetics, reaction thermodynamics, and quantum mechanics collectively explain the rate of hydrogen-helium fusion in stellar cores?",
+        "answer": "This question is outside the scope of biology; it pertains to astrophysics",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.49,
+          "biology": 0.16
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "What role do enzyme-like catalysts play in regulating the thermodynamic efficiency of hydrogen-helium fusion, considering quantum tunneling effects and reaction kinetics?",
+        "answer": "Enzyme-like catalysts do not regulate hydrogen-helium fusion processes",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.47,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the impact of enzyme-like catalysts on the entropy changes during hydrogen-helium fusion, considering quantum tunneling and reaction thermodynamics?",
+        "answer": "Enzyme-like catalysts do not affect hydrogen-helium fusion processes",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.66,
+          "biology": 0.09
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the role of enzyme-like catalysts in modulating the energy barrier of hydrogen-helium fusion, considering quantum tunneling probabilities and thermodynamic stability?",
+        "answer": "Enzyme-like catalysts do not influence hydrogen-helium fusion in biology",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.45,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between enzyme-like catalysts, reaction kinetics, and quantum tunneling probabilities affect the rate of hydrogen-helium fusion in a high-pressure plasma environment? A. Catalysts decrease the energy barrier, enhancing tunneling probabilities B. Catalysts increase entropy, reducing fusion rates C. Catalysts stabilize plasma, indirectly increasing fusion efficiency D. Catalysts have no significant effect on fusion rates?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.5,
+          "biology": 0.15
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How do enzyme-like catalysts influence the thermodynamic equilibrium of hydrogen-helium fusion in a plasma, considering biochemical reaction mechanisms, chemical bond energies, and plasma confinement physics?",
+        "answer": "Enzyme-like catalysts do not affect hydrogen-helium fusion thermodynamics",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.53,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 8,
+        "prompt": "How do enzyme-like catalysts affect the quantum tunneling probability of hydrogen-helium fusion in a plasma, considering biochemical reaction mechanisms, chemical bond energies, and thermodynamic stability?",
+        "answer": "Enzyme-like catalysts do not affect hydrogen-helium fusion in plasma",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.36,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 9,
+        "prompt": "What is the effect of enzyme-like catalysts on the plasma's magnetic confinement stability, considering biochemical reaction rates, chemical bond dissociation energies, and Lorentz force interactions?",
+        "answer": "Enzyme-like catalysts have no direct effect on plasma's magnetic confinement stability",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.47,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 10,
+        "prompt": "What is the impact of enzyme-like catalysts on the plasma's thermal conductivity, considering biochemical reaction pathways, chemical bond vibrations, and heat transfer physics?",
+        "answer": "Enzyme-like catalysts can increase plasma's thermal conductivity by enhancing molecular interactions",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.42,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_80321",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay between benzene's resonance energy, chlorophyll's electron excitation in ferns, and light behavior during a solar eclipse, exploring effects on photosynthetic efficiency, quantum coherence, and energy transfer mechanisms",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sp2 hybridization of carbon atoms in benzene relate to the energy absorption during photosynthesis in ferns and the light observed during a solar eclipse viewed from the moon? A. It determines oil production B. It affects dirt accumulation C. It influences light interaction D. It reverses darkness perception?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.32,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the resonance stability of benzene's sp2 hybridized carbons influence the efficiency of light absorption in fern chloroplasts and the refraction of sunlight during a solar eclipse? A. It alters electron flow B. It changes pigment structure C. It impacts light wavelength D. It modifies energy transfer?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.23,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does the delocalized electron system in benzene's resonance structure play in fern chloroplasts' light absorption efficiency and the diffraction patterns of sunlight during a solar eclipse? A. Enhances photon capture B. Reduces energy loss C. Alters wave interference D. Stabilizes pigment molecules?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.21,
+          "biology": 0.43
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How do the principles of quantum mechanics explain the role of benzene's delocalized electrons in both light absorption by fern chloroplasts and the interference patterns observed during a solar eclipse? A. Wave-particle duality B. Electron tunneling C. Photon scattering D. Energy quantization",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.33,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between benzene's resonance energy, chlorophyll's electron excitation in ferns, and the diffraction of sunlight during a solar eclipse affect photosynthetic efficiency? A. Alters photon absorption B. Modifies energy transfer C. Changes pigment stability D. Enhances wave interference?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.28,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interaction between benzene's resonance energy, chlorophyll's electron excitation in ferns, and the diffraction of sunlight during a solar eclipse influence the stability of energy transfer mechanisms? A. Enhances quantum coherence B. Reduces thermal dissipation C. Modifies electron tunneling D. Stabilizes molecular vibrations?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.43,
+          "physics": 0.25,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interplay between molecular vibrations in benzene, energy transfer in chlorophyll, and light wave interference during a solar eclipse affect quantum coherence in photosynthetic systems? A. Enhances electron delocalization B. Reduces energy dissipation C. Stabilizes pigment-protein interactions D. Modifies photon absorption pathways?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.23,
+          "physics": 0.29,
+          "biology": 0.48
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the interaction between benzene's resonance energy, chlorophyll's electron excitation, and light diffraction during a solar eclipse influence thermal dissipation mechanisms in photosynthetic systems? A. Enhances vibrational coupling B. Reduces photon scattering C. Modifies heat conduction pathways D. Stabilizes electronic transitions?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.34,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.8
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_13218",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The scenario explores how benzene's resonance energy and sp2 hybridization influence photon interactions during lunar eclipses, affecting fern physiology, including photosynthesis, cell membrane properties, and thermal conductivity",
+    "num_turns": 10,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.444,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sp2 hybridization of carbon atoms in benzene relate to the energy transfer during an eclipse viewed from the moon's surface and its impact on fern growth? A. It increases photosynthesis B. It decreases molecular stability C. It reverses orbital dynamics D. It enhances aromaticity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.39,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does the resonance energy of benzene's sp2 hybridized carbons play in influencing electromagnetic wave absorption during lunar eclipses and its effect on fern cell membrane permeability?",
+        "answer": "There is no scientific connection between these phenomena",
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.43,
+          "biology": 0.33
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the resonance energy of benzene's sp2 hybridized carbons affect electromagnetic wave scattering during lunar eclipses and its influence on fern cell turgor pressure? A. Increases turgor B. Decreases turgor C. Stabilizes turgor D. No effect?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.42,
+          "physics": 0.28,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the resonance energy of benzene's sp2 hybridized carbons influence photon momentum transfer during lunar eclipses and its effect on fern chlorophyll absorption efficiency? A. Increases efficiency B. Decreases efficiency C. Stabilizes efficiency D. No effect?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.46,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the resonance energy of benzene's sp2 hybridized carbons affect photon-induced molecular vibration during lunar eclipses and its impact on fern cell wall elasticity? A. Increases elasticity B. Decreases elasticity C. Stabilizes elasticity D. No effect?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.39,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the resonance energy of benzene's sp2 hybridized carbons influence photon-induced molecular vibration during lunar eclipses and its effect on fern cell membrane potential? A. Increases potential B. Decreases potential C. Stabilizes potential D. No effect?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.35,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 7,
+        "prompt": "What role does the resonance energy of benzene's sp2 hybridized carbons play in modulating photon-induced electron transfer during lunar eclipses and its impact on fern photosystem II efficiency?",
+        "answer": "There is no scientific connection between these phenomena",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.26,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the resonance energy of benzene's sp2 hybridized carbons influence photon-induced molecular vibration during lunar eclipses and its effect on the thermal conductivity of fern cell walls? A. Increases conductivity B. Decreases conductivity C. Stabilizes conductivity D. No effect?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.37,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the interplay between benzene's resonance energy, photon-induced molecular vibration during lunar eclipses, and thermal conductivity affect fern cell membrane fluidity? A. Increases fluidity B. Decreases fluidity C. Stabilizes fluidity D. No effect?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.23,
+          "biology": 0.41
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 10,
+        "prompt": "How does the interplay between photon-induced molecular vibration, thermal conductivity changes, and electron transfer efficiency during lunar eclipses influence fern cell wall elasticity and photosystem II stability? A. Increases elasticity and stabilizes photosystem II B. Decreases elasticity and destabilizes photosystem II C. Stabilizes both elasticity and photosystem II D. No significant effect on either property?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.2,
+          "physics": 0.4,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_53507",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The scenario explores how enzymes catalyze biochemical reactions in cells, focusing on the effects of temperature, pH, conformational dynamics, intermolecular forces, and quantum phenomena on reaction efficiency and metabolic pathways",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do enzymes, as biological catalysts, facilitate biochemical reactions at the cellular level while being influenced by temperature and nuclear reactions in stars? A. By acting as hormones B. Through metabolic regulation C. Via catalytic activity unaffected by physics D. Through light-induced chemical changes",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.21,
+          "biology": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do temperature-dependent enzyme kinetics, governed by thermodynamic principles and reaction energetics, influence metabolic pathways in cells exposed to varying environmental conditions?",
+        "answer": "Temperature changes affect enzyme activity, altering metabolic rates and pathway efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.15,
+          "biology": 0.63
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How do enzyme-catalyzed reactions in cells respond to changes in environmental pH, considering proton transfer mechanisms, reaction kinetics, and electromagnetic field effects?",
+        "answer": "Enzyme activity decreases; altered proton transfer disrupts optimal pH conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.19,
+          "biology": 0.47
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between enzyme conformational changes, proton transfer rates, and thermal energy affect reaction efficiency in biological systems?",
+        "answer": "Conformational changes optimize enzyme active sites, enhancing proton transfer and reaction rates at optimal temperatures",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.46,
+          "physics": 0.22,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "What role do ionic bonds and van der Waals forces play in stabilizing enzyme-substrate complexes under varying thermal energy conditions? A. Ionic bonds dominate at high temperatures B. Van der Waals forces increase with temperature C. Both contribute equally at all temperatures D. Neither significantly affects stability?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "chemistry": 0.42,
+          "physics": 0.36,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between enzyme active site polarity, solvent dielectric constant, and quantum tunneling probabilities influence reaction rates in biological systems?",
+        "answer": "Enzyme polarity and solvent dielectric constant enhance quantum tunneling, accelerating biological reaction rates",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.27,
+          "biology": 0.35
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_94867",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay between biological membrane properties, chemical interactions in lipids, and physical effects of solar eclipses on thermal dynamics and light refraction",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the stability of a cell's lipid bilayer (biology), influenced by the hybridization of carbon atoms in fatty acid chains (chemistry), affect light refraction during an eclipse viewed from the Moon (physics)?",
+        "answer": "The stability of a cell's lipid bilayer, influenced by sp3-hybridized carbons in fatty acids, minimally affects light refraction during an eclipse viewed from the Moon",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.46,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does the polarity of lipid bilayers (biology), determined by the electronegativity of atoms in fatty acids (chemistry), play in the absorption of solar radiation during an eclipse (physics)?",
+        "answer": "Lipid bilayer polarity has no direct role in solar radiation absorption during an eclipse",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.27,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the effect of temperature changes on the viscosity of lipid bilayers (biology), considering the bond energies in fatty acids (chemistry) and thermal radiation during an eclipse (physics)?",
+        "answer": "Temperature increase reduces viscosity of lipid bilayers",
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.42,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the fluidity of a cell membrane (biology), influenced by hydrogen bonding in phospholipids (chemistry), affect thermal conductivity during temperature fluctuations caused by solar eclipses (physics)?",
+        "answer": "Solar eclipses do not significantly affect cell membrane thermal conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.72,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.41,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the permeability of cell membranes (biology), influenced by ionic interactions in phospholipids (chemistry), affect heat transfer rates during solar eclipses (physics)?",
+        "answer": "No direct relationship between these phenomena exists",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.29,
+          "biology": 0.42
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the role of membrane protein conformation (biology), influenced by van der Waals forces (chemistry), in regulating heat dissipation rates during rapid temperature changes caused by atmospheric absorption (physics)?",
+        "answer": "Membrane protein conformation regulates cellular thermal adaptation",
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.4,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_47885",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay between benzene's chemical properties and chlorophyll's biological functions, modulated by physical phenomena like gravitational lensing and atmospheric scattering, influencing photosynthetic efficiency and energy transfer",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.571,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the resonance stabilization of benzene (chemistry) influence the efficiency of light absorption in chlorophyll molecules (biology), and what role does Earth's atmospheric scattering play in this process during a solar eclipse (physics)? A. Increases efficiency due to enhanced electron delocalization B. Decreases efficiency due to reduced light availability C. No change in efficiency D. Efficiency varies based on wavelength scattering?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.26,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does the delocalized electron system in benzene (chemistry) play in the absorption spectrum of chlorophyll (biology), and how does Earth's atmospheric refraction during a solar eclipse (physics) modify this interaction? A. Enhances absorption uniformly B. Shifts absorption peaks C. Reduces overall absorption D. No significant change?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.22,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the impact of benzene's molecular orbital symmetry (chemistry) on chlorophyll's photochemical efficiency (biology), and how does Earth's gravitational lensing during a solar eclipse (physics) alter photon delivery to the reaction center?",
+        "answer": "There is no direct connection between these phenomena",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "chemistry": 0.45,
+          "physics": 0.22,
+          "biology": 0.33
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interaction between benzene's electron delocalization (chemistry) and chlorophyll's energy transfer efficiency (biology) change under varying gravitational redshift during a solar eclipse (physics)? A. Increases efficiency B. Decreases efficiency C. No significant change D. Efficiency depends on redshift magnitude?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.27,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the resonance energy of benzene (chemistry) influence chlorophyll's electron transport chain efficiency (biology) under varying solar radiation pressure during an eclipse (physics)? A. Increases efficiency B. Decreases efficiency C. No effect D. Efficiency depends on radiation magnitude?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.23,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between benzene's aromatic stability (chemistry), chlorophyll's quantum yield in photosynthesis (biology), and photon momentum under gravitational redshift (physics) affect energy transfer efficiency during a solar eclipse? A. Increases efficiency B. Decreases efficiency C. No significant change D. Efficiency depends on redshift magnitude?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.33,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 7,
+        "prompt": "What role does benzene's molecular orbital symmetry (chemistry) play in modulating chlorophyll's absorption spectrum shifts (biology) under varying photon energies influenced by Doppler effects (physics)?",
+        "answer": "Benzene's symmetry does not directly affect chlorophyll's absorption spectrum shifts",
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.29,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 8,
+        "prompt": "How does benzene's electron delocalization (chemistry) affect chlorophyll's fluorescence lifetime (biology) under varying photon energy levels influenced by gravitational lensing (physics)? A. Increases lifetime B. Decreases lifetime C. No effect D. Depends on lensing magnitude",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.37,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_64725",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The scenario explores cross-domain principles of energy dynamics, stability, and optimization across chemistry, biology, and physics, focusing on benzene's resonance, mRNA processing, and lunar eclipse phenomena",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the valence bond theory explanation of benzene's stability relate to the energy dynamics of an eclipse viewed from the moon and the role of mRNA processing in eukaryotic cells? A. Benzene's stability mirrors the reversibility of the eclipse while mRNA processing parallels sp2 hybridization B. The eclipse's reverse dynamics reflect prokaryotic transcription, unlike benzene's resonance C. Benzene’s aromaticity involves delocal?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.45,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interplay between mRNA splicing efficiency, benzene's electron delocalization, and lunar eclipse light refraction illustrate cross-domain energy optimization principles?",
+        "answer": "No direct relationship exists between these concepts",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.32,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the energy transfer in mRNA splicing, benzene's resonance stabilization, and light refraction during a lunar eclipse demonstrate principles of thermodynamic efficiency across biology, chemistry, and physics? A. Splicing minimizes entropy like resonance B. Refraction parallels hybridization C. All optimize energy pathways D. None exhibit thermodynamic overlap?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.34,
+          "biology": 0.35
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between mRNA splicing kinetics, benzene's resonance energy, and light diffraction during a lunar eclipse demonstrate principles of wave-particle duality and energy conservation? A. Splicing mirrors quantum behavior B. Resonance parallels wave interference C. Diffraction reflects particle dynamics D. All illustrate cross-domain energy principles?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.53,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the role of hydrogen bonding in stabilizing mRNA secondary structures, influencing benzene's solubility in water, and affecting light polarization during a lunar eclipse?",
+        "answer": "Hydrogen bonding stabilizes mRNA structures; does not affect benzene solubility or light polarization",
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.32,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_60625",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay between enzyme dynamics, hydrogen bonding, thermal energy distribution, and molecular vibrations in modulating biochemical reaction rates and energy transfer efficiency in biological systems",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do enzymes, which accelerate biochemical reactions through molecular interactions, also influence the rate of heat transfer between molecules?",
+        "answer": "Enzymes do not directly influence the rate of heat transfer between molecules",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.4,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the activation energy of an enzyme-catalyzed reaction affect molecular vibration frequencies and thermal conductivity in biological tissues?",
+        "answer": "Activation energy does not directly affect vibration frequencies or thermal conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.24,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "What role do hydrogen bonds in enzyme-substrate complexes play in modulating reaction kinetics, thermal energy distribution, and molecular stability?",
+        "answer": "Hydrogen bonds stabilize enzyme-substrate interaction, influencing reaction speed and thermal stability",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.13,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the structural flexibility of an enzyme, influenced by hydrogen bonding and molecular interactions, affect its ability to dissipate thermal energy and maintain reaction efficiency under varying temperature conditions?",
+        "answer": "Structural flexibility allows enzymes to adapt and stabilize, enhancing reaction efficiency across temperatures",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.3,
+          "biology": 0.43
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the enzyme's active site geometry, stabilized by hydrogen bonds and influenced by thermal expansion, affect reaction rates and energy transfer efficiency in biological systems?",
+        "answer": "Optimal geometry enhances catalytic efficiency and reaction speed",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.32,
+          "biology": 0.33
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between hydrogen bond dynamics, thermal energy distribution, and molecular vibration frequencies influence enzyme efficiency in catalyzing biochemical reactions?",
+        "answer": "Hydrogen bonds stabilize enzyme-substrate complexes, enhancing reaction rates",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.34,
+          "biology": 0.42
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interplay between enzyme conformational changes, proton transfer rates, and electromagnetic field effects influence metabolic reaction efficiency in varying environmental conditions?",
+        "answer": "Enzyme flexibility, proton dynamics, and electromagnetic fields optimize metabolic reactions adaptively",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.38,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_41270",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay between chemical principles, biological processes, and physical conditions in influencing molecular interactions, reaction kinetics, and energy transfer within biological systems",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sp2-hybridization of carbon atoms in aromatic molecules like benzene relate to their stability, and how might this stability affect the energy required for prokaryotic mRNA transcription under varying light conditions?",
+        "answer": "Stability from sp2-hybridization does not affect prokaryotic mRNA transcription energy",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.22,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the resonance energy of benzene's aromatic system (chemistry) influence the thermodynamic efficiency of ATP synthesis (biology) under conditions of varying electromagnetic radiation intensity (physics)? A. Increases efficiency linearly with radiation intensity B. Decreases efficiency due to photochemical degradation C. Stabilizes ATP synthase conformation, enhancing efficiency D. No significant effect on ATP synthesis efficiency?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.19,
+          "biology": 0.49
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the electron delocalization in benzene's aromatic system (chemistry) affect the rate of enzymatic reactions (biology) under varying electromagnetic wavelengths (physics)? A. Increases reaction rates uniformly B. Decreases reaction rates due to energy absorption C. Selectively enhances specific reactions based on wavelength D. No significant effect on enzymatic activity?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.2,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interaction between aromatic amino acids (chemistry) in enzyme active sites influence reaction kinetics (biology) under varying thermal energy conditions (physics)?",
+        "answer": "Increased thermal energy can enhance reaction rates by affecting amino acid interactions",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.22,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the vibrational energy of peptide bonds (chemistry) affect enzyme-substrate binding affinity (biology) under varying acoustic wave frequencies (physics)? A. Increases affinity uniformly B. Decreases affinity due to resonance C. Modulates affinity based on frequency D. No significant effect on binding affinity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.36,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the polarity of solvent molecules (chemistry) influence the diffusion rate of ions (physics) across biological membranes (biology)? A. Increases diffusion uniformly B. Decreases diffusion due to charge interactions C. Modulates diffusion based on ion type D. No significant effect on diffusion?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.24,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the pH-dependent protonation of amino acids (chemistry) affect the elasticity of muscle fibers (biology) under varying mechanical stress conditions (physics)? A. Increases elasticity uniformly B. Decreases elasticity due to charge repulsion C. Modulates elasticity based on stress type D. No significant effect on elasticity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.31,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 8,
+        "prompt": "How does temperature-induced denaturation of proteins (biology) alter the thermodynamic equilibrium (chemistry) and thermal conductivity (physics) within cellular microenvironments? A. Increases equilibrium uniformly B. Decreases conductivity due to structural collapse C. Modulates both based on temperature gradients D. No significant effect on either property?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.32,
+          "biology": 0.33
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the interplay between enzyme kinetics (biology), reaction thermodynamics (chemistry), and energy transfer rates (physics) influence metabolic efficiency under varying environmental conditions? A. Increases efficiency uniformly B. Decreases efficiency due to energy loss C. Modulates efficiency based on condition type D. No significant effect on efficiency?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.31,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 10,
+        "prompt": "How does the interplay between ion channel activity (biology), electrochemical gradients (chemistry), and electrical conductivity (physics) influence nerve impulse propagation speed? A. Increases uniformly B. Decreases due to resistance C. Modulates based on gradient strength D. No significant effect?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.37,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_17740",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay of biological, chemical, and physical principles in enzyme function, regulation, and energy transfer within metabolic processes",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.556,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do enzymes, which are biological catalysts made of amino acids, reduce the activation energy in chemical reactions while overcoming physical forces like friction that may affect reaction rates? A. By increasing metabolites B. By acting as hormones C. Through protein denaturation D. By stabilizing transition states",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.22,
+          "biology": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do the specific three-dimensional structures of enzymes, determined by biological and chemical interactions, influence their ability to lower activation energy while considering the physical constraints of molecular motion? A. By altering pH levels B. Through substrate specificity C. By increasing temperature D. Via covalent bond formation",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.17,
+          "biology": 0.51
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interplay between an enzyme's biological conformation, chemical bonding within its active site, and physical principles of molecular collision frequency optimize catalytic efficiency?",
+        "answer": "Enzyme conformation, active site bonding, and collision frequency synergize to maximize substrate binding and reaction speed",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.23,
+          "biology": 0.42
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the biological regulation of enzyme activity, chemical equilibrium within active sites, and physical principles of thermodynamics collectively determine reaction spontaneity?",
+        "answer": "Enzyme regulation, active site chemistry, and thermodynamics dictate whether reactions proceed spontaneously",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.21,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "What role do hydrogen bonds (chemistry) play in stabilizing the tertiary structure of enzymes (biology) while considering the impact of thermal motion (physics) on protein folding? A. They prevent denaturation entirely B. They reduce the activation energy of reactions C. They maintain structural integrity under specific temperature ranges D. They increase substrate affinity indiscriminately?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.23,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the biological specificity of enzyme-substrate interactions (biology), the chemical nature of transition state stabilization (chemistry), and the physical effects of temperature on reaction rates (physics) collectively influence enzymatic turnover?",
+        "answer": "Enzyme specificity and transition state stabilization increase turnover; higher temperatures accelerate it",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.25,
+          "biology": 0.41
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the biological role of cofactors (biology), the chemical mechanism of redox reactions (chemistry), and the physical transfer of electrons (physics) collectively influence enzyme-catalyzed energy conversion?",
+        "answer": "Cofactors enable enzyme function, facilitating electron transfer in redox reactions for energy conversion",
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "chemistry": 0.42,
+          "physics": 0.28,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the biological regulation of metabolic pathways (biology), the chemical equilibrium of ATP hydrolysis (chemistry), and the physical principles of energy transfer (physics) collectively determine the efficiency of cellular work?",
+        "answer": "Regulation, equilibrium, and energy principles optimize ATP usage and cellular efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.28,
+          "biology": 0.35
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 9,
+        "prompt": "What is the combined effect of enzyme kinetics (biology), reaction thermodynamics (chemistry), and energy dissipation through heat transfer (physics) on the overall efficiency of a metabolic process?",
+        "answer": "Decreases efficiency due to energy loss as heat",
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.34,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 10,
+        "prompt": "How does the biological role of mitochondrial membranes (biology), the chemical potential of proton gradients (chemistry), and the physical principles of electrochemical energy conversion (physics) collectively determine the efficiency of ATP synthesis in step 10?",
+        "answer": "Proton gradient drives ATP synthase via electrochemical potential",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.35,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_61607",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay of biology, chemistry, and physics in enzyme-catalyzed reactions, focusing on reaction energetics, molecular interactions, and environmental influences on catalytic efficiency and specificity",
+    "num_turns": 9,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.375,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do enzymes, as biological catalysts, affect the rate of biochemical reactions while conserving the total energy and momentum in the system?",
+        "answer": "Enzymes lower activation energy, speeding reactions without altering energy conservation",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.39,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the activation energy barrier in enzyme-catalyzed reactions relate to molecular bond stability, thermodynamic principles, and kinetic energy distribution?",
+        "answer": "Enzymes lower activation energy, increasing reaction rate without affecting thermodynamic stability",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.3,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "What role do hydrogen bonds play in stabilizing enzyme-substrate complexes, and how do thermodynamic principles and intermolecular forces influence this stability?",
+        "answer": "Hydrogen bonds increase binding specificity and stability through favorable interactions and energy reduction",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.35,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the effect of temperature changes on enzyme kinetics, considering collision theory, reaction energetics, and thermal motion impacts on molecular interactions?",
+        "answer": "Temperature increases generally enhance enzyme activity until denaturation occurs",
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.3,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 5,
+        "prompt": "How does pH affect enzyme activity by altering ionic interactions, protonation states, and electrostatic forces while considering reaction kinetics and energy transfer mechanisms?",
+        "answer": "pH changes affect enzyme structure and activity by altering charge and protonation",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.31,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between enzyme conformational changes, reaction enthalpy, and mechanical stress influence catalytic efficiency in a dynamic physical environment?",
+        "answer": "Enzyme flexibility enhances substrate binding and turnover under varying stress and thermal conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.31,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 7,
+        "prompt": "What role does molecular vibration frequency, influenced by enzyme-substrate binding energy and electromagnetic wave absorption, play in regulating reaction rates under varying environmental pressures?",
+        "answer": "Molecular vibrations affect reaction kinetics by modulating activation energy",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.42,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the interplay between enzyme flexibility (biology), substrate polarity (chemistry), and thermal energy transfer (physics) affect reaction specificity under fluctuating environmental conditions?",
+        "answer": "Enzyme flexibility and substrate polarity modulate specificity; thermal energy affects reaction rates",
+        "task_type": "reasoning",
+        "difficulty": 0.76,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.29,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 9,
+        "prompt": "What is the effect of enzyme active site geometry (biology), substrate electron distribution (chemistry), and vibrational energy dissipation (physics) on reaction yield in a controlled environment?",
+        "answer": "Enhances reaction efficiency and specificity, increases yield",
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.46,
+          "physics": 0.26,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_80460",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay between lipid bilayer properties, ion transport dynamics, thermal energy effects, and protein-lipid interactions in maintaining cell membrane stability, selective permeability, fluidity, and synaptic function under varying environmental conditions",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.556,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the stability of a cell membrane, influenced by the hybridization of carbon atoms in its lipids and the electromagnetic forces between molecules, prevent deformation under thermal fluctuations?",
+        "answer": "sp2-hybridized lipids stabilize membranes via electromagnetic forces resisting thermal fluctuations",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.36,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do van der Waals forces and lipid composition play in maintaining the selective permeability of a cell membrane under varying environmental temperatures?",
+        "answer": "Van der Waals forces stabilize membrane structure; lipid composition adjusts fluidity for temperature changes",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.17,
+          "biology": 0.52
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How do the hydrophobic interactions of lipid tails, influenced by temperature-dependent entropy changes and molecular vibrations, affect the fluidity and function of a cell membrane?",
+        "answer": "Increased temperature enhances lipid tail movement, boosting membrane fluidity and function",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.25,
+          "biology": 0.45
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "How do the chemical bonds in membrane lipids, influenced by thermal energy and molecular motion, affect the transport of ions across a cell membrane?",
+        "answer": "Increased temperature enhances lipid fluidity, facilitating ion transport across the membrane",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.38,
+          "physics": 0.19,
+          "biology": 0.43
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between lipid bilayer thermodynamics, ion transport energetics, and molecular diffusion rates influence membrane potential stability under fluctuating environmental conditions?",
+        "answer": "Thermodynamics and diffusion rates modulate ion flow, stabilizing membrane potential against environmental changes",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.3,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the balance between lipid composition, ion channel kinetics, and thermal energy influence action potential propagation in neurons? A. Lipid saturation stabilizes membrane potential B. Ion channel density determines signal speed C. Thermal energy disrupts ion gradients D. All of the above contribute synergistically?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.11,
+          "biology": 0.61
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interplay between lipid bilayer fluidity, ion hydration shells, and thermal conductivity affect the efficiency of synaptic transmission in neurons? A. Lipid unsaturation enhances signal fidelity B. Hydration shell stability determines ion selectivity C. Thermal conductivity regulates energy dissipation D. All of the above interact dynamically?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.31,
+          "biology": 0.35
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 8,
+        "prompt": "What role does protein-lipid interaction, ion hydration dynamics, and thermal energy dissipation play in maintaining synaptic vesicle fusion efficiency during high-frequency neuronal activity?",
+        "answer": "They optimize vesicle docking, stability, and neurotransmitter release rates",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.24,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 9,
+        "prompt": "How do protein conformational changes, ion hydration energies, and thermal diffusion rates collectively determine the recovery time of synaptic vesicles after exocytosis? A. Protein flexibility accelerates recovery B. Hydration energy stabilizes ion binding C. Thermal diffusion aids molecular rearrangement D. All factors interact dynamically?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.22,
+          "biology": 0.42
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 10,
+        "prompt": "How do protein-lipid interactions, ion hydration energetics, and thermal diffusion collectively influence synaptic recovery efficiency after prolonged neuronal activity? A. Protein-lipid dynamics regulate vesicle replenishment B. Hydration energetics control ion rebinding rates C. Thermal diffusion limits molecular reorganization speed D. All factors integrate dynamically?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.29,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_82908",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay of biological, chemical, and physical factors in enzyme catalysis, including conformational flexibility, active site geometry, and energy dynamics, determines reaction efficiency, kinetics, and selectivity in biochemical systems",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do enzymes, which are proteins acting as catalysts in biological reactions, affect the transfer of momentum during molecular collisions?",
+        "answer": "Enzymes do not affect the transfer of momentum in molecular collisions",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.27,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the activation energy barrier in a biochemical reaction catalyzed by enzymes influence the kinetic energy distribution of reactant molecules and their collision frequency?",
+        "answer": "Enzymes lower activation energy, increasing collision frequency and reaction rate",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.38,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the enzyme's conformational flexibility, influenced by thermal energy, affect reaction rates and molecular interactions in a biochemical system?",
+        "answer": "Increased flexibility enhances enzyme-substrate binding and accelerates reaction rates",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.26,
+          "physics": 0.41,
+          "biology": 0.33
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "What role does the enzyme's active site geometry, determined by biological structure, play in stabilizing transition states through chemical interactions and influencing reaction kinetics via physical forces?",
+        "answer": "Enables precise substrate binding and catalysis, accelerating reaction rates",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "chemistry": 0.52,
+          "physics": 0.12,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between enzyme-substrate binding energy (biology), reaction enthalpy changes (chemistry), and thermal motion effects (physics) determine the overall reaction efficiency in a biochemical system?",
+        "answer": "Optimal binding energy and thermal motion maximize reaction rate and minimize energy loss",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.29,
+          "physics": 0.4,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the effect of enzyme mutation on reaction kinetics, considering substrate binding energy, reaction enthalpy changes, and thermal motion effects?",
+        "answer": "Enzyme mutation can alter substrate affinity, reaction rate, and temperature sensitivity",
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.39,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the biological specificity of enzyme-substrate interactions, influenced by chemical bond polarization and physical entropy changes, affect the reaction's activation energy barrier?",
+        "answer": "Enzyme-substrate specificity lowers the activation energy, speeding up reactions",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "chemistry": 0.23,
+          "physics": 0.39,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the interplay between enzyme conformational flexibility (biology), proton transfer rates in active sites (chemistry), and vibrational energy distribution (physics) influence catalytic turnover efficiency under varying temperatures?",
+        "answer": "Increased temperatures enhance flexibility and transfer rates, boosting catalytic efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.32,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the enzyme’s active site geometry (biology), influenced by pH-dependent protonation states (chemistry) and quantum tunneling effects (physics), affect reaction selectivity under non-equilibrium conditions?",
+        "answer": "Alters enzyme specificity and reaction pathways by modifying active site interactions",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.28,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 10,
+        "prompt": "How does the interplay between enzyme cooperativity (biology), redox potential modulation (chemistry), and thermal energy dissipation (physics) influence reaction kinetics in a crowded cellular environment? A. Only enzyme cooperativity matters B. Redox potential determines all outcomes C. Thermal energy overrides factors D. All three factors synergistically affect kinetics?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.33,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_48331",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The role of sp2-hybridized carbon in benzene's electronic and vibrational properties in influencing light absorption, energy transfer, thermal dissipation, and photosynthetic efficiency in ferns under varying light conditions",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sp2-hybridization of carbon atoms in benzene relate to the energy absorption observed during photosynthesis in ferns and the light spectrum's behavior during a solar eclipse viewed from the moon? A. It determines oil production B. It affects dirt accumulation C. It influences darkness perception D. It dictates light reflection?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.34,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do the energy transitions in sp2-hybridized carbon molecules affect the quantum efficiency of photosynthesis in ferns under varying light wavelengths?",
+        "answer": "Energy transitions in sp2-hybridized carbons influence electron excitation efficiency, optimizing light absorption and energy transfer in fern chlorophyll under varying wavelengths",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.4,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How do the vibrational modes of sp2-hybridized carbon bonds in benzene influence the rate of ATP synthesis in ferns during photosynthesis under red light? A. Increases energy transfer B. Reduces electron excitation C. Enhances photon absorption D. Stabilizes molecular structure?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.25,
+          "biology": 0.42
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the resonance energy of sp2-hybridized carbon in benzene affect the efficiency of light absorption in fern chloroplasts and the subsequent thermal dissipation under red light? A. Increases photon capture B. Reduces heat loss C. Enhances electron flow D. Stabilizes pigment interaction?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.13,
+          "biology": 0.57
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does the delocalized π-electron system in sp2-hybridized carbon molecules play in the absorption spectrum of fern chloroplasts and how does this influence thermal energy dissipation through molecular vibrations?",
+        "answer": "Delocalized π-electrons in sp2 carbons enable light absorption in chloroplasts, driving photosynthesis and dissipating thermal energy via vibrational modes",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.32,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the energy transfer from vibrational modes of sp2-hybridized carbons in benzene affect thermal conductivity in fern chloroplasts under red light? A. Increases photon scattering B. Reduces thermal resistance C. Enhances electron transport D. Stabilizes molecular vibrations?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.4,
+          "physics": 0.34,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interplay between electron excitation in sp2-hybridized carbons, thermal dissipation in chloroplast membranes, and light wavelength absorption influence photosynthetic efficiency in ferns under red light? A. Enhances quantum yield B. Reduces energy loss C. Stabilizes pigment-protein complexes D. Increases vibrational coupling?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.25,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_47341",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay between enzyme kinetics, thermodynamics, and physical principles like heat transfer, diffusion, and energy mechanics in biological systems highlights the integration of biology, chemistry, and physics in cellular and metabolic processes",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do enzymes, which are proteins that speed up biochemical reactions, demonstrate the principle of heat transfer through conduction when their activity is affected by temperature?",
+        "answer": "Enzymes don't demonstrate heat transfer through conduction; they are affected by temperature changes",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "chemistry": 0.27,
+          "physics": 0.32,
+          "biology": 0.41
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the rate of an enzyme-catalyzed reaction, influenced by temperature and substrate concentration, relate to the principles of thermodynamics and molecular collision theory?",
+        "answer": "Temperature affects kinetic energy and collision frequency; substrate concentration influences reaction rate until saturation",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "chemistry": 0.32,
+          "physics": 0.34,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the activation energy of an enzyme-catalyzed reaction, influenced by temperature and substrate concentration, relate to enzyme kinetics (biology), reaction mechanisms (chemistry), and energy transfer (physics)?",
+        "answer": "Activation energy decreases, speeding up reaction rates and enhancing energy efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.19,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "What role does the specific heat capacity of water (physics) play in maintaining enzyme stability (biology) during exothermic reactions involving ATP hydrolysis (chemistry)?",
+        "answer": "High specific heat capacity buffers temperature changes, preserving enzyme function",
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.47,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the diffusion of oxygen (physics) through a cell membrane (biology) depend on lipid composition (chemistry) and temperature effects on molecular motion?",
+        "answer": "Oxygen diffusion depends on membrane fluidity, lipid composition, and temperature-driven molecular motion",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.22,
+          "physics": 0.39,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between osmotic pressure (physics), ion channel selectivity (biology), and solute polarity (chemistry) influence cell membrane potential during active transport?",
+        "answer": "Osmotic pressure influences ion transport, affecting membrane potential and cell function",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.18,
+          "physics": 0.48,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the energy transfer during muscle contraction (biology) depend on ATP's chemical bond energy (chemistry) and the principles of work and force in mechanical systems (physics)?",
+        "answer": "ATP hydrolysis releases energy, enabling myosin to exert force and slide actin filaments",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.49,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the role of enzyme kinetics (chemistry) in regulating the rate of metabolic heat production (biology) and how does this affect thermal conductivity in tissues (physics)?",
+        "answer": "Enzyme kinetics regulate metabolic heat, affecting tissue thermal conductivity by altering heat distribution",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.36,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_54041",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The quantum and molecular mechanisms underlying photosynthesis, focusing on electron behavior, photon interactions, and energy transfer in chlorophyll's aromatic structure to optimize thermodynamic efficiency and quantum yield",
+    "num_turns": 6,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the valence bond theory explain the stability of aromatic compounds like benzene during photosynthesis, and what role does light's reverse path play in this process? A. It describes electron delocalization B. It involves hybrid orbital formation C. It relies on photon absorption D. It depends on molecular vibration?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.46,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interplay between photon energy absorption, electron excitation in chlorophyll, and resonance stabilization of aromatic compounds influence the efficiency of light-dependent reactions in photosynthesis? A. Photon energy determines electron delocalization B. Chlorophyll's hybrid orbitals trap light C. Resonance stabilizes intermediate products D. Vibrational energy drives electron transfer?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "chemistry": 0.21,
+          "physics": 0.29,
+          "biology": 0.5
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the quantum mechanical behavior of electrons in chlorophyll's aromatic rings, influenced by photon absorption and resonance energy transfer, affect the thermodynamic efficiency of photosynthesis? A. Electron delocalization minimizes energy loss B. Hybrid orbitals enhance light capture C. Vibrational modes stabilize excited states D. Photon scattering increases reaction rates",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.37,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "What role does the interplay between chlorophyll's molecular structure, electron excitation dynamics, and light wave properties play in optimizing energy conversion efficiency during photosynthesis?",
+        "answer": "Chlorophyll optimizes light absorption and electron transfer, enhancing photosynthetic efficiency",
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.18,
+          "biology": 0.43
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between chlorophyll's molecular vibrations, electron tunneling dynamics, and light wave interference patterns influence the quantum yield of photosynthesis? A. Vibrational coupling enhances electron transfer B. Tunneling bypasses energy barriers C. Interference optimizes photon capture D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "chemistry": 0.3,
+          "physics": 0.29,
+          "biology": 0.41
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between photon momentum transfer, electron orbital hybridization in chlorophyll, and energy dissipation as heat affect the overall efficiency of photosynthetic energy conversion? A. Momentum transfer optimizes photon absorption B. Orbital hybridization minimizes energy loss C. Heat dissipation stabilizes reaction intermediates D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.39,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_64082",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay between biological, chemical, and physical principles in enzyme catalysis, focusing on how enzymes optimize reaction efficiency through thermodynamics, molecular interactions, and energy transfer mechanisms",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do enzymes, as biological catalysts, utilize thermodynamic principles to lower activation energy in chemical reactions?",
+        "answer": "Enzymes stabilize transition states, reducing the energy required for reactions",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.19,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do enzymes, as biological catalysts, affect reaction rates through molecular interactions governed by collision theory and thermodynamics?",
+        "answer": "Enzymes lower activation energy, increasing reaction rate and frequency of effective collisions",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.28,
+          "biology": 0.41
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interplay between enzyme conformational changes (biology), reaction kinetics (chemistry), and energy transfer mechanisms (physics) influence the efficiency of catalytic cycles? A. Enzyme rigidity enhances reaction speed B. Conformational flexibility optimizes substrate binding and energy distribution C. Kinetics alone determines reaction efficiency D. Energy transfer is independent of enzyme structure?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.37,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the dynamic interplay between enzyme active site geometry (biology), substrate molecular polarity (chemistry), and vibrational energy distribution (physics) affect catalytic turnover rates? A. Geometry dominates rate control B. Polarity enhances reaction specificity C. Vibrational energy dictates efficiency D. All factors are equally influential?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.28,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between enzyme-substrate affinity (biology), reaction enthalpy changes (chemistry), and quantum tunneling effects (physics) influence catalytic efficiency in biological systems?",
+        "answer": "High affinity and favorable enthalpy increase efficiency; tunneling accelerates reactions",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.17,
+          "physics": 0.55,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between enzyme adaptability in fluctuating cellular environments (biology), pH-dependent reaction mechanisms (chemistry), and thermal energy dissipation (physics) affect metabolic pathway efficiency?",
+        "answer": "Enzyme adaptability, pH changes, and thermal dissipation optimize metabolic efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "chemistry": 0.37,
+          "physics": 0.27,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interplay between enzyme conformational flexibility (biology), reaction intermediate stability (chemistry), and energy transfer rates (physics) influence the overall reaction yield? A. Flexibility dominates yield control B. Stability enhances product formation C. Energy transfer limits efficiency D. All factors are equally influential?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.42,
+          "physics": 0.37,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the interplay between enzyme active site mutations (biology), reaction kinetics under varying substrate concentrations (chemistry), and vibrational energy distribution in molecules (physics) determine the overall reaction specificity? A. Mutations dominate specificity B. Kinetics dictate selectivity C. Vibrational energy governs outcomes D. All factors contribute synergistically?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.41,
+          "physics": 0.33,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_56819",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay between glycolysis, enzyme kinetics, thermodynamics, and molecular interactions in biological and chemical systems, including pH, temperature, quantum effects, and solvent influences on reaction efficiency and energy transformations",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.714,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the energy transformation during glycolysis, which converts glucose into pyruvate, relate to the stability of aromatic compounds like benzene and the principles of thermodynamics?",
+        "answer": "Glycolysis releases energy; benzene's stability is unrelated to this process",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.35,
+          "physics": 0.15,
+          "biology": 0.5
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do enzyme kinetics in glycolysis play in influencing reaction rates, bond stability in intermediate compounds, and energy transfer efficiency according to thermodynamic principles?",
+        "answer": "Enzyme kinetics regulate reaction speed, stabilize intermediates, and optimize energy efficiency in glycolysis",
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.27,
+          "biology": 0.45
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How do enzyme-substrate interactions in glycolysis affect the activation energy, molecular orbital hybridization, and entropy changes during intermediate formation?",
+        "answer": "Lowers activation energy, doesn't affect hybridization, decreases entropy",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.18,
+          "biology": 0.46
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the pH-dependent protonation state of enzymes in glycolysis affect reaction kinetics, molecular bond energies, and thermodynamic equilibrium stability?",
+        "answer": "Alters enzyme activity, bond stability, and shifts equilibrium",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.2,
+          "biology": 0.41
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How does temperature variation impact enzyme efficiency in glycolysis, alter reaction thermodynamics, and influence molecular collision rates? A. Enzyme activity decreases, exothermic reactions dominate, collision rates increase B. Enzyme activity increases, endothermic reactions dominate, collision rates decrease C. Enzyme activity decreases, equilibrium shifts left, collision rates decrease D. Enzyme activity increases, equilibrium shifts right,?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "chemistry": 0.36,
+          "physics": 0.24,
+          "biology": 0.4
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between enzyme flexibility in glycolysis (biology), reaction intermediate stability via resonance structures (chemistry), and quantum tunneling effects (physics) influence the overall reaction rate and energy profile? A. Enzyme rigidity enhances tunneling, stabilizing intermediates B. Enzyme flexibility reduces tunneling, destabilizing intermediates C. Enzyme flexibility enhances tunneling, stabilizing intermediates D. Enzyme rigidity reduces tunneling, destabilizing intermediates?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "chemistry": 0.33,
+          "physics": 0.2,
+          "biology": 0.47
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interplay between enzyme conformational dynamics (biology), solvent polarity effects on transition state stabilization (chemistry), and vibrational energy distribution in reactants (physics) influence reaction selectivity and yield?",
+        "answer": "Enzyme dynamics, solvent polarity, and vibrational energy optimize reaction pathways, enhancing selectivity and yield",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "chemistry": 0.56,
+          "physics": 0.23,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the interplay between enzyme-substrate specificity (biology), reaction enthalpy changes in non-aqueous solvents (chemistry), and thermal conductivity of the reaction environment (physics) affect the overall efficiency of glycolysis under extreme conditions? A. Enzyme specificity decreases, enthalpy favors products, conductivity stabilizes temperature B. Enzyme specificity increases, enthalpy favors reactants, conductivity destabilizes temperature C?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "chemistry": 0.39,
+          "physics": 0.37,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_biology_chemistry_physics_72702",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "biology",
+      "chemistry",
+      "physics"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11
+    ],
+    "topic_description": "The interplay of biological, chemical, and physical principles in enzymatic catalysis and mitochondrial energy conversion, focusing on reaction mechanisms, energy transfer, and efficiency",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do enzymes catalyze biochemical reactions while conserving energy and momentum during molecular collisions?",
+        "answer": "Enzymes lower activation energy, speeding reactions without additional energy",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.28,
+          "physics": 0.38,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do the structural properties of enzymes, influenced by hydrogen bonding and van der Waals forces, affect their ability to transfer kinetic energy during substrate interactions?",
+        "answer": "Hydrogen bonds and van der Waals forces stabilize enzyme structure, enhancing substrate binding and energy transfer",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "chemistry": 0.24,
+          "physics": 0.38,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interplay between enzyme flexibility (biology), proton transfer (chemistry), and vibrational energy distribution (physics) influence reaction rates in enzymatic catalysis?",
+        "answer": "Enzyme flexibility facilitates efficient proton transfer, enhancing reaction rates through optimized vibrational energy distribution",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "chemistry": 0.25,
+          "physics": 0.4,
+          "biology": 0.35
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 4,
+        "prompt": "What role does enzyme conformational dynamics (biology), solvent polarity (chemistry), and quantum tunneling (physics) play in determining the activation energy of enzymatic reactions?",
+        "answer": "They modulate the energy barrier for chemical transformations",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "chemistry": 0.18,
+          "physics": 0.49,
+          "biology": 0.33
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "What specific biological mechanism, influenced by chemical reaction energetics and thermal energy dissipation, determines the efficiency of ATP synthesis in mitochondria?",
+        "answer": "Proton gradient-driven chemiosmosis across the inner mitochondrial membrane",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "chemistry": 0.34,
+          "physics": 0.13,
+          "biology": 0.53
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 6,
+        "prompt": "How does mitochondrial membrane potential (biology), proton gradient chemistry (chemistry), and electrical field effects (physics) collectively determine the rate of oxidative phosphorylation?",
+        "answer": "Mitochondrial membrane potential drives proton gradient, enhancing ATP synthesis rate",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "chemistry": 0.31,
+          "physics": 0.37,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

@@ -1,0 +1,716 @@
+[
+  {
+    "scenario_id": "medical_76125",
+    "is_cross_domain": false,
+    "domain": "medical",
+    "domain_id": 11,
+    "topic_description": "The scenario explores the glossopharyngeal nerve's sensory and functional roles, including innervation of pharyngeal arch-derived structures, taste sensation, reflex involvement, and potential deficits from nerve damage",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "The glossopharyngeal nerve also provides sensory innervation to which structure derived from the third pharyngeal arch? A. Tonsils B. Epiglottis C. Thyroid cartilage D. Palatine uvula?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "The glossopharyngeal nerve provides sensory innervation to which structure derived from the third pharyngeal arch? A. Tonsils B. Epiglottis C. Thyroid cartilage D. Palatine uvula?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "The glossopharyngeal nerve also carries taste sensations from which specific region? A. Anterior tongue B. Posterior tongue C. Soft palate D. Hard palate?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "The glossopharyngeal nerve is involved in the afferent pathway of which reflex that protects the airway during swallowing? A. Gag reflex B. Cough reflex C. Swallowing reflex D. Valsalva maneuver?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Damage to the glossopharyngeal nerve would most likely result in loss of which function? A. Salivation from parotid gland B. Sensation from anterior tongue C. Movement of tongue D. Vision clarity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "medical_42860",
+    "is_cross_domain": false,
+    "domain": "medical",
+    "domain_id": 11,
+    "topic_description": "The scenario explores the diagnostic and clinical implications of acid-fast staining in identifying mycobacterial infections, particularly focusing on variable staining patterns, mixed infections, and their impact on treatment strategies",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "A patient undergoing chemotherapy develops a cough. Acid-fast stain of his sputum shows rods and slightly longer forms, with some branching; they vary in their acid-fast reaction from one area of the slide to the next. The acid-fast stain?",
+        "answer": [
+          "Nocardia",
+          "Nocardia asteroides"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the primary purpose of performing an acid-fast stain on a sputum sample? A. Detect fungal infections B. Identify mycobacteria C. Assess viral load D. Measure pH levels?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which characteristic of mycobacteria is primarily responsible for their variable acid-fast staining in sputum samples? A. Cell wall composition B. Growth rate C. Oxygen requirement D. Temperature sensitivity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the clinical significance of variable acid-fast staining in mycobacterial infections? A. Indicates drug resistance B. Suggests mixed infection C. Reflects staining artifact D. Confirms fungal co-infection?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the presence of mixed mycobacterial infections impact the interpretation of acid-fast staining results? A. Indicates contamination B. Suggests dual infection C. Reflects staining error D. Confirms antibiotic resistance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the presence of mixed mycobacterial infections influence treatment strategy selection? A. Requires broader antibiotic coverage B. Necessitates antifungal therapy C. Indicates need for single-drug therapy D. Suggests immediate surgical intervention?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "medical_99770",
+    "is_cross_domain": false,
+    "domain": "medical",
+    "domain_id": 11,
+    "topic_description": "The scenario discusses methods and considerations for accurately measuring and assessing infant growth using recumbent length, including tools, positions, and crucial factors",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which anthropometric measure is preferred for assessing the growth of infants under 2 years old? A. Standing height B. Recumbent length C. Sitting height D. Laying height?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which measurement is commonly used to assess infant growth before they can stand? A. Standing height B. Recumbent length C. Sitting height D. Laying height?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.54,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which tool is commonly used to measure recumbent length in infants? A. Stadiometer B. Tape measure C. Infantometer D. Scale?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.26,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which position is recommended for accurately measuring recumbent length in infants? A. Supine B. Prone C. Standing D. Sitting?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which factor is crucial to ensure accurate recumbent length measurement in infants? A. Room temperature B. Infant's clothing C. Proper head alignment D. Time of day?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which unit is commonly used to record recumbent length measurements in infants? A. Centimeters B. Inches C. Meters D. Feet?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "medical_57127",
+    "is_cross_domain": false,
+    "domain": "medical",
+    "domain_id": 11,
+    "topic_description": "The scenario explores the regulation of protein synthesis and degradation in tissues, focusing on amino acids, hormones, signaling pathways, and cellular processes involved in these metabolic activities",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which amino acid is most likely to enhance tissue protein synthesis when abundant? A. Leucine B. Glycine C. Lysine D. Alanine?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which hormone primarily stimulates tissue protein synthesis during the fed state? A. Insulin B. Glucagon C. Cortisol D. Epinephrine?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which process is primarily responsible for the degradation of tissue proteins during starvation? A. Proteasomal degradation B. Autophagy C. Ubiquitination D. Phagocytosis?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which amino acid is primarily involved in signaling pathways that regulate protein synthesis? A. Leucine B. Valine C. Isoleucine D. Methionine?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which cellular organelle is primarily responsible for the degradation of proteins during autophagy? A. Lysosome B. Ribosome C. Mitochondrion D. Endoplasmic reticulum?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "medical_28111",
+    "is_cross_domain": false,
+    "domain": "medical",
+    "domain_id": 11,
+    "topic_description": "The scenario examines methodological aspects and challenges of case-control studies in investigating diet-cancer links, focusing on reliability, biases, temporal relationships, and statistical analysis",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which is the most reliable type of observational study for investigating the link between diet and cancer? A. Randomised controlled trial B. Prospective study C. Ecological study D. Case-control study?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which factor most significantly limits the reliability of case-control studies in investigating diet-cancer links? A. Recall bias B. Small sample size C. Short duration D. Lack of blinding?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "In case-control studies investigating diet-cancer links, what is the primary challenge in establishing temporal relationships? A. Recall bias B. Selection bias C. Confounding variables D. Reverse causality?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "In case-control studies, what is the primary method used to reduce selection bias? A. Randomization B. Matching C. Blinding D. Stratification?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "In case-control studies, what is the primary statistical method used to assess the strength of association between exposure and outcome? A. Chi-square test B. T-test C. Odds ratio D. ANOVA?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "medical_75501",
+    "is_cross_domain": false,
+    "domain": "medical",
+    "domain_id": 11,
+    "topic_description": "The scenario examines the legal requirements and factors involved in proving medical negligence under Section 304-A, focusing on gross negligence, breach of duty, and intent",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.714,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "According to a recent Supreme Court Judgment, doctor can be charged for Medical Negligence under section 304-A, only if:",
+        "answer": "Gross negligence",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Under section 304-A, medical negligence charges against a doctor require proof of what?",
+        "answer": "Gross negligence",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Under section 304-A, what must be demonstrated to prove a doctor failed to meet the expected standard of care? A. Gross negligence B. Minor oversight C. Lack of intent D. Patient dissatisfaction?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.68,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What must be established to determine if a doctor's actions constitute medical negligence under section 304-A? A. Intent to harm B. Breach of duty C. Patient consent D. Lack of resources?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.82,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Under section 304-A, which factor is NOT required to prove medical negligence? A. Gross negligence B. Intent to harm C. Breach of duty D. Lack of resources?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Under section 304-A, which element is essential to establish medical negligence? A. Gross negligence B. Patient satisfaction C. Doctor's intent D. Availability of resources?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Under section 304-A, which of the following is NOT a factor in determining medical negligence? A. Gross negligence B. Doctor's intent C. Breach of duty D. Patient consent?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Under section 304-A, which factor is NOT considered when proving medical negligence? A. Gross negligence B. Doctor's intent C. Breach of duty D. Patient consent?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "medical_64165",
+    "is_cross_domain": false,
+    "domain": "medical",
+    "domain_id": 11,
+    "topic_description": "Cushing's response, characterized by hypertension, bradycardia, and irregular breathing, is a physiological reaction to increased intracranial pressure, often triggered by conditions like brain herniation",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which of the following represents Cushing's response? A. Low blood pressure, tachycardia. B. High blood pressure, tachycardia. C. Low blood pressure, bradycardia. D. High blood pressure, bradycardia.",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which physiological mechanism explains the relationship between hypertension and bradycardia in Cushing's response? A. Increased intracranial pressure B. Decreased intracranial pressure C. Peripheral vasodilation D. Cardiac arrhythmia?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which condition is most directly responsible for triggering Cushing's response? A. Hypoxia B. Increased intracranial pressure C. Hypoglycemia D. Cardiac failure?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which symptom is commonly associated with increased intracranial pressure in Cushing's response? A. Hypertension B. Tachycardia C. Hypoxia D. Bradycardia?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.68,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which physiological change is most likely to accompany bradycardia in Cushing's response? A. Hypertension B. Tachypnea C. Hypoglycemia D. Vasodilation?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which mechanism primarily explains the relationship between increased intracranial pressure and bradycardia in Cushing's response? A. Vagal stimulation B. Sympathetic activation C. Hypothalamic dysfunction D. Baroreceptor reflex?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which condition is most likely to trigger Cushing's response? A. Hypertension B. Brain herniation C. Hypoglycemia D. Vasodilation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which symptom is most commonly associated with the onset of Cushing's response? A. Headache B. Bradycardia C. Hypertension D. Nausea?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "Which clinical sign is most directly associated with the progression of Cushing's response? A. Tachycardia B. Hypotension C. Irregular breathing D. Pupillary dilation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 10,
+        "prompt": "Which intervention is most effective in managing hypertension during Cushing's response? A. Fluid resuscitation B. Beta-blockers C. Corticosteroids D. Mannitol?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.65,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "medical_45421",
+    "is_cross_domain": false,
+    "domain": "medical",
+    "domain_id": 11,
+    "topic_description": "The scenario explores the neural innervation of the rectal area, focusing on sensory, motor, and autonomic functions during a rectal examination, with emphasis on the pudendal and related nerves",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which structure is primarily responsible for the sensory innervation of the rectal area during examination? A. Pudendal nerve B. Sciatic nerve C. Femoral nerve D. Obturator nerve?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which nerve primarily provides motor innervation to the external anal sphincter during a rectal examination? A. Pudendal nerve B. Sciatic nerve C. Femoral nerve D. Obturator nerve?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which nerve provides both sensory and motor innervation to the rectal area during examination? A. Pudendal nerve B. Sciatic nerve C. Femoral nerve D. Obturator nerve?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which nerve provides the primary sensory input for the external anal sphincter during a rectal examination? A. Pudendal nerve B. Sciatic nerve C. Femoral nerve D. Obturator nerve?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.94,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "During a rectal examination, which nerve is responsible for transmitting pain signals from the external anal sphincter? A. Pudendal nerve B. Sciatic nerve C. Femoral nerve D. Obturator nerve?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.9,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "During a rectal examination, which nerve is primarily responsible for motor control of the external anal sphincter? A. Pudendal nerve B. Sciatic nerve C. Femoral nerve D. Obturator nerve?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which nerve is primarily responsible for transmitting proprioceptive signals from the external anal sphincter during a rectal examination? A. Pudendal nerve B. Sciatic nerve C. Femoral nerve D. Obturator nerve?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which nerve is responsible for transmitting autonomic signals to the internal anal sphincter during a rectal examination? A. Hypogastric nerve B. Pudendal nerve C. Vagus nerve D. Pelvic splanchnic nerve?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "medical": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

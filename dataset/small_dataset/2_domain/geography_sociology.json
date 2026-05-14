@@ -1,0 +1,2204 @@
+[
+  {
+    "scenario_id": "cross_geography_sociology_18952",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of Mayapur's location, particularly its proximity to the Ganges, on the social practices, cohesion, and cultural interactions within the Hare Krishna community",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Mayapur's proximity to the Ganges impact social cohesion among Hare Krishna followers?",
+        "answer": [
+          "Fosters communal religious activities",
+          "Ganges' proximity fosters spiritual unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.31,
+          "sociology": 0.69
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the river near Mayapur affect the Hare Krishna community?",
+        "answer": [
+          "Provides spiritual and scenic value",
+          "The river fosters spiritual and communal growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.35,
+          "sociology": 0.65
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Mayapur's location affect the Hare Krishna community?",
+        "answer": [
+          "Promotes spiritual tourism growth",
+          "Strategic location fosters spiritual growth and global outreach"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.3,
+          "sociology": 0.7
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_geography_sociology_74407",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The interplay between Cyprus's geography, trade networks, and cultural dynamics shaped its social structures, hierarchies, and resilience in the ancient Mediterranean",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Cyprus's geographic location influence its social structures during ancient trade?",
+        "answer": [
+          "Facilitated diverse cultural interactions",
+          "Strategic location fostered diverse social hierarchies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Cyprus's position as a Mediterranean crossroads shape its social hierarchies and trade networks?",
+        "answer": [
+          "Enhanced diverse trade and social stratification",
+          "Crossroads location fostered diverse trade and social stratification"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the interplay between Cyprus's coastal geography and its social trade networks influence cultural integration in the region?",
+        "answer": [
+          "Facilitated diverse cultural exchanges",
+          "Coastal hubs fostered trade-driven cultural exchange"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.47,
+          "sociology": 0.53
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_sociology_57135",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of Mayapur's geography on the social practices, cohesion, structures, integration, identity formation, and sociocultural dynamics within the Hare Krishna Movement",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Mayapur's river proximity affect social cohesion among Hare Krishna followers?",
+        "answer": [
+          "Enhances communal gatherings",
+          "River proximity fosters communal unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.22,
+          "sociology": 0.78
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Mayapur's layout affect social structures in the Hare Krishna community?",
+        "answer": [
+          "Promotes communal living spaces",
+          "Centralized layout fosters communal living and spiritual unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.31,
+          "sociology": 0.69
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Mayapur's geographic isolation influence social identity formation among Hare Krishna followers?",
+        "answer": [
+          "Strengthens communal religious identity",
+          "Geographic isolation fosters distinct social identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.31,
+          "sociology": 0.69
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Mayapur's riparian geography influence sociocultural cohesion through trade, identity, or migration dynamics?",
+        "answer": [
+          "Enhances cultural exchanges and trade",
+          "Riparian geography fosters trade and identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.59,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_geography_sociology_76353",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The interplay between Mayapur's geography, social structures, and cultural practices in shaping the Hare Krishna Movement's community identity, resilience, decision-making, and global outreach strategies",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the location of Mayapur influence the global outreach strategies of the Hare Krishna Movement?",
+        "answer": [
+          "Promotes international spiritual tourism",
+          "Mayapur's location enhances global outreach through cultural and spiritual centrality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.66,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Mayapur's geographic centrality and social networks influence the Hare Krishna Movement’s global expansion strategies?",
+        "answer": [
+          "Central location facilitates outreach",
+          "Mayapur's centrality and networks drive global outreach"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.33,
+          "sociology": 0.67
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How do Mayapur’s geographic isolation and social cohesion influence global devotee migration patterns? A. Geographic isolation limits migration, while social cohesion strengthens local retention. B. Geographic isolation encourages migration, while social cohesion fosters global networking. C?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.35,
+          "sociology": 0.65
+        },
+        "theme_consistency_score": 0.64,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.31 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How do Mayapur’s geographic constraints and social identity dynamics influence community resilience during environmental crises? A. Geographic constraints dominate resilience strategies. B. Social identity dynamics overshadow geographic factors. C. Both factors interact equally to shape resilience. D. Neither geography nor?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.45,
+          "sociology": 0.55
+        },
+        "theme_consistency_score": 0.64,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.39 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_sociology_26245",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The interplay of Mayapur's geography, social structures, and cultural identity in shaping its role in the global spread and resilience of the Hare Krishna Movement",
+    "num_turns": 3,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Mayapur's river access and cultural identity affect its role in spreading the Hare Krishna Movement?",
+        "answer": [
+          "Enhances global spiritual connectivity",
+          "River access boosts outreach; cultural identity strengthens spiritual appeal"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.42,
+          "sociology": 0.58
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Mayapur's geographic centrality and social networks facilitate cultural exchange?",
+        "answer": [
+          "Central location, diverse community interactions",
+          "Central location and dense networks enable exchange"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.45,
+          "sociology": 0.55
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How do Mayapur's geographic isolation and social cohesion influence its resistance to external cultural influences?",
+        "answer": [
+          "Enhances cultural preservation",
+          "Geographic isolation and strong social cohesion limit external cultural influences"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.31,
+          "sociology": 0.69
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_geography_sociology_53392",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of Mayapur's geography on social practices, cohesion, identity, interaction, integration, hierarchy, networks, and migration patterns within the Hare Krishna Movement and its diverse resident groups",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Mayapur's river proximity affect social cohesion among Hare Krishna followers?",
+        "answer": [
+          "Enhances communal gatherings",
+          "River proximity fosters communal unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.29,
+          "sociology": 0.71
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Mayapur's geography influence social identity formation among Hare Krishna followers?",
+        "answer": [
+          "Pilgrimage site fosters communal identity",
+          "Mayapur's rural geography fosters communal identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.34,
+          "sociology": 0.66
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Mayapur's geographic layout influence social interaction patterns among its residents?",
+        "answer": [
+          "Promotes communal religious gatherings",
+          "Spatial layout fosters communal interaction patterns"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.4,
+          "sociology": 0.6
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Mayapur's geographic centrality influence sociocultural integration among diverse resident groups?",
+        "answer": [
+          "Facilitates cultural exchanges and unity",
+          "Central location fosters interaction and unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.32,
+          "sociology": 0.68
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How do Mayapur's geographic features influence the formation of social networks among its residents?",
+        "answer": [
+          "River proximity enhances community interactions",
+          "River proximity fosters communal social networks"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.41,
+          "sociology": 0.59
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_sociology_23281",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of Mayapur's geography, particularly its river proximity and isolation, on social practices, cohesion, identity, mobility, and hierarchy within the Hare Krishna community and broader resident groups",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Mayapur's river proximity affect social cohesion among Hare Krishna followers?",
+        "answer": [
+          "Enhances communal gatherings",
+          "River proximity fosters communal unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.3,
+          "sociology": 0.7
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Mayapur's geographic isolation influence social identity formation among Hare Krishna devotees?",
+        "answer": [
+          "Promotes cohesive community identity",
+          "Geographic isolation fosters distinct social identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.3,
+          "sociology": 0.7
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Mayapur’s river-based geography (51%) influence social mobility (49%) among its residents?",
+        "answer": [
+          "Enhances economic and transportation opportunities",
+          "River access boosts economic opportunities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.41,
+          "sociology": 0.59
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_sociology_88604",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of Mayapur's geographic and environmental features on the social dynamics, cohesion, hierarchies, identity, networks, and integration within the Hare Krishna Movement",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Mayapur's river proximity affect social cohesion among Hare Krishna followers?",
+        "answer": [
+          "Enhances communal gatherings",
+          "River proximity fosters communal unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.32,
+          "sociology": 0.68
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Mayapur's geographic location influence social hierarchies within the Hare Krishna community?",
+        "answer": [
+          "Centralizes religious leadership hierarchy",
+          "Mayapur's location fosters spiritual hierarchy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.36,
+          "sociology": 0.64
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Mayapur's river proximity influence social cohesion among Hare Krishna followers?",
+        "answer": [
+          "Facilitates communal gatherings",
+          "River proximity fosters communal unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.3,
+          "sociology": 0.7
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Mayapur's geographic location influence sociocultural integration among Hare Krishna devotees?",
+        "answer": [
+          "Promotes unified spiritual community",
+          "Mayapur's location fosters cultural exchange and spiritual unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.4,
+          "sociology": 0.6
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_sociology_33148",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of Mayapur's geographic location on the Hare Krishna Movement's sociocultural practices, identity formation, community structure, and global outreach efforts",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Mayapur's geographic centrality in India influence its sociocultural identity formation?",
+        "answer": [
+          "Promotes religious and cultural unity",
+          "Central location fosters cultural exchange and identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.45,
+          "sociology": 0.55
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Mayapur's geographic location influence its sociocultural movement's global outreach potential?",
+        "answer": [
+          "Strategic religious tourism hub",
+          "Strategic location boosts outreach"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "geography": 0.56,
+          "sociology": 0.44
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Mayapur's geographic isolation influence its sociocultural movement's internal cohesion and identity?",
+        "answer": [
+          "Strengthens community bonds and identity",
+          "Geographic isolation fosters strong internal cohesion and identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.48,
+          "sociology": 0.52
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Mayapur's geographic location influence its sociocultural movement's global outreach efforts?",
+        "answer": [
+          "Strategic religious tourism hub",
+          "Strategic location boosts global outreach"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_geography_sociology_88212",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of Mayapur's geographic, cultural, and social characteristics on its role as a global hub for the Hare Krishna Movement's spiritual outreach, tourism, and intercultural exchange",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do Mayapur's geographic features and social structures influence its spiritual tourism appeal?",
+        "answer": [
+          "Sacred river, vibrant festivals, communal harmony",
+          "Riverbanks and communal harmony draw spiritual seekers"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.34,
+          "sociology": 0.66
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Mayapur's geospatial centrality, cultural integration dynamics, and socio-religious networks enhance its global spiritual significance?",
+        "answer": [
+          "Cultural centrality boosts spiritual prominence",
+          "Mayapur's centrality fosters global spiritual connectivity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "geography": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How do Mayapur’s geographic centrality and social cohesion patterns influence its role as a hub for intercultural spiritual exchange?",
+        "answer": [
+          "Facilitates diverse spiritual interactions",
+          "Central location fosters spiritual exchange"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.43,
+          "sociology": 0.57
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How do Mayapur’s spatial organization and social identity dynamics shape its spiritual resilience?",
+        "answer": [
+          "Community cohesion fosters spiritual resilience",
+          "Spatial centrality fosters communal identity, strengthening spiritual resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.34,
+          "sociology": 0.66
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How do Mayapur’s geographic features and sociocultural practices jointly influence its spiritual community’s adaptability?",
+        "answer": [
+          "Enhances resilience and unity",
+          "River proximity fosters spiritual resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.35,
+          "sociology": 0.65
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_geography_sociology_68379",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The interplay between Cyprus's coastal geography, Aphrodite's myth, and her cult in shaping gender roles, social stratification, and socioeconomic hierarchies in Mediterranean societies and trade networks",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Cyprus's coastal geomorphology influence social stratification via Aphrodite's mythological narratives?",
+        "answer": [
+          "Aphrodite's birthplace attracted elites",
+          "Coastal features shaped Aphrodite's myths, influencing social hierarchies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.36,
+          "sociology": 0.64
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Cyprus's coastal geomorphology and Aphrodite's cult influence socioeconomic hierarchies in Mediterranean port cities?",
+        "answer": [
+          "Boosted trade and cultural exchange",
+          "Coastal trade hubs elevated elite status through Aphrodite's cultural influence"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.54,
+          "sociology": 0.46
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Cyprus's coastal geography and Aphrodite's myth shape gendered socioeconomic roles in Mediterranean trade networks?",
+        "answer": [
+          "Boosted female-centric trade roles",
+          "Coastal geography and Aphrodite's myth influenced trade roles"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.29,
+          "sociology": 0.71
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_geography_sociology_68930",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The interplay between Cyprus's geography, social structures, and historical legacies in shaping its ancient trade, cultural exchange, settlement patterns, and modern identity formation",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the geography of Cyprus influence its role in ancient Mediterranean trade and cultural exchange?",
+        "answer": [
+          "Strategic location, facilitated trade exchanges",
+          "Strategic location facilitated trade and cultural exchange"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.63,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Cyprus's coastal geography and social hierarchies together shape its trade dominance in the ancient Mediterranean?",
+        "answer": [
+          "Strategic ports and elite trade control",
+          "Strategic ports and elite control boosted trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.47,
+          "sociology": 0.53
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the interplay between Cyprus's mountainous geography and its social structures influence settlement patterns and cultural identity in ancient times?",
+        "answer": [
+          "Mountainous isolation shaped distinct communities",
+          "Mountainous terrain fostered isolated, resilient communities"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.54,
+          "sociology": 0.46
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Cyprus's geographic isolation, maritime connectivity, and social networks interact to shape its cultural diffusion and economic exchanges in ancient times?",
+        "answer": [
+          "Enhanced trade and cultural exchange",
+          "Cyprus's isolation and maritime links fostered unique cultural and economic exchanges"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.4,
+          "sociology": 0.6
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Cyprus's geomorphological characteristics and socio-political stratification interact to shape its geopolitical significance in ancient Mediterranean trade networks?",
+        "answer": [
+          "Strategic location, cultural interactions",
+          "Strategic location and cultural diversity fueled trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How do geographic barriers, social hierarchies, and historical legacies in Cyprus interact to shape modern identity formation and societal cohesion?",
+        "answer": [
+          "Fragmented identity, social division",
+          "Geographic barriers and social hierarchies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.3,
+          "sociology": 0.7
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross_geography_sociology_24833",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of Lebanon's geography, including its mountains, valleys, and coastlines, on Hezbollah's social strategies, hierarchy, cohesion, and control during hostage situations involving Westerners in the 1980s",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Lebanon's geography influence Hezbollah's social hierarchy during hostage situations in the 1980s?",
+        "answer": [
+          "Mountainous terrain facilitated control",
+          "Mountainous terrain enabled decentralized hierarchy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.34,
+          "sociology": 0.66
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Lebanon's geography affect Hezbollah's social cohesion strategies during hostage situations in the 1980s?",
+        "answer": [
+          "Mountainous terrain facilitated isolation",
+          "Mountainous terrain fostered tight-knit communities"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.41,
+          "sociology": 0.59
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Hezbollah's use of Lebanon's coastal geography influence their social integration strategies in the 1980s?",
+        "answer": [
+          "Facilitated smuggling and communication",
+          "Leveraged coastal geography to foster community resilience and social cohesion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.41,
+          "sociology": 0.59
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Lebanon’s mountains help Hezbollah in the 1980s?",
+        "answer": [
+          "Provided tactical and strategic advantage",
+          "Mountainous terrain provided strategic cover and sociopolitical isolation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.63,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Hezbollah use Lebanon's Bekaa Valley in the 1980s?",
+        "answer": [
+          "Training and military operations base",
+          "Used valley for training, recruitment, and operations"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.47,
+          "sociology": 0.53
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_geography_sociology_80313",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of Mayapur's geographic features, particularly its river proximity and centrality, on the social practices, cohesion, hierarchies, mobility, integration, and identity formation within the Hare Krishna community",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Mayapur's river proximity affect social cohesion among Hare Krishna followers?",
+        "answer": [
+          "Enhances communal gatherings",
+          "River proximity fosters communal unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.26,
+          "sociology": 0.74
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Mayapur's geographic centrality influence sociocultural integration among diverse Hare Krishna groups?",
+        "answer": [
+          "Facilitates religious and cultural unity",
+          "Central location fosters cultural exchange and unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.23,
+          "sociology": 0.77
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How do Mayapur's geographic features influence sociocultural identity formation among Hare Krishna followers?",
+        "answer": [
+          "Sacred geography fosters communal identity",
+          "Mayapur's sacred geography fosters communal identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.42,
+          "sociology": 0.58
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_sociology_68452",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of Mayapur's geographic features, particularly its river proximity, on the social practices, cohesion, identity, interactions, and resilience within the Hare Krishna Movement",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Mayapur's river proximity affect social cohesion among Hare Krishna followers?",
+        "answer": [
+          "Enhances communal gatherings",
+          "River proximity fosters communal unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.32,
+          "sociology": 0.68
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Mayapur's river geography influence social identity among Hare Krishna followers?",
+        "answer": [
+          "Sacred river enhances spiritual connection",
+          "River fosters spiritual identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.3,
+          "sociology": 0.7
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Mayapur's geographic location influence sociocultural interactions among Hare Krishna devotees?",
+        "answer": [
+          "Promotes global spiritual gatherings",
+          "Mayapur's location fosters global devotee interactions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.29,
+          "sociology": 0.71
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How do Mayapur's geographic features shape sociocultural resilience among Hare Krishna communities?",
+        "answer": [
+          "Sacred geography fosters communal cohesion",
+          "Riverine landscape fosters communal resilience through spiritual geography"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.51,
+          "sociology": 0.49
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_sociology_63989",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of Mayapur's geographic location on its role as a global pilgrimage site, focusing on sociocultural integration, identity formation, and diffusion among diverse pilgrim groups",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Mayapur's geographic centrality in India affect its role as a pilgrimage site for diverse global sociocultural groups?",
+        "answer": [
+          "Enhances accessibility and visibility",
+          "Central location enhances accessibility for global pilgrims"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does Mayapur's proximity to the Ganges River play in shaping sociocultural practices among its pilgrims?",
+        "answer": [
+          "Facilitates ritual bathing practices",
+          "Ganges proximity shapes Mayapur's rituals and spiritual practices"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.41,
+          "sociology": 0.59
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Mayapur's geographic centrality in South Asia influence sociocultural diffusion among pilgrims?",
+        "answer": [
+          "Facilitates cultural and religious exchange",
+          "Central location fosters cultural exchange among pilgrims"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.58,
+          "sociology": 0.42
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "What sociocultural factors in Mayapur are influenced by its location near the Bay of Bengal? A. Religious practices B. Economic trade C. Social hierarchies D. Linguistic diversity",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.34,
+          "sociology": 0.66
+        },
+        "theme_consistency_score": 0.6,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.40 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_sociology_11652",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The interplay between Hezbollah's use of Lebanon's mountainous terrain in the 1980s and its impact on social structures, cohesion, identity, and resource distribution",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the geography of Lebanon's mountainous regions influence Hezbollah's social integration strategies in the 1980s?",
+        "answer": [
+          "Facilitated clandestine operations",
+          "Mountainous terrain facilitated localized social integration"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.48,
+          "sociology": 0.52
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Hezbollah's use of Lebanon's mountainous terrain in the 1980s influence social hierarchies and community resilience?",
+        "answer": [
+          "Enhanced defensive capabilities, community solidarity",
+          "Mountainous terrain strengthened Hezbollah's defense and community solidarity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.36,
+          "sociology": 0.64
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Hezbollah's control of mountainous regions in Lebanon affect social mobility and spatial organization in the 1980s?",
+        "answer": [
+          "Reduced mobility, isolated communities",
+          "Mountainous control limited mobility, reshaped spatial organization"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.41,
+          "sociology": 0.59
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Hezbollah’s use of Lebanon’s mountainous terrain in the 1980s influence social identity formation?",
+        "answer": [
+          "Strengthened resistance identity",
+          "Mountainous terrain fostered resilient communal identity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.26,
+          "sociology": 0.74
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Hezbollah use mountainous areas in Lebanon during the 1980s?",
+        "answer": [
+          "For guerrilla warfare and training",
+          "Used rugged terrain for guerrilla tactics and community support"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "geography": 0.6,
+          "sociology": 0.4
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_sociology_24551",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The interplay between Aphrodite mythology, Cyprus's geography, and sociocultural marriage practices, examining how geomorphological features and maritime dynamics shape social norms and identity tied to her legacy",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How has the mythology of Aphrodite influenced social norms on marriage in Cyprus?",
+        "answer": [
+          "Promoted romantic love ideals",
+          "Aphrodite's myth ties Cypriot marriage norms to love and fertility"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.3,
+          "sociology": 0.7
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do coastal geography and social traditions in Cyprus jointly shape marriage practices influenced by Aphrodite mythology?",
+        "answer": [
+          "Beach weddings honoring Aphrodite",
+          "Coastal geography and Aphrodite myths shape Cypriot marriage traditions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.33,
+          "sociology": 0.67
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "How do geomorphological formations in Cyprus influence sociocultural marriage traditions tied to Aphrodite's mythological narratives?",
+        "answer": [
+          "Aphrodite's Rock wedding rituals",
+          "Rocky coasts inspire Aphrodite-linked marriage rituals"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.57,
+          "sociology": 0.43
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_geography_sociology_62556",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of Cyprus's geography, resources, and sociocultural dynamics on its role in trade, cultural diffusion, identity formation, and power struggles within ancient Mediterranean civilizations",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Cyprus's strategic biogeographical position influence its role as a nexus for cultural diffusion and trade networks in ancient Mediterranean civilizations?",
+        "answer": [
+          "Central location facilitated interactions",
+          "Cyprus's location fostered trade and cultural exchange"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.63,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Cyprus's strategic location and geomorphological features influence its role in ancient Mediterranean trade networks?",
+        "answer": [
+          "Central location facilitated trade exchanges",
+          "Cyprus's location and features facilitated trade and cultural exchange"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.72,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the interplay between Cyprus's coastal geography and its sociocultural structures shape identity formation in ancient Mediterranean societies?",
+        "answer": [
+          "Trade and cultural exchange fostered identity",
+          "Coastal trade fostered cultural exchange, shaping shared Mediterranean identity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.45,
+          "sociology": 0.55
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Cyprus's coastal geography and sociocultural hierarchies influence trade route decisions in the ancient Mediterranean?",
+        "answer": [
+          "Strategic ports, hierarchical trade control",
+          "Strategic ports and elite control guided trade routes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.57,
+          "sociology": 0.43
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Cyprus’s geomorphological features, maritime trade networks, and hegemonic alliances shape its geopolitical centrality in ancient Mediterranean power dynamics?",
+        "answer": [
+          "Strategic location, trade, alliances",
+          "Strategic location and alliances bolstered Cyprus's centrality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.61,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_sociology_48712",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of Mayapur's geographic and riverine characteristics on the Hare Krishna Movement's global outreach, cultural diffusion, social dynamics, hierarchy, identity formation, resilience, and adaptation",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the location of Mayapur influence the global outreach strategies of the Hare Krishna Movement?",
+        "answer": [
+          "Promotes accessibility and visibility",
+          "Mayapur's location enhances global outreach through spiritual tourism and cultural exchange"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.53,
+          "sociology": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Mayapur's river proximity affect its role in global Hare Krishna cultural diffusion?",
+        "answer": [
+          "Enhances accessibility and visibility",
+          "River proximity enhances Mayapur's global Hare Krishna outreach"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.41,
+          "sociology": 0.59
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Mayapur's geographic location influence the social diffusion of Hare Krishna practices among diverse cultural groups?",
+        "answer": [
+          "Global pilgrimage site fosters exchange",
+          "Mayapur's location fosters cultural exchange"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.33,
+          "sociology": 0.67
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Mayapur's geographic isolation influence the social identity formation of its Hare Krishna community?",
+        "answer": [
+          "Strengthens communal religious identity",
+          "Geographic isolation fosters distinct social identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.32,
+          "sociology": 0.68
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Mayapur’s riparian geography influence sociocultural dynamics and communal identity within its Hare Krishna community?",
+        "answer": [
+          "Fosters spiritual community bonding",
+          "Riparian geography fosters communal identity and spiritual connection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.25,
+          "sociology": 0.75
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Mayapur's geographic location influence sociocultural resilience during environmental changes?",
+        "answer": [
+          "River proximity aids community adaptation",
+          "River proximity fosters adaptive sociocultural practices"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.57,
+          "sociology": 0.43
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 7,
+        "prompt": "How does Mayapur’s geographic isolation influence sociocultural adaptation and community cohesion?",
+        "answer": [
+          "Enhances cultural unity and identity",
+          "Geographic isolation fosters strong community bonds and shared cultural practices"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.34,
+          "sociology": 0.66
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.571
+  },
+  {
+    "scenario_id": "cross_geography_sociology_61444",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of Mayapur's geographic location, particularly its proximity to the Ganges, on the social practices, hierarchies, cohesion, integration, mobility, leadership, identity, resilience, and adaptation of the Hare Krishna community",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Mayapur's geographic location influence social cohesion among its residents?",
+        "answer": [
+          "Shared religious community fosters unity",
+          "Mayapur's location fosters unity through shared rituals and spatial proximity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.35,
+          "sociology": 0.65
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Mayapur's geographic layout influence its social hierarchy and community leadership structures?",
+        "answer": [
+          "Religious center shapes leadership",
+          "Geography shapes social hierarchy and leadership in Mayapur"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.4,
+          "sociology": 0.6
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Mayapur's geographic centrality influence its role in shaping regional sociocultural movements?",
+        "answer": [
+          "Facilitates cultural and religious convergence",
+          "Central location fosters cultural exchange and unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.59,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Mayapur's geographic proximity to the Ganges shape its social identity and community resilience?",
+        "answer": [
+          "Enhances cultural and spiritual unity",
+          "Ganges proximity fosters spiritual identity, unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "geography": 0.32,
+          "sociology": 0.68
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Mayapur's geographic location influence its sociocultural adaptation to climate change?",
+        "answer": [
+          "River proximity enhances resilience strategies",
+          "River proximity fosters adaptive community practices"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_geography_sociology_90381",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of geography and social movements on coastal financial districts' global identity, trade, and policy compared to inland cities",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which city's financial district, known for its motto \"My Name is My Bond,\" has been influenced by social movements like Occupy Wall Street?",
+        "answer": [
+          "London's financial district",
+          "London’s financial district influenced by Occupy Wall Street"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.42,
+          "sociology": 0.58
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which city's geography and social movements most shaped its financial district's global identity?",
+        "answer": [
+          "New York City",
+          "New York City's harbor and activism shaped Wall Street's global identity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.32,
+          "sociology": 0.68
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "Which city’s geography shaped its financial district?",
+        "answer": [
+          "New York City",
+          "New York City’s geography shaped its financial district"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.18,
+        "domain_weights": {
+          "geography": 0.65,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How do social movements in coastal cities influence financial district policies compared to inland cities?",
+        "answer": [
+          "Greater impact on environmental policies",
+          "Coastal movements impact finance policies more due to global connections"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.27,
+          "sociology": 0.73
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 5,
+        "prompt": "How do coastal cities with harbors affect global trade compared to inland cities?",
+        "answer": [
+          "Enhance global trade significantly",
+          "Coastal cities boost global trade through port access and cultural exchange"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "geography": 0.68,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "cross_geography_sociology_97348",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of geography, trust norms, and coastal locations on global financial hubs, with a focus on cities like London, New York City, and Singapore",
+    "num_turns": 3,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which city's financial district, known for its motto \"My Name is My Bond,\" has influenced global business trust norms?",
+        "answer": [
+          "London's financial district",
+          "London’s financial district"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.38,
+          "sociology": 0.62
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which coastal city is known as a major global financial hub?",
+        "answer": [
+          "Hong Kong",
+          "Hong Kong: Global finance and cultural hub"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.24,
+        "domain_weights": {
+          "geography": 0.72,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "Which city's geography shaped its financial district? A. New York City B. Tokyo C. London D. Singapore?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "domain_weights": {
+          "geography": 0.74,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_sociology_14551",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The scenario explores how coastal geography, cultural diversity, and social policies shape global trade hubs and migration centers, focusing on cities like London, New York, Hong Kong, and Singapore",
+    "num_turns": 9,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which city's financial district, known for its motto \"My Name is My Bond,\" has also been a hub for sociopolitical movements influencing global trade?",
+        "answer": "London's financial district",
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.54,
+          "sociology": 0.46
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which city's geography and sociopolitical influence shaped its role as a global trade hub? A. London B. New York C. Hong Kong D. Singapore?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "Which city is a major global trade hub due to its coastal location? A. London B. New York C. Hong Kong D. Singapore?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "domain_weights": {
+          "geography": 0.74,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "Which city is a major global migration hub due to its coastal location? A. London B. New York C. Hong Kong D. Singapore?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.15,
+        "domain_weights": {
+          "geography": 0.6,
+          "sociology": 0.4
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 5,
+        "prompt": "Which city is a major global migration hub due to its coast and culture? A. London B. New York C. Hong Kong D. Singapore?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.16,
+        "domain_weights": {
+          "geography": 0.54,
+          "sociology": 0.46
+        },
+        "theme_consistency_score": 0.88
+      },
+      {
+        "turn": 6,
+        "prompt": "Which city is best known for helping migrants settle? A. London B. New York C. Hong Kong D. Singapore?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "domain_weights": {
+          "geography": 0.41,
+          "sociology": 0.59
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 7,
+        "prompt": "Which city’s coastal geography and social integration policies most effectively support long-term migrant communities? A. London B. New York C. Hong Kong D. Singapore?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.37,
+          "sociology": 0.63
+        },
+        "theme_consistency_score": 0.69,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.41 > 0.25"
+        ]
+      },
+      {
+        "turn": 8,
+        "prompt": "Which city is known for its diverse culture and coastal location? A. London B. New York C. Hong Kong D. Singapore?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "domain_weights": {
+          "geography": 0.43,
+          "sociology": 0.57
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 9,
+        "prompt": "Which city has many different cultures? A. London B. New York C. Hong Kong D. Singapore?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "domain_weights": {
+          "geography": 0.34,
+          "sociology": 0.66
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_geography_sociology_18878",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "geography",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      5,
+      17
+    ],
+    "topic_description": "The influence of Mayapur's geographic location, particularly its river proximity and centrality in India, on the social practices, cohesion, hierarchies, resilience, interaction patterns, and sociocultural integration of the Hare Krishna Movement and its global connections",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Mayapur's river proximity affect social cohesion among Hare Krishna followers?",
+        "answer": [
+          "Enhances communal gatherings",
+          "River proximity fosters communal unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.23,
+          "sociology": 0.77
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Mayapur's geographic location influence sociocultural integration among its residents?",
+        "answer": [
+          "Promotes religious and cultural unity",
+          "Mayapur's location fosters cultural exchange and unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Mayapur's geographic centrality in India affect its role as a hub for global sociocultural movements?",
+        "answer": [
+          "Enhances accessibility and visibility",
+          "Central location fosters global outreach and cultural exchange"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "geography": 0.5,
+          "sociology": 0.5
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Mayapur's geographic proximity to major rivers influence its social resilience during monsoon seasons?",
+        "answer": [
+          "Enhances flood management capabilities",
+          "River proximity enhances Mayapur's monsoon resilience through social adaptation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.43,
+          "sociology": 0.57
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Mayapur's geographic location influence its sociocultural integration with neighboring regions?",
+        "answer": [
+          "Promotes religious and cultural exchange",
+          "Mayapur's location fosters cultural exchange and integration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.52,
+          "sociology": 0.48
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  }
+]

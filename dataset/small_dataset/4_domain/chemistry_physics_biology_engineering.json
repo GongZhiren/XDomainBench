@@ -1,0 +1,3461 @@
+[
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_42389",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The impact of Airbus A320 wing optimization using molecular theories on seahorse habitats, buoyancy, and thermal convection during solar eclipses and varying solar conditions",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How could an Airbus A320's wing design, optimized using valence bond theory for material strength, affect sea horse habitats during a solar eclipse viewed from the moon? A. Increased turbulence harms ecosystems B. No impact due to altitude C. Shadow effects alter sea temperatures D. Reverse light patterns disrupt migration",
+        "answer": "C",
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.17,
+          "chemistry": 0.14,
+          "physics": 0.38,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the optimization of an Airbus A320's wing using valence bond theory alter thermal convection currents, impacting seahorse habitats during a solar eclipse?",
+        "answer": "No relevant connection between these concepts",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.14,
+          "chemistry": 0.25,
+          "physics": 0.35,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the Airbus A320's wing optimization using valence bond theory influence thermal convection currents, alter seahorse habitat temperatures during a solar eclipse, and affect their reproductive biology?",
+        "answer": "No relevant connection or influence exists",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.08,
+          "chemistry": 0.26,
+          "physics": 0.46,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the Airbus A320's wing optimization using valence bond theory impact seahorse habitats during a solar eclipse?",
+        "answer": "No impact; unrelated topics",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.27,
+          "physics": 0.32,
+          "biology": 0.15
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the effect of optimizing an Airbus A320 wing with valence bond theory on thermal convection currents and seahorse metabolic rates during a solar eclipse?",
+        "answer": "Optimizing an Airbus A320 wing with valence bond theory minimally impacts thermal convection and seahorse metabolic rates during a solar eclipse",
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.15,
+          "chemistry": 0.32,
+          "physics": 0.29,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 6,
+        "prompt": "How could optimizing an Airbus A320 wing with valence bond theory affect thermal convection, seahorse buoyancy mechanics, and solar panel efficiency during equinox conditions?",
+        "answer": "No relevant connection or impact",
+        "task_type": "factual",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.21,
+          "physics": 0.28,
+          "biology": 0.13
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 7,
+        "prompt": "How does optimizing an Airbus A320 wing with valence bond theory influence seahorse buoyancy during thermal convection under a solar eclipse?",
+        "answer": "No scientific connection exists between these topics",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.22,
+          "physics": 0.36,
+          "biology": 0.16
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 8,
+        "prompt": "How might applying molecular orbital theory to optimize an Airbus A320 wing impact seahorse buoyancy, thermal convection patterns, and solar panel energy absorption during a solar eclipse?",
+        "answer": "No impact on seahorse buoyancy, thermal patterns, or solar absorption",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.22,
+          "chemistry": 0.28,
+          "physics": 0.34,
+          "biology": 0.16
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 9,
+        "prompt": "What is the effect of applying molecular orbital theory to optimize an Airbus A320 wing on seahorse buoyancy during thermal convection under a solar eclipse?",
+        "answer": "No effect; unrelated phenomena",
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.23,
+          "physics": 0.35,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.88
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_37808",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay between benzene's resonance energy (chemistry) and cartilage's mechanical properties (biology) is examined to optimize biomimetic material design (engineering) for enhanced energy absorption and strength under dynamic loading (physics)",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the structural stability of a benzene ring (chemistry) relate to the mechanical properties of cartilaginous arcualia (engineering), while considering the role of cellular integrity (biology) and the effects of gravitational forces during a lunar eclipse (physics)?",
+        "answer": "No direct relationship exists between these concepts",
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "engineering": 0.18,
+          "chemistry": 0.28,
+          "physics": 0.31,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the resonance energy of a benzene ring (chemistry) influence the tensile strength of cartilage (biology), considering stress distribution (physics) and material design (engineering)?",
+        "answer": "No direct influence; different scientific domains",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.08,
+          "chemistry": 0.28,
+          "physics": 0.28,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the resonance energy of a benzene ring (chemistry) affect the elasticity of cartilage (biology) under mechanical stress (physics), and what engineering principles optimize this interaction?",
+        "answer": "No direct relationship between these concepts",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.2,
+          "physics": 0.25,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "What role does the delocalized electron structure of benzene (chemistry) play in determining the shock absorption capacity of cartilage (biology) under dynamic loading conditions (physics), and how can this principle inform biomimetic material design (engineering)?",
+        "answer": "No direct relationship between benzene structure and cartilage shock absorption",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.37,
+          "chemistry": 0.17,
+          "physics": 0.29,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the role of benzene's resonance energy (chemistry) in optimizing cartilage's mechanical strength (biology) under dynamic loading (physics) for biomimetic material design (engineering)?",
+        "answer": "No direct role in cartilage strength optimization",
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.22,
+          "chemistry": 0.23,
+          "physics": 0.2,
+          "biology": 0.35
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 6,
+        "prompt": "How can the resonance energy of benzene (chemistry) inform the design of synthetic cartilage (engineering) to optimize energy absorption (physics) during biological movement?",
+        "answer": "Resonance energy aids in designing more durable synthetic materials",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.09,
+          "chemistry": 0.28,
+          "physics": 0.34,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_22971",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay of aromatic stabilization, gravitational lensing effects, biological resilience to radiation, and engineering optimization in enhancing molecular and tissue stability during solar eclipse observations",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the principles of aromaticity in benzene-like molecules, gravitational lensing during a solar eclipse, photosynthesis in seahorses, and structural stability in engineering be applied to design a self-sustaining aquatic habitat?",
+        "answer": "Integrate stability, energy efficiency, and light management",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.22,
+          "chemistry": 0.32,
+          "physics": 0.29,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the role of aromaticity in stabilizing benzene-like molecules during gravitational lensing observations near a solar eclipse while engineering tools mimic photosynthesis in seahorses?",
+        "answer": "Aromaticity does not influence these unrelated phenomena",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.11,
+          "chemistry": 0.38,
+          "physics": 0.41,
+          "biology": 0.1
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How can engineering principles optimize the stability of benzene-like molecules during gravitational lensing observations near a solar eclipse while enhancing photosynthesis efficiency in marine organisms?",
+        "answer": "This scenario is scientifically implausible",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.1,
+          "chemistry": 0.3,
+          "physics": 0.39,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the interplay of aromaticity stabilization, gravitational lensing effects, biological resilience to radiation, and engineering optimization enhance molecular observation near a solar eclipse?",
+        "answer": "This question combines unrelated concepts; no coherent answer possible",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.18,
+          "chemistry": 0.29,
+          "physics": 0.33,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the role of aromatic stabilization in protecting biological tissues from radiation damage during gravitational lensing events, and how can engineering optimize this process?",
+        "answer": "No known connection or relevance to chemistry",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.18,
+          "chemistry": 0.21,
+          "physics": 0.37,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "What engineering techniques can minimize aromatic molecule degradation caused by gravitational lensing radiation while preserving biological tissue integrity?",
+        "answer": "Shielding and low-absorption materials usage",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.16,
+          "chemistry": 0.31,
+          "physics": 0.32,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the effect of aromatic molecule stabilization on biological tissue resilience during gravitational lensing, and how can engineering mitigate radiation damage?",
+        "answer": "No known effect or relation between these concepts",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.13,
+          "physics": 0.38,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 8,
+        "prompt": "What engineering methods can enhance the aromatic stabilization of biological tissues during gravitational lensing events while minimizing radiation-induced damage?",
+        "answer": "No known engineering methods address this scenario",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.18,
+          "chemistry": 0.15,
+          "physics": 0.33,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_15235",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "Optimizing biological energy systems by integrating enzyme kinetics, thermal management, and engineering design to enhance efficiency, stability, and scalability across chemistry, physics, biology, and engineering disciplines",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can a biological system’s energy production be optimized using catalysts, transformers, and heat management?",
+        "answer": "Enhance enzyme efficiency, optimize thermal conditions, improve electron transfer pathways",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.17,
+          "chemistry": 0.34,
+          "physics": 0.26,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can enzyme catalysts in a biological system be engineered to optimize energy production while managing thermal efficiency and electrical impedance?",
+        "answer": "Optimize active sites, improve substrate binding, enhance turnover rates",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.13,
+          "chemistry": 0.34,
+          "physics": 0.24,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How can enzyme efficiency in a biological energy system be maximized while considering thermal conductivity, reaction kinetics, and electrical circuit design?",
+        "answer": "Optimize temperature, substrate concentration, and circuit efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.23,
+          "chemistry": 0.27,
+          "physics": 0.23,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the design of a biological energy system integrate enzyme kinetics (chemistry), thermal diffusion (physics), cellular respiration (biology), and heat exchanger efficiency (engineering) to optimize power output?",
+        "answer": "Optimize enzyme activity, thermal gradients, and heat transfer efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.14,
+          "chemistry": 0.33,
+          "physics": 0.24,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How can the integration of enzyme kinetics (chemistry), thermal diffusion (physics), cellular respiration (biology), and system design (engineering) optimize energy efficiency?",
+        "answer": "Enhancing metabolic pathways and heat transfer efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.2,
+          "physics": 0.3,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the optimal material choice for a bioreactor design that enhances enzyme stability (chemistry), minimizes heat loss (physics), supports aerobic respiration (biology), and ensures scalable energy production (engineering)?",
+        "answer": "Stainless steel with thermal insulation coating",
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.12,
+          "chemistry": 0.38,
+          "physics": 0.21,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_10884",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The integration of aromaticity, gravitational lensing, neural plasticity, and structural mechanics to optimize biosensor sensitivity, durability, accuracy, and reliability in detecting molecular interactions",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.571,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the principles of aromaticity, gravitational lensing, neural plasticity, and structural mechanics be applied to design a biosensor?",
+        "answer": "Not feasible with given scientific principles",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.15,
+          "chemistry": 0.3,
+          "physics": 0.17,
+          "biology": 0.38
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can aromaticity in molecular structures, gravitational lensing effects, neural plasticity mechanisms, and engineering principles of structural mechanics be integrated to optimize biosensor sensitivity?",
+        "answer": "Integration of these concepts is currently theoretical and speculative",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.3,
+          "physics": 0.2,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 3,
+        "prompt": "What role do aromatic molecules play in enhancing the sensitivity of biosensors designed using neural plasticity models, gravitational lensing analogies, and structural mechanics principles?",
+        "answer": "Aromatic molecules increase signal specificity and stability",
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.13,
+          "chemistry": 0.29,
+          "physics": 0.29,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How can aromatic molecules, gravitational lensing principles, neural plasticity dynamics, and engineering design optimization collectively improve biosensor durability and sensitivity?",
+        "answer": "Integration enhances sensor performance and longevity",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.26,
+          "physics": 0.23,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "How can the principles of aromaticity, gravitational lensing, neural plasticity, and engineering design optimization be combined to enhance the sensitivity of biosensors in detecting molecular interactions?",
+        "answer": "Integration of these concepts is currently theoretical in biosensors",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "engineering": 0.15,
+          "chemistry": 0.24,
+          "physics": 0.29,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the role of aromatic molecules in optimizing biosensor sensitivity through principles of neural plasticity, gravitational lensing, and engineering design?",
+        "answer": "No known role in such interdisciplinary applications",
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.25,
+          "chemistry": 0.25,
+          "physics": 0.22,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 7,
+        "prompt": "How can aromatic molecule interactions, gravitational lensing effects, neural plasticity mechanisms, and engineering design principles collectively enhance biosensor accuracy and reliability?",
+        "answer": "Multidisciplinary integration optimizes sensor performance and reliability",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.31,
+          "physics": 0.23,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 8,
+        "prompt": "How can engineering design principles optimize biosensors by integrating aromatic molecule interactions, neural plasticity mechanisms, and gravitational lensing effects?",
+        "answer": "Integration enhances sensitivity, specificity, and adaptive responses",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.23,
+          "physics": 0.19,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.84
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_88178",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The role of berry-derived antioxidants, valence bond theory, and fluid dynamics in optimizing Airbus A320 aerodynamics, fuel efficiency, and wing material durability through advanced coatings and biomimetic design",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How could an Airbus A320's aerodynamics be optimized using valence bond theory, principles of motion, and berry-derived antioxidants? A. By enhancing fuel efficiency B. Through structural reinforcement C. By reducing drag with molecular coatings D. Using bio-inspired designs",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.23,
+          "physics": 0.21,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the Airbus A320's fuel efficiency improve by applying valence bond theory to design aerodynamic coatings, incorporating berry-derived antioxidants to reduce material degradation while optimizing lift-to-drag ratios? A. Enhancing molecular adhesion B. Reducing turbulence C. Strengthening structural integrity D. Minimizing oxidative stress",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.29,
+          "physics": 0.34,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the Airbus A320's fuel efficiency improve by applying valence bond theory to design aerodynamic coatings, incorporating berry-derived antioxidants to reduce biofouling, and optimizing airflow dynamics using Bernoulli's principle? A. By enhancing structural integrity B. By reducing drag and oxidation C. By increasing engine thrust D. By improving thermal insulation",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.23,
+          "chemistry": 0.31,
+          "physics": 0.27,
+          "biology": 0.19
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 4,
+        "prompt": "How could the Airbus A320's wing design be optimized using valence bond theory, fluid dynamics, berry-derived antioxidants, and biomimicry principles?",
+        "answer": "Optimization not feasible with specified unrelated concepts",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.18,
+          "physics": 0.4,
+          "biology": 0.13
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "What role do berry-derived antioxidants play in enhancing the Airbus A320's fuel efficiency through their interaction with aerodynamic coatings designed using valence bond theory and fluid dynamics principles?",
+        "answer": "Berry-derived antioxidants have no effect on fuel efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.22,
+          "physics": 0.3,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "How can berry-derived antioxidants, analyzed through valence bond theory, improve the Airbus A320's fuel efficiency when integrated into biomimetic wing coatings?",
+        "answer": "Berry-derived antioxidants reduce drag via biomimetic coatings, enhancing Airbus A320 fuel efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.43,
+          "chemistry": 0.24,
+          "physics": 0.17,
+          "biology": 0.16
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the effect of berry-derived antioxidants on the Airbus A320's wing durability when analyzed through valence bond theory and fluid dynamics principles?",
+        "answer": "No relevant effect or connection exists",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.23,
+          "physics": 0.29,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the impact of berry-derived antioxidants on the Airbus A320's wing material resilience when evaluated through chemical bonding, fluid dynamics, biological degradation resistance, and structural engineering principles?",
+        "answer": "No significant impact on wing material resilience",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.21,
+          "physics": 0.23,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 9,
+        "prompt": "What role do berry-derived antioxidants play in enhancing the Airbus A320's wing material fatigue resistance through chemical bonding, fluid dynamics, biological resilience mechanisms, and engineering design optimization?",
+        "answer": "Berry-derived antioxidants have no role in this context",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.32,
+          "physics": 0.25,
+          "biology": 0.19
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_74075",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The integration of chemical, physical, and biological principles to engineer synthetic cellular scaffolds with optimized rigidity, tensile strength, and thermal stability for biological applications",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "A. Aromaticity and sp2 hybridization B. Gravitational lensing and orbital mechanics C. Cellular rigidity and",
+        "answer": "A",
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.04,
+          "chemistry": 0.42,
+          "physics": 0.28,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can the principles of aromaticity and sp2 hybridization (chemistry), gravitational lensing and orbital mechanics (physics), cellular rigidity in tissue engineering (biology), and material stress distribution (engineering) be combined to design a self-healing, structurally adaptive space habitat?",
+        "answer": "Aromatic sp2 networks enable self-healing, gravity-aligned rigidity adapts via stress redistribution in dynamic orbital habitats",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.15,
+          "chemistry": 0.27,
+          "physics": 0.33,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 3,
+        "prompt": "How can the rigidity of cellular structures (biology) be influenced by engineering materials that mimic sp2 hybridized aromatic systems (chemistry) under gravitational forces and orbital dynamics (physics)?",
+        "answer": "Engineering materials mimicking sp2 aromatic systems enhance cellular rigidity by resisting gravitational and orbital forces",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.36,
+          "physics": 0.24,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "What engineering principles can be applied to design materials that mimic the rigidity of sp2 hybridized aromatic systems in chemistry, while considering gravitational forces in physics and cellular structural integrity in biology?",
+        "answer": "Utilize biomimetic nanocomposites and carbon nanotubes",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.21,
+          "chemistry": 0.33,
+          "physics": 0.21,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 5,
+        "prompt": "How can engineering principles optimize the rigidity of sp2 hybridized aromatic systems (chemistry) to mimic cellular structures in biology while accounting for gravitational forces in orbital mechanics (physics)?",
+        "answer": "Engineer lightweight, rigid sp2 frameworks mimicking cell walls, optimized for gravity in orbit",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.3,
+          "physics": 0.28,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 6,
+        "prompt": "How can engineering principles and sp2 hybridized aromatic systems (chemistry) enhance the rigidity of synthetic cellular scaffolds (biology) while considering thermal expansion constraints (physics)?",
+        "answer": "Engineering sp2-hybridized aromatic systems into scaffolds minimizes thermal expansion and enhances rigidity for cellular support",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.14,
+          "chemistry": 0.27,
+          "physics": 0.23,
+          "biology": 0.36
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the tensile strength of a synthetic cellular scaffold engineered with sp2 hybridized aromatic systems, optimized for biological compatibility and mechanical rigidity?",
+        "answer": "Typically ranges from 50 to 100 MPa",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.12,
+          "chemistry": 0.26,
+          "physics": 0.25,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_35727",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "Optimizing the thermodynamic efficiency of a Carnot engine powered by glucose oxidation in living organisms through interdisciplinary principles of chemistry, biology, physics, and engineering",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can a living organism's organic molecules be used to power a Carnot engine through energy transformation?",
+        "answer": "Organic molecules combust to produce heat for the engine",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.18,
+          "chemistry": 0.29,
+          "physics": 0.31,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can the thermodynamic efficiency of a Carnot engine powered by organic molecules from living organisms be optimized using principles from chemistry, physics, biology, and engineering?",
+        "answer": "Maximize temperature gradient, optimize molecule energy conversion efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.37,
+          "chemistry": 0.16,
+          "physics": 0.3,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the maximum theoretical efficiency of a Carnot engine powered by glucose oxidation in a living organism, considering biochemical energy conversion, thermodynamic principles, and engineering design constraints?",
+        "answer": "Maximum theoretical efficiency is about 40%",
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.2,
+          "physics": 0.35,
+          "biology": 0.16
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How can engineering principles optimize the thermodynamic efficiency of a Carnot engine powered by glucose oxidation in living organisms?",
+        "answer": "Optimize enzyme kinetics and cellular energy pathways",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.3,
+          "physics": 0.34,
+          "biology": 0.12
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "How can biochemical reaction rates in living organisms influence the thermodynamic efficiency of an engineered Carnot engine powered by organic molecules?",
+        "answer": "Biochemical rates affect fuel conversion and engine efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.21,
+          "chemistry": 0.26,
+          "physics": 0.3,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "How can engineering optimize the thermodynamic efficiency of a Carnot engine powered by glucose oxidation while considering biochemical reaction rates and energy transfer in living organisms?",
+        "answer": "Optimize enzyme kinetics and heat exchange efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.22,
+          "chemistry": 0.24,
+          "physics": 0.28,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the biochemical energy conversion efficiency of a Carnot engine powered by glucose oxidation in living cells optimized through thermodynamic and engineering principles?",
+        "answer": "Approximately 40% efficiency under ideal conditions",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.22,
+          "chemistry": 0.26,
+          "physics": 0.26,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.8
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_53884",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "Engineering biosensors with sp2-hybridized carbon lattices to optimize pH detection sensitivity during lunar eclipses via quantum tunneling, enzymatic activity, and enhanced quantum mechanical interactions",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can a biosensor, using an sp2-hybridized carbon lattice, detect pH changes during a lunar eclipse? A. Quantum tunneling B. Photoelectric effect C. Enzymatic activity D. Structural resonance",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.24,
+          "physics": 0.34,
+          "biology": 0.13
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might engineering a biosensor with sp2-hybridized carbon lattices enhance its sensitivity to pH changes during a lunar eclipse through quantum mechanical and biological interactions? A. Increased electron mobility B. Enhanced photoelectric response C. Strengthened hydrogen bonding D. Reduced thermal noise",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.21,
+          "chemistry": 0.19,
+          "physics": 0.32,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How can engineering a biosensor with sp2-hybridized carbon lattices leverage quantum mechanical effects to improve pH detection sensitivity during a lunar eclipse? A. Enhanced electron mobility B. Increased photoelectric absorption C. Optimized lattice resonance D. Reduced thermal noise?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.25,
+          "physics": 0.32,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How can engineering a biosensor with sp2-hybridized carbon lattices optimize pH detection during a lunar eclipse?",
+        "answer": "Engineering a biosensor with sp2-hybridized carbon lattices enhances pH sensitivity via quantum conductivity, optimized during lunar eclipses by reduced solar interference",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.26,
+          "physics": 0.34,
+          "biology": 0.13
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "How can engineering a biosensor with sp2-hybridized carbon lattices, influenced by quantum tunneling and enzymatic specificity, optimize pH detection sensitivity during a lunar eclipse?",
+        "answer": "Engineering sp2-hybridized carbon lattices with quantum tunneling and enzymatic specificity optimizes pH detection sensitivity during lunar eclipses",
+        "task_type": "reasoning",
+        "difficulty": 0.74,
+        "domain_weights": {
+          "engineering": 0.25,
+          "chemistry": 0.25,
+          "physics": 0.23,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 0.81
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_78393",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The integration of principles from chemistry, physics, biology, and engineering to optimize energy transfer, stability, and efficiency in bio-inspired and sustainable systems",
+    "num_turns": 10,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.222,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the principles of valence bond theory, gravitational lensing, photosynthesis, and aerodynamic design collectively explain the stability and functionality of a hexagonal solar-powered drone?",
+        "answer": "Hexagonal stability arises from sp2 hybridization, gravitational lensing enhances solar efficiency, photosynthesis inspires energy conversion, and aerodynamic design ensures flight functionality",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.22,
+          "chemistry": 0.36,
+          "physics": 0.3,
+          "biology": 0.12
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can valence bond theory, gravitational lensing effects, photosynthetic efficiency, and aerodynamic principles collectively optimize energy transfer in a bio-inspired engineering system?",
+        "answer": "Integrated design enhances efficiency and functionality",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.11,
+          "chemistry": 0.28,
+          "physics": 0.26,
+          "biology": 0.35
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How can valence bond theory, gravitational lensing, photosynthetic efficiency, and aerodynamic principles collectively enhance energy transfer in a bio-inspired engineering system?",
+        "answer": "Optimizing multi-disciplinary interactions for efficient energy conversion",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.34,
+          "physics": 0.24,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 4,
+        "prompt": "How can valence bond theory, gravitational lensing, photosynthetic efficiency, and aerodynamic principles collectively optimize energy stability in a bio-inspired engineering system?",
+        "answer": "Integrating principles for enhanced energy transfer and stability",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.12,
+          "chemistry": 0.33,
+          "physics": 0.33,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.92
+      },
+      {
+        "turn": 5,
+        "prompt": "How can valence bond theory, gravitational lensing, photosynthetic efficiency, and aerodynamic principles collectively enhance energy transfer stability in a bio-inspired engineering system?",
+        "answer": "Integrating principles optimizes energy flow and stability",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.13,
+          "chemistry": 0.26,
+          "physics": 0.3,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.96
+      },
+      {
+        "turn": 6,
+        "prompt": "How can valence bond theory, gravitational lensing effects, photosynthetic efficiency optimization, and aerodynamic design principles collectively improve energy transfer dynamics in a hybrid biological-engineering system?",
+        "answer": "Enhances efficiency and precision in energy management",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.14,
+          "chemistry": 0.28,
+          "physics": 0.31,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 7,
+        "prompt": "How can valence bond theory (chemistry), gravitational lensing (physics), photosynthetic efficiency (biology), and aerodynamic principles (engineering) collectively enhance energy optimization in a closed system?",
+        "answer": "Integrating interdisciplinary approaches for system efficiency optimization",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.18,
+          "physics": 0.3,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 8,
+        "prompt": "What role do molecular orbital theory (chemistry), gravitational wave detection (physics), enzyme kinetics (biology), and thermodynamic efficiency (engineering) play in optimizing energy systems?",
+        "answer": "Enhance efficiency, control, and sustainability of energy production",
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.21,
+          "chemistry": 0.29,
+          "physics": 0.2,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 9,
+        "prompt": "How can molecular orbital theory (chemistry), gravitational wave effects (physics), enzyme optimization (biology), and thermodynamic system design (engineering) collectively enhance energy conversion efficiency?",
+        "answer": "Integrating interdisciplinary approaches improves efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "engineering": 0.17,
+          "chemistry": 0.16,
+          "physics": 0.39,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 10,
+        "prompt": "How can orbital hybridization (chemistry), spacetime curvature effects (physics), metabolic pathway regulation (biology), and energy-efficient system design (engineering) collectively optimize a sustainable bio-reactor?",
+        "answer": "Enhances efficiency, control, and sustainability of reactions",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.13,
+          "physics": 0.24,
+          "biology": 0.39
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_12537",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The optimization of sea horse arcualia's energy-efficient structural design is analyzed through the integration of valence bond theory, hydrogen bonding, biomechanics, solar absorption, and engineering principles to enhance resilience and functionality",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the arcualia's structural design in sea horses, optimized for sun-driven energy efficiency, be explained using valence bond theory and lunar eclipse reversal principles?",
+        "answer": "The question is based on incorrect scientific premises",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.23,
+          "chemistry": 0.23,
+          "physics": 0.25,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does valence bond theory play in explaining the arcualia's energy-efficient design in sea horses, considering solar absorption, biomechanics, and material resilience?",
+        "answer": "Valence bond theory does not apply to arcualia in sea horses",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.16,
+          "chemistry": 0.23,
+          "physics": 0.17,
+          "biology": 0.44
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How can the arcualia's energy-efficient design in sea horses be optimized using valence bond theory, biomechanics, solar absorption principles, and engineering mechanics?",
+        "answer": "Optimize structural integrity and enhance photovoltaic surface area",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.22,
+          "chemistry": 0.26,
+          "physics": 0.31,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the role of hydrogen bonding in the arcualia's structural efficiency, and how does it relate to energy transfer mechanisms in solar absorption, biomechanical stress distribution, and engineered material optimization?",
+        "answer": "Hydrogen bonding enhances structural integrity and energy efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.47,
+          "chemistry": 0.19,
+          "physics": 0.24,
+          "biology": 0.1
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between hydrogen bonding (chemistry), biomechanical stress distribution (biology), solar energy absorption efficiency (physics), and structural optimization techniques (engineering) influence the arcualia's functionality? A. Enhances thermal regulation B. Improves mechanical resilience C. Maximizes energy transfer D. All of the above?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.23,
+          "physics": 0.24,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "How can engineering principles optimize the arcualia's structural design by integrating hydrogen bonding efficiency, biomechanical stress distribution, and solar energy absorption?",
+        "answer": "Optimize material selection, structural geometry, and surface coatings",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.26,
+          "physics": 0.23,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 7,
+        "prompt": "How can engineering optimize arcualia’s design by balancing hydrogen bonding (chemistry), biomechanical stress (biology), and solar energy absorption (physics) for maximum structural efficiency?",
+        "answer": "Optimize material selection and structural geometry",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.21,
+          "chemistry": 0.26,
+          "physics": 0.3,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.86
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_62666",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay of chemistry, physics, biology, and engineering in optimizing energy transfer, friction, and stability during egg-laying by a female fly on an inclined snow-covered ramp",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the steepness of a ramp affect the energy transfer when a female fly lays eggs on snow, considering covalent bonds in water molecules? A. Increases friction B. Reduces light reflection C. Enhances thermal conductivity D. Alters molecular stability?",
+        "answer": "D",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.05,
+          "chemistry": 0.38,
+          "physics": 0.37,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do hydrogen bonds in snow play in the energy transfer when a female fly lays eggs on an inclined surface? A. They increase friction B. They decrease friction C. They stabilize temperature D. They accelerate melting?",
+        "answer": "A",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.11,
+          "chemistry": 0.37,
+          "physics": 0.34,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interplay between hydrogen bonds in snow (chemistry), the steepness of an inclined ramp (engineering), frictional energy dissipation (physics), and egg-laying behavior of a female fly (biology) affect overall system stability? A. Increases stability B. Decreases stability C. No effect D. Depends on temperature?",
+        "answer": "D",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.28,
+          "physics": 0.38,
+          "biology": 0.15
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the stability of a female fly's egg-laying process on an inclined snow-covered ramp depend on hydrogen bonding (chemistry), frictional forces (physics), biological adaptations for grip (biology), and ramp material properties (engineering)?",
+        "answer": "Hydrogen bonding does not affect egg-laying stability",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.13,
+          "chemistry": 0.25,
+          "physics": 0.28,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the angle of an inclined snow-covered ramp (engineering) affect the energy transfer (physics) during egg-laying by a female fly (biology), considering the role of hydrogen bonds in snow (chemistry)? A. Increases stability B. Reduces friction C. Enhances energy dissipation D. No significant effect",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.13,
+          "chemistry": 0.16,
+          "physics": 0.39,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 6,
+        "prompt": "What role does hydrogen bonding (chemistry) play in stabilizing the surface for energy-efficient egg-laying by a female fly (biology) on an engineered ramp (engineering) with optimized frictional forces (physics)?",
+        "answer": "Hydrogen bonding enhances surface-water interaction stability",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.25,
+          "physics": 0.27,
+          "biology": 0.16
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the role of surface tension (chemistry) in minimizing energy loss (physics) during egg-laying by a female fly (biology) on an engineered ramp with varying inclines?",
+        "answer": "Surface tension reduces energy expenditure during oviposition",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.12,
+          "physics": 0.32,
+          "biology": 0.32
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_29778",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The role of benzene's sp2 hybridization in optimizing light absorption for photosynthesis, enhancing solar panel efficiency, and informing bio-inspired engineering designs through quantum mechanics",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sp2 hybridization in benzene's structure influence its ability to absorb light during photosynthesis, affect solar panel efficiency, and relate to Airbus A320 wing design? A. Energy transfer B. Structural stability C. Light reflection D. Aerodynamic lift?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.11,
+          "chemistry": 0.5,
+          "physics": 0.26,
+          "biology": 0.13
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does benzene's sp2 hybridization play in optimizing light absorption for photosynthesis, enhancing solar panel efficiency, and designing bio-inspired photovoltaic materials?",
+        "answer": "Benzene's sp2 hybridization enables delocalized electrons, enhancing light absorption in photosynthesis, solar panel efficiency, and bio-inspired photovoltaic designs",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.13,
+          "chemistry": 0.37,
+          "physics": 0.33,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the role of benzene's sp2 hybridization in optimizing light absorption for photosynthesis, enhancing solar panel efficiency, and designing biocompatible photovoltaic materials?",
+        "answer": "Benzene's sp2 hybridization enables delocalized π-electrons, enhancing light absorption for photosynthesis, solar panel efficiency, and biocompatible photovoltaic material design",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.23,
+          "chemistry": 0.36,
+          "physics": 0.29,
+          "biology": 0.12
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the sp2 hybridization in benzene optimize light absorption for photosynthesis, improve solar panel efficiency through quantum mechanics, and inform biomimetic engineering designs?",
+        "answer": "Sp2 hybridization in benzene stabilizes π-electrons, enhancing light absorption for photosynthesis and solar panel efficiency through quantum delocalization, inspiring biomimetic engineering designs",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.24,
+          "physics": 0.36,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "How can the quantum mechanical properties of benzene's sp2 hybridization enhance photosynthetic efficiency, inform photovoltaic engineering, and influence biological light-harvesting systems?",
+        "answer": "Benzene's sp2 hybridization enables delocalized π-electrons, enhancing light absorption and energy transfer in photosynthesis, photovoltaics, and biological systems",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.2,
+          "chemistry": 0.16,
+          "physics": 0.33,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_31535",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "Optimizing electron transfer efficiency in biological metabolic pathways using engineered nanomaterials, guided by physical energy laws, chemical catalysis, and adaptability principles",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can a living organism’s metabolic process, involving electron sharing in compounds and energy degradation into heat, be optimized using an ideal engine design? A. By maximizing entropy B. Through Carnot cycle efficiency C. By increasing ion exchange D. Using photosynthesis",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.08,
+          "chemistry": 0.33,
+          "physics": 0.37,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can the efficiency of electron transfer in metabolic pathways be enhanced through chemical catalysts, physical energy conservation, biological adaptation, and engineered systems?",
+        "answer": "Use optimized catalysts, improve energy capture, genetic modifications, advanced bioreactors",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.07,
+          "chemistry": 0.38,
+          "physics": 0.29,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How can chemical catalysts, physical energy transfer laws, biological enzyme adaptability, and engineered nanomaterials collectively enhance electron flow efficiency in metabolic pathways?",
+        "answer": "Optimizing interactions and surface properties for improved kinetics",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.29,
+          "physics": 0.24,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the role of engineered nanomaterials in optimizing electron transfer efficiency within biological systems while adhering to physical energy conservation principles and chemical reaction kinetics?",
+        "answer": "Enhance reaction rates and energy transfer efficiency",
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.2,
+          "chemistry": 0.27,
+          "physics": 0.27,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How can engineered nanomaterials, guided by physical energy transfer laws and chemical catalysis, optimize electron flow in biological metabolic pathways while ensuring adaptability?",
+        "answer": "Enhancing enzyme activity and substrate channeling",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.2,
+          "chemistry": 0.18,
+          "physics": 0.38,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 6,
+        "prompt": "How can engineered nanomaterials, informed by physical energy transfer laws and chemical catalysis, enhance electron flow in biological systems while maintaining adaptability?",
+        "answer": "Enhancing electron transfer via catalytic and energy-efficient interfaces",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.2,
+          "physics": 0.32,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the impact of engineered nanomaterials on electron transfer efficiency in biological systems, considering chemical catalysis, physical energy laws, and engineering design principles?",
+        "answer": "Enhances efficiency, enables precise control and targeting",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.25,
+          "chemistry": 0.18,
+          "physics": 0.3,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_87090",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The integration of solvent properties, thermodynamic principles, metabolic energy processes, and engineering efficiency to optimize sustainable energy systems and bioreactor design",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the solvent properties of toluene and xylene, the energy degradation into heat, the two ways organisms obtain chemical energy, and the efficiency of a Carnot engine be applied to design a sustainable bioreactor? A. Optimize solvent use B. Minimize heat loss C. Integrate metabolic pathways D. Maximize thermodynamic efficiency?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.16,
+          "chemistry": 0.27,
+          "physics": 0.34,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can the solvent properties of toluene and xylene, the thermodynamic degradation of energy into heat, the metabolic pathways organisms use to obtain chemical energy, and the engineering principles for optimizing heat exchanger efficiency be integrated to design a sustainable bioreactor system?",
+        "answer": "Optimize solvent use, metabolic efficiency, and heat transfer",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.1,
+          "chemistry": 0.2,
+          "physics": 0.35,
+          "biology": 0.35
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "How can the solvent properties of toluene and xylene, the thermodynamic degradation of energy into heat, the metabolic pathways organisms use to obtain energy, and engineering efficiency in heat exchangers be optimized for sustainable industrial applications?",
+        "answer": "Optimize through process integration and waste heat recovery",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.36,
+          "chemistry": 0.18,
+          "physics": 0.23,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the solvent properties of toluene and xylene, the thermodynamic efficiency of energy conversion, the role of ATP in metabolic pathways, and heat dissipation in engine design be optimized for sustainable industrial applications?",
+        "answer": "Optimize through green chemistry and energy-efficient technologies",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.22,
+          "chemistry": 0.42,
+          "physics": 0.23,
+          "biology": 0.13
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "How can the solvent properties of toluene and xylene, the thermodynamic efficiency of heat engines, the role of ATP in cellular respiration, and the design of bioreactors be integrated to optimize energy conversion systems?",
+        "answer": "Develop integrated systems for enhanced energy efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.21,
+          "chemistry": 0.21,
+          "physics": 0.34,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_66567",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "Optimizing energy transfer efficiency in biological systems by integrating enzyme kinetics, thermodynamics, and transformer design to minimize heat loss and enhance chemical energy utilization",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can a biological system’s efficiency in obtaining chemical energy be optimized using transformers to minimize heat loss during energy transfer?",
+        "answer": "Optimize enzyme pathways and reduce thermal conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.18,
+          "chemistry": 0.33,
+          "physics": 0.32,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the primary engineering principle used to design transformers that optimize energy transfer in biological systems while minimizing heat loss?",
+        "answer": "Efficient energy transfer and thermal insulation mechanisms",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.41,
+          "chemistry": 0.22,
+          "physics": 0.21,
+          "biology": 0.16
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How can the principles of enzyme kinetics (biology) and thermodynamics (physics) inform the design of energy-efficient transformers (engineering) that minimize chemical energy loss during biological energy transfer?",
+        "answer": "Optimize reaction pathways, reduce activation energy",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.27,
+          "physics": 0.29,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "What chemical reaction in biological systems can be optimized by applying thermodynamic principles and engineering transformers to enhance energy transfer efficiency?",
+        "answer": "Photosynthesis optimization through enhanced light capture efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.21,
+          "physics": 0.34,
+          "biology": 0.19
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "How can the integration of enzyme catalysis (biology), redox reactions (chemistry), thermal efficiency (physics), and transformer design (engineering) optimize energy transfer in biological systems?",
+        "answer": "Enhancing efficiency and speed of biochemical energy conversion",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.21,
+          "physics": 0.29,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How can enzyme-mediated redox reactions (biology, chemistry) be optimized using thermodynamic principles (physics) to improve the energy efficiency of engineered systems like transformers?",
+        "answer": "Optimize enzyme kinetics and reaction conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.26,
+          "physics": 0.28,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_27602",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay between benzene's resonance energy, seahorse arcualia flexibility, thermal stress, and solar-driven biomimetic design inspires engineering applications in material optimization and energy efficiency",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the valence bond theory of benzene's structure relate to the arcualia's role in supporting a seahorse's position during solar-powered reverse eclipse observation?",
+        "answer": "No scientific relation exists",
+        "task_type": "reasoning",
+        "difficulty": 0.74,
+        "domain_weights": {
+          "engineering": 0.1,
+          "chemistry": 0.33,
+          "physics": 0.31,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the resonance stabilization of benzene's structure (chemistry) relate to the arcualia's flexibility in seahorses (biology), considering solar energy conversion (physics) and biomimetic design principles (engineering)? A. It demonstrates energy efficiency in biological systems B. It highlights structural optimization across domains C. It shows how resonance influences biomechanics?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.11,
+          "chemistry": 0.34,
+          "physics": 0.27,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the resonance energy of benzene (chemistry) influence the flexibility of seahorse arcualia (biology) under solar-driven thermal stress (physics), and what biomimetic engineering applications could arise? A. Enhances structural rigidity, inspiring heat-resistant materials B. Reduces energy absorption, aiding in thermal insulation design C. Stabilizes?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.3,
+          "physics": 0.31,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between benzene's resonance energy (chemistry), thermal expansion in materials (physics), seahorse arcualia flexibility (biology), and solar panel efficiency (engineering) affect system stability? A. Increases resilience under stress B. Reduces overall durability C. Enhances energy absorption only D. Causes structural rigidity?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.27,
+          "physics": 0.24,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does benzene's resonance energy (chemistry) play in designing biomimetic materials (engineering) that mimic seahorse arcualia flexibility (biology) under thermal stress (physics)?",
+        "answer": "Enhances stability and flexibility at high temperatures",
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.2,
+          "physics": 0.33,
+          "biology": 0.19
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 6,
+        "prompt": "How can the thermal conductivity of biomimetic materials (engineering) be optimized using insights from benzene's resonance energy (chemistry), heat transfer principles (physics), and seahorse arcualia adaptability (biology)?",
+        "answer": "Incorporate flexible, resonant structures for enhanced heat distribution",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.25,
+          "chemistry": 0.21,
+          "physics": 0.29,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_79027",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The integration of benzene's chemical principles, photon absorption physics, biological energy transfer in chlorophyll, and solar panel engineering to optimize efficiency and mimic natural energy systems",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.375,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How could an Airbus A320's solar panels power a system using valence bond theory to model benzene while observing the reverse eclipse effect on seahorses? A. Impossible B. Requires redesign C. Only in space D. Already feasible",
+        "answer": "B",
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.14,
+          "chemistry": 0.3,
+          "physics": 0.33,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How could an Airbus A320's solar panels optimize energy transfer using valence bond theory for benzene while mitigating thermal resistance in seahorse habitats?",
+        "answer": "The question combines unrelated concepts",
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.12,
+          "chemistry": 0.38,
+          "physics": 0.32,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How can valence bond theory for benzene guide the design of an Airbus A320's solar panel system to minimize energy loss while supporting seahorse thermal adaptation?",
+        "answer": "Benzene's resonance stabilizes solar panel molecules, reducing energy loss via quantum physics, aiding seahorse thermal adaptation through optimized Airbus A320 engineering",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.12,
+          "chemistry": 0.32,
+          "physics": 0.36,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the principles of valence bond theory for benzene inform the engineering of an Airbus A320's solar panel system to enhance energy transfer efficiency while addressing thermal regulation in seahorse habitats?",
+        "answer": "Valence bond theory is irrelevant to this engineering problem",
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "engineering": 0.18,
+          "chemistry": 0.3,
+          "physics": 0.32,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 5,
+        "prompt": "How can the molecular orbital theory of benzene (chemistry) inform the design of an Airbus A320's solar panel system (engineering) to optimize photon absorption (physics) while mimicking seahorse energy efficiency in biological systems?",
+        "answer": "Benzene's delocalized electrons inspire efficient photon-absorbing materials, mimicking seahorse energy dynamics in Airbus A320 solar panels",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.17,
+          "physics": 0.36,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How can the resonance energy of benzene (chemistry) influence the efficiency of an Airbus A320's solar panel system (engineering) through photon absorption (physics) and mimicry of chlorophyll's role in seahorse algae symbiosis (biology)?",
+        "answer": "No direct influence or connection exists",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.24,
+          "physics": 0.27,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 7,
+        "prompt": "What role does the delocalized electron system in benzene (chemistry) play in optimizing solar panel efficiency (engineering) while considering photon absorption (physics) and its analogy to energy transfer in chlorophyll (biology)?",
+        "answer": "Enhances photon absorption and energy transfer efficiency",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.2,
+          "physics": 0.31,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 8,
+        "prompt": "How can the interplay between benzene's molecular orbitals (chemistry), photon energy transfer (physics), chlorophyll's light absorption in plants (biology), and solar panel design (engineering) enhance renewable energy systems?",
+        "answer": "Optimizing energy conversion and efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.14,
+          "physics": 0.34,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 9,
+        "prompt": "How can the energy transfer dynamics between benzene's molecular orbitals (chemistry), photon interactions (physics), chlorophyll's quantum efficiency in photosynthesis (biology), and solar panel design optimization (engineering) collectively enhance sustainable energy systems?",
+        "answer": "Integrated optimization enhances efficiency and sustainability",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.2,
+          "physics": 0.3,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_85713",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "Optimizing energy transfer in enzyme-catalyzed endothermic reactions within biological cells using thermodynamic principles and engineering techniques to minimize energy degradation and enhance efficiency",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does an endothermic reaction in a biological system relate to energy degradation and the efficiency limits of a Carnot engine? A. Energy is fully conserved B. Heat loss occurs, reducing efficiency C. Chemical energy is entirely converted to work D. No energy transformation happens?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "engineering": 0.11,
+          "chemistry": 0.33,
+          "physics": 0.37,
+          "biology": 0.19
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can the energy transfer in an endothermic reaction within a biological cell be optimized using principles from thermodynamics and engineering to minimize energy degradation? A. By increasing entropy B. Through enzyme catalysis C. By designing efficient heat exchangers D. Utilizing feedback control systems",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.2,
+          "chemistry": 0.3,
+          "physics": 0.25,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How can thermodynamic principles and engineering techniques optimize energy transfer in an endothermic reaction within a biological cell while considering entropy and system efficiency?",
+        "answer": "Enhance catalyst efficiency, optimize temperature and pressure control",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.27,
+          "physics": 0.34,
+          "biology": 0.2
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the role of enzyme catalysis in maximizing energy transfer efficiency during an endothermic reaction within a biological cell while considering thermodynamic limits and engineering optimization techniques? A. Speeds up reaction B. Lowers activation energy C. Increases entropy D. Reduces heat loss?",
+        "answer": "B",
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.17,
+          "chemistry": 0.29,
+          "physics": 0.27,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "How can engineering principles and thermodynamics optimize enzyme-catalyzed endothermic reactions in cells while minimizing energy loss A. By increasing substrate concentration B. Through heat exchange systems C. By altering enzyme structure D. Using nanoscale reactors",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.23,
+          "chemistry": 0.23,
+          "physics": 0.28,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_41459",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interplay between alkane combustion's exothermic energy release, Carnot engine thermodynamic efficiency, and cellular respiration's energy utilization in organisms, emphasizing optimization for sustainability and maximum energy conversion",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the exothermic reaction of alkane combustion, which releases energy as heat, relate to the efficiency limits of a Carnot engine and the two primary ways living organisms obtain chemical energy? A. Heat degrades energy B. Organisms use ATP C. Combustion powers engines D. Energy transformations are universal?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.07,
+          "chemistry": 0.36,
+          "physics": 0.39,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the heat released from alkane combustion affect both the thermodynamic efficiency of a Carnot engine and the metabolic energy utilization in organisms?",
+        "answer": "Increases efficiency; boosts metabolic energy production",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.14,
+          "chemistry": 0.29,
+          "physics": 0.33,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the role of alkane combustion in powering both a Carnot engine and cellular respiration while considering energy conversion efficiency?",
+        "answer": "Provides thermal energy for mechanical work and ATP production",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.11,
+          "chemistry": 0.32,
+          "physics": 0.36,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the exothermic combustion of alkanes be optimized to simultaneously enhance Carnot engine efficiency, cellular energy production, and sustainable engineering design?",
+        "answer": "Optimize fuel composition, combustion conditions, and heat recovery systems",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.2,
+          "chemistry": 0.29,
+          "physics": 0.28,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How can the exothermic chemistry of alkane combustion be engineered to maximize both thermodynamic efficiency in a Carnot engine and energy yield in cellular respiration while minimizing environmental impact?",
+        "answer": "Optimize combustion conditions, use catalysts, capture CO2",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.3,
+          "physics": 0.25,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_59971",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interdisciplinary study of molecular stability, genetic mutations, and aerodynamic stress, influenced by lunar eclipse light refraction and explained through valence bond theory",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can valence bond theory, eclipse observation from the moon, genetic inheritance, and Airbus A320 design principles together explain molecular stability, celestial alignment, hereditary traits, and aerodynamic efficiency?",
+        "answer": "Valence bond theory explains molecular stability, eclipse observation from the moon reveals celestial alignment, genetic inheritance determines hereditary traits, and Airbus A320 design principles optimize aerodynamic efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.12,
+          "chemistry": 0.37,
+          "physics": 0.32,
+          "biology": 0.19
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can valence bond theory (chemistry), lunar eclipse observation (physics), genetic mutation rates (biology), and Airbus A320 aerodynamics (engineering) collectively explain molecular stability in varying environmental conditions?",
+        "answer": "These topics do not collectively explain molecular stability",
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "engineering": 0.08,
+          "chemistry": 0.63,
+          "physics": 0.18,
+          "biology": 0.11
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How can valence bond theory (chemistry), lunar eclipse observation (physics), genetic mutation rates (biology), and Airbus A320 aerodynamics (engineering) together explain molecular stability under varying environmental conditions?",
+        "answer": "These topics are unrelated to molecular stability",
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "engineering": 0.16,
+          "chemistry": 0.33,
+          "physics": 0.26,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 4,
+        "prompt": "How can valence bond theory (chemistry), lunar eclipse light refraction (physics), genetic adaptation mechanisms (biology), and Airbus A320 wing stress distribution (engineering) collectively explain material resilience in extreme environments?",
+        "answer": "Interdisciplinary insights enhance material resilience understanding",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.25,
+          "chemistry": 0.23,
+          "physics": 0.27,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the effect of lunar eclipse light refraction (physics) on the observation of genetic mutation rates (biology) in organisms exposed to Airbus A320 aerodynamic stress (engineering) and valence bond theory interactions (chemistry)?",
+        "answer": "No observable effect or correlation exists",
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.16,
+          "chemistry": 0.2,
+          "physics": 0.35,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 6,
+        "prompt": "How might valence bond theory (chemistry) explain the effect of lunar eclipse light refraction (physics) on genetic mutation rates (biology) in organisms near an Airbus A320's flight path?",
+        "answer": "Valence bond theory does not explain this scenario",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.25,
+          "chemistry": 0.16,
+          "physics": 0.38,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.84
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_23417",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The interdisciplinary application of chemistry, physics, biology, and engineering to optimize molecular bond stability under lunar eclipse conditions using berry-derived antioxidants and engineering techniques",
+    "num_turns": 10,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the principles of valence bond theory, eclipse observation from the moon, berry-derived antioxidants, and jockey Shoemaker’s balance techniques be combined to design a stable orbital spacecraft?",
+        "answer": "Combining these concepts for spacecraft design is impractical",
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "engineering": 0.19,
+          "chemistry": 0.23,
+          "physics": 0.28,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can valence bond theory (chemistry), lunar eclipse observation (physics), berry-derived antioxidants (biology), and balance techniques in engineering be applied to design a stable antioxidant delivery system?",
+        "answer": "Integrate molecular bonding, light shielding, and dynamic stabilization",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.22,
+          "chemistry": 0.23,
+          "physics": 0.24,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How can the stability of molecular bonds (chemistry), the observation of lunar eclipses (physics), the role of berry-derived antioxidants in cellular health (biology), and balance optimization techniques in mechanical systems (engineering) be integrated to design a resilient biosensor?",
+        "answer": "Develop multi-disciplinary sensor with adaptive feedback mechanisms",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.31,
+          "chemistry": 0.2,
+          "physics": 0.2,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "What role do berry-derived antioxidants play in stabilizing molecular bonds during lunar eclipse observations from an engineering perspective?",
+        "answer": "No relevant role in molecular bond stabilization during lunar eclipses",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.25,
+          "physics": 0.36,
+          "biology": 0.15
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How can engineering principles optimize the stability of molecular bonds (chemistry) during lunar eclipse conditions (physics) while considering berry-derived antioxidants' effects on cellular resilience (biology)?",
+        "answer": "Lunar eclipse conditions do not affect molecular bonds",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.27,
+          "physics": 0.3,
+          "biology": 0.14
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the effect of berry-derived antioxidants on molecular bond stability during lunar eclipses when applying engineering solutions to optimize conditions?",
+        "answer": "No known effect on molecular bond stability",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.28,
+          "physics": 0.3,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 7,
+        "prompt": "How can berry-derived antioxidants (biology) influence molecular bond stability (chemistry) during lunar eclipses (physics) when engineering solutions are applied?",
+        "answer": "No scientifically established connection exists",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.27,
+          "physics": 0.18,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 8,
+        "prompt": "What role do berry-derived antioxidants (biology) play in stabilizing molecular bonds (chemistry) under lunar eclipse-induced temperature fluctuations (physics), and how can engineering optimize this process?",
+        "answer": "No scientifically proven role or optimization method exists",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.23,
+          "physics": 0.21,
+          "biology": 0.3
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 9,
+        "prompt": "How can engineering techniques (engineering) enhance the stability of molecular bonds (chemistry) influenced by berry-derived antioxidants (biology) during lunar eclipse-related electromagnetic fluctuations (physics)?",
+        "answer": "No known engineering techniques address this scenario",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.12,
+          "chemistry": 0.3,
+          "physics": 0.33,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 10,
+        "prompt": "What engineering methods can optimize the stability of molecular bonds influenced by berry-derived antioxidants during lunar eclipse-induced electromagnetic fluctuations?",
+        "answer": "No known methods address such specific conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.35,
+          "chemistry": 0.21,
+          "physics": 0.27,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 0.81
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_72951",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The integration of thermodynamics, enzyme kinetics, and engineering principles to optimize biological systems for efficient energy conversion, metabolic performance, and scalability in bioreactors",
+    "num_turns": 9,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What principle explains how living organisms use activation energy to convert chemical energy into work, while accounting for heat loss and optimizing efficiency like a Carnot engine? A. Thermodynamic equilibrium B. Energy transduction C. Metabolic homeostasis D. Kinetic optimization?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.11,
+          "chemistry": 0.36,
+          "physics": 0.36,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can the principles of thermodynamics and enzyme kinetics be applied to design a biological system that efficiently converts chemical energy into mechanical work while minimizing heat loss?",
+        "answer": "Optimize enzyme efficiency and thermal insulation",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.12,
+          "chemistry": 0.35,
+          "physics": 0.28,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "What biological system design principle integrates thermodynamics, enzyme kinetics, and energy conversion while optimizing mechanical efficiency?",
+        "answer": "Biochemical pathway optimization",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.11,
+          "chemistry": 0.36,
+          "physics": 0.36,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How can enzyme-catalyzed reactions in a biological system be optimized using principles of thermodynamics, mechanical energy transfer, and chemical kinetics to maximize efficiency?",
+        "answer": "Adjust enzyme concentration, temperature, and pH levels",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.09,
+          "chemistry": 0.33,
+          "physics": 0.29,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the role of enzyme-substrate specificity in optimizing energy transfer efficiency within a biological system designed using thermodynamic principles and mechanical engineering concepts?",
+        "answer": "Enhances reaction efficiency and energy conservation",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.14,
+          "chemistry": 0.27,
+          "physics": 0.3,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "How can the design of a biological reactor optimize enzyme kinetics (chemistry), energy transfer (physics), cellular metabolism (biology), and system scalability (engineering)?",
+        "answer": "Optimize flow rates, temperature, pH, and aeration levels",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.17,
+          "chemistry": 0.29,
+          "physics": 0.26,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the impact of temperature (physics) on enzyme activity (biology) in a bioreactor designed to optimize substrate conversion (chemistry) and energy efficiency (engineering)?",
+        "answer": "Optimizes enzyme efficiency, increases reaction rates",
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.21,
+          "chemistry": 0.28,
+          "physics": 0.22,
+          "biology": 0.29
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 8,
+        "prompt": "How can engineering principles optimize the interplay between enzyme kinetics (chemistry), thermal energy transfer (physics), metabolic pathways (biology), and reactor efficiency in a temperature-sensitive bioprocess?",
+        "answer": "Optimizing control of temperature and reaction conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.74,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.13,
+          "physics": 0.27,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 9,
+        "prompt": "How can engineering optimize thermal energy distribution (physics) to enhance enzyme stability (chemistry) and metabolic efficiency (biology) in a bioreactor system?",
+        "answer": "Optimize temperature control and fluid dynamics",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.22,
+          "chemistry": 0.27,
+          "physics": 0.25,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_79259",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "Design and optimization of sp2-hybridized carbon biosensors for detecting photosynthesis byproducts, considering thermal conductivity, electron mobility, surface chemistry, and environmental factors like gravity, light intensity, and fluid viscosity",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can an engineer design a biosensor using sp2-hybridized carbon structures to detect photosynthesis byproducts while accounting for gravitational effects on the sensor's performance? A. Use graphene electrodes B. Apply benzene coatings C. Integrate silicon chips D. Embed lunar dust particles",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.25,
+          "physics": 0.2,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can an engineer optimize a biosensor with sp2-hybridized carbon to measure photosynthesis byproducts while considering thermal conductivity and enzymatic activity?",
+        "answer": "Engineer sp2-carbon biosensors to enhance thermal conductivity, enzymatic activity, and detect photosynthesis byproducts efficiently",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.25,
+          "chemistry": 0.24,
+          "physics": 0.26,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the thermal conductivity value of sp2-hybridized carbon structures used in biosensors optimized for detecting photosynthesis byproducts under gravitational and energetic constraints?",
+        "answer": "Typically around 2000-5000 W/mK",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.26,
+          "physics": 0.31,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the electron mobility of sp2-hybridized carbon in a biosensor affect its sensitivity to oxygen as a photosynthesis byproduct under varying light intensities? A. Increases sensitivity exponentially B. Decreases sensitivity linearly C. No significant effect D. Sensitivity peaks at intermediate light levels?",
+        "answer": "D",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.28,
+          "chemistry": 0.32,
+          "physics": 0.23,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "How can engineering principles optimize the design of a biosensor using sp2-hybridized carbon to detect oxygen as a photosynthesis byproduct while accounting for electron mobility and thermal conductivity?",
+        "answer": "Engineer sp2-carbon biosensors to maximize electron mobility, thermal conductivity, and oxygen sensitivity for photosynthesis detection",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.26,
+          "physics": 0.24,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the impact of sp2-hybridized carbon's surface chemistry on biosensor durability when exposed to biological fluids under varying light intensities?",
+        "answer": "Sp2-hybridized carbon's surface chemistry enhances biosensor durability through robust π-π interactions, resisting biofouling under varying light intensities",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.38,
+          "chemistry": 0.3,
+          "physics": 0.17,
+          "biology": 0.15
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How can engineering optimize the thermal stability of sp2-hybridized carbon biosensors detecting oxygen in photosynthesis while accounting for fluid viscosity and electron transfer kinetics A. By increasing surface area B. By doping with nitrogen C. By applying a protective polymer coating D. By reducing sensor thickness",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.34,
+          "chemistry": 0.16,
+          "physics": 0.32,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_21765",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The optimization of energy conversion efficiency in biological systems through the integration of enzyme kinetics, thermodynamic principles, and engineering design",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can enzymes in biological systems influence the efficiency of energy conversion in a process governed by thermodynamics and optimized by an ideal heat engine?",
+        "answer": "Enzymes lower activation energy, increasing reaction rates",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.08,
+          "chemistry": 0.29,
+          "physics": 0.35,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can enzyme kinetics, governed by thermodynamic principles and optimized through engineering design, enhance energy conversion efficiency in biological systems?",
+        "answer": "Optimizing enzyme activity improves metabolic efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.17,
+          "chemistry": 0.36,
+          "physics": 0.24,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How can enzyme kinetics, optimized through engineering design and governed by thermodynamic principles, enhance energy conversion efficiency in biological systems?",
+        "answer": "Enhances substrate turnover and reaction efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.18,
+          "chemistry": 0.26,
+          "physics": 0.25,
+          "biology": 0.31
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the role of enzyme specificity in optimizing energy transfer efficiency within a thermodynamically constrained biological system designed for maximum output?",
+        "answer": "Enables precise, efficient catalytic reactions",
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.14,
+          "chemistry": 0.35,
+          "physics": 0.32,
+          "biology": 0.19
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How can thermodynamic principles and enzyme specificity be engineered to optimize energy transfer efficiency in a biological system designed for sustainable energy conversion?",
+        "answer": "Enhance enzyme catalysis, optimize reaction conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.2,
+          "chemistry": 0.3,
+          "physics": 0.29,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 6,
+        "prompt": "How can the interplay between enzyme catalysis, thermodynamic efficiency, material properties, and system design optimize energy transfer in a sustainable biological-engineering hybrid?",
+        "answer": "Optimizing enzyme specificity and reaction conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.18,
+          "chemistry": 0.24,
+          "physics": 0.32,
+          "biology": 0.26
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 7,
+        "prompt": "How can enzyme kinetics (chemistry), thermal conductivity (physics), cellular metabolism (biology), and system scalability (engineering) be integrated to enhance energy efficiency?",
+        "answer": "Optimize biochemical pathways and heat transfer processes",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.25,
+          "physics": 0.28,
+          "biology": 0.23
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 8,
+        "prompt": "How can the design of a bioreactor (engineering) optimize enzyme activity (chemistry), thermal regulation (physics), and cellular respiration rates (biology) for maximum energy output?",
+        "answer": "Optimize pH, temperature, and oxygen supply",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.18,
+          "chemistry": 0.22,
+          "physics": 0.23,
+          "biology": 0.37
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 9,
+        "prompt": "How can the integration of enzyme specificity (chemistry), heat transfer principles (physics), cellular signaling pathways (biology), and bioreactor scalability (engineering) enhance system efficiency?",
+        "answer": "Optimizes efficiency, control, and scalability in production",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.2,
+          "physics": 0.27,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_46790",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The influence of ramp steepness and material engineering on the energy transfer, bond stability, and motion efficiency of ionic compounds in biomechanical systems",
+    "num_turns": 7,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the steepness of a ramp influence the kinetic energy of an ionic compound as it moves, considering both chemical bonds and biological motion? A. Increases friction B. Reduces potential energy C. Enhances momentum D. Alters molecular stability?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.25,
+          "physics": 0.29,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the steepness of a ramp affect the energy transfer in an ionic compound's motion, considering bond stability, biomechanical forces, and engineered surface friction?",
+        "answer": "Increased steepness enhances kinetic energy, reducing bond stability",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.24,
+          "chemistry": 0.2,
+          "physics": 0.31,
+          "biology": 0.25
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the steepness of a ramp influence the efficiency of energy transfer in an ionic compound's motion, factoring in bond strength, biomechanical resistance, and engineered surface properties?",
+        "answer": "Greater steepness reduces efficiency due to increased biomechanical resistance",
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.25,
+          "physics": 0.27,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the angle of a ramp affect the energy efficiency of an ionic compound's motion?",
+        "answer": "Angle does not affect energy efficiency in ionic motion",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.18,
+          "chemistry": 0.21,
+          "physics": 0.39,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between ionic bond stability, biomechanical energy transfer, gravitational forces on a ramp, and material engineering constraints influence the motion efficiency of a biological compound?",
+        "answer": "Enhances efficiency through optimized molecular interactions and forces",
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "engineering": 0.14,
+          "chemistry": 0.28,
+          "physics": 0.3,
+          "biology": 0.28
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "What material engineering innovations could optimize energy transfer efficiency in ionic compounds moving on inclined planes while considering bond stability and biomechanical forces?",
+        "answer": "Developing polymer coatings with optimized ionic pathways",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.39,
+          "chemistry": 0.19,
+          "physics": 0.24,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How can engineering innovations in surface design enhance the stability of ionic bonds during biomechanical motion on an inclined plane while minimizing energy loss?",
+        "answer": "Nano-coating to reduce friction and energy dissipation",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.29,
+          "chemistry": 0.22,
+          "physics": 0.32,
+          "biology": 0.17
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_chemistry_physics_biology_engineering_29559",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "chemistry",
+      "physics",
+      "biology",
+      "engineering"
+    ],
+    "cross_domain_id": [
+      1,
+      2,
+      11,
+      19
+    ],
+    "topic_description": "The integration of aromatic hydrocarbon chemistry, photon dynamics, enzyme kinetics, and microfabrication techniques to design highly sensitive biosensors for detecting genetic mutations",
+    "num_turns": 10,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.222,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the principles of aromatic hydrocarbon bonding, orbital hybridization, and light refraction be applied to design a biosensor that detects genetic mutations using an Airbus A320's aerodynamic engineering?",
+        "answer": "A biosensor using sp2-hybridized aromatic hydrocarbons, light refraction, and genetic mutation detection can be engineered with Airbus A320 aerodynamic precision",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.26,
+          "physics": 0.2,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can the interaction of aromatic hydrocarbons, photon energy levels, enzyme specificity, and sensor fabrication techniques be optimized to detect mutations in DNA?",
+        "answer": "Develop biosensors using tailored aromatic compounds and photonics",
+        "task_type": "reasoning",
+        "difficulty": 0.76,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.3,
+          "physics": 0.22,
+          "biology": 0.21
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How can the energy transitions in aromatic hydrocarbons, enzyme-substrate interactions, photon absorption principles, and nanofabrication techniques be integrated to enhance biosensor sensitivity?",
+        "answer": "Enhance signal transduction and surface functionalization",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.3,
+          "chemistry": 0.23,
+          "physics": 0.23,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How can the quantum mechanical behavior of aromatic hydrocarbons, enzyme kinetics, photon emission spectra, and microfabrication precision be integrated to enhance biosensor sensitivity?",
+        "answer": "Leverage quantum properties and precise microfabrication for enhanced detection sensitivity",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.26,
+          "chemistry": 0.25,
+          "physics": 0.31,
+          "biology": 0.18
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the role of aromatic hydrocarbons in enzyme-catalyzed reactions, photon absorption efficiency, and sensor design precision?",
+        "answer": "Enhance reaction specificity, improve light absorption, increase sensor accuracy",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.22,
+          "chemistry": 0.25,
+          "physics": 0.19,
+          "biology": 0.34
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 6,
+        "prompt": "How can the quantum efficiency of photon absorption in aromatic hydrocarbons influence enzyme reaction rates and inform the design of precision optical sensors?",
+        "answer": "Enhances sensor specificity and reaction monitoring capabilities",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.27,
+          "chemistry": 0.21,
+          "physics": 0.3,
+          "biology": 0.22
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the effect of aromatic hydrocarbon photostability on enzyme activity, photon emission efficiency, and biosensor sensitivity in microfabricated devices?",
+        "answer": "Increases sensitivity, enhances photon efficiency, may inhibit enzymes",
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.2,
+          "chemistry": 0.31,
+          "physics": 0.22,
+          "biology": 0.27
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 8,
+        "prompt": "How can the interplay between aromatic hydrocarbon fluorescence, enzyme kinetics, photon scattering, and microfluidic device design optimize biosensor detection limits?",
+        "answer": "Enhances sensitivity and specificity in real-time detection",
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "engineering": 0.32,
+          "chemistry": 0.2,
+          "physics": 0.24,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 9,
+        "prompt": "How can the photostability of aromatic hydrocarbons, enzyme-substrate binding kinetics, photon scattering models, and microfluidic channel geometry collectively enhance biosensor sensitivity and specificity?",
+        "answer": "Enhanced detection accuracy and reduced false positives",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.23,
+          "chemistry": 0.3,
+          "physics": 0.28,
+          "biology": 0.19
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 10,
+        "prompt": "How does the integration of aromatic hydrocarbon fluorescence (chemistry), photon scattering dynamics (physics), enzyme-substrate specificity (biology), and microfluidic device optimization (engineering) enhance biosensor sensitivity?",
+        "answer": "Enhances detection accuracy and response time",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.33,
+          "chemistry": 0.15,
+          "physics": 0.28,
+          "biology": 0.24
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

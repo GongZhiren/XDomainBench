@@ -1,0 +1,2414 @@
+[
+  {
+    "scenario_id": "law_95971",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "Challenges to grand jury proceedings and trial processes, focusing on hearsay evidence, procedural errors, insufficient evidence, speedy trial rights, cumulative errors, and due process violations",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Can the man's attorney challenge the grand jury's probable cause determination based on hearsay evidence?",
+        "answer": [
+          "No, grand jury proceedings generally allow hearsay",
+          "No, an indictment cannot be challenged on that basis",
+          "No"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Can the man's attorney argue that hearsay evidence undermines the grand jury's probable cause finding?",
+        "answer": [
+          "Yes, but it's generally a difficult argument",
+          "No, an indictment can be based solely on hearsay",
+          "No"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Can the man's attorney request a dismissal of the case due to insufficient evidence presented to the grand jury?",
+        "answer": [
+          "Yes, the attorney can request a dismissal",
+          "No, courts do not review the sufficiency of grand jury evidence",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.65,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Can the man's attorney argue that procedural errors in the grand jury process warrant a retrial?",
+        "answer": [
+          "Yes, if errors potentially impacted the indictment's validity",
+          "No, a conviction cures grand jury procedural errors",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Can the man's attorney argue that delays in the case violate his right to a speedy trial?",
+        "answer": [
+          "Yes, if the delays are unreasonable",
+          "Yes, that is a valid legal argument",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Can the man's attorney argue that the cumulative effect of errors warrants a new trial?",
+        "answer": [
+          "Yes, cumulative errors can justify a new trial",
+          "Yes, that is a valid argument for a new trial",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Can the man's attorney argue that the court’s refusal to address prior errors violates his right to due process?",
+        "answer": [
+          "Yes, under the principle of due process rights",
+          "Yes, that is a potential due process violation",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_14852",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The scenario explores the legal implications of voluntary intoxication on specific and general intent crimes, including murder and manslaughter, and examines jurisdictional variations and burden of proof considerations",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "If the man's intoxication was voluntary, can it still be used to negate the specific intent required for murder?",
+        "answer": [
+          "Voluntary intoxication does not negate specific intent",
+          "Yes, it can negate the required specific intent"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Can voluntary intoxication ever negate specific intent for murder? A. Yes B. No C. Only if involuntary D. Depends on jurisdiction",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Can voluntary intoxication reduce murder to manslaughter? A. Yes B. No C. Sometimes D. Jurisdiction-dependent",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "If voluntary intoxication negates specific intent, can it also negate general intent crimes? A. Yes B. No C. Sometimes D. Jurisdiction-dependent",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "If voluntary intoxication is claimed, who bears the burden of proof? A. Prosecution B. Defense C. Judge D. Jury?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_70442",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The impact of a tax lien on the debtor's property regarding judgment enforcement, payment prioritization, settlement negotiations, refinancing, property sales, creditor disputes, and legal challenges faced by applicants",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.714,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the tax lien on the debtor's property have influenced the timing of judgment enforcement for the applicants?",
+        "answer": [
+          "Delayed enforcement until lien resolution",
+          "It delayed enforcement due to the lien's priority",
+          "A tax lien likely delayed judgment enforcement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How could the tax lien on the debtor's property have legally impacted the prioritization of payments to the applicants?",
+        "answer": [
+          "Tax lien grants priority over creditors",
+          "The tax lien had priority over the applicants' claims",
+          "A tax lien could have legally impacted the prioritization by taking precedence over unsecured claims"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the presence of a tax lien affect the applicants' ability to negotiate a settlement with the debtor?",
+        "answer": [
+          "Reduces leverage, complicates settlement terms",
+          "The lien's priority claim reduces applicants' negotiating leverage",
+          "A tax lien may limit the debtor's ability to settle"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.75,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the tax lien influence the debtor's ability to refinance the property, affecting the applicants' recovery options?",
+        "answer": [
+          "Tax lien may prevent or complicate refinancing",
+          "Lien priority prevents refinancing, limiting applicants' recovery",
+          "A tax lien may hinder refinancing, limiting recovery options"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.82,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Could the tax lien prevent the debtor from selling the property to satisfy the applicants' claims?",
+        "answer": [
+          "Yes, it could restrict the sale of the property",
+          "Yes, the tax lien has priority over the applicants' claims",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.77,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Could the tax lien lead to a court-ordered sale of the property, and how might this impact the applicants' recovery strategy?",
+        "answer": [
+          "Yes, may force sale; impacts recovery by prioritizing lien payment",
+          "Yes, it could force a sale, jeopardizing their recovery",
+          "A tax lien could lead to a court-ordered sale, impacting recovery options"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Could the tax lien result in a priority dispute among creditors, and how might this affect the applicants' legal standing?",
+        "answer": [
+          "Yes, may affect priority and weaken applicants' position",
+          "Yes, creating a priority dispute that could subordinate their claim",
+          "A tax lien could lead to disputes over priority among creditors, potentially weakening the applicants' legal standing"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Could the applicants challenge the tax lien's validity to strengthen their recovery position?",
+        "answer": [
+          "Yes, they can challenge the lien's validity",
+          "Yes, they can challenge the tax lien's validity",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_95442",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "Legal principles and recourses ensuring an applicant's right to enforce judgments despite financial or practical obstacles in the enforcement process",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What legal principle allows the applicant to seek enforcement of the judgment despite the SHC’s lack of funds?",
+        "answer": [
+          "Piercing the corporate veil doctrine",
+          "The State is the ultimate guarantor of its agencies' debts",
+          "Piercing the corporate veil"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What principle ensures the applicant’s right to enforce a judgment despite financial obstacles?",
+        "answer": [
+          "In forma pauperis status",
+          "The right to an effective remedy",
+          "A fair trial principle ensures the applicant’s right to enforce a judgment despite financial obstacles"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What legal recourse is available if the bailiff cannot enforce the judgment due to lack of police assistance?",
+        "answer": [
+          "Seek court order for necessary police assistance",
+          "Seek a court order compelling police assistance",
+          "A court order for police assistance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What legal principle ensures the applicant’s right to seek alternative enforcement methods when traditional means fail?",
+        "answer": [
+          "Doctrine of Equitable Remedies",
+          "Inadequacy of legal remedies doctrine",
+          "Alternative enforcement principle"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What legal principle ensures the applicant’s right to appeal enforcement failures?",
+        "answer": [
+          "Right to judicial review",
+          "The principle of judicial review"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.54,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_59298",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The potential impact of the Court of Cassation's decision on legal standards, procedural fairness, and public interest in future expropriation compensation disputes",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the Court of Cassation's decision to uphold the Bursa Civil Court's judgment impact future expropriation cases involving similar compensation disputes?",
+        "answer": [
+          "Sets precedent for similar compensation calculations",
+          "It will set a precedent for compensation calculation",
+          "A precedent for stricter scrutiny"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Could the Court of Cassation's decision influence how lower courts assess compensation in future expropriation disputes?",
+        "answer": [
+          "Yes, it sets a precedent for future rulings",
+          "Yes, its decisions guide lower courts",
+          "A decision by the Court of Cassation could set a binding precedent"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Could the Court of Cassation's ruling on compensation disputes set a binding precedent for appellate courts in similar expropriation cases?",
+        "answer": [
+          "Yes, it can set a binding precedent",
+          "No, its rulings are persuasive, not binding",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "theme_consistency_score": 0.62,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Could the Court of Cassation's decision affect how expropriation cases are prioritized in lower courts?",
+        "answer": [
+          "Yes, it could influence case handling priorities",
+          "Yes, its decisions are binding and can affect prioritization",
+          "A decision by the Court of Cassation could influence how lower courts prioritize expropriation cases"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.65,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Could the Court of Cassation's decision lead to changes in how lower courts handle evidence in expropriation cases?",
+        "answer": [
+          "Yes, it could influence evidence handling protocols",
+          "Yes, it will change how lower courts handle evidence",
+          "A change in evidence handling is possible"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.71,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Could the Court of Cassation's decision influence how appellate courts define \"public interest\" in future expropriation disputes?",
+        "answer": [
+          "Yes, it could set a precedent for future interpretations",
+          "Yes, its jurisprudence guides appellate court interpretations",
+          "A precedent-setting decision could influence future interpretations"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.67,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Could the Court of Cassation's decision impact how lower courts assess compensation in expropriation cases?",
+        "answer": [
+          "Yes, it could set a precedent for future rulings",
+          "Yes, its decisions establish jurisprudence for lower courts",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Could the Court of Cassation's decision lead to stricter scrutiny of procedural fairness in expropriation cases?",
+        "answer": [
+          "Yes, it could lead to increased scrutiny",
+          "Yes, it sets a precedent for stricter procedural review",
+          "A stricter scrutiny of procedural fairness in expropriation cases could result"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.61,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "Could the Court of Cassation's decision encourage appellate courts to prioritize public interest over individual rights in expropriation cases?",
+        "answer": [
+          "Yes, it could set a precedent for such prioritization",
+          "It could set a precedent favoring public interest",
+          "A nuanced interpretation could allow such prioritization"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.79,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_16850",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The scenario explores whether a university can use state court findings to support a federal claim, focusing on exceptions to nonmutual issue preclusion and related legal principles",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Can the university use the state court's judgment to support its federal claim despite nonmutual issue preclusion rules?",
+        "answer": [
+          "Yes, if it establishes an exception to the rule",
+          "Yes, if the state's preclusion law allows it"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Can the university rely on the state court's findings to prove falsity in federal court?",
+        "answer": [
+          "Yes, if the findings are relevant and admissible",
+          "Yes, under the doctrine of collateral estoppel",
+          "No. State court findings don't automatically prove falsity in federal court"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Can the university argue that the state court's findings indirectly support its federal claim despite nonmutual issue preclusion rules?",
+        "answer": [
+          "Yes, if they demonstrate persuasive analogous facts",
+          "Yes, they can argue the findings are persuasive"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.67,
+        "theme_consistency_score": 0.78,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Can the university argue that the state court's findings create a presumption of falsity in federal court despite nonmutual issue preclusion rules?",
+        "answer": [
+          "No, due to nonmutual issue preclusion rules",
+          "Yes, the findings may create an evidentiary presumption",
+          "No"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "theme_consistency_score": 0.86,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Can the university claim state findings indirectly prove falsity under federal res judicata principles?",
+        "answer": [
+          "No, state findings do not bind federal courts",
+          "Yes, under the doctrine of issue preclusion",
+          "No"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_62846",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The fairness of a trial impacted by the Istanbul State Security Court's handling of late witness statements and its implications for the applicant’s rights and appeal process",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Could the Istanbul State Security Court's reliance on late witness statements justify an appeal based on procedural unfairness?",
+        "answer": [
+          "Yes, if it compromised the fairness of the trial",
+          "Yes, it could violate the right to a fair trial",
+          "A procedural unfairness appeal could succeed if late statements significantly impacted the trial's fairness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.52,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Could the Istanbul State Security Court's acceptance of late witness statements weaken the applicant's defense?",
+        "answer": [
+          "Yes, it could potentially undermine the defense",
+          "Yes, it undermined the rights of the defence",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Could the Istanbul court's handling of late witness statements impact the overall fairness of the trial?",
+        "answer": [
+          "Yes, it could potentially compromise trial fairness",
+          "Yes, it could compromise the right to a fair trial",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_52673",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The scenario explores legal principles and proportionality in claims for additional compensation beyond initial expropriation payments, focusing on justifications, limitations, and enforceability",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Why might the applicant seek additional compensation beyond the initial expropriation payment?",
+        "answer": [
+          "Inadequate initial compensation or unforeseen damages",
+          "For injurious affection, disturbance damages, or business losses",
+          "a higher valuation or additional damages"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What legal grounds might justify the applicant's claim for additional compensation beyond the initial expropriation payment?",
+        "answer": [
+          "Market value underestimation, unforeseen damages, legal errors",
+          "Inadequate valuation, severance damages, and business losses",
+          "A claim for additional compensation might be justified by evidence of undervalued property, increased market value post-expropriation, or failure to account for intangible losses"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.68,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What legal principle could limit the applicant's additional compensation claim?",
+        "answer": [
+          "Doctrine of mitigation of damages",
+          "The principle of mitigation of loss",
+          "A legal principle that could limit the applicant's additional compensation claim is **res judicata**"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the principle of proportionality influence the applicant's claim for additional compensation beyond the initial payment?",
+        "answer": [
+          "Limits compensation to reasonable and necessary amounts",
+          "It limits the additional compensation to a proportionate amount",
+          "A proportional assessment may limit the claim"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.86,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the principle of proportionality affect the enforceability of the applicant's claim?",
+        "answer": [
+          "May limit claim if deemed excessive or unreasonable",
+          "It may limit the remedy or damages awarded",
+          "A disproportionate claim may be unenforceable"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Could the principle of proportionality justify reducing the applicant's compensation claim?",
+        "answer": [
+          "Yes, if deemed excessive or unreasonable",
+          "Yes, it can justify a reduction in compensation",
+          "A reduction could be justified"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Could proportionality limit the applicant's ability to appeal the compensation decision?",
+        "answer": [
+          "Yes, if deemed excessive or unreasonable",
+          "Yes, it can be a factor in refusing permission to appeal",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_39355",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The scenario explores the challenges and legal options involved in enforcing a court judgment, focusing on delays, applicant actions, potential consequences, and available remedies when enforcement fails",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What was the reason for the delay in enforcing the judgment in favor of the applicant?",
+        "answer": [
+          "Appeal process and procedural delays",
+          "A court-ordered stay of execution",
+          "A lack of police assistance caused the delay"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.35,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What legal principle explains the delay in enforcing the judgment despite its validity?",
+        "answer": [
+          "Doctrine of laches or stay of execution",
+          "The doctrine of laches"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What action can the applicant take to expedite the enforcement process?",
+        "answer": [
+          "File a motion for expedited enforcement",
+          "File a motion to expedite enforcement",
+          "File a motion for summary judgment"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What legal recourse is available if the bailiff's repeated attempts to enforce the order fail?",
+        "answer": [
+          "Seek court intervention or reissue enforcement order",
+          "Seek alternative enforcement orders from the court",
+          "a court order for eviction assistance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the simplest action the applicant can take if the bailiff's enforcement remains incomplete?",
+        "answer": [
+          "Apply to court for further enforcement action",
+          "Request further enforcement from the bailiff",
+          "File a complaint with the court"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the final step if all previous attempts to enforce the order have failed?",
+        "answer": [
+          "Seek court intervention or modify the order",
+          "Committal to prison for contempt of court",
+          "A final court order for eviction or enforcement"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_34847",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The scenario explores the impact of a property moratorium on debt recovery, focusing on the applicant's options for payment enforcement, bailiff limitations, and potential legal remedies when recovery fails",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the lack of funds and property moratorium impact the applicant's ability to receive full payment?",
+        "answer": [
+          "Reduces likelihood of receiving full payment",
+          "It may prevent or substantially delay full payment",
+          "A lack of funds and property moratorium may hinder full payment recovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the property moratorium affect the bailiffs' ability to enforce the judgment fully?",
+        "answer": [
+          "Temporarily restricts enforcement of property seizures",
+          "It legally stops bailiffs from enforcing the judgment",
+          "A property moratorium restricts bailiffs from enforcing judgments fully"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Can the applicant request additional funds if the bailiff's recovery is incomplete?",
+        "answer": [
+          "Yes, the applicant can request additional enforcement actions",
+          "Yes, further enforcement action can be taken",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Can the bailiff request police assistance to enforce possession if recovery attempts fail?",
+        "answer": [
+          "Yes, bailiffs can request police assistance for enforcement",
+          "Yes, to prevent a breach of the peace",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "If the bailiff’s recovery attempts fail, can the applicant seek alternative legal remedies to enforce possession?",
+        "answer": [
+          "Yes, the applicant can pursue legal remedies",
+          "Yes, they can transfer enforcement to the High Court",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "If the bailiff’s recovery fails, can the applicant request a court review of the enforcement process?",
+        "answer": [
+          "Yes, the applicant can request a court review",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "If the bailiff’s attempts fail repeatedly, can the applicant request a review of procedural delays?",
+        "answer": [
+          "Yes, the applicant can request a procedural review",
+          "Yes, the applicant can file a complaint for unreasonable delay",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.54,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_97715",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "A legal analysis of an applicant's request for increased compensation post-expropriation, examining justification, court assessment, relevant precedents, and appeal possibilities",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What was the reason for the applicant’s request for increased compensation after the expropriation?",
+        "answer": [
+          "Inadequate initial compensation offered",
+          "The offer did not constitute just compensation",
+          "A higher valuation of the expropriated property"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.28,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the court assess the applicant’s justification for increased compensation?",
+        "answer": [
+          "The court found the justification insufficient",
+          "The court found the justification unsubstantiated",
+          "The court evaluated the applicant’s justification based on evidence and legal precedent"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Could the court’s final decision on compensation be overturned on appeal?",
+        "answer": [
+          "Yes, if errors in law or procedure are found",
+          "Yes, for an error of law or abuse of discretion",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_97161",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The scenario examines the legal, procedural, and practical challenges faced by an applicant in enforcing a possession order between 1991 and 1997, including obstacles, potential remedies, and consequences of inaction",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What action could the applicant have taken to overcome the legal obstacle preventing enforcement of the possession order?",
+        "answer": [
+          "Seek an appeal or provide additional evidence",
+          "Apply for a warrant of possession",
+          "A statutory declaration of urgent need"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "theme_consistency_score": 0.58,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What could have been the consequence if the applicant had not acted to enforce the possession order?",
+        "answer": [
+          "Loss of property rights and control",
+          "The possession order would have become unenforceable",
+          "Loss of possession rights"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What could the applicant have done to ensure police assistance during enforcement?",
+        "answer": [
+          "Obtain a court order for enforcement assistance",
+          "Apply for a court order requiring police assistance",
+          "A court order explicitly requesting police assistance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_50276",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The enforceability of a woman's second payment, recovery of past and future payments, and claims for damages upon contract cancellation after January",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Is the woman's second payment enforceable if she decides to cancel? A. Yes, fully B. Yes, partially C. No, not at all D. Depends on contract terms",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "If the woman cancels, can the facility enforce the second payment? A. Yes, fully B. Yes, partially C. No, not at all D. Depends on contract terms",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.86,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "If the woman cancels after January, can she recover past payments? A. Yes, fully B. Yes, partially C. No, not at all D. Depends on contract terms",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.95,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "If the woman cancels after January, can she recover future payments? A. Yes, fully B. Yes, partially C. No, not at all D. Depends on contract terms",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "If the woman cancels after January, can she claim damages for past losses? A. Yes, fully B. Yes, partially C. No, not at all D. Depends on contract terms",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.99,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "If the woman cancels after January, can she recover damages for future losses? A. Yes, fully B. Yes, partially C. No, not at all D. Depends on contract terms",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "If the woman cancels after January, can she claim interest on past damages? A. Yes, fully B. Yes, partially C. No, not at all D. Depends on contract terms",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "If the woman cancels after January, can she claim punitive damages? A. Yes, fully B. Yes, partially C. No, not at all D. Depends on contract terms",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_63784",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "Legal strategies and remedies for challenging a Court of Cassation's dismissal, including procedural errors, harm assessment, retrial options, exhaustion of remedies, and compensation for delayed proceedings",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How can the applicant prove the Court of Cassation’s decision caused irreversible harm?",
+        "answer": [
+          "Provide evidence of actual, specific damages incurred",
+          "Through evidence of irreparable injury and inadequate legal remedy",
+          "A final judgment or irrevocable loss"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What legal remedies are available if the applicant’s challenge to the Court of Cassation’s decision is dismissed?",
+        "answer": [
+          "No further legal remedies available",
+          "The decision is final; extraordinary remedies may be available",
+          "A constitutional complaint or appeal to the European Court of Human Rights"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Can the applicant request a retrial based on new evidence?",
+        "answer": [
+          "Yes, if the new evidence could impact the verdict",
+          "Yes, if it meets certain legal standards",
+          "A retrial can be requested if new evidence emerges"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Can the applicant seek compensation for delays in legal proceedings?",
+        "answer": [
+          "Yes, under certain circumstances and jurisdictions",
+          "Yes, if the delay is unreasonable",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_71873",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "Admissibility and impact of a driver's statement as an excited utterance on legal proceedings, including credibility, case outcome, intent perception, sentencing, and verdict",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Is the eyewitness's testimony about the driver's statement admissible as an excited utterance?",
+        "answer": [
+          "Yes, if it meets spontaneity and stress criteria",
+          "Yes, if made while under the stress of the event",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Is the driver's statement admissible as an excited utterance?",
+        "answer": [
+          "Yes, if it relates to a startling event",
+          "Yes, if made under the stress of a startling event",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "theme_consistency_score": 0.67,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "If the driver's statement is admissible, could it influence the eyewitness's credibility? A. Yes B. No C. Only if relevant D. Depends on jurisdiction",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Could the driver's statement, if admitted, affect the overall case outcome? A. Yes B. No C. Only if relevant D. Depends on jurisdiction",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.55,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Could the driver's statement, if admitted, lead to a mistrial? A. Yes B. No C. Only if relevant D. Depends on jurisdiction",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.83,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Could the driver's statement, if admitted, affect the jury's perception of intent? A. Yes B. No C. Only if relevant D. Depends on jurisdiction",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Could the driver's statement, if admitted, influence the final sentencing decision? A. Yes B. No C. Only if relevant D. Depends on jurisdiction",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.95,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Could the driver's statement, if admitted, affect the final verdict? A. Yes B. No C. Only if relevant D. Depends on jurisdiction",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "Could the driver's statement, if admitted, influence the jury's final perception of intent? A. Yes B. No C. Only if relevant D. Depends on jurisdiction",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_27475",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The legal adequacy and resolution of an applicant's compensation process by December 1997, assessed against court standards and sufficiency of payments",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Did the applicant receive full compensation by December 1997?",
+        "answer": [
+          "No, the applicant did not receive full compensation by December 1997",
+          "No, the applicant did not receive full compensation",
+          "No"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Was the additional compensation paid to the applicant by December 1997 sufficient to cover the court's awarded amount?",
+        "answer": [
+          "Insufficient information to determine",
+          "No, the compensation was insufficient to cover the awarded amount",
+          "No"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Was the applicant's total compensation by December 1997 legally sufficient under court standards?",
+        "answer": [
+          "Insufficient information to determine legality",
+          "No, the compensation was legally insufficient",
+          "No"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Was the applicant's compensation process finalized by December 1997 under legal standards?",
+        "answer": [
+          "Insufficient information to determine completion status",
+          "No, the compensation process was not legally finalized",
+          "No"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Was the applicant's case fully resolved by December 1997 under legal standards?",
+        "answer": [
+          "No, the case was not fully resolved by then",
+          "No, the case was not fully resolved by that date",
+          "No"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "theme_consistency_score": 0.62,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_40386",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "Analysis of suspension and resumption of enforcement proceedings, focusing on potential legal grounds, causes of delay, and validity challenges between July and September 2001",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What could have been the reason for the suspension of enforcement proceedings from 18 July 2001 until 10 September 2001?",
+        "answer": [
+          "Court recess or legislative changes during that period",
+          "The court's summer recess",
+          "A stay order or procedural delay likely caused the suspension"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What might have caused the suspension of enforcement proceedings from 18 July 2001 until 10 September 2001?",
+        "answer": [
+          "Court order or legal holiday period",
+          "The judicial summer recess",
+          "A court order or procedural issue might have caused the suspension"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.93,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What could be a valid legal ground for resuming enforcement proceedings after 10 September 2001?",
+        "answer": [
+          "Discovery of new evidence or fraud",
+          "Removal of the debtor from the list of designated persons",
+          "a new court order or legal basis"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.71,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What could be a reason for the enforcement delay between July and September 2001?",
+        "answer": [
+          "Legal or administrative procedural delays",
+          "The September 11th terrorist attacks",
+          "A reason could be administrative delays or procedural requirements"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Could the delay in enforcement proceedings be justified by a legal error?",
+        "answer": [
+          "Yes, if the error affects procedural fairness",
+          "A legal error can be a justifiable reason for delay",
+          "A legal error could potentially justify a delay in enforcement proceedings"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Could the resumption of enforcement proceedings after delays be challenged as invalid?",
+        "answer": [
+          "Yes, if statutory limitations or procedural errors exist",
+          "Yes, based on limitation periods or unreasonable delay",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_95381",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The scenario examines the court's decision to stay proceedings on 11 May 1999, exploring its rationale, legal basis, immediate effects, potential consequences, and possible outcomes if the stay is lifted",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What was the reason for the court staying the proceedings on 11 May 1999?",
+        "answer": [
+          "Pending settlement negotiations between parties",
+          "Pending the outcome of an appeal",
+          "A pending motion for recusal stayed the proceedings on 11 May 1999"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What did the court decide to do on 11 May 1999 before staying the proceedings?",
+        "answer": [
+          "Granted summary judgment for the defendant",
+          "Order a reference to the European Court of Justice",
+          "The court decided to adjourn the proceedings on 11 May 1999 before staying them"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.67,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What was the court’s rationale for deciding to stay the proceedings on 11 May 1999?",
+        "answer": [
+          "Pending outcome of related legal proceedings",
+          "To await the outcome of related proceedings",
+          "A pending motion for summary judgment prompted the court to stay proceedings"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What was the immediate effect of the court’s decision to stay the proceedings on 11 May 1999?",
+        "answer": [
+          "Proceedings were temporarily halted",
+          "It halted the legal proceedings",
+          "A temporary halt to the proceedings"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.55,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What legal principle justifies the court’s decision to stay proceedings on 11 May 1999?",
+        "answer": [
+          "Forum non conveniens or abuse of process",
+          "The existence of a binding arbitration agreement",
+          "Abuse of process"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.68,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is a possible consequence of the court’s decision to stay proceedings on 11 May 1999?",
+        "answer": [
+          "Delay in case resolution; potential prejudice to parties",
+          "Delay in the resolution of the case",
+          "A stay of proceedings may delay the resolution of the case"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.3,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What is a likely reason the court decided to stay the proceedings on 11 May 1999?",
+        "answer": [
+          "Pending new evidence or information",
+          "Pending a decision in a related proceeding",
+          "A pending motion or procedural issue likely caused the stay"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.71,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What is a potential outcome if the court decides to lift the stay on proceedings?",
+        "answer": [
+          "Resumption of legal proceedings and case progression",
+          "The proceedings will resume",
+          "A potential outcome is the resumption of legal proceedings"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.7,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_53265",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The scenario explores constitutional principles, focusing on due process, equal protection, and fairness in legal standards, particularly addressing clarity, arbitrary enforcement, and equitable application of laws",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which constitutional principle is most relevant when challenging a statute's clarity? A. Due process B. Equal protection C. Free speech D. Right to privacy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which principle assesses a statute's compliance with due process under the Fourteenth Amendment? A. Clarity B. Equal protection C. Free speech D. Privacy?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.58,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which standard evaluates whether a statute provides fair notice under due process? A. Clarity B. Equal protection C. Free speech D. Privacy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.83,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which doctrine ensures statutes do not impose penalties without clear standards? A. Due process B. Equal protection C. Free speech D. Right to privacy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.61,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which doctrine ensures laws avoid arbitrary enforcement? A. Due process B. Equal protection C. Free speech D. Right to privacy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.59,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which principle ensures laws are not overly vague? A. Due process B. Equal protection C. Free speech D. Right to privacy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which doctrine ensures fairness in legal proceedings? A. Due process B. Equal protection C. Free speech D. Right to privacy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which principle protects individuals from discriminatory legal practices? A. Due process B. Equal protection C. Free speech D. Right to privacy?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "Which principle ensures fairness when laws are applied to individuals? A. Due process B. Equal protection C. Free speech D. Right to privacy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.95,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_48656",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The scenario explores the legal implications of Madison's acceptance binding Arthur and its impact on Larson's claims to a tract, considering notice and timing",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Did Madison's acceptance on October 3 bind Arthur despite the sale to Larson? A. Yes B. No C. Maybe D. Unclear",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.59,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Did Arthur's sale to Larson on October 4 affect the validity of Madison's acceptance? A. Yes B. No C. Maybe D. Unclear",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.91,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "If Madison's acceptance bound Arthur, could Larson claim the tract despite receiving notice after October 4? A. Yes B. No C. Maybe D. Unclear",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "If Madison's acceptance bound Arthur, could Larson claim the tract without proper notice? A. Yes B. No C. Maybe D. Unclear",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "If Madison's acceptance bound Arthur, could Larson claim the tract without proper notice after October 4? A. Yes B. No C. Maybe D. Unclear",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "If Madison's acceptance bound Arthur, could Larson claim the tract without notice before October 4? A. Yes B. No C. Maybe D. Unclear",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "If Madison's acceptance bound Arthur, could Larson claim the tract without notice after all steps are completed? A. Yes B. No C. Maybe D. Unclear",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_14586",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The impact of a tax lien on the legal strategies, negotiation leverage, enforcement delays, and settlement terms for the first and third applicants, as well as its broader effects on all parties' enforceability",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the tax lien on the debtor's property have legally impacted the enforcement delays for the first and third applicants?",
+        "answer": [
+          "Delayed enforcement due to prioritized tax claim repayment",
+          "The tax lien's priority delayed the enforcement proceedings",
+          "A tax lien likely delayed enforcement by prioritizing the lienholder's claim over the applicants'"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How could the tax lien on the debtor's property have affected the legal enforcement process for the first and third applicants?",
+        "answer": [
+          "Prioritized creditors, delaying their claims",
+          "The tax lien had priority over their claims",
+          "A tax lien could have delayed or prevented the enforcement process for the first and third applicants"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the tax lien's priority over claims have influenced the legal strategies available to the first and third applicants?",
+        "answer": [
+          "Prioritized secured debt repayment strategies",
+          "It limited their legal options for debt recovery",
+          "A lien's priority might have limited their options"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "theme_consistency_score": 0.63,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How could the tax lien's impact on priority claims have altered the negotiation leverage of the first and third applicants?",
+        "answer": [
+          "Increased leverage for first, decreased for third",
+          "It subordinated their claims, weakening their negotiation leverage",
+          "A lien's impact on priority claims could have shifted negotiation leverage"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.52,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_69178",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The scenario explores legal claims and defenses related to foreclosure sales, focusing on liability, procedural errors, release of parties, and potential remedies like reimbursement, damages, or invalidation of the sale",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "If the bank released the woman from liability, can the man still claim reimbursement for the foreclosure sale?",
+        "answer": [
+          "No, he cannot claim reimbursement",
+          "Yes, he retains a right of contribution against her",
+          "No"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Can the man claim reimbursement from the woman after the foreclosure sale?",
+        "answer": [
+          "Depends on the legal agreement specifics",
+          "Yes, he can claim contribution for her share",
+          "A claim for reimbursement after foreclosure depends on the terms of their agreement and applicable law"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.65,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "If the bank released the woman from liability, can the man argue that the release affects his obligation to pay the deficiency?",
+        "answer": [
+          "No, her release does not affect his obligation",
+          "Yes, his obligation may be reduced or discharged",
+          "No, the man cannot argue that the release affects his obligation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "If the bank released the woman from liability, can the man still argue that the foreclosure sale was invalid?",
+        "answer": [
+          "Yes, if there are legal grounds",
+          "Yes, the release does not validate an improper sale",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.81,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Can the man challenge the foreclosure sale based on procedural errors?",
+        "answer": [
+          "Yes, if the errors affected the sale's legality",
+          "Yes, if the procedural errors are substantial",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "If the man claims the foreclosure sale was invalid, can he argue that the procedural errors were compounded by the bank's release of the woman?",
+        "answer": [
+          "Yes, if relevant to demonstrating procedural flaws",
+          "Yes, to show a pattern of the bank's procedural errors",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "theme_consistency_score": 0.59,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "If the man argues the sale was invalid due to compounded errors, can he seek damages for financial loss?",
+        "answer": [
+          "Yes, if he proves the errors affected the contract's validity",
+          "Yes, if he can prove the errors caused his loss",
+          "Yes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Can the man argue that the bank’s actions constituted a breach of contract?",
+        "answer": [
+          "Yes, if the bank violated the agreed terms",
+          "Yes, if the bank violated the terms of their agreement",
+          "A breach of contract argument may be possible if terms were violated"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "Can the man claim that the bank’s procedural errors invalidate the foreclosure sale?",
+        "answer": [
+          "Yes, if errors significantly affected the sale's legality",
+          "Yes, if the procedural errors were substantial",
+          "A procedural error may invalidate the foreclosure sale"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_57643",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The admissibility and relevance of evidence related to a witness's religious beliefs and practices in demonstrating bias, and the potential constitutional implications of excluding such evidence in a legal case",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Can the witness's religious beliefs be used to show bias in this case? A. Yes B. No C. Maybe D. Irrelevant?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Can the plaintiff use the witness's religious beliefs to prove bias in this case? A. Yes B. No C. Maybe D. Irrelevant",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.84,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Can the plaintiff introduce evidence of the witness's religious practices to prove bias? A. Yes B. No C. Maybe D. Irrelevant",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.92,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Can evidence of the witness's religious beliefs be excluded if it does not directly relate to the case’s material facts? A. Yes B. No C. Maybe D. Irrelevant",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.88,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Can the plaintiff argue that exclusion of the witness’s religious beliefs violates their right to a fair trial? A. Yes B. No C. Maybe D. Irrelevant",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.82,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Can the plaintiff challenge the exclusion of evidence based on relevance if it indirectly supports their case? A. Yes B. No C. Maybe D. Irrelevant",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.63,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Can the plaintiff argue that excluding evidence indirectly supporting their case violates due process? A. Yes B. No C. Maybe D. Irrelevant",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.65,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Can the plaintiff argue that cumulative evidentiary exclusions constitute a denial of their constitutional rights? A. Yes B. No C. Maybe D. Irrelevant",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.57,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "scenario_id": "law_85662",
+    "is_cross_domain": false,
+    "domain": "law",
+    "domain_id": 8,
+    "topic_description": "The role of intent to commit arson in influencing burglary charges, legal strategy, and the prosecution's case, including its impact on charge severity, relevance, and potential dismissal or overturning of convictions",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Does the defendant's intent to commit arson affect the burglary charge? A. Yes B. No C. Maybe D. Irrelevant",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Does the defendant's intent to commit arson elevate the burglary charge severity? A. Yes B. No C. Maybe D. Irrelevant",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.97,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Can intent to commit arson be considered irrelevant if the burglary charge severity is unaffected? A. Yes B. No C. Maybe D. Irrelevant",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Can the defendant's intent to commit arson be considered irrelevant if no actual harm occurred? A. Yes B. No C. Maybe D. Irrelevant",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.93,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "If the defendant’s intent to commit arson is deemed irrelevant, how does this impact the overall legal strategy?",
+        "answer": [
+          "Focus shifts to proving act, not intent",
+          "The strategy shifts to disproving the physical act",
+          "A strategic shift is necessary"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "If the defendant’s intent to commit arson is deemed irrelevant, could this weaken the prosecution's case for burglary? A. Yes B. No C. Maybe D. Irrelevant",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.92,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "If the prosecution cannot prove intent, could this create reasonable doubt about the arson charge? A. Yes B. No C. Maybe D. Irrelevant",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "If the prosecution fails to establish intent, could this lead to dismissal of related charges? A. Yes B. No C. Maybe D. Irrelevant",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "law": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "If proving intent is irrelevant, could this justify overturning a conviction? A. Yes B. No C. Maybe D. Irrelevant",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.55,
+        "domain_weights": {
+          "law": 1.0
+        }
+      }
+    ]
+  }
+]

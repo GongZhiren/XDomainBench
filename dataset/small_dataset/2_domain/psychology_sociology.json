@@ -1,0 +1,1413 @@
+[
+  {
+    "scenario_id": "cross_psychology_sociology_77150",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      17
+    ],
+    "topic_description": "The interplay of social isolation, norms, resilience, and identity in shaping individual and community mental health, coping strategies, and recovery outcomes during crises",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does social isolation affect both individual mental health and community cohesion? A. Improved focus B. Increased anxiety C. Strengthened relationships D. Reduced empathy?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "domain_weights": {
+          "psychology": 0.53,
+          "sociology": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do social norms affect coping during isolation?",
+        "answer": [
+          "Influence coping strategies and resilience",
+          "Social norms shape coping strategies and emotional resilience during isolation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "psychology": 0.53,
+          "sociology": 0.47
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How do social norms influence individual coping strategies during prolonged isolation?",
+        "answer": [
+          "Shape adaptive behaviors and resilience",
+          "Social norms shape coping strategies through expectations and roles"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How do psychological resilience and social support systems interact to influence recovery from isolation?",
+        "answer": [
+          "Enhance coping, accelerate emotional recovery",
+          "Resilience and support systems enhance recovery through coping mechanisms and community integration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "psychology": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "What role do social identity and cognitive biases play in shaping collective resilience during prolonged crises?",
+        "answer": [
+          "Enhance unity, influence group perceptions",
+          "Social identity fosters unity while cognitive biases shape perceptions during crises"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "psychology": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross_psychology_sociology_32492",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      17
+    ],
+    "topic_description": "The impact of prolonged isolation on trust, well-being, group dynamics, resilience, and cohesion, mediated by social identity and attachment styles",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might prolonged isolation affect societal trust and personal well-being? A. Increased trust B. Decreased trust C. Improved well-being D. Reduced well-being?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "psychology": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might isolation affect trust based on social identity and attachment styles?",
+        "answer": [
+          "Decreases trust, heightens insecurity",
+          "Isolation may erode trust through insecure attachment and weakened group identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "psychology": 0.59,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "How might social identity theory and attachment styles interact to influence trust during isolation? A. Increased trust B. Decreased trust C. No impact D. Mixed outcomes?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "psychology": 0.59,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How might group dynamics and individual coping mechanisms interact to influence trust recovery after isolation? A. Enhanced trust B. Delayed trust C. No change D. Varied outcomes?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How might social identity and attachment styles influence group resilience after prolonged isolation? A. Strengthened resilience B. Weakened resilience C. No effect D. Mixed outcomes?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "psychology": 0.52,
+          "sociology": 0.48
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How might societal norms and attachment styles together affect long-term group cohesion after isolation? A. Stronger bonds B. Weaker bonds C. No change D. Mixed results?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross_psychology_sociology_26420",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      17
+    ],
+    "topic_description": "The psychological and social impacts of prolonged crises, focusing on mental health, group dynamics, coping mechanisms, and community adaptation",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might prolonged exposure to global crises impact mental health and social behavior? A. Increased resilience B. Heightened anxiety C. Social withdrawal D. Collective action?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "psychology": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do group dynamics during crises influence individual psychological resilience and collective social identity? A. Strengthen both resilience and identity B. Weaken resilience but strengthen identity C. Strengthen resilience but weaken identity D. Weaken both resilience and?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "psychology": 0.53,
+          "sociology": 0.47
+        },
+        "theme_consistency_score": 0.63,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.31 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How does shared trauma influence individual coping mechanisms and societal trust levels during prolonged crises? A. Enhances both B. Weakens both C. Enhances coping, weakens trust D. Weakens coping, enhances trust?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "psychology": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.62,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.32 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How do psychological coping strategies and social network structures interact to influence long-term community adaptation after a crisis? A. Coping strategies dominate adaptation B. Social networks dominate adaptation C. Both contribute equally D. Neither significantly impacts adaptation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "psychology": 0.48,
+          "sociology": 0.52
+        },
+        "theme_consistency_score": 0.62,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.26 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_psychology_sociology_73683",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      17
+    ],
+    "topic_description": "The interplay between societal factors (e.g., pressures, norms, and support systems) and psychological processes (e.g., depression, coping, self-esteem, and trauma recovery) in shaping mental health outcomes and resilience",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do cultural norms (sociology) shape coping mechanisms (psychology) in response to societal stressors?",
+        "answer": [
+          "Cultural norms guide coping strategies",
+          "Cultural norms guide psychological coping strategies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "psychology": 0.52,
+          "sociology": 0.48
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 2,
+        "prompt": "Which psychological theory best explains how social identity (sociology) influences self-esteem (psychology) in group settings?",
+        "answer": [
+          "Social Identity Theory",
+          "Social identity theory explains self-esteem in groups"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "psychology": 0.6,
+          "sociology": 0.4
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How does social support help people cope during tough times?",
+        "answer": [
+          "Reduces stress, enhances resilience",
+          "Provides emotional resilience and community belonging"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "psychology": 0.52,
+          "sociology": 0.48
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_psychology_sociology_35259",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      17
+    ],
+    "topic_description": "The interplay between societal factors (sociology) and psychological processes in shaping individual and group behaviors, perceptions, and resilience, particularly in contexts of inequality, oppression, and social dynamics",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might social identity theory (sociology) interact with cognitive biases (psychology) to shape perceptions of inequality?",
+        "answer": [
+          "Reinforces biased group perceptions",
+          "In-group favoritism amplifies bias in inequality perception"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "psychology": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 2,
+        "prompt": "How might groupthink (sociology) amplify confirmation bias (psychology) in decision-making?",
+        "answer": [
+          "Reinforces shared biased perspectives",
+          "Groupthink amplifies confirmation bias by suppressing dissent and reinforcing shared beliefs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "psychology": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How might social norms (sociology) influence emotional regulation strategies (psychology) in group settings?",
+        "answer": [
+          "Promote conformity in emotional expression",
+          "Social norms guide emotional expression and regulation in groups"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "psychology": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 4,
+        "prompt": "How might societal power dynamics (sociology) shape the psychological resilience (psychology) of individuals in oppressed communities?",
+        "answer": [
+          "Increases resilience through adversity",
+          "Systemic oppression fosters resilience through collective identity and coping mechanisms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "psychology": 0.58,
+          "sociology": 0.42
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_psychology_sociology_93572",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      17
+    ],
+    "topic_description": "The interplay of psychological and sociological factors in shaping resilience, coping mechanisms, and perceptions of inequality within marginalized communities facing trauma, stress, and societal pressures",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal pressures (sociology) influence an individual’s risk of developing suicidal thoughts (psychology)?",
+        "answer": [
+          "Increases feelings of inadequacy and isolation",
+          "Social isolation increases suicide risk"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "psychology": 0.61,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which psychological factors (65.6%) and sociological influences (34.4%) most significantly interact to shape coping mechanisms in high-stress environments?",
+        "answer": [
+          "Resilience, social support networks",
+          "Resilience and social support interact most"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "psychology": 0.69,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 3,
+        "prompt": "Which psychological theories (61.1%) and sociological frameworks (38.9%) best explain resilience in marginalized communities?",
+        "answer": [
+          "Social Cognitive Theory, Intersectionality Theory",
+          "Cognitive-behavioral theory and social capital frameworks"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "psychology": 0.65,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 4,
+        "prompt": "How does trauma affect recovery in marginalized groups with support systems?",
+        "answer": [
+          "Improves recovery outcomes significantly",
+          "Trauma slows recovery; support systems help rebuild resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 5,
+        "prompt": "How do support systems help marginalized groups stay strong?",
+        "answer": [
+          "Provide emotional and practical support",
+          "Provide emotional resilience and social solidarity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "psychology": 0.39,
+          "sociology": 0.61
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross_psychology_sociology_33566",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      17
+    ],
+    "topic_description": "The psychological and sociological impacts of social isolation on personal identity, self-esteem, group dynamics, conformity, and the role of social support in mitigating these effects",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does social isolation affect both personal identity and societal roles? A. Strengthening individualism B. Increasing conformity C. Reducing social cohesion D. Enhancing self-awareness?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does prolonged social isolation impact self-esteem (psychology) and group dynamics (sociology)? A. Increases self-reliance and group cohesion B. Decreases self-worth and promotes exclusion C. Enhances personal reflection and weakens social norms D. Reduces anxiety and strengthens collective identity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.62,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.34 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How does social isolation affect self-esteem recovery?",
+        "answer": [
+          "Impedes self-esteem recovery significantly",
+          "Social isolation hinders self-esteem recovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "psychology": 0.61,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "What psychological mechanisms explain how social isolation impacts group conformity norms? A. Increased anxiety leads to stronger adherence B. Reduced self-esteem decreases influence on norms C. Enhanced introspection weakens norm compliance D. Improved self-reliance promotes?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "psychology": 0.59,
+          "sociology": 0.41
+        },
+        "theme_consistency_score": 0.65,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.46 > 0.25"
+        ]
+      },
+      {
+        "turn": 5,
+        "prompt": "How does social isolation affect conformity to group norms?",
+        "answer": [
+          "Decreases conformity to norms",
+          "Increases conformity due to reduced social interaction"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_psychology_sociology_66063",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      17
+    ],
+    "topic_description": "The psychological and social impacts of prolonged isolation on individuals, focusing on changes in conformity, group dynamics, anxiety, societal expectations, and resilience during reintegration",
+    "num_turns": 3,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might prolonged isolation affect an individual’s perception of societal norms? A. Increased conformity B. Heightened skepticism C. Improved social skills D. Decreased self-awareness?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "psychology": 0.58,
+          "sociology": 0.42
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might isolation-induced anxiety influence an individual’s role in group dynamics? A. Increased leadership B. Social withdrawal C. Enhanced cooperation D. Heightened aggression?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How might isolation-induced anxiety alter an individual’s conformity to group norms? A. Increased compliance B. Reduced influence C. Enhanced individualism D. Social indifference?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "psychology": 0.56,
+          "sociology": 0.44
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_psychology_sociology_55478",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      17
+    ],
+    "topic_description": "The interplay between social isolation, mental health, and community dynamics, exploring psychological and sociological factors in coping, identity, trust restoration, and resilience",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does social isolation affect both individual mental health and community cohesion? A. Improved focus B. Increased anxiety C. Strengthened bonds D. Reduced empathy?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "psychology": 0.53,
+          "sociology": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do social norms affect how people cope during isolation?",
+        "answer": [
+          "Influence coping strategies and mental resilience",
+          "Social norms shape coping strategies and emotional responses during isolation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How does chronic social isolation influence emotional dysregulation and identity fragmentation in psychological contexts?",
+        "answer": [
+          "Increases emotional instability and self-concept confusion",
+          "Chronic isolation disrupts emotional regulation and identity cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "psychology": 0.72,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How do group dynamics (sociology) and attachment styles (psychology) interact to influence emotional recovery after isolation?",
+        "answer": [
+          "Group dynamics enhance or hinder recovery",
+          "Attachment styles shape individual responses, while group dynamics provide collective support"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_psychology_sociology_37213",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      17
+    ],
+    "topic_description": "The interplay of introverted personality traits, social norms, and psychological theories in shaping James's motivations, choices, and responses to social interactions and group dynamics",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Why might James, who enjoys solitary activities, feel a need to increase his social interactions? A. To reduce anxiety B. For personal growth C. To build friendships D. For entertainment?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "psychology": 0.63,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might James's introverted personality traits and societal norms influence his decision to seek social interactions? A. To conform to expectations B. For emotional support C. To enhance self-esteem D. For intellectual stimulation?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "psychology": 0.62,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.6,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.26 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How might James's introverted traits, influenced by Jungian personality theory and societal norms, shape his choice of social activities for emotional regulation?",
+        "answer": [
+          "Prefers quiet, solitary activities",
+          "Prefers solitary, socially accepted activities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "psychology": 0.65,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How do implicit social norms and explicit group pressures interact to influence James's conformity or resistance in a hierarchical social structure?",
+        "answer": [
+          "Implicit norms amplify explicit pressures, increasing conformity",
+          "Norms and pressures shape conformity hierarchically"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "psychology": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_psychology_sociology_14860",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      17
+    ],
+    "topic_description": "The interplay between societal pressures, social support systems, and cultural influences on psychological resilience, coping mechanisms, and therapy for suicidal thoughts during crises and trauma",
+    "num_turns": 7,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal pressures (sociology) influence an individual's risk of developing suicidal thoughts (psychology)?",
+        "answer": [
+          "Increases feelings of inadequacy and isolation",
+          "Social isolation increases suicide risk"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "psychology": 0.61,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which psychological coping mechanisms are most influenced by social support systems during periods of societal upheaval?",
+        "answer": [
+          "Emotional regulation, social bonding, resilience-building",
+          "Emotional regulation and resilience are most influenced"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "psychology": 0.58,
+          "sociology": 0.42
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 3,
+        "prompt": "How do social support systems (sociology) enhance resilience (psychology) during societal crises?",
+        "answer": [
+          "Provide emotional and practical support",
+          "Social support fosters resilience through shared coping and emotional reinforcement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How does culture influence therapy for suicidal thoughts?",
+        "answer": [
+          "Shapes therapeutic approaches and outcomes",
+          "Cultural norms shape therapy approaches and patient willingness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "psychology": 0.62,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.45
+      },
+      {
+        "turn": 5,
+        "prompt": "How do social identities influence reactions to crises?",
+        "answer": [
+          "Shape perceptions and responses",
+          "Social identities shape crisis responses through psychological biases and sociological group dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How do social support systems help people recover from trauma?",
+        "answer": [
+          "Provide emotional and practical support",
+          "Provide emotional resilience and community belonging"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "psychology": 0.56,
+          "sociology": 0.44
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 7,
+        "prompt": "How does society influence resilience in marginalized groups?",
+        "answer": [
+          "Social support enhances coping mechanisms",
+          "Social structures shape coping mechanisms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "psychology": 0.36,
+          "sociology": 0.64
+        },
+        "theme_consistency_score": 0.79
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.429
+  },
+  {
+    "scenario_id": "cross_psychology_sociology_64688",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      17
+    ],
+    "topic_description": "The influence of social norms, group identity, and support systems on emotional responses to conflict and rejection",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do social norms affect how people handle emotions during conflicts?",
+        "answer": [
+          "Guide emotional expression and resolution strategies",
+          "Social norms guide emotional expression and conflict resolution"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "psychology": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 2,
+        "prompt": "How do social norms influence how people handle emotions in conflicts?",
+        "answer": [
+          "Guide emotional expression and resolution strategies",
+          "Social norms guide emotional expression and conflict resolution"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 3,
+        "prompt": "How might group identity affect a person’s reaction to being rejected?",
+        "answer": [
+          "Heightens sensitivity to rejection",
+          "Group identity may intensify feelings of rejection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "psychology": 0.56,
+          "sociology": 0.44
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 4,
+        "prompt": "How do support systems help people recover emotionally after rejection?",
+        "answer": [
+          "Provide emotional support and validation",
+          "Provide validation and belonging through empathy and social connection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.31,
+        "domain_weights": {
+          "psychology": 0.78,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 5,
+        "prompt": "How does having support from others help people in tough situations?",
+        "answer": [
+          "Reduces stress, enhances resilience",
+          "Provides emotional resilience and social resources"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.29,
+        "domain_weights": {
+          "psychology": 0.58,
+          "sociology": 0.42
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_psychology_sociology_34536",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      17
+    ],
+    "topic_description": "The interplay between social identity, group dynamics, and psychological resilience in shaping coping mechanisms and stress management during prolonged crises",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might social movements like Hezbollah influence individual coping mechanisms during crises?",
+        "answer": [
+          "Promoting resilience and solidarity",
+          "Hezbollah's influence fosters resilience and collective coping"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "psychology": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do groups like Hezbollah affect identity and stress during crises?",
+        "answer": [
+          "Increase group identity, elevate stress levels",
+          "Heightened identity conflict, increased stress"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "psychology": 0.46,
+          "sociology": 0.54
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How does social support help people cope during long crises?",
+        "answer": [
+          "Reduces stress, enhances resilience",
+          "Provides emotional resilience and collective coping mechanisms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "psychology": 0.52,
+          "sociology": 0.48
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How do coping strategies help people manage stress during long-term crises?",
+        "answer": [
+          "Reduce emotional and psychological strain",
+          "Coping strategies reduce stress and foster resilience through psychological adaptation and social support"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "psychology": 0.72,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How do groups affect how people handle stress during long crises?",
+        "answer": [
+          "Provide support, reduce individual stress",
+          "Groups provide support, reducing stress"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 6,
+        "prompt": "How do social structures influence psychological resilience in prolonged crises?",
+        "answer": [
+          "Provide support and stability",
+          "Social structures shape resilience through collective support and identity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "psychology": 0.52,
+          "sociology": 0.48
+        },
+        "theme_consistency_score": 0.59,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.29 > 0.25"
+        ]
+      },
+      {
+        "turn": 7,
+        "prompt": "How do social identity and self-efficacy help people stay strong during long crises?",
+        "answer": [
+          "Boosting resilience and self-belief",
+          "Shared identity and belief in abilities strengthen resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "psychology": 0.56,
+          "sociology": 0.44
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.429
+  },
+  {
+    "scenario_id": "cross_psychology_sociology_58525",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      17
+    ],
+    "topic_description": "The psychological and social impacts of isolation on group dynamics, individual resilience, trust, stress management, and recovery through social support networks",
+    "num_turns": 5,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might isolation affect group loyalty and self-awareness?",
+        "answer": [
+          "Decreases loyalty, increases self-awareness",
+          "Isolation may strengthen group loyalty while increasing self-awareness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 2,
+        "prompt": "How does isolation affect group bonds and self-awareness?",
+        "answer": [
+          "Weakens bonds, increases self-awareness",
+          "Isolation weakens bonds, heightens self-awareness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How does isolation affect group relationships and roles?",
+        "answer": [
+          "Weakens cohesion, alters communication dynamics",
+          "Strains bonds, alters roles"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "psychology": 0.39,
+          "sociology": 0.61
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How does being alone for a long time affect how people handle stress and trust others?",
+        "answer": [
+          "Increases stress, reduces trust",
+          "Increases stress, reduces trust in others"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "psychology": 0.65,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 5,
+        "prompt": "How do psychological resilience and social support networks interact to influence long-term recovery from isolation?",
+        "answer": [
+          "Enhance coping and accelerate recovery",
+          "Resilience and support foster recovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "psychology": 0.55,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_psychology_sociology_28547",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology"
+    ],
+    "cross_domain_id": [
+      12,
+      17
+    ],
+    "topic_description": "The psychological and social impacts of isolation on trust, resilience, coping mechanisms, and group behavior, influenced by societal norms, support systems, and individual differences",
+    "num_turns": 6,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does isolation impact trust in relationships?",
+        "answer": [
+          "Decreases trust and communication",
+          "Isolation erodes trust in relationships"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.33,
+        "domain_weights": {
+          "psychology": 0.58,
+          "sociology": 0.42
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 2,
+        "prompt": "How does isolation affect trust in close relationships?",
+        "answer": [
+          "Reduces trust significantly",
+          "Erodes trust, weakens social bonds"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "psychology": 0.62,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How do societal norms affect a person’s feelings during isolation?",
+        "answer": [
+          "Increases feelings of loneliness and stress",
+          "Societal norms shape isolation feelings through social expectations and psychological impacts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 4,
+        "prompt": "How does social support affect resilience during isolation?",
+        "answer": [
+          "Enhances psychological resilience",
+          "Social support enhances resilience through emotional and communal resources"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "psychology": 0.56,
+          "sociology": 0.44
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "How do attachment styles affect coping during isolation?",
+        "answer": [
+          "Influences emotional and behavioral responses",
+          "Attachment styles shape coping strategies during isolation through emotional regulation and social support dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "psychology": 0.72,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 6,
+        "prompt": "How does social support (sociology) interact with emotional regulation strategies (psychology) to influence recovery from isolation?",
+        "answer": [
+          "Enhances emotional resilience and recovery",
+          "Social support enhances emotional regulation during isolation recovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "psychology": 0.49,
+          "sociology": 0.51
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  }
+]

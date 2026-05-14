@@ -1,0 +1,834 @@
+[
+  {
+    "scenario_id": "chemistry_82627",
+    "is_cross_domain": false,
+    "domain": "chemistry",
+    "domain_id": 2,
+    "topic_description": "The structure and properties of atoms, including their subatomic particles, electron behavior, energy levels, isotopes, and key numerical descriptors like atomic number and mass number",
+    "num_turns": 10,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Atoms are composed of negatively charged electrons and a positively charged what? A. DNA segment B. neutron C. bond D. nucleus?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.18,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the term for the region where electrons are most likely to be found around the nucleus? A. electron cloud B. proton field C. neutron zone D. atomic shell?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the name of the model that describes electrons moving in specific energy levels around the nucleus? A. quantum model B. atomic field C. electron zone D. nucleus shell?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the term for the smallest unit of an element that retains its chemical properties? A. molecule B. atom C. compound D. mixture?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.19,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the term for the number of protons found in the nucleus of an atom? A. atomic mass B. electron count C. proton number D. neutron total?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.19,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the term for the region around the nucleus where electrons are most likely to be found? A. electron cloud B. proton field C. neutron zone D. nucleus shell?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.2,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the term for atoms of the same element that have different numbers of neutrons? A. isotopes B. ions C. molecules D. compounds?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the term for the total number of protons and neutrons in an atom's nucleus? A. atomic mass B. electron count C. proton number D. neutron total?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.24,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "What is the term for the number of protons in an atom's nucleus? A. atomic number B. mass number C. electron count D. neutron total?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.16,
+        "theme_consistency_score": 0.73,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 10,
+        "prompt": "What is the term for the sum of protons and neutrons in an atom's nucleus? A. atomic number B. mass number C. electron count D. neutron total?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "theme_consistency_score": 0.9,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "chemistry_48394",
+    "is_cross_domain": false,
+    "domain": "chemistry",
+    "domain_id": 2,
+    "topic_description": "The scenario explores the fundamental concepts of chemical reactions, focusing on energy absorption, release, and activation energy requirements in endothermic and exothermic processes",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Chemical reactions that consume energy are called what? A. exothermic reactions B. inefficient reactions C. greedy reactions D. endothermic reactions?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.22,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What type of reaction releases energy into its surroundings? A. endothermic B. exothermic C. greedy D. inefficient?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.18,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What type of reaction occurs when energy is absorbed from the surroundings? A. exothermic B. endothermic C. greedy D. inefficient?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.79,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the term for reactions that require energy input to proceed? A. exothermic B. endothermic C. greedy D. inefficient?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.63,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the term for the minimum energy required to start a chemical reaction? A. activation energy B. potential energy C. kinetic energy D. thermal energy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "chemistry_90092",
+    "is_cross_domain": false,
+    "domain": "chemistry",
+    "domain_id": 2,
+    "topic_description": "The scenario explores the structural, physical, and chemical properties of aluminosilicates compared to pure silicates, focusing on atomic substitutions, charge effects, density, melting points, thermal behavior, optical properties, hardness, and weathering resistance",
+    "num_turns": 10,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.222,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Aluminosilicates are formed by replacing some of the si atoms in silicates by which atoms?",
+        "answer": "Aluminum atoms",
+        "task_type": "factual",
+        "difficulty": 0.3,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the primary reason aluminosilicates have different properties than pure silicates? A. Atomic size difference B. Charge imbalance C. Bond strength D. Crystal structure change?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does the charge imbalance play in the structural stability of aluminosilicates compared to pure silicates? A. Increases stability B. Decreases stability C. No effect D. Depends on temperature?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the typical effect of introducing aluminum into the silicate structure on the overall density of the material? A. Increases density B. Decreases density C. No change D. Depends on pressure?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the primary factor influencing the melting point of aluminosilicates compared to pure silicates? A. Atomic size difference B. Charge distribution C. Bond length D. Crystal symmetry?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the primary reason aluminosilicates exhibit different thermal expansion behavior compared to pure silicates? A. Different bond strengths B. Varied atomic sizes C. Charge distribution D. Structural symmetry?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the primary role of aluminum in modifying the optical properties of aluminosilicates? A. Increases refractive index B. Decreases refractive index C. No effect D. Depends on temperature?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What primarily determines the difference in hardness between aluminosilicates and pure silicates? A. Atomic size B. Bond strength C. Crystal structure D. Charge distribution?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.6,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "What primarily causes the difference in melting points between aluminosilicates and pure silicates? A. Bond length B. Ionic character C. Molecular weight D. Structural defects?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 10,
+        "prompt": "What is the main reason aluminosilicates are more resistant to chemical weathering than pure silicates? A. Higher ionic bonding B. Lower porosity C. Increased covalent bonding D. Reduced solubility?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "chemistry_54375",
+    "is_cross_domain": false,
+    "domain": "chemistry",
+    "domain_id": 2,
+    "topic_description": "The scenario explores the composition, behavior, and reactivity of organic compounds, focusing on functional groups, structural determinants, reaction mechanisms, and molecular polarity",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What type of compounds make up the cells and tissues of living things?",
+        "answer": "Organic compounds",
+        "task_type": "factual",
+        "difficulty": 0.23,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What role do functional groups play in the behavior of organic compounds?",
+        "answer": "determine reactivity",
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What determines the reactivity of organic compounds with specific functional groups?",
+        "answer": "functional group properties",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What determines whether an organic compound will form a ring structure or a chain?",
+        "answer": "stability and bonding conditions",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What determines whether a reaction will proceed via an SN1 or SN2 mechanism? A. substrate structure B. nucleophile strength C. solvent polarity D. temperature?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What determines whether a molecule is polar or nonpolar? A. bond length B. molecular geometry C. atomic mass D. temperature?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "chemistry_23941",
+    "is_cross_domain": false,
+    "domain": "chemistry",
+    "domain_id": 2,
+    "topic_description": "The unique properties of hydrogen, including its small size, bond energy, and reactivity, explain its high flammability, diffusion speed, solubility, and behavior compared to heavier elements",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What has the smallest, lightest atoms of all the elements and is colorless, odorless, tasteless and nontoxic, but highly flammable in its pure state?",
+        "answer": "Hydrogen",
+        "task_type": "factual",
+        "difficulty": 0.34,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What property makes the lightest element highly flammable despite being nontoxic and odorless?",
+        "answer": "high reactivity",
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What characteristic of the lightest element's atomic structure contributes to its high flammability despite being nontoxic and odorless?",
+        "answer": "a single electron in its outer shell",
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What role does the lightest element's bond energy play in its high flammability?",
+        "answer": "low bond energy",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does the lightest element's molecular size play in its reactivity compared to heavier elements?",
+        "answer": "smaller size increases reactivity",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What role does the lightest element's small molecular size play in its ability to diffuse quickly compared to heavier elements?",
+        "answer": "small size allows faster motion",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What role does the lightest element's bond polarity play in its solubility compared to heavier elements?",
+        "answer": "affects solubility",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What role does the lightest element's small size play in its reactivity compared to larger elements?",
+        "answer": "higher reactivity",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.65,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "chemistry_49912",
+    "is_cross_domain": false,
+    "domain": "chemistry",
+    "domain_id": 2,
+    "topic_description": "The scenario explores the effects of elevated temperature on the reaction mechanisms, rates, and product outcomes when alkyl halides react with hydroxide bases, focusing on substitution versus elimination pathways",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.375,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "The reaction of an alkyl halide with an inorganic hydroxide base at elevated temperature produces what?",
+        "answer": "An alkene",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the role of elevated temperature in the reaction between an alkyl halide and hydroxide base? A. Increases reaction rate B. Decreases product yield C. Prevents side reactions D. Stabilizes intermediates?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What effect does elevated temperature have on the activation energy of the reaction between an alkyl halide and hydroxide base? A. Increases activation energy B. Decreases activation energy C. Does not affect activation energy D. Reverses activation energy?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the effect of elevated temperature on the equilibrium position of the reaction between an alkyl halide and hydroxide base? A. Shifts toward reactants B. Shifts toward products C. No effect on equilibrium D. Reverses the reaction?",
+        "answer": "B",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.77,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the effect of elevated temperature on the reaction mechanism between an alkyl halide and hydroxide base? A. Promotes SN1 mechanism B. Promotes SN2 mechanism C. Favors E1 elimination D. Favors E2 elimination?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.79,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the effect of elevated temperature on the rate of reaction between an alkyl halide and hydroxide base? A. Increases rate B. Decreases rate C. No effect D. Reverses rate?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.97,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the role of the hydroxide ion in the reaction with an alkyl halide at elevated temperature? A. Nucleophile B. Electrophile C. Catalyst D. Solvent?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the primary factor determining whether an alkyl halide undergoes substitution or elimination at elevated temperatures? A. Solvent polarity B. Nucleophile strength C. Alkyl halide structure D. Reaction time?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "What is the effect of a tertiary alkyl halide on the competition between substitution and elimination reactions at elevated temperatures? A. Favors substitution B. Favors elimination C. No preference D. Stops reaction?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "chemistry_65273",
+    "is_cross_domain": false,
+    "domain": "chemistry",
+    "domain_id": 2,
+    "topic_description": "The scenario explores the nature of covalent bonding in silicon crystals, focusing on electron sharing, bond strength, structural geometry, and the formation of network solids",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Each silicon atom shares how many valence electrons with silicon atoms in a crystal?",
+        "answer": "Four valence electrons",
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What type of bond forms when silicon atoms share valence electrons in a crystal? A. ionic bond B. covalent bond C. metallic bond D. hydrogen bond?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the shape of the structure formed when silicon atoms bond covalently in a crystal? A. linear B. tetrahedral C. octahedral D. trigonal planar?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the primary reason covalent bonds in a silicon crystal are strong? A. electron sharing B. ionic attraction C. metallic bonding D. hydrogen bonding?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the result when silicon atoms form a covalent bond in a crystal lattice? A. ionic compound B. molecular solid C. network solid D. metallic solid?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.65,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What type of solid is formed when silicon atoms bond covalently in a continuous network? A. ionic solid B. molecular solid C. network solid D. metallic solid?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What type of bonding allows silicon to form a rigid network solid? A. ionic B. covalent C. metallic D. hydrogen?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "chemistry_36758",
+    "is_cross_domain": false,
+    "domain": "chemistry",
+    "domain_id": 2,
+    "topic_description": "The behavior and effects of acids in aqueous solutions, focusing on hydronium ion formation, anion roles, acid strength, and interactions with bases",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Acids are molecular compounds that dissolve in water to produce hydronium ions and what else? A. a neutron B. a proton C. an alkali D. an anion?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is formed when acids dissolve in water besides hydronium ions? A. hydroxide ions B. anions C. protons D. alkali metals?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is released when acids dissolve in water besides hydronium ions? A. hydroxide ions B. anions C. protons D. alkali metals?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.77,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the role of anions in the dissociation of acids in water? A. neutralize protons B. form hydronium ions C. release electrons D. stabilize solutions?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.57,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the primary role of hydronium ions in acid solutions? A. neutralize bases B. form anions C. release protons D. stabilize pH?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the effect of adding a base to a solution containing hydronium ions? A. neutralizes the solution B. increases hydronium ions C. forms anions D. releases protons?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the result of adding a strong acid to a solution with hydronium ions? A. neutralizes the solution B. increases hydronium ions C. forms anions D. releases protons?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the primary factor that determines the strength of an acid in an aqueous solution? A. concentration of hydronium ions B. molecular weight C. temperature D. solubility?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "What determines the extent of hydronium ion increase when a strong acid is added to water? A. acid concentration B. water volume C. temperature D. pressure?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "chemistry": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

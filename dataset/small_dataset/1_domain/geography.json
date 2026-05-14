@@ -1,0 +1,823 @@
+[
+  {
+    "scenario_id": "geography_15447",
+    "is_cross_domain": false,
+    "domain": "geography",
+    "domain_id": 5,
+    "topic_description": "Charles de Gaulle's views on governing diverse nations and their impact on French regional policies, particularly regarding cultural identity and governance challenges",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Former French President Charles de Gaulle said ‘How can you govern a country which has 246 varieties of ‘what’?",
+        "answer": [
+          "246 varieties of cheese",
+          "French cheese",
+          "cheese"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What did Charles de Gaulle imply about governing a diverse country?",
+        "answer": [
+          "Governing is like herding cats",
+          "It is extremely difficult",
+          "A diverse country is hard to govern"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Charles de Gaulle's view on diversity influence France's regional policies?",
+        "answer": [
+          "Promoted centralized national unity",
+          "Favored centralization over regionalism",
+          "This promoted centralized regional policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which French region was most directly impacted by Charles de Gaulle's policies on diversity?",
+        "answer": [
+          "Île-de-France region",
+          "Île-de-France"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which French region's cultural identity was most strengthened by Charles de Gaulle's policies?",
+        "answer": [
+          "Brittany and Corsica",
+          "Brittany"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "geography_40077",
+    "is_cross_domain": false,
+    "domain": "geography",
+    "domain_id": 5,
+    "topic_description": "The historical, industrial, and engineering significance of Glasgow, Scotland, particularly its \"Clockwork Orange\" underground railway system and its role in the Industrial Revolution and global innovations",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "‘The Clockwork Orange’ is the nickname of which British city’s underground railway system?",
+        "answer": [
+          "Glasgow's underground system",
+          "Glasgow Subway",
+          "Glasgow"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which British city, known for its ‘Clockwork Orange’ underground system, is nicknamed the \"Second City of the Empire\"?",
+        "answer": [
+          "Glasgow",
+          "Glasgow, Scotland"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which British city, known for its \"Clockwork Orange\" railway, was once called the \"Second City of the Empire\"?",
+        "answer": [
+          "Glasgow",
+          "Glasgow, Scotland"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which British city, known for its \"Clockwork Orange\" railway, was a major shipbuilding hub during the Industrial Revolution?",
+        "answer": [
+          "Glasgow",
+          "Glasgow, Scotland"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.76,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which British city, known for its \"Clockwork Orange\" railway, played a key role in transatlantic trade during the 19th century?",
+        "answer": [
+          "Glasgow",
+          "Glasgow, Scotland",
+          "Liverpool"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.73,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which British city, known for its \"Clockwork Orange\" railway, was a key site for the Industrial Revolution's technological innovations?",
+        "answer": [
+          "Glasgow",
+          "Glasgow, Scotland"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.68,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which British city, known for its \"Clockwork Orange\" railway, was central to 19th-century engineering education?",
+        "answer": "Glasgow",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which British city, known for its \"Clockwork Orange\" railway, was a key hub for 19th-century urban planning?",
+        "answer": [
+          "Glasgow",
+          "Glasgow, Scotland"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.84,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "geography_42356",
+    "is_cross_domain": false,
+    "domain": "geography",
+    "domain_id": 5,
+    "topic_description": "The historical and cultural connections of South African cities, particularly East London, to motorsport events and Formula One racing heritage",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Formula One racing driver Jody Scheckter was born in the city of East London in which country?",
+        "answer": "South Africa",
+        "task_type": "factual",
+        "difficulty": 0.3,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which country is home to both East London and a famous Formula One racing driver?",
+        "answer": "South Africa",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.65,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which South African city is closest to the Formula One circuit?",
+        "answer": [
+          "Cape Town",
+          "Midrand, Johannesburg",
+          "Johannesburg"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which South African city is recognized for hosting early motorsport events?",
+        "answer": "East London",
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which South African city is known for its historical landmarks?",
+        "answer": "Cape Town",
+        "task_type": "factual",
+        "difficulty": 0.29,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which South African city is known for its historical connection to cultural landmarks?",
+        "answer": [
+          "Cape Town",
+          "Cape Town, the Mother City"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.24,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "geography_58535",
+    "is_cross_domain": false,
+    "domain": "geography",
+    "domain_id": 5,
+    "topic_description": "The scenario explores the global distribution of fast food chains, focusing on McDonald's, and examines their presence across cities, countries, and continents, including areas with limited or no fast food availability",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "In which city was the world's biggest McDonalds fast food restaurant opened in 2012?",
+        "answer": [
+          "London during the 2012 Olympics",
+          "London, England"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.32,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which continent has the fewest countries with fast food chains?",
+        "answer": "Antarctica",
+        "task_type": "factual",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which continent has the largest land area with no fast food chains?",
+        "answer": [
+          "Antarctica",
+          "The continent of Antarctica"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.29,
+        "theme_consistency_score": 0.61,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "geography_28727",
+    "is_cross_domain": false,
+    "domain": "geography",
+    "domain_id": 5,
+    "topic_description": "The scenario explores connections between Jasper Carrott's association with an English football club, its city and county locations, nearby rivers, and historical landmarks",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "British comedian Jasper Carrott was a director of which English football club?",
+        "answer": [
+          "Birmingham City Football Club",
+          "Birmingham City"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "In which English city is the football club Jasper Carrott directed located?",
+        "answer": [
+          "Birmingham",
+          "City of Birmingham"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.62,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "In which English county is the football club Jasper Carrott directed located?",
+        "answer": [
+          "West Midlands",
+          "The West Midlands"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the name of the river that runs through the county where Jasper Carrott's football club is located?",
+        "answer": [
+          "River Rea",
+          "River Tame",
+          "The River Tame"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.79,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which English city near the river mentioned in step 3 is known for its historical castle?",
+        "answer": [
+          "Durham",
+          "The city is Durham"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which English county is known for its historical landmarks near the river mentioned in step 2?",
+        "answer": [
+          "North Yorkshire",
+          "Yorkshire"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which river near the historical landmarks in step 3 flows through a famous English city?",
+        "answer": [
+          "River Thames",
+          "The River Thames"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "geography_52512",
+    "is_cross_domain": false,
+    "domain": "geography",
+    "domain_id": 5,
+    "topic_description": "The historical progression of countries introducing and mandating driving tests for various vehicle types, including motorcycles, commercial vehicles, passenger cars, and electric vehicles",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country was the first in the world to introduce a driving test?",
+        "answer": [
+          "United Kingdom in 1934",
+          "France was the first country",
+          "France"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.33,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which country first implemented a driving test for motorcycles?",
+        "answer": [
+          "United Kingdom in 1935",
+          "The French Republic",
+          "The United Kingdom"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.57,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which country first required a driving test for motorcycles?",
+        "answer": [
+          "United Kingdom in 1935",
+          "The French Republic",
+          "The United Kingdom"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.97,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which country first mandated a driving test for commercial vehicles?",
+        "answer": [
+          "United Kingdom in 1935",
+          "The United Kingdom"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which country first introduced a driving test for passenger cars?",
+        "answer": [
+          "United Kingdom in 1935",
+          "France was the first country",
+          "The United Kingdom"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.82,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which country first implemented a driving test for electric vehicles?",
+        "answer": [
+          "United Kingdom in 1935",
+          "United Kingdom",
+          "The Netherlands"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which country was the first to require a driving test for motorcycles?",
+        "answer": [
+          "United Kingdom in 1935",
+          "The French Republic",
+          "The United Kingdom"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which country was the first to introduce a driving test for commercial trucks?",
+        "answer": [
+          "United Kingdom in 1935",
+          "United Kingdom"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.68,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "Which country was the first to require a driving test for all vehicles combined?",
+        "answer": [
+          "United Kingdom in 1934",
+          "France, in 1899",
+          "France"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 7,
+    "open_world_ratio": 0.778
+  },
+  {
+    "scenario_id": "geography_68623",
+    "is_cross_domain": false,
+    "domain": "geography",
+    "domain_id": 5,
+    "topic_description": "The scenario explores the location of Augusto C Sandino International Airport, its associated cities, and its geographical proximity to Lake Managua in Nicaragua",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Augusto C Sandino international airport is in which country?",
+        "answer": [
+          "Nicaragua",
+          "Republic of Nicaragua"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.18,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which city is served by the Augusto C Sandino International Airport?",
+        "answer": [
+          "Managua, Nicaragua",
+          "Managua"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.17,
+        "theme_consistency_score": 0.71,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Nicaraguan city is home to the Augusto C Sandino International Airport?",
+        "answer": [
+          "Managua",
+          "Managua, Nicaragua"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.17,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Nicaraguan city is closest to the Augusto C Sandino International Airport?",
+        "answer": [
+          "Managua",
+          "Managua, Nicaragua"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.17,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which Nicaraguan city is known for its proximity to Lake Managua and the Augusto C Sandino International Airport?",
+        "answer": "Managua",
+        "task_type": "factual",
+        "difficulty": 0.18,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which Nicaraguan city?",
+        "answer": [
+          "Managua, the capital city",
+          "Managua"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.17,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "geography_99603",
+    "is_cross_domain": false,
+    "domain": "geography",
+    "domain_id": 5,
+    "topic_description": "The historical significance of Tombstone, Arizona, as the site of the Gunfight at the O.K. Corral and its role in preserving Wild West history",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "In which American State did the Gunfight at the OK Corral take place?",
+        "answer": [
+          "Arizona",
+          "The state of Arizona"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.19,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which city in Arizona is known for the Gunfight at the OK Corral?",
+        "answer": [
+          "Tombstone, Arizona",
+          "Tombstone"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.19,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Arizona city is historically linked to the Gunfight at the OK Corral?",
+        "answer": [
+          "Tombstone, Arizona",
+          "Tombstone"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Arizona city is home to the historic OK Corral site?",
+        "answer": [
+          "Tombstone, Arizona",
+          "Tombstone"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.16,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which Arizona city features a museum dedicated to the Gunfight at the O.K. Corral?",
+        "answer": [
+          "Tombstone",
+          "Tombstone, Arizona"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.2,
+        "theme_consistency_score": 0.98,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which Arizona city is known for preserving the history of the Wild West?",
+        "answer": [
+          "Tombstone",
+          "Tombstone, Arizona"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.17,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "geography": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

@@ -1,0 +1,2597 @@
+[
+  {
+    "scenario_id": "cross_economics_history_53845",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "Bismarck’s economic policies and reforms in the 19th century integrated historical precedents, trade practices, and fiscal innovation to unify Germany, address industrialization's challenges, and establish social welfare mechanisms",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck's use of tariffs and trade policies reflect historical precedents in European economic unification?",
+        "answer": [
+          "Protectionist, Mercantilist policies",
+          "Mirrored the Zollverein model",
+          "Bismarck's tariffs echoed Zollverein's economic unity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.58,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s trade policies draw from historical precedents while addressing 19th-century economic challenges?",
+        "answer": [
+          "Protectionism, Mercantilist influences",
+          "Applied Listian protectionist theory",
+          "Bismarck adapted mercantilist precedents to unify markets"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "history": 0.63,
+          "economics": 0.37
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s economic reforms in the 1870s reflect historical lessons from earlier European trade alliances?",
+        "answer": [
+          "Promoted economic protectionism",
+          "Consolidating power through protectionism",
+          "Bismarck’s reforms adapted mercantilist lessons"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "history": 0.63,
+          "economics": 0.37
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck’s 1879 tariff reforms reflect both historical trade practices and economic protectionism?",
+        "answer": [
+          "Reinforced protectionist policies",
+          "Returned to protectionist policies",
+          "Protected agriculture, aligned with historical tariffs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.57,
+          "economics": 0.43
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck’s 1880s economic reforms integrate historical precedents, fiscal innovation, and social welfare mechanisms amid industrialization's complexities?",
+        "answer": [
+          "Social insurance, fiscal prudence",
+          "State-led protectionism, social insurance",
+          "Bismarck’s reforms balanced tradition, innovation, and welfare"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "history": 0.58,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Bismarck’s economic reforms in the 1880s reflect historical precedents while addressing fiscal challenges of industrialization?",
+        "answer": [
+          "Social welfare, industrial subsidies",
+          "Protectionism funded social welfare",
+          "Bismarck’s reforms balanced tradition and innovation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.52,
+          "economics": 0.48
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_history_51044",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The influence of Otto von Bismarck's economic policies on German unification, European power dynamics, and the interplay between Prussian traditions, militarism, and industrial labor reforms in the late 19th century",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck's use of tariffs and trade policies reflect historical precedents in state-building?",
+        "answer": [
+          "Mercantilist economic strategy",
+          "Protected industries, unified German states through economic policy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.69,
+          "economics": 0.31
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's trade policies economically and historically reshape European power dynamics?",
+        "answer": [
+          "Strengthened German economic dominance",
+          "Strengthened German economy, shifted European trade balances"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "history": 0.64,
+          "economics": 0.36
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s economic reforms in the 1880s reflect historical Prussian traditions while addressing industrial labor challenges?",
+        "answer": [
+          "Social welfare, labor protection",
+          "Balanced Prussian statecraft with labor protections"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "history": 0.75,
+          "economics": 0.25
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_economics_history_17081",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The evolution of Germany’s economic policies from Bismarck’s 19th-century industrial strategies to post-WWII recovery, highlighting historical lessons, trade dynamics, and their impact on European integration and fiscal stability",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck's use of tariffs in the 1870s impact both German industrialization and its historical rivalry with Britain?",
+        "answer": [
+          "Boosted industrialization, intensified rivalry",
+          "Boosted German industry, strained Anglo-German relations"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "history": 0.58,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s economic reforms in the 1880s reflect historical pressures while influencing Germany’s fiscal policies?",
+        "answer": [
+          "Social welfare, industrial growth",
+          "Bismarck’s reforms balanced industrial growth with social welfare"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "history": 0.51,
+          "economics": 0.49
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Germany’s 19th-century trade policies reflect Bismarck’s historical strategies while impacting European economic integration?",
+        "answer": [
+          "Protectionism hindered integration",
+          "Bismarck’s tariffs unified Germany while limiting European trade integration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.52,
+          "economics": 0.48
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Germany’s economic recovery in the 1950s reflect historical lessons from the Weimar hyperinflation?",
+        "answer": [
+          "Currency stabilization and control",
+          "Stable currency, controlled spending, avoided inflation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.56,
+          "economics": 0.44
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_economics_history_13974",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The influence of Otto von Bismarck’s economic policies on German unification, 19th-century European power dynamics, trade relations, labor movements, and modern welfare economics",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.222,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Otto von Bismarck's economic policies influence Germany's historical unification?",
+        "answer": [
+          "Strengthened economic integration",
+          "Zollverein fostered economic unity",
+          "Bismarck's tariffs united German states economically, aiding unification"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "history": 0.6,
+          "economics": 0.4
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s use of tariffs and trade policies reflect historical power dynamics in 19th-century Europe?",
+        "answer": [
+          "Strengthened economic nationalism",
+          "Challenging British economic hegemony",
+          "Protected German industries, asserted economic power, unified states through tariffs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.71,
+          "economics": 0.29
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s economic reforms, like the Zollverein, alter trade dynamics and reshape 19th-century European power structures?",
+        "answer": [
+          "Boosted German economic integration",
+          "Economic unification created German power",
+          "Zollverein unified markets, boosted Prussian dominance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "history": 0.44,
+          "economics": 0.56
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck’s economic policies during the 1870s impact both German industrial growth and European diplomatic relations?",
+        "answer": [
+          "Boosted industrialization, strained relations",
+          "Spurred industry, increased tensions",
+          "Boosted industry, strained diplomacy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.44,
+          "economics": 0.56
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck’s use of economic sanctions in the 1880s reflect both historical rivalries and economic theories of protectionism?",
+        "answer": [
+          "Protectionism against rivals",
+          "Geopolitical protectionism against Russia",
+          "Bismarck’s sanctions reflected protectionist economics and historical rivalries"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.57,
+          "economics": 0.43
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Bismarck’s 1880s trade policies reflect historical alliances and economic theories of comparative advantage?",
+        "answer": [
+          "Protectionism, favored alliances",
+          "Contradicted theory and alliances",
+          "Balanced alliances with economic efficiency"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "history": 0.63,
+          "economics": 0.37
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "How did Bismarck’s economic reforms in the 1880s reflect historical labor movements and influence modern welfare economics?",
+        "answer": [
+          "Pioneered social welfare systems",
+          "State welfare to counter socialism",
+          "Bismarck’s reforms echoed labor movements, shaping welfare economics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.58,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 8,
+        "prompt": "How did Bismarck’s 1880s economic policies influence both historical German unification efforts and modern fiscal federalism principles?",
+        "answer": [
+          "Strengthened centralized fiscal control",
+          "Centralized fiscal and social policy",
+          "Bismarck’s policies unified Germany economically and influenced modern fiscal federalism"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.54,
+          "economics": 0.46
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 9,
+        "prompt": "How did Bismarck’s 1880s economic reforms reflect historical labor movements and influence modern welfare economics?",
+        "answer": [
+          "Pioneered social welfare systems",
+          "Founded welfare state against socialism",
+          "Bismarck’s reforms echoed labor movements, shaping welfare economics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.52,
+          "economics": 0.48
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 10,
+        "prompt": "How did Bismarck’s 1880s social legislation reflect historical Prussian traditions while influencing modern economic redistribution policies?",
+        "answer": [
+          "Pioneered welfare state foundations",
+          "State paternalism created welfare",
+          "Balanced Prussian paternalism with modern redistribution principles"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "history": 0.62,
+          "economics": 0.38
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 9,
+    "open_world_ratio": 0.9
+  },
+  {
+    "scenario_id": "cross_economics_history_62346",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "Bismarck's economic policies and trade strategies in 19th-century Germany, highlighting their dual role in driving economic development and fostering national unification amidst European power dynamics",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Otto von Bismarck's economic policies influence Germany's historical unification?",
+        "answer": [
+          "Strengthened economic unity",
+          "Bismarck's economic reforms united German states"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.64,
+          "economics": 0.36
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's economic reforms in the 1880s reflect historical shifts in German societal priorities?",
+        "answer": [
+          "Social welfare prioritization",
+          "Bismarck's reforms balanced industrial growth with social welfare"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "history": 0.71,
+          "economics": 0.29
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s economic alliances in the 1880s reflect historical rivalries while promoting trade?",
+        "answer": [
+          "Balanced trade, targeted alliances",
+          "Balanced trade with historical rivals"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "history": 0.68,
+          "economics": 0.32
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_economics_history_98152",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The influence of Otto von Bismarck's protectionist economic policies, including tariffs and trade reforms, on Germany's unification, industrial growth, global trade position, and GDP trajectory during the late 19th century",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck's economic reforms, such as tariffs, reflect historical precedents and influence Germany’s industrial growth post-unification?",
+        "answer": [
+          "Boosted industrialization and protectionism",
+          "Tariffs boosted industry, echoed historical protectionism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.62,
+          "economics": 0.38
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's economic policies post-unification reflect historical precedents and impact Germany’s global trade position?",
+        "answer": [
+          "Strengthened industrial competitiveness",
+          "Bismarck's policies boosted industrial growth and global trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "history": 0.51,
+          "economics": 0.49
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s 1879 tariff reforms, influenced by historical trade policies, affect Germany’s economic growth and global trade balance?",
+        "answer": [
+          "Boosted industrial protection",
+          "Boosted industrial growth, improved trade balance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.56,
+          "economics": 0.44
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the 1880s global trade shifts, influenced by Bismarck’s policies, reflect historical mercantilist ideas and impact Germany’s GDP?",
+        "answer": [
+          "Boosted industrial growth",
+          "Bismarck’s tariffs boosted GDP, echoing mercantilist protectionism"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "history": 0.6,
+          "economics": 0.4
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck’s economic reforms in the 1880s reflect historical precedents and influence Germany’s GDP trajectory?",
+        "answer": [
+          "Stimulated industrial growth",
+          "Bismarck’s reforms boosted GDP through state-driven social policies and industrial growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.53,
+          "economics": 0.47
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross_economics_history_17590",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The historical impact of Otto von Bismarck’s economic and social welfare policies on Germany’s unification, industrial growth, fiscal stability, and their lasting influence on modern European economic recovery and social welfare systems",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Otto von Bismarck's economic policies influence Germany's historical unification?",
+        "answer": [
+          "Strengthened economic integration",
+          "Bismarck's economic reforms united German states"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "history": 0.59,
+          "economics": 0.41
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s economic reforms in the 1870s reflect historical pressures and influence Germany’s industrial growth?",
+        "answer": [
+          "Stimulated industrialization and welfare",
+          "Bismarck’s reforms boosted industrial growth through tariffs and state-led infrastructure"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "history": 0.64,
+          "economics": 0.36
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s economic reforms in the 1880s reflect historical shifts and influence Germany’s fiscal stability?",
+        "answer": [
+          "Strengthened economic stability",
+          "Strengthened fiscal stability through social reforms"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "history": 0.56,
+          "economics": 0.44
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck’s historical labor reforms influence modern economic policies on social welfare?",
+        "answer": [
+          "Pioneered welfare state principles",
+          "Bismarck’s reforms pioneered modern social welfare systems"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "history": 0.59,
+          "economics": 0.41
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck’s 19th-century social welfare policies economically influence post-WWII European reconstruction efforts?",
+        "answer": [
+          "Influenced social security systems",
+          "Bismarck’s welfare policies inspired post-WWII social reforms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.54,
+          "economics": 0.46
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_economics_history_70003",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The influence of Otto von Bismarck’s 19th-century economic and trade policies on Germany's unification, historical state-building strategies, and their lasting impact on modern fiscal systems and welfare state development",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.833,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Otto von Bismarck's economic policies influence Germany's historical unification?",
+        "answer": [
+          "Strengthened economic integration",
+          "Zollverein created economic unity",
+          "Bismarck's economic reforms united German states"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.74,
+          "economics": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's use of tariffs and trade policies reflect historical precedents in state-building?",
+        "answer": [
+          "Mercantilist economic strategies",
+          "Reflected mercantilist state-building",
+          "Protected industries, unified German states through economic policy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "history": 0.74,
+          "economics": 0.26
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s trade policies draw from historical state-building models while addressing 19th-century economic challenges?",
+        "answer": [
+          "Protectionism, modernizing tariffs",
+          "Fusing mercantilism with industrialization",
+          "Bismarck balanced protectionism with state-driven industrial growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.54,
+          "economics": 0.46
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck’s economic reforms in the 1870s reflect historical precedents while shaping modern fiscal policies?",
+        "answer": [
+          "Pioneered welfare state foundations",
+          "Protectionism, welfare state",
+          "Bismarck’s reforms blended historical tariffs with modern social welfare policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "history": 0.66,
+          "economics": 0.34
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck’s economic policies in the 1870s reflect historical state-building strategies while influencing modern fiscal systems?",
+        "answer": [
+          "Centralized economic control",
+          "Protectionist tariffs, social insurance",
+          "Bismarck’s tariffs unified Germany economically while shaping modern welfare systems"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "history": 0.58,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Bismarck’s historical welfare reforms influence modern economic inequality metrics?",
+        "answer": [
+          "Reduced inequality slightly",
+          "Created pre/post transfer distinction",
+          "Bismarck’s reforms reduced inequality metrics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "history": 0.56,
+          "economics": 0.44
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 7,
+        "prompt": "How did Bismarck’s 19th-century economic reforms influence modern GDP measurement and historical welfare state development?",
+        "answer": [
+          "Pioneered welfare state concepts",
+          "Established welfare state, national accounting",
+          "Bismarck’s reforms laid groundwork for GDP metrics and welfare states"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "history": 0.51,
+          "economics": 0.49
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 7,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_history_67461",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The interplay between Otto von Bismarck's economic policies, German unification, and their lasting impact on European power dynamics, global trade, and geopolitical alliances from the 19th century through post-WWI recovery",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck's trade policies economically and historically impact European power balances post-unification?",
+        "answer": [
+          "Strengthened German economic dominance",
+          "Strengthened German economy, shifted European power"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.6,
+          "economics": 0.4
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s economic reforms, including tariffs and social policies, influence Germany’s role in the global economic order during the late 19th century?",
+        "answer": [
+          "Strengthened industrial competitiveness",
+          "Strengthened industrial base, boosted exports, unified markets, enhanced global trade influence"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.41,
+          "economics": 0.59
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Germany’s late 19th-century trade policies, influenced by Bismarck’s economic reforms, affect its geopolitical alliances during World War I?",
+        "answer": [
+          "Strengthened economic alliances",
+          "Strengthened alliances through economic integration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.7,
+          "economics": 0.3
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Germany’s post-WWI reparations policy, influenced by economic theory and historical precedent, affect its recovery trajectory and global trade relationships?",
+        "answer": [
+          "Hindered economic recovery, strained relations",
+          "Hampered recovery, strained trade relations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.58,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_economics_history_92239",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The influence of Otto von Bismarck's economic and social policies on German unification, trade strategies, labor movements, protectionism, and their lasting impact on European fiscal policies post-World War I",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Otto von Bismarck's economic policies influence Germany's historical unification?",
+        "answer": [
+          "Strengthened economic integration",
+          "Bismarck's economic reforms united German states"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "history": 0.74,
+          "economics": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's social insurance policies in the 1880s reflect labor movement pressures and economic theory integration?",
+        "answer": [
+          "Responding to labor unrest",
+          "Bismarck's policies balanced labor pressures with economic theory"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.38,
+          "economics": 0.62
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s 1880s economic reforms reflect historical labor movements while aligning with protectionist trade theories?",
+        "answer": [
+          "Social welfare, trade tariffs",
+          "Balanced labor protections with trade tariffs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "history": 0.56,
+          "economics": 0.44
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck’s 1880s economic reforms influence post-World War I fiscal policies in Europe?",
+        "answer": [
+          "Inspired welfare state policies",
+          "Bismarck’s reforms influenced post-WWI fiscal policies through welfare state foundations and economic restructuring"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.51,
+          "economics": 0.49
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_economics_history_83082",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The historical evolution of Germany’s economic policies and their impact on unification, global trade dynamics, militarism, reparations, and post-war recovery",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck’s 1879 tariff reforms reflect historical trade rivalries while shaping Germany’s economic integration?",
+        "answer": [
+          "Protectionism, fostering domestic growth",
+          "Protected agriculture, boosted industrial growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.53,
+          "economics": 0.47
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Germany’s economic alliances in the 1880s reflect historical rivalries and impact global trade dynamics?",
+        "answer": [
+          "Strengthened trade, intensified rivalries",
+          "Strengthened trade ties, intensified rivalries"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "history": 0.54,
+          "economics": 0.46
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Germany's late 19th-century economic policies reflect historical power shifts and influence global trade dynamics?",
+        "answer": [
+          "Industrialization boosted export economy",
+          "Industrialization drove exports, shifting global trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "history": 0.61,
+          "economics": 0.39
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "What economic policy shift in 1914 reflected Germany’s historical response to escalating pre-WWI tensions?",
+        "answer": [
+          "Adoption of war economy",
+          "Shift to war economy reflected tensions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.79,
+          "economics": 0.21
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Germany’s 1948 currency reform reflect post-WWII economic recovery and historical occupation policies?",
+        "answer": [
+          "Stabilized economy, ended hyperinflation",
+          "Stabilized economy, countered occupation scarcity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "history": 0.59,
+          "economics": 0.41
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_economics_history_31029",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The impact of Ferdinand Marcos's economic policies during his Hawaiian exile on Philippine-US trade relations, historical narratives, and post-colonial economic dependency",
+    "num_turns": 3,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Ferdinand Marcos's exile in Hawaii impact the Philippine economy and historical relations with the US?",
+        "answer": [
+          "Strained economic relations",
+          "Initiated recovery, improved relations",
+          "Marcos's exile strained US-PH ties, worsened economy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.67,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Ferdinand Marcos's economic policies during exile impact Philippine-US trade dynamics and reshape historiographical narratives of his regime through neoliberal paradigms?",
+        "answer": [
+          "Increased trade liberalization",
+          "No policies implemented during exile",
+          "Marcos's exile policies mildly boosted trade, neoliberal narratives softened authoritarian critiques"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.44,
+          "economics": 0.56
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Marcos's economic reforms during exile influence Philippine-US trade agreements and alter historical interpretations of his regime’s economic legacy?",
+        "answer": [
+          "No significant influence detected",
+          "He implemented no reforms",
+          "Boosted trade, reshaped economic legacy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.56,
+          "economics": 0.44
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_economics_history_38022",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The economic policies of authoritarian regimes, particularly Ferdinand Marcos's debt-driven strategies during martial law, and their impact on post-colonial nations’ foreign debt crises, industrialization approaches, and transitions from import substitution to export-oriented growth in the 20th century",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Ferdinand Marcos's economic policies during his presidency influence the historical trajectory of the Philippines?",
+        "answer": [
+          "Stagnated economic growth",
+          "Debt crisis and economic stagnation",
+          "Marcos's policies led to debt crisis, shaping Philippines' economic decline and historical instability"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "history": 0.52,
+          "economics": 0.48
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Marcos's debt-driven economic strategy during martial law reflect historical precedents of authoritarian regimes?",
+        "answer": [
+          "High external debt accumulation",
+          "Debt-driven growth mirrored authoritarian economic patterns"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.68,
+          "economics": 0.32
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Marcos's use of foreign loans during martial law compare to similar economic strategies by authoritarian leaders in history?",
+        "answer": [
+          "Similar excessive borrowing patterns",
+          "Similar reliance on debt for authoritarian growth strategies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "history": 0.43,
+          "economics": 0.57
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the economic policy of import substitution industrialization, historically adopted by authoritarian regimes, impact post-colonial nations’ foreign debt crises in the mid-20th century?",
+        "answer": [
+          "Increased foreign debt burdens",
+          "Increased debt due to inefficient industrialization policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "history": 0.53,
+          "economics": 0.47
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the 1980s debt crisis influence post-colonial nations’ shift from import substitution industrialization to export-oriented policies?",
+        "answer": [
+          "Forced economic policy shift",
+          "Debt crisis forced economic restructuring toward exports"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "history": 0.43,
+          "economics": 0.57
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross_economics_history_18272",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The enduring impact of Ferdinand Marcos's economic policies, shaped by his exile in Hawaii, on Philippine trade reforms, constitutional provisions, and post-war recovery efforts",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.8,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Ferdinand Marcos's exile in Hawaii impact the Philippine economy?",
+        "answer": [
+          "No direct economic impact",
+          "Began economic reforms, recovery",
+          "Marcos's exile in Hawaii strained the Philippine economy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.46,
+          "economics": 0.54
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Marcos-era economic policies, shaped by his exile in Hawaii, influence post-1986 Philippine trade reforms?",
+        "answer": [
+          "No significant influence",
+          "There was no influence",
+          "Trade liberalization accelerated post-Marcos"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Marcos's economic legacy, influenced by his exile, shape the 1987 Philippine Constitution's trade policies?",
+        "answer": [
+          "Promoted liberalized trade policies",
+          "Fostered protectionist, nationalist policies",
+          "Marcos's exile influenced 1987 trade reforms"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "history": 0.4,
+          "economics": 0.6
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the 1987 Constitution's trade liberalization and industrialization policies reconcile Marcos-era economic reforms with post-war Philippine recovery efforts?",
+        "answer": [
+          "Balanced liberalization, sustained growth",
+          "Balanced protectionism with export-driven growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "history": 0.58,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "How did post-Marcos trade policies reflect both 1987 Constitution reforms and historical recovery efforts after WWII?",
+        "answer": [
+          "Liberalization and recovery focus",
+          "Balanced trade reforms with recovery goals"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "history": 0.61,
+          "economics": 0.39
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the Marcos regime's debt crisis and its economic ramifications specifically shape the protectionist provisions of the 1987 Philippine Constitution?",
+        "answer": [
+          "Increased economic nationalism",
+          "Debt crisis led to economic nationalism"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "history": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_economics_history_24123",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "Bismarck’s economic and social policies, including tariffs, trade alliances, and social insurance, reflect historical precedents and strategies that unified Germany, balanced European power dynamics, and shaped its industrial growth and social stability in the 19th century",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Otto von Bismarck's economic policies influence Germany's historical unification?",
+        "answer": [
+          "Strengthened economic integration",
+          "Economic integration fueled unification",
+          "Bismarck's tariffs united German states economically, aiding political unification"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.67,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's use of tariffs and trade alliances reflect both economic strategy and historical statecraft in unifying Germany?",
+        "answer": [
+          "Economic integration, political leverage",
+          "Economic nationalism for unification",
+          "Tariffs unified markets, alliances secured power"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "history": 0.57,
+          "economics": 0.43
+        },
+        "theme_consistency_score": 0.66,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.32 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s economic policies, such as tariffs and trade alliances, reflect both historical statecraft and economic strategy in unifying Germany while balancing European power dynamics?",
+        "answer": [
+          "Strategic economic unification",
+          "Economic nationalism and Realpolitik",
+          "Tariffs unified Germany, balanced European power"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "history": 0.51,
+          "economics": 0.49
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck’s integration of Zollverein policies and protectionist tariffs reflect mercantilist precedents and reshape Germany’s competitive trade dynamics in 19th-century Europe?",
+        "answer": [
+          "Boosted industrial competitiveness",
+          "Protectionism built industrial power",
+          "Bismarck’s policies strengthened German industry through protectionist tariffs and Zollverein integration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "history": 0.35,
+          "economics": 0.65
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck’s economic policies in the 1880s reflect historical precedents while influencing Germany’s industrial labor dynamics?",
+        "answer": [
+          "Social welfare, labor protection",
+          "Balanced welfare and industrial growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "history": 0.68,
+          "economics": 0.32
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "cross_economics_history_98196",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The interplay between economic policies and political unification in Germany, from Bismarck’s strategic reforms to post-WWII recovery, reflecting historical shifts in industrial growth, global power dynamics, and wartime strategies",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck’s manipulation of economic crises in the 1870s strengthen his political alliances during German unification?",
+        "answer": [
+          "Strengthened economic control",
+          "Strengthened alliances through economic reforms and tariffs"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.67,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s use of tariffs in the 1880s reflect both economic protectionism and historical alliance-building strategies?",
+        "answer": [
+          "Strengthened economy, fostered alliances",
+          "Protected industries, secured alliances"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "history": 0.64,
+          "economics": 0.36
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s 1880s economic reforms reflect historical power shifts and influence Germany’s industrial dominance?",
+        "answer": [
+          "Strengthened state-led industrialization",
+          "Bismarck’s reforms boosted industrial growth through state-led policies and social stability"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.73,
+          "economics": 0.27
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Germany’s post-WWII economic recovery reflect historical lessons from the Marshall Plan and earlier industrial policies?",
+        "answer": [
+          "Economic reconstruction, industrial modernization",
+          "Industrial reforms and aid integration fueled recovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "history": 0.48,
+          "economics": 0.52
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_economics_history_18440",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The influence of Bismarck’s 1870s economic policies on Germany's unification, historical trade patterns, modern fiscal theories, and post-WWI reparations, highlighting precedents in European economic integration",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck’s economic reforms in the 1870s reflect historical trade patterns while influencing modern fiscal policies?",
+        "answer": [
+          "Protectionism and social welfare",
+          "Bismarck’s reforms balanced protectionism with social welfare"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.56,
+          "economics": 0.44
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s 1870s trade policies reflect historical precedents while shaping modern economic theories?",
+        "answer": [
+          "Protectionism, influenced mercantilism",
+          "Balanced protectionism with free trade principles"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "history": 0.71,
+          "economics": 0.29
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s 1870s economic reforms reflect historical precedents while influencing modern fiscal policies?",
+        "answer": [
+          "Established welfare, influenced policies",
+          "Balanced tariffs, unified markets, inspired Keynesian policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "history": 0.56,
+          "economics": 0.44
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross_economics_history_75144",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The interplay between Otto von Bismarck’s economic policies and Germany’s historical unification, industrial growth, social stability, and post-WWI recovery strategies",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck’s economic reforms in the 1870s reflect historical pressures while shaping Germany’s industrial growth?",
+        "answer": [
+          "Promoted industrialization, social stability",
+          "Balanced tariffs and social reforms to stabilize industrial growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "history": 0.6,
+          "economics": 0.4
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s 1879 tariff reforms reflect economic protectionism and historical unification goals in Germany?",
+        "answer": [
+          "Promoted protectionism, unified markets",
+          "Protected industries, unified German states economically"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.57,
+          "economics": 0.43
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s economic alliances in the 1880s reflect historical power dynamics?",
+        "answer": [
+          "Strengthened German hegemony",
+          "Strengthened German industrial dominance through strategic trade agreements"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.79,
+          "economics": 0.21
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck’s 1880s labor reforms balance economic efficiency with historical social stability concerns?",
+        "answer": [
+          "Introduced social insurance programs",
+          "Balanced efficiency with stability through social insurance reforms"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.61,
+          "economics": 0.39
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck’s 1880s economic reforms influence post-WWI recovery strategies in Germany?",
+        "answer": [
+          "Influenced social welfare policies",
+          "State-controlled welfare systems influenced Weimar recovery policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.39,
+          "economics": 0.61
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_economics_history_42791",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The economic and diplomatic impacts of Otto von Bismarck's protectionist policies on German unification, industrial growth, and European power dynamics in the 19th century",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck's use of tariffs and trade policies reflect historical power dynamics in 19th-century Europe?",
+        "answer": [
+          "Strengthened economic nationalism",
+          "Protected German industry, asserted economic power"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.67,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's economic reforms in the 1870s impact both German industrial growth and European diplomatic relations?",
+        "answer": [
+          "Boosted industrialization, strained relations",
+          "Boosted industry, strained diplomacy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "history": 0.4,
+          "economics": 0.6
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s 1879 tariff reforms reflect historical power shifts and influence Germany’s economic equilibrium with Britain?",
+        "answer": [
+          "Protected domestic industries",
+          "Protected agriculture, shifted trade balance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.52,
+          "economics": 0.48
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_economics_history_83520",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The interplay between Otto von Bismarck's economic policies, Germany's industrial growth, and European power dynamics, from unification to the impact on WWI and WWII alliances",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck's use of tariffs and trade policies reflect historical power struggles in 19th-century Europe?",
+        "answer": [
+          "Strengthening economic nationalism",
+          "Protected German industry, asserted economic power in European rivalries"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "history": 0.72,
+          "economics": 0.28
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's trade policies in the 1870s impact both Germany's industrial growth and its relations with rival European powers?",
+        "answer": [
+          "Boosted industrial growth, strained relations",
+          "Boosted industry, strained diplomacy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "history": 0.43,
+          "economics": 0.57
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck's economic policies in the 1880s influence both Germany's industrial dominance and its historical alliances?",
+        "answer": [
+          "Strengthened industrialization, alliances",
+          "Industrial reforms strengthened Germany's economy and alliances"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.62,
+          "economics": 0.38
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the economic consequences of the 1873 stock market crash influence Bismarck's alliance strategies in Europe?",
+        "answer": [
+          "Strengthened defensive alliances",
+          "Economic downturn pushed Bismarck to secure alliances"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.61,
+          "economics": 0.39
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck’s economic policies in the 1880s influence Germany’s industrial growth and its role in WWI alliances?",
+        "answer": [
+          "Strengthened industrial base",
+          "Bismarck’s tariffs boosted industry, strengthened alliances"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.53,
+          "economics": 0.47
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross_economics_history_56848",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The historical impact of German economic policies, from Bismarck’s unification strategies to post-WWII recovery, reflecting power dynamics, protectionism, societal shifts, and global consequences",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck's use of tariffs and trade policies reflect historical power dynamics in 19th-century Europe?",
+        "answer": [
+          "Strengthened economic nationalism",
+          "Protected German industry, asserted economic power"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "history": 0.73,
+          "economics": 0.27
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s economic reforms in the 1880s reflect historical shifts in German societal priorities?",
+        "answer": [
+          "Social welfare prioritization",
+          "Balanced industrial growth with social welfare"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.67,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Germany’s late 19th-century economic policies influence its role in WWI?",
+        "answer": [
+          "Enhanced military-industrial capacity",
+          "Industrial growth fueled militarism, driving WWI involvement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.47,
+          "economics": 0.53
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross_economics_history_92200",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The interplay between Otto von Bismarck's economic policies and Germany's historical unification, industrialization, and nationalism, alongside the long-term impacts of economic reparations and treaties on Germany’s path through European power dynamics and global conflicts",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Otto von Bismarck's economic policies influence Germany's historical unification?",
+        "answer": [
+          "Strengthened economic integration",
+          "Promoted industrial and economic unity",
+          "Bismarck's tariffs united German states economically, aiding unification"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "history": 0.62,
+          "economics": 0.38
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's use of tariffs and trade policies reflect both economic strategy and historical unification goals?",
+        "answer": [
+          "Promoted economic protectionism, unity",
+          "Protectionism for political consolidation",
+          "Protected industries, unified German states through economic leverage"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.54,
+          "economics": 0.46
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck's trade policies balance economic growth with historical nationalism in 19th-century Germany?",
+        "answer": [
+          "Protectionism and national unity",
+          "Protective tariffs for national industry",
+          "Balanced tariffs fostered unity and growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "history": 0.55,
+          "economics": 0.45
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck’s economic reforms in the 1870s reflect historical shifts in European power dynamics?",
+        "answer": [
+          "Strengthened German industrialization",
+          "Challenging British economic hegemony",
+          "Strengthened German industrial dominance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.77,
+          "economics": 0.23
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck’s economic policies in the 1880s reflect historical precedents set during the Napoleonic Wars?",
+        "answer": [
+          "Protectionist economic policies",
+          "Revived economic protectionism",
+          "State-controlled industrial growth mirrored wartime economic mobilization"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.68,
+          "economics": 0.32
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the economic consequences of the Treaty of Versailles in 1919 influence Germany’s historical path to World War II?",
+        "answer": [
+          "Economic hardship fueled militarism",
+          "Economic instability fueled extremism",
+          "Economic strain fueled nationalist resentment and militarism"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.66,
+          "economics": 0.34
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 7,
+        "prompt": "How did the economic reparations from World War I influence Germany’s historical stance during the 1929 Great Depression?",
+        "answer": [
+          "Intensified economic instability",
+          "Exacerbated crisis, fueled extremism",
+          "Economic strain fueled extremism"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "history": 0.62,
+          "economics": 0.38
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.714
+  },
+  {
+    "scenario_id": "cross_economics_history_64556",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The economic policies of Otto von Bismarck and their lasting impact on Germany’s unification, industrial growth, European trade dynamics, and historical recovery strategies amidst shifting power structures",
+    "num_turns": 10,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Otto von Bismarck's economic policies influence Germany's historical unification efforts?",
+        "answer": [
+          "Strengthened economic integration",
+          "Economic integration drove unification",
+          "Bismarck's economic reforms united German states"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "history": 0.57,
+          "economics": 0.43
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's use of tariffs and trade alliances reflect historical power dynamics in 19th-century Europe?",
+        "answer": [
+          "Strengthened economic dominance",
+          "Consolidating power, isolating rivals",
+          "Bismarck's tariffs and alliances reinforced German economic power while stabilizing European political order"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.72,
+          "economics": 0.28
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck's economic reforms in the 1870s reflect broader historical shifts in European power structures?",
+        "answer": [
+          "Strengthened centralized state power",
+          "Rise of economic nationalism",
+          "Strengthened German industrial dominance while shifting European power structures"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.74,
+          "economics": 0.26
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck's economic policies in the 1870s impact Germany’s industrial growth and its role in European power shifts?",
+        "answer": [
+          "Boosted industrialization, increased power",
+          "Protectionism fueled industrial dominance",
+          "Boosted industry, unified markets, strengthened power"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "history": 0.42,
+          "economics": 0.58
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Germany's economic policies after unification affect trade in Europe?",
+        "answer": [
+          "Increased trade integration",
+          "Increased imports from Europe",
+          "Boosted European trade through economic reforms and integration policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "history": 0.33,
+          "economics": 0.67
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the Franco-Prussian War affect Germany's economy and alliances?",
+        "answer": [
+          "Boosted industrialization, strengthened alliances",
+          "Spurred industrialization, created alliances",
+          "Boosted economy, unified Germany, reshaped alliances"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "history": 0.59,
+          "economics": 0.41
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 7,
+        "prompt": "How did Germany’s adoption of the gold standard in 1873 influence its trade dominance and alter European economic power dynamics post-unification?",
+        "answer": [
+          "Boosted trade, shifted power dynamics",
+          "Solidified its economic dominance",
+          "Boosted exports, stabilized currency, shifted power"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "history": 0.46,
+          "economics": 0.54
+        },
+        "theme_consistency_score": 0.65,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      },
+      {
+        "turn": 8,
+        "prompt": "How did the Treaty of Versailles' reparations impact Germany’s economy and its role in European history post-WWI?",
+        "answer": [
+          "Severe economic hardship",
+          "Economic collapse fueled political extremism",
+          "Economic strain fueled political instability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "history": 0.46,
+          "economics": 0.54
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 9,
+        "prompt": "What economic policy shift in 1930s Germany mirrored historical strategies used post-Franco-Prussian War?",
+        "answer": [
+          "Autarky economic policies",
+          "Protectionism and autarky",
+          "Autarky policy mirrored post-war strategies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "history": 0.61,
+          "economics": 0.39
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 10,
+        "prompt": "How did the Marshall Plan’s economic principles reflect historical lessons from Germany’s post-WWI recovery?",
+        "answer": [
+          "Avoid punitive reparations",
+          "Reconstruction over reparations",
+          "Rebuilt economies, avoided reparations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "history": 0.49,
+          "economics": 0.51
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 9,
+    "open_world_ratio": 0.9
+  },
+  {
+    "scenario_id": "cross_economics_history_96683",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The influence of Otto von Bismarck's economic and social reforms on German unification, European power dynamics, labor movements, and the development of modern welfare and fiscal systems",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck's use of tariffs and trade policies reflect historical power struggles in 19th-century Europe?",
+        "answer": [
+          "Strengthening economic nationalism",
+          "Protected German industry, asserted economic power in European rivalries"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "history": 0.68,
+          "economics": 0.32
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck's trade policies in the 1870s reflect historical rivalries and economic protectionism in Europe?",
+        "answer": [
+          "Tariffs against French imports",
+          "Bismarck's tariffs protected German industries, reflecting historical rivalries and economic protectionism"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.58,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck's economic reforms in the 1880s reflect historical shifts in European labor movements?",
+        "answer": [
+          "Introduced social insurance policies",
+          "State-backed social insurance reflected labor movement demands"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "history": 0.63,
+          "economics": 0.37
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck’s economic policies in the 1880s influence both historical labor movements and modern fiscal theories?",
+        "answer": [
+          "Pioneered welfare state foundations",
+          "Bismarck’s social reforms inspired labor rights and welfare state theories"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.57,
+          "economics": 0.43
+        },
+        "theme_consistency_score": 0.88
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Bismarck’s economic reforms in the 1880s influence modern welfare systems and reflect historical labor movements?",
+        "answer": [
+          "Pioneered social welfare systems",
+          "Established social insurance, influenced modern welfare systems"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "history": 0.7,
+          "economics": 0.3
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Bismarck’s economic reforms influence post-WWI recovery policies in Europe?",
+        "answer": [
+          "Inspired welfare state development",
+          "Bismarck’s reforms inspired state-driven recovery policies post-WWI"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "history": 0.41,
+          "economics": 0.59
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross_economics_history_75774",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The economic impact of Ferdinand Marcos's policies and exile on the Philippines, including trade dependencies, crony capitalism, structural adjustments, and post-Marcos reforms addressing historical policy failures",
+    "num_turns": 4,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Ferdinand Marcos's exile in Hawaii impact the Philippine economy?",
+        "answer": [
+          "No direct economic impact",
+          "Enabled economic recovery",
+          "Marcos's exile in Hawaii strained the Philippine economy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "history": 0.44,
+          "economics": 0.56
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Marcos-era trade policies, including tariff structures and import substitution strategies, shape the Philippine economy's long-term dependency on foreign goods?",
+        "answer": [
+          "Increased reliance on imports",
+          "Perpetuated and deepened dependency",
+          "Trade protections entrenched dependency"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "history": 0.38,
+          "economics": 0.62
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Marcos's policies, including crony capitalism and debt-driven growth, interact with global economic trends to shape the Philippines' structural adjustments in the 1980s?",
+        "answer": [
+          "Debt accumulation, economic instability",
+          "Debt crisis fueled reforms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "history": 0.4,
+          "economics": 0.6
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "How did post-Marcos economic reforms address liquidity traps and fiscal multipliers informed by Great Depression-era policy failures?",
+        "answer": [
+          "Liberalization, increased spending",
+          "Post-Marcos reforms boosted spending, avoided traps"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "history": 0.32,
+          "economics": 0.68
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross_economics_history_13355",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "history"
+    ],
+    "cross_domain_id": [
+      3,
+      6
+    ],
+    "topic_description": "The influence of Otto von Bismarck’s economic policies on German unification, state-building, trade strategies, and welfare reforms, reflecting historical precedents and shaping modern fiscal practices",
+    "num_turns": 4,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Bismarck’s economic policies during unification reflect historical precedents while influencing modern fiscal strategies?",
+        "answer": [
+          "Protectionism and welfare expansion",
+          "Bismarck’s policies balanced tariffs and social reforms"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "history": 0.58,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Bismarck’s use of economic alliances in the late 19th century reflect historical precedents and impact trade balances?",
+        "answer": [
+          "Stabilized European trade balances",
+          "Strengthened trade, echoed mercantilist policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "history": 0.54,
+          "economics": 0.46
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Bismarck’s historical welfare reforms influence modern economic safety nets? A. By prioritizing military spending B. By introducing universal healthcare C. By reducing tariffs D. By deregulating industries",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "history": 0.64,
+          "economics": 0.36
+        },
+        "theme_consistency_score": 0.63,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Bismarck’s tariffs in the 1870s support German industry?",
+        "answer": [
+          "Protected against foreign competition",
+          "Protected nascent industries, boosted economic growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "history": 0.43,
+          "economics": 0.57
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  }
+]

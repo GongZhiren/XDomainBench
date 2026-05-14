@@ -1,0 +1,2439 @@
+[
+  {
+    "scenario_id": "cross_art_literature_96874",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The interplay of mystery, ambiguity, and artistic technique in da Vinci’s works, exploring how literary themes and visual elements like sfumato connect \"The Last Supper\" and the Mona Lisa",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artwork's identity debate mirrors the literary mystery of da Vinci’s final days? A. The Last Supper B. Mona Lisa C. Vitruvian Man D. Lady with an Ermine?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "literature": 0.37,
+          "art": 0.63
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which painting’s enigmatic smile parallels the unresolved ending of \"The Last Supper\" in art and literature? A. Mona Lisa B. Lady with an Ermine C. Vitruvian Man D. The Last Supper?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "literature": 0.48,
+          "art": 0.52
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "Which literary theme in \"The Last Supper\" aligns with Mona Lisa’s enigmatic expression? A. Betrayal B. Mystery C. Redemption D. Sacrifice?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.54,
+          "art": 0.46
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "Which literary device in \"The Last Supper\" narrative is visually echoed in Mona Lisa’s gaze? A. Foreshadowing B. Irony C. Symbolism D. Metaphor?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.56,
+          "art": 0.44
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "Which artistic technique in Mona Lisa’s composition mirrors the narrative tension in \"The Last Supper\"? A. Chiaroscuro B. Linear perspective C. Cross-hatching D. Stippling?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.39,
+          "art": 0.61
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "Which literary motif in \"The Last Supper\" is visually reinforced by Mona Lisa’s sfumato technique? A. Ambiguity B. Revelation C. Conflict D. Resolution",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "literature": 0.49,
+          "art": 0.51
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 7,
+        "prompt": "Which literary theme in \"The Last Supper\" is visually embodied by Mona Lisa’s enigmatic smile through the use of sfumato? A. Betrayal B. Redemption C. Mystery D. Sacrifice",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "literature": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_art_literature_31062",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The intersection of pop art and Bret Easton Ellis's \"American Psycho,\" exploring parallels between artistic techniques and literary devices in conveying themes of repetition, emotion, and visual resonance",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artist, known for his pop art, shares a name with a character in a famous novel by Bret Easton Ellis?",
+        "answer": [
+          "Andy Warhol",
+          "David Hockney",
+          "Andy Warhol, named after Ellis's character"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "literature": 0.54,
+          "art": 0.46
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which pop artist’s work is visually reminiscent of a scene described in Bret Easton Ellis’s \"American Psycho\"?",
+        "answer": [
+          "Andy Warhol",
+          "Robert Longo",
+          "Andy Warhol’s \"Electric Chair\" series mirrors a scene in \"American Psycho\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "literature": 0.41,
+          "art": 0.59
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "Which pop artist’s use of color parallels the emotional tone of a key scene in \"American Psycho\"? A. Andy Warhol B. Roy Lichtenstein C. Keith Haring D. Jeff Koons?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.39,
+          "art": 0.61
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "Which pop artist’s technique of repetitive patterns echoes the narrative structure of \"American Psycho\"? A. Andy Warhol B. Roy Lichtenstein C. Keith Haring D. Jeff Koons?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "literature": 0.47,
+          "art": 0.53
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "Which literary device in \"American Psycho\" mirrors Andy Warhol’s use of repetition in his art? A. Metaphor B. Symbolism C. Motif D. Irony?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.59,
+          "art": 0.41
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross_art_literature_68503",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "Daniele’s art explores themes of transformation, duality, and subconscious expression, drawing parallels between his techniques and literary motifs in works by Kafka, Eliot, Joyce, Dostoevsky, and Nabokov",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do Daniele's animal paintings reflect the personal growth themes found in young writers' travel stories?",
+        "answer": [
+          "Symbolic representation of emotional exploration",
+          "Through metaphors of journey and transformation",
+          "Daniele's animal paintings mirror young writers' travel stories through shared themes of personal growth and transformation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.49,
+          "art": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Daniele’s use of animal symbolism in art align with the portrayal of transformation in Kafka’s *The Metamorphosis*?",
+        "answer": [
+          "Both explore themes of alienation and transformation",
+          "Both symbolize alienation through physical transformation",
+          "Animal symbolism mirrors transformation struggles"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "literature": 0.59,
+          "art": 0.41
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Daniele’s depiction of fragmented forms in his surrealist art parallel the disjointed narrative structure in Eliot’s *The Waste Land*?",
+        "answer": [
+          "Both explore thematic disintegration",
+          "Both reflect post-war cultural fragmentation",
+          "Fragmented forms mirror disjointed narrative"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "literature": 0.56,
+          "art": 0.44
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Daniele’s use of automatic drawing in surrealist works parallel Joyce’s stream-of-consciousness technique in *Ulysses*, and what role does subconscious expression play in both?",
+        "answer": [
+          "Both explore subconscious spontaneity",
+          "Bypassing conscious control to express the subconscious",
+          "Subconscious expression drives both automatic drawing and stream-of-consciousness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.5,
+          "art": 0.5
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_literature_93663",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The interplay between Daniele's animal paintings and the narrative techniques, symbolism, and thematic evolution in young writers' travel memoirs, including chiaroscuro as a visual parallel to foreshadowing",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do Daniele's animal paintings echo the narrative symbolism found in young writers' travel memoirs?",
+        "answer": [
+          "Symbolic exploration of identity and discovery",
+          "Animals symbolize the journey of self-discovery",
+          "Daniele's animal paintings mirror young writers' symbolic travel narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.52,
+          "art": 0.48
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Daniele's animal paintings parallel the thematic evolution of protagonists in young writers' travel memoirs?",
+        "answer": [
+          "Both explore growth and discovery",
+          "Through themes of wildness and self-discovery",
+          "Exploration and transformation mirror protagonists' journeys"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "literature": 0.5,
+          "art": 0.5
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Daniele's application of chiaroscuro in animal paintings parallel the structural use of foreshadowing in young writers' travel memoirs?",
+        "answer": [
+          "Both manipulate anticipation and perception",
+          "There is no established parallel",
+          "Chiaroscuro and foreshadowing both build tension and depth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "literature": 0.43,
+          "art": 0.57
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_literature_40310",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The interplay between Daniele's animal-focused paintings and literary techniques, exploring how visual elements reflect narrative structures, metaphors, and traditions across various literary genres and periods",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do Daniele's animal-focused paintings visually echo the narrative structure of coming-of-age travel stories in literature?",
+        "answer": [
+          "Depicts growth through symbolic animal journeys",
+          "Solitary animals journey through vast, symbolic landscapes",
+          "Journeying animals mirror growth and discovery"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.61,
+          "art": 0.39
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Daniele's textural layering in animal paintings symbolically mirror bildungsroman literary devices, particularly metaphor or symbolism?",
+        "answer": [
+          "Depicts growth through evolving visual complexity",
+          "Layers represent accumulated experience and growth",
+          "Textural layering mirrors bildungsroman symbolism through evolving complexity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.56,
+          "art": 0.44
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Daniele’s use of asymmetrical balance in animal compositions reflect the unreliable narrator trope in postmodern literature?",
+        "answer": [
+          "Mirrors narrative uncertainty and complexity",
+          "Visual instability mirrors narrative unreliability",
+          "Asymmetrical balance mirrors unreliable narration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "literature": 0.54,
+          "art": 0.46
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Daniele’s use of symbolic coloration in animal paintings reflect the interplay between visual semiotics and medieval allegorical traditions?",
+        "answer": [
+          "Symbolizes moral and spiritual concepts",
+          "Symbolic colors codify medieval allegorical meanings",
+          "Symbolic hues echo medieval allegory"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "literature": 0.35,
+          "art": 0.65
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_literature_76674",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The influence of chiaroscuro on mood, duality, moral ambiguity, and narrative tension in Rembrandt's art and Gothic literature, particularly *Dracula*",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does chiaroscuro influence the mood in both Rembrandt's paintings and Gothic literature?",
+        "answer": [
+          "Enhances dramatic and emotional intensity",
+          "Heightens drama, mystery, and suspense",
+          "Creates dramatic tension and emotional depth through contrast"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.53,
+          "art": 0.47
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the use of light and shadow in chiaroscuro reflect themes of duality in both Rembrandt’s art and Gothic novels like *Dracula*?",
+        "answer": [
+          "Contrasts moral ambiguity and human nature",
+          "Externalizing the conflict between good and evil",
+          "Chiaroscuro’s interplay of light and shadow mirrors duality in Rembrandt’s introspective contrasts and *Dracula*’s moral ambiguity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.53,
+          "art": 0.47
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interplay of light and shadow in Rembrandt’s works parallel the use of moral ambiguity in *Dracula*?",
+        "answer": [
+          "Both explore nuanced dualities",
+          "They reveal and conceal, blurring moral boundaries",
+          "Light and shadow mirror moral ambiguity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.38,
+          "art": 0.62
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "Which literary work’s exploration of duality is most enhanced by Rembrandt’s chiaroscuro techniques?",
+        "answer": [
+          "Dr. Jekyll and Mr. Hyde",
+          "\"Dr. Jekyll and Mr. Hyde\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "literature": 0.62,
+          "art": 0.38
+        },
+        "theme_consistency_score": 0.57
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross_art_literature_15580",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The interplay of artistic techniques and literary themes across art movements, exploring how visual elements like chiaroscuro, perspective, and symbolism reflect shared ideas of morality, conflict, transience, chaos, and existential despair",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What artistic technique in da Vinci’s work is also a recurring theme in Renaissance literature? A. Chiaroscuro B. Allegory C. Perspective D. Symbolism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.53,
+          "art": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interplay of light and shadow in Caravaggio’s art reflect themes of redemption in Dante’s \"Divine Comedy\"?",
+        "answer": [
+          "Chiaroscuro highlights moral contrasts",
+          "Illuminating the soul's journey from darkness to light",
+          "Chiaroscuro mirrors Dante’s journey from darkness to light"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.54,
+          "art": 0.46
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Turner’s use of atmospheric perspective in \"The Fighting Temeraire\" reflect the Romantic themes of transience and nostalgia in Wordsworth’s poetry?",
+        "answer": [
+          "Evokes fading glory and inevitable change",
+          "Atmosphere dissolves past glory into nostalgic memory",
+          "Turner’s atmospheric perspective evokes transience and nostalgia, aligning with Wordsworth’s themes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.54,
+          "art": 0.46
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the fragmented composition in Picasso’s \"Guernica\" mirror the narrative structure and themes of chaos in T.S. Eliot’s \"The Waste Land\"?",
+        "answer": [
+          "Both depict disarray and fragmentation",
+          "Fragmentation mirrors modern chaos and disillusionment",
+          "Fragmented forms echo disjointed themes of chaos"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.56,
+          "art": 0.44
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Kafka’s \"The Metamorphosis\" thematically resonate with Munch’s \"The Scream\" in portraying existential despair through visual and literary symbolism?",
+        "answer": [
+          "Isolation and alienation depicted symbolically",
+          "Through grotesque symbols of alienation and dread",
+          "Isolation and anguish symbolized through distorted forms and alienation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.59,
+          "art": 0.41
+        },
+        "theme_consistency_score": 0.49
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "cross_art_literature_66089",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The exploration of chiaroscuro’s role in conveying meaning, mood, and moral complexity in art and literature, focusing on da Vinci, Caravaggio, Rembrandt, and its influence on Gothic and Romantic traditions",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What artistic technique might reveal da Vinci’s identity in \"Mona Lisa\"? A. Chiaroscuro B. Cross-hatching C. DNA analysis D. Symbolism?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "literature": 0.35,
+          "art": 0.65
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Renaissance art influence da Vinci’s use of light and shadow in \"Mona Lisa\"?",
+        "answer": [
+          "Introduced chiaroscuro technique for depth",
+          "Through chiaroscuro and sfumato",
+          "Renaissance chiaroscuro inspired Mona Lisa's enigmatic depth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.2,
+          "art": 0.8
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Caravaggio use light and shadow to show moral conflict?",
+        "answer": [
+          "Chiaroscuro highlights internal struggles",
+          "Dramatic light illuminates moments of moral decision",
+          "Dramatic contrasts highlight moral tension"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.24,
+          "art": 0.76
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay of light and shadow in Gothic literature reflect the chiaroscuro techniques seen in Romantic art?",
+        "answer": [
+          "Emphasizes emotional contrasts and tension",
+          "Both create drama through stark emotional contrasts",
+          "Chiaroscuro in Romantic art mirrors Gothic literature's use of light and shadow to evoke emotion and drama"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.5,
+          "art": 0.5
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the use of chiaroscuro in both Romantic art and Gothic literature symbolize internal conflict?",
+        "answer": [
+          "Highlights tension between light and darkness",
+          "Externalizing the internal struggle of good and evil",
+          "Chiaroscuro in Romantic art and Gothic literature symbolizes internal conflict through contrast"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the use of chiaroscuro in Caravaggio’s works influence Gothic literature’s portrayal of moral ambiguity?",
+        "answer": [
+          "Enhances dramatic moral contrasts",
+          "Its dramatic contrasts symbolize moral ambiguity",
+          "Chiaroscuro’s contrast shapes Gothic moral ambiguity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.58,
+          "art": 0.42
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.833
+  },
+  {
+    "scenario_id": "cross_art_literature_45093",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "Daniele's artistic techniques, including chiaroscuro and sfumato, parallel literary devices in travel narratives, Romantic poetry, and Kafkaesque themes, exploring personal growth, emotional arcs, existential depth, and metaphysical dualities",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do Daniele's animal paintings reflect the themes of personal growth found in young writers' travel stories?",
+        "answer": [
+          "Animals symbolize emotional and spiritual journeys",
+          "Animals symbolize personal transformation and discovery",
+          "Daniele's animal paintings mirror young writers' travel stories by depicting personal growth through exploration and transformation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.5,
+          "art": 0.5
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Daniele's use of color and composition parallel the narrative structures in coming-of-age travel literature?",
+        "answer": [
+          "Evocative, mirrors emotional and personal growth",
+          "Mirroring the protagonist's journey of self-discovery",
+          "Vivid hues and dynamic framing mirror emotional growth and shifting perspectives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.57,
+          "art": 0.43
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Daniele's use of warm colors and asymmetrical balance echo the emotional arcs in bildungsroman travel narratives?",
+        "answer": [
+          "Evokes growth and emotional complexity",
+          "Evoking emotional intensity and the journey's instability",
+          "Warm colors and asymmetry reflect growth and imbalance in journeys"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.55,
+          "art": 0.45
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Daniele's sfumato technique, through intricate chiaroscuro layering and tonal gradation, reflect Romanticism’s dialectic interplay between lucidity and enigmatic abstraction?",
+        "answer": [
+          "Blurs boundaries between clarity and mystery",
+          "Dissolving lucid forms into enigmatic abstraction",
+          "Sfumato mirrors Romanticism’s lucid yet enigmatic duality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.29,
+          "art": 0.71
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Daniele’s integration of chiaroscuro and allegorical imagery reflect Romantic poetry’s symbolic motifs, and what shared existential or metaphysical themes emerge?",
+        "answer": [
+          "Emphasizes emotional depth and mystery",
+          "Revealing humanity's existential struggle through dramatic symbolism",
+          "Chiaroscuro and allegory evoke Romanticism’s existential depth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.56,
+          "art": 0.44
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Daniele’s deconstruction of form through fragmented geometries and chromatic dissonance parallel Kafka’s existential alienation and bureaucratic absurdity?",
+        "answer": [
+          "Both evoke disorientation and fragmentation",
+          "Fragmented forms mirror existential fragmentation",
+          "Fragmented forms mirror existential dissonance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.42,
+          "art": 0.58
+        },
+        "theme_consistency_score": 0.56
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_literature_30271",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The influence of artistic techniques like chiaroscuro, sfumato, and fragmented forms on literary styles, exploring the interplay of light, shadow, and structure across Renaissance, Baroque, and modernist periods",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Did Leonardo da Vinci's artistic techniques influence the narrative style of his written works?",
+        "answer": [
+          "No significant influence detected",
+          "Yes, his visual approach shaped his writing",
+          "Yes, his techniques influenced both art and writing"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.55,
+          "art": 0.45
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Leonardo da Vinci use light and shadow in his art to create meaning?",
+        "answer": [
+          "Chiaroscuro to enhance depth and realism",
+          "To create drama, volume, and mystery",
+          "Used chiaroscuro to evoke emotion and depth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.2,
+          "art": 0.8
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the use of chiaroscuro in Baroque art inspire metaphors of duality in 17th-century literature?",
+        "answer": [
+          "Highlighted contrasts between light and dark",
+          "Contrasting light and shadow symbolized spiritual conflict",
+          "Chiaroscuro's interplay of light and dark inspired literary metaphors of duality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.53,
+          "art": 0.47
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the interplay of light and shadow in Rembrandt’s paintings influence the use of moral ambiguity in 18th-century novels?",
+        "answer": [
+          "No direct influence established",
+          "No direct influence has been established",
+          "Rembrandt's chiaroscuro inspired novelists to explore moral ambiguity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.55,
+          "art": 0.45
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the use of fragmented forms in Cubist art influence narrative structures in early 20th-century modernist literature?",
+        "answer": [
+          "Inspired fragmented, nonlinear narrative forms",
+          "Inspired fragmented narratives and multiple viewpoints",
+          "Cubist fragmentation inspired nonlinear literary narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.56,
+          "art": 0.44
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "cross_art_literature_20101",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The interplay of light and shadow in Caravaggio’s art mirrors themes of moral ambiguity, psychological tension, and dramatic conflict in Shakespeare’s tragedies, highlighting parallels between visual and literary storytelling",
+    "num_turns": 5,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the use of chiaroscuro in Caravaggio’s paintings reflect the themes of light and darkness in Shakespeare’s tragedies?",
+        "answer": [
+          "Emphasizes moral and existential contrasts",
+          "Visually dramatizes moral and spiritual conflict",
+          "Chiaroscuro mirrors Shakespeare's tension between hope and despair"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.59,
+          "art": 0.41
+        },
+        "theme_consistency_score": 0.46
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Caravaggio’s use of chiaroscuro parallel the interplay of hope and despair in Shakespeare’s \"Macbeth\"?",
+        "answer": [
+          "Contrasting light and dark reflects thematic conflict",
+          "Dramatic contrast mirrors psychological and moral turmoil",
+          "Chiaroscuro mirrors Macbeth’s shifting hope and despair"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "literature": 0.47,
+          "art": 0.53
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Caravaggio’s use of chiaroscuro in \"Judith Beheading Holofernes\" compare to the tension between appearance and reality in Shakespeare’s \"Othello\"?",
+        "answer": [
+          "Both intensify dramatic contrasts",
+          "Both use dramatic contrast to reveal brutal truths",
+          "Chiaroscuro mirrors Othello's tension between truth and illusion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.43,
+          "art": 0.57
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Caravaggio’s use of dramatic lighting in \"Judith Beheading Holofernes\" parallel the themes of betrayal and revelation in Shakespeare’s \"Hamlet\"?",
+        "answer": [
+          "Chiaroscuro highlights moral dualities",
+          "Light exposes dark betrayal with violent clarity",
+          "Dramatic lighting reveals betrayal and truth in both works"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "literature": 0.53,
+          "art": 0.47
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Caravaggio’s depiction of Judith’s expression in \"Judith Beheading Holofernes\" reflect the psychological complexity of Lady Macbeth’s guilt?",
+        "answer": [
+          "Ambivalence and inner turmoil",
+          "Her expression conveys both resolve and revulsion",
+          "Judith's tense resolve mirrors Lady Macbeth's guilt-stricken resolve"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.42,
+          "art": 0.58
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_literature_95840",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The interplay of chiaroscuro in Caravaggio’s \"Judith Beheading Holofernes\" and its parallels to psychological tension, moral ambiguity, and fate in Shakespeare’s *Macbeth*",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Caravaggio’s use of chiaroscuro in \"Judith Beheading Holofernes\" reflect the psychological tension found in Shakespeare’s Macbeth?",
+        "answer": [
+          "Heightens dramatic intensity and moral conflict",
+          "Light and shadow externalize internal moral conflict",
+          "Chiaroscuro mirrors Macbeth's moral conflict"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.37,
+          "art": 0.63
+        },
+        "theme_consistency_score": 0.54,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.25 > 0.25"
+        ]
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Caravaggio’s dramatic lighting in \"Judith Beheading Holofernes\" parallel the moral ambiguity in Shakespeare’s Macbeth?",
+        "answer": [
+          "Both highlight tension and moral conflict",
+          "Chiaroscuro visualizes the moral conflict",
+          "Dramatic lighting mirrors moral shadows in action"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.59,
+          "art": 0.41
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Caravaggio’s chiaroscuro in \"Judith Beheading Holofernes\" symbolically parallel the psychological torment and moral collapse depicted in Shakespeare’s Macbeth?",
+        "answer": [
+          "Contrasting light emphasizes moral conflict",
+          "Chiaroscuro externalizes the internal moral conflict",
+          "Chiaroscuro mirrors Macbeth's guilt and moral decay"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.47,
+          "art": 0.53
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Caravaggio’s use of chiaroscuro in \"Judith Beheading Holofernes\" relate to the theme of fate in Shakespeare’s Macbeth? A. It highlights moral clarity B. It underscores inevitability?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.56,
+          "art": 0.44
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross_art_literature_43462",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The interplay of light, shadow, and color in Caravaggio’s art mirrors themes of moral ambiguity, psychological tension, and bloodshed in Shakespeare’s \"Macbeth,\" linking visual techniques to literary symbolism",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the use of chiaroscuro in Caravaggio’s paintings reflect the themes of light and darkness in Shakespeare’s \"Macbeth\"?",
+        "answer": [
+          "Symbolizes moral conflict and duality",
+          "Visualizes the conflict between good and evil",
+          "Chiaroscuro mirrors Macbeth’s moral ambiguity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.6,
+          "art": 0.4
+        },
+        "theme_consistency_score": 0.44
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Caravaggio’s use of chiaroscuro parallel the motif of moral ambiguity in Shakespeare’s \"Macbeth\"?",
+        "answer": [
+          "Highlighting contrast between light and dark themes",
+          "Light and shadow externalize internal moral conflict",
+          "Chiaroscuro mirrors Macbeth's moral shadows"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "Which technique, central to Caravaggio’s chiaroscuro, is echoed in the symbolic interplay of light and shadow in \"Macbeth\" Act 2, Scene 1? A. Cross-hatching B. Stippling C. Ch?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.43,
+          "art": 0.57
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the use of red in Caravaggio’s \"Judith Beheading Holofernes\" reflect the thematic symbolism of blood in Shakespeare’s \"Macbeth,\" particularly in Act 5, Scene 1? A. Passion B. Violence?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.65,
+          "art": 0.35
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross_art_literature_79149",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The interplay of artistic techniques, literary themes, and symbolic interpretations in Renaissance art and literature explores identity, ambiguity, and moral depth through visual and narrative parallels",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What theme connects da Vinci's \"Mona Lisa\" to debates about his identity? A. Artistic symbolism B. Scientific inquiry C. Historical mystery D. Literary inspiration?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.41,
+          "art": 0.59
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interplay between da Vinci's \"Mona Lisa\" and Dante's *Divine Comedy* reflect themes of ambiguity and identity?",
+        "answer": [
+          "Exploration of enigmatic human experiences",
+          "Enigmatic journeys of the human soul",
+          "Ambiguity and identity intertwine in Mona Lisa's enigmatic gaze and Dante's shifting self-perception"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.55,
+          "art": 0.45
+        },
+        "theme_consistency_score": 0.67,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.28 > 0.25"
+        ]
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the use of chiaroscuro in da Vinci's \"Mona Lisa\" parallel Dante's depiction of light and shadow in *Divine Comedy* to explore identity? A. Emotional depth B. Moral ambiguity C. Visual symbolism D. Narrative?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.54,
+          "art": 0.46
+        },
+        "theme_consistency_score": 0.71,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.47 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Dante's use of allegory in *Divine Comedy* influence the symbolic interpretation of da Vinci's \"Mona Lisa\"? A. Emotional resonance B. Moral lessons C. Visual storytelling D. Historical context?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.4,
+          "art": 0.6
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Michelangelo's \"David\" reflect themes of heroism in Virgil's *Aeneid* through visual composition and narrative symbolism? A. Physical strength B. Moral virtue C. Artistic innovation D. Historical legacy",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.59,
+          "art": 0.41
+        },
+        "theme_consistency_score": 0.6,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.25 > 0.25"
+        ]
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the use of chiaroscuro in Caravaggio's \"Judith Beheading Holofernes\" enhance the dramatic tension found in Shakespeare's *Macbeth*? A. Emotional intensity B. Moral ambiguity C. Visual symbolism D. Historical context?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.49,
+          "art": 0.51
+        },
+        "theme_consistency_score": 0.54,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.36 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross_art_literature_92689",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "Daniele's animal paintings reflect narrative and thematic elements of travel stories, Romantic poetry, and Modernist literature through color, composition, chiaroscuro, and fragmented forms",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do Daniele's use of color and composition echo the themes of exploration in young writers' travel narratives?",
+        "answer": [
+          "Vibrant colors symbolize diverse experiences",
+          "Vibrant colors and dynamic compositions evoke discovery",
+          "Vivid hues and dynamic compositions mirror young writers' curiosity and boundless exploration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "literature": 0.55,
+          "art": 0.45
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Daniele's strategic juxtaposition of warm hues and gestural lines evoke an adventurous narrative akin to travel literature's thematic undertones?",
+        "answer": [
+          "Evokes dynamic, exploratory sensations",
+          "Evokes kinetic energy and emotional landscapes",
+          "Warm hues and gestural lines mirror travel literature's adventurous spirit"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.53,
+          "art": 0.47
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Daniele's use of chiaroscuro parallel the emotional depth in Romantic poetry's exploration themes?",
+        "answer": [
+          "Heightens emotional contrast and tension",
+          "Stark contrasts mirror emotional extremes",
+          "Chiaroscuro mirrors Romantic poetry's emotional depth through contrast and intensity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "literature": 0.61,
+          "art": 0.39
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_literature_82512",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The exploration of Andy Warhol’s 1963 painting, its literary inspiration, and how visual symbolism, color, and cultural themes connect the artwork to broader societal contexts of the era",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which literary work inspired Andy Warhol’s 1963 painting that became a market milestone?",
+        "answer": [
+          "Campbell's Soup Cans",
+          "Dracula by Bram Stoker",
+          "\"Silver Car Crash (Double Disaster)\" inspired by *The Great Gatsby*"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.58,
+          "art": 0.42
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interplay between visual symbolism in Warhol’s 1963 painting and its literary inspiration reflect broader cultural themes of the era?",
+        "answer": [
+          "Consumerism and media saturation highlighted",
+          "Commodification of tragedy through mass media",
+          "Reflects consumerism and existential themes through visual and textual repetition"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.52,
+          "art": 0.48
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "What story inspired Warhol’s 1963 painting?",
+        "answer": [
+          "Death of Marilyn Monroe",
+          "The 1963 Birmingham race riots",
+          "\"Death and Disaster series inspired by news stories\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.29,
+          "art": 0.71
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_literature_73075",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The interplay of repetition, color, and consumerism in Andy Warhol's art, drawing parallels to literary devices and themes in works by Gertrude Stein, F. Scott Fitzgerald, and James Joyce",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which literary work inspired Andy Warhol's iconic Campbell's Soup Cans painting?",
+        "answer": [
+          "No specific literary work inspired it",
+          "No literary work inspired the painting",
+          "Campbell's Soup Cans inspired by James Joyce's Ulysses"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.5,
+          "art": 0.5
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the use of repetition in Warhol's Campbell's Soup Cans relate to a literary device found in Gertrude Stein's \"Rose\" poems?",
+        "answer": [
+          "Both employ visual and verbal repetition",
+          "Both use repetition to flatten meaning",
+          "Repetition emphasizes simplicity and meaning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.58,
+          "art": 0.42
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Warhol’s use of color in Campbell’s Soup Cans parallel Stein’s use of syntax in \"Rose\"?",
+        "answer": [
+          "Both challenge conventional norms",
+          "Repetition and variation challenge representation",
+          "Repetition and simplicity emphasize everyday objects"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.43,
+          "art": 0.57
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Warhol’s Campbell’s Soup Cans reflect themes of consumerism similarly to F. Scott Fitzgerald’s portrayal of excess in *The Great Gatsby*?",
+        "answer": [
+          "Mass production and materialism critique",
+          "Both critique the hollowness of material culture",
+          "Reflects mass production and materialism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.62,
+          "art": 0.38
+        },
+        "theme_consistency_score": 0.57,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.25 > 0.25"
+        ]
+      },
+      {
+        "turn": 5,
+        "prompt": "Which artistic technique in Warhol’s *Marilyn Diptych* mirrors the narrative fragmentation found in James Joyce’s *Ulysses*?",
+        "answer": [
+          "Repetitive silkscreen technique",
+          "Serial repetition of the image",
+          "Repetition and seriality mirror fragmented narrative"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.53,
+          "art": 0.47
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Warhol use repetition in *Marilyn Diptych*?",
+        "answer": [
+          "To emphasize celebrity culture's repetitiveness",
+          "To explore celebrity, mass production, and death",
+          "Repeats Marilyn's image to echo literary motifs of obsession and mortality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "literature": 0.19,
+          "art": 0.81
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_literature_45109",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The influence of literary themes, visual symbolism, and narrative structures on Andy Warhol’s 1963 painting, exploring alienation, cultural commentary, and the use of color and repetition to convey meaning",
+    "num_turns": 6,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the visual symbolism in Warhol’s 1963 painting reflect themes from its literary inspiration?",
+        "answer": [
+          "Consumerism and celebrity culture symbolism",
+          "Repetition critiques media desensitization to violence",
+          "Warhol’s 1963 painting uses repetitive imagery to echo themes of monotony and mass production, reflecting literary critiques of modernity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "literature": 0.48,
+          "art": 0.52
+        },
+        "theme_consistency_score": 0.63,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.26 > 0.25"
+        ]
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Warhol’s use of color in the 1963 painting symbolize a key motif from its literary source?",
+        "answer": [
+          "Vivid colors reflect consumer culture",
+          "Bright colors desensitize the viewer to death",
+          "Vivid colors reflect the novel's themes of superficiality and mass production"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.58,
+          "art": 0.42
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the narrative structure of the literary work influence Warhol’s composition choices in the 1963 painting?",
+        "answer": [
+          "Narrative structure does not influence composition",
+          "Dictates the serial repetition of images",
+          "Narrative structure guides Warhol’s visual repetition and thematic focus"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "literature": 0.55,
+          "art": 0.45
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Warhol’s art connect to themes of alienation in literature?",
+        "answer": [
+          "Depicts consumerism, isolation, and detachment",
+          "Mechanical reproduction reflects depersonalization and detachment",
+          "Warhol’s art reflects alienation through mass production and isolation themes in literature"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.62,
+          "art": 0.38
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Warhol use color to show ideas about life and meaning?",
+        "answer": [
+          "Vivid colors symbolize consumer culture",
+          "Reveals life's superficial, commercial nature",
+          "Vivid colors symbolize life's vibrancy and complexity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.23,
+          "art": 0.77
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Warhol use repetition in his art?",
+        "answer": [
+          "To emphasize mass production and consumerism",
+          "Critiquing mass media and consumer culture",
+          "Repeats motifs like a literary refrain"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.28,
+        "domain_weights": {
+          "literature": 0.16,
+          "art": 0.84
+        },
+        "theme_consistency_score": 0.58
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 6,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross_art_literature_86724",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The interplay of repetition, color, and light in Andy Warhol's art, particularly his Campbell's Soup Cans and *Marilyn Diptych*, and its thematic parallels with Truman Capote’s narrative techniques in *In Cold Blood*",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artist, known for his Campbell's Soup Cans, shares a literary connection with Truman Capote through their collaborative work?",
+        "answer": [
+          "Andy Warhol",
+          "Andy Warhol, who collaborated with Truman Capote"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.46,
+          "art": 0.54
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Warhol use color in his portraits?",
+        "answer": [
+          "Vibrant, contrasting colors to highlight features",
+          "Bold, flat, and non-naturalistic colors",
+          "Vivid, bold colors reflect personality and symbolism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.22,
+          "art": 0.78
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Warhol use shadow and light in his portraits?",
+        "answer": [
+          "High contrast, flattened planes",
+          "He uses flat, high-contrast color blocks",
+          "Contrasts light and shadow for dramatic effect"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "literature": 0.22,
+          "art": 0.78
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Warhol repeat images in *Marilyn Diptych*?",
+        "answer": [
+          "Silkscreen printing on fifty panels",
+          "Through silkscreen printing",
+          "Repeats Marilyn’s image in grids, echoing literary motifs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.15,
+          "art": 0.85
+        },
+        "theme_consistency_score": 0.52
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross_art_literature_38687",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The interplay between artistic techniques and literary devices, exploring how visual and narrative methods like chiaroscuro, foreshadowing, symbolism, and emotional depth enhance storytelling and thematic expression across art and literature",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which technique, central to da Vinci’s art, is also a recurring theme in literary analyses of his works? A. Chiaroscuro B. Foreshadowing C. Cross-hatching D. Symbolism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "literature": 0.49,
+          "art": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which artistic principle, exemplified in da Vinci’s use of perspective, aligns with a literary device that enhances depth in storytelling? A. Symmetry B. Foreshadowing C. Vanishing point D. Allegory?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.57,
+          "art": 0.43
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "Which literary device, often used to create suspense, parallels the artistic technique of chiaroscuro in visual storytelling? A. Foreshadowing B. Flashback C. Allegory D. Irony?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.55,
+          "art": 0.45
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "Which artistic technique, central to Caravaggio’s dramatic lighting, mirrors the literary use of foreshadowing to build tension? A. Cross-hatching B. Chiaroscuro C. Stippling D. Impasto?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "domain_weights": {
+          "literature": 0.37,
+          "art": 0.63
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 5,
+        "prompt": "Which literary genre, relying on vivid imagery akin to Romanticism in art, often uses symbolism to explore human emotions? A. Epic B. Lyric poetry C. Satire D. Historical fiction?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "literature": 0.76,
+          "art": 0.24
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 6,
+        "prompt": "Which artistic movement, known for its emotional intensity and focus on nature, aligns with the themes of transcendentalism in literature? A. Baroque B. Romanticism C. Realism D. Surrealism?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.58,
+          "art": 0.42
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 7,
+        "prompt": "Which literary device, often used to depict inner conflict, parallels the fragmented forms in Cubist art? A. Metaphor B. Stream of consciousness C. Irony D. Allegory?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "literature": 0.67,
+          "art": 0.33
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_art_literature_23047",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The interplay between artistic techniques in visual art and literary devices in literature, exploring how themes, contrasts, and symbolism bridge these creative disciplines",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Could Leonardo da Vinci's artistic techniques in \"Mona Lisa\" reflect themes explored in his literary works?",
+        "answer": [
+          "No direct thematic connection evident",
+          "Yes, they apply his scientific and psychological theories",
+          "Yes, through subtle symbolism and introspective themes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.49,
+          "art": 0.51
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which literary device in Dante's \"Divine Comedy\" mirrors the use of hierarchical composition in Michelangelo's Sistine Chapel ceiling?",
+        "answer": [
+          "Allegorical structure",
+          "The poem's allegorical structure",
+          "Allegory in Dante's journey mirrors Michelangelo's hierarchical design"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.61,
+          "art": 0.39
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the use of chiaroscuro in Caravaggio's paintings reflect the thematic contrasts in Shakespeare's tragedies?",
+        "answer": [
+          "Highlights moral and emotional extremes",
+          "Dramatic contrasts highlight moral and spiritual turmoil",
+          "Chiaroscuro mirrors Shakespeare's light-dark contrasts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "literature": 0.39,
+          "art": 0.61
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 4,
+        "prompt": "Which literary work’s exploration of duality is most directly reflected in William Blake’s artistic use of contrasting light and dark imagery?",
+        "answer": [
+          "Strange Case of Dr Jekyll and Mr Hyde",
+          "Songs of Innocence and of Experience",
+          "\"Dr. Jekyll and Mr. Hyde\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "literature": 0.58,
+          "art": 0.42
+        },
+        "theme_consistency_score": 0.52
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross_art_literature_56761",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The interplay between Andy Warhol's Marilyn portraits and Arthur Miller’s \"Death of a Salesman,\" focusing on literary inspiration, repetition, visual elements, identity themes, and color symbolism",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which literary work inspired Andy Warhol's iconic artwork featuring Marilyn Monroe?",
+        "answer": [
+          "Niagara (film)",
+          "No literary work; a film publicity photo",
+          "Marilyn Monroe's \"My Story\" inspired Warhol's art"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.42,
+          "art": 0.58
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which literary technique used in Arthur Miller’s \"Death of a Salesman\" is visually echoed in Warhol’s repetitive silkscreen portraits? A. Foreshadowing B. Symbolism C. Irony D. Stream of?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.6,
+          "art": 0.4
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "Which visual element in Warhol’s Marilyn portraits parallels the use of repetition in Miller’s \"Death of a Salesman\"? A. Color contrast B. Symmetry C. Serial imagery D. Abstract forms?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "literature": 0.46,
+          "art": 0.54
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the theme of identity in Arthur Miller’s \"Death of a Salesman\" connect to Warhol’s use of serial imagery in Marilyn portraits? A. Fragmentation B. Idealization C. Alienation D. Transformation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.58,
+          "art": 0.42
+        },
+        "theme_consistency_score": 0.72,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.30 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross_art_literature_55696",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The interplay between artistic techniques and literary themes, exploring how visual elements like chiaroscuro, sfumato, and symbolism reflect concepts such as mystery, ambiguity, conflict, and emotional intensity across art and literature",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artistic technique in da Vinci's \"Mona Lisa\" reflects literary symbolism? A. Chiaroscuro B. Cross-hatching C. Stippling D. Hatching?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.45,
+          "art": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which literary theme is visually echoed in the \"Mona Lisa's\" use of atmospheric perspective? A. Mystery B. Conflict C. Love D. Revenge?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "literature": 0.44,
+          "art": 0.56
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the \"Mona Lisa's\" sfumato technique visually represent the literary theme of ambiguity? A. Mystery B. Conflict C. Love D. Revenge?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.53,
+          "art": 0.47
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How do light and shadow create mood in Caravaggio's painting?",
+        "answer": [
+          "Enhances dramatic tension and emotion",
+          "Dramatic contrasts create tension and spiritual drama",
+          "Dramatic contrast evokes emotion and narrative tension"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.22,
+          "art": 0.78
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay of chiaroscuro in Rembrandt’s works reflect the literary theme of inner conflict? A. Mystery B. Conflict C. Love D. Revenge?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.54,
+          "art": 0.46
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Van Gogh’s use of color in \"Starry Night\" parallel the emotional intensity in Romantic poetry? A. Mystery B. Conflict C. Love D. Revenge?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.53,
+          "art": 0.47
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the use of symbolism in Picasso’s \"Guernica\" reflect themes of suffering found in Kafka’s literary works? A. Alienation B. Hope C. Redemption D. Triumph?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "literature": 0.52,
+          "art": 0.48
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the fragmented narrative structure in Faulkner’s \"The Sound and the Fury\" mirror Cubist art techniques like those in Picasso’s works? A. Chaos B. Order C. Time D. Space?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the use of light in Caravaggio’s paintings enhance the dramatic tension found in Shakespeare’s tragedies? A. Foreshadowing B. Irony C. Catharsis D. Ambiguity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.51,
+          "art": 0.49
+        },
+        "theme_consistency_score": 0.53
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.111
+  },
+  {
+    "scenario_id": "cross_art_literature_68057",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The interplay between Impressionist art techniques and modernist literary styles, focusing on how visual methods like light, color, and brushwork parallel narrative innovations in works by Joyce, Woolf, and Proust",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artist, known for his Campbell's Soup Cans, also inspired a literary movement that emphasized mass culture?",
+        "answer": [
+          "Andy Warhol, Pop Art movement",
+          "Andy Warhol",
+          "Andy Warhol inspired Pop Art and postmodern literature"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.43,
+          "art": 0.57
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which artistic technique, central to Impressionism, is echoed in the stream-of-consciousness style of which literary work? A. Pointillism in \"Ulysses\" B. Chiaroscuro in \"Moby Dick\"?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.55,
+          "art": 0.45
+        },
+        "theme_consistency_score": 0.48
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Impressionist painting technique is mirrored in the narrative structure of James Joyce's \"Ulysses\"? A. Pointillism B. Chiaroscuro C. Cross-hatching D. Stippling?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.59,
+          "art": 0.41
+        },
+        "theme_consistency_score": 0.62,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.26 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "Which artistic movement's focus on light and color parallels the thematic exploration of perception in Virginia Woolf's \"To the Lighthouse\"? A. Impressionism B. Cubism C. Surrealism D. Expressionism?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.48,
+          "art": 0.52
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 5,
+        "prompt": "Which Impressionist artist’s use of light influenced the narrative style of Marcel Proust’s \"In Search of Lost Time\"? A. Monet B. Degas C. Renoir D. Manet?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.57,
+          "art": 0.43
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 6,
+        "prompt": "Which Impressionist artist is known for painting water scenes? A. Monet B. Degas C. Renoir D. Seurat?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.23,
+        "domain_weights": {
+          "literature": 0.2,
+          "art": 0.8
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "Which Impressionist painter’s depiction of light and reflection most directly parallels Virginia Woolf’s stream-of-consciousness technique in \"To the Lighthouse\"? A. Monet B. Degas C. Renoir D. Seurat?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.49,
+          "art": 0.51
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 8,
+        "prompt": "Which literary technique in \"To the Lighthouse\" mirrors Monet’s use of layered brushstrokes to evoke emotion? A. Symbolism B. Stream-of-consciousness C. Foreshadowing D. Allegory?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.6,
+          "art": 0.4
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_art_literature_29060",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "art",
+      "literature"
+    ],
+    "cross_domain_id": [
+      0,
+      7
+    ],
+    "topic_description": "The influence of chiaroscuro on art and literature, emphasizing its role in shaping Renaissance naturalism, Gothic atmospheric tension, and Romantic emotional expression through light, shadow, and symbolic techniques",
+    "num_turns": 4,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What technique did da Vinci use that influenced both art and literature? A. Chiaroscuro B. Symbolism C. Foreshadowing D. Cross-hatching",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.4,
+          "art": 0.6
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did chiaroscuro influence both Renaissance art and Gothic literature? A. By emphasizing light and shadow B. Through symbolic color use C. By creating dramatic tension D. Via detailed realism",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.59,
+          "art": 0.41
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How did chiaroscuro’s interplay of light and shadow influence both Renaissance naturalism and Gothic literature's atmospheric tension through techniques like cross-hatching and tonal gradation?",
+        "answer": [
+          "Enhanced realism and dramatic mood",
+          "Modeled three-dimensional form and heightened dramatic mood",
+          "Chiaroscuro shaped realism and mood through contrast"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "literature": 0.54,
+          "art": 0.46
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How did chiaroscuro affect emotional expression in Romantic literature?",
+        "answer": [
+          "Enhanced dramatic and emotional contrasts",
+          "Heightened emotional intensity and inner conflict",
+          "Enhanced emotional depth through contrast and shadow"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.55,
+          "art": 0.45
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  }
+]

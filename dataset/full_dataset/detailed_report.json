@@ -1,0 +1,122 @@
+{
+  "total_scenarios": 8598,
+  "by_domain_count": {
+    "1": 1346,
+    "2": 3749,
+    "3": 2105,
+    "4": 1398
+  },
+  "by_difficulty_pattern": {
+    "fluctuate": 2305,
+    "gradual_decrease": 1502,
+    "gradual_increase": 2567,
+    "stable": 1858,
+    "spike": 366
+  },
+  "by_weight_pattern": {
+    "stable": 5032,
+    "fluctuate": 859,
+    "gradual_shift": 1361
+  },
+  "difficulty_stats": {
+    "fluctuate": {
+      "mean": 0.4846391402403333,
+      "std": 0.08569297948445238,
+      "min": 0.202,
+      "max": 0.66625,
+      "count": 2305
+    },
+    "gradual_decrease": {
+      "mean": 0.5016193884344683,
+      "std": 0.07416190841037835,
+      "min": 0.188,
+      "max": 0.66,
+      "count": 1502
+    },
+    "gradual_increase": {
+      "mean": 0.5024851209799593,
+      "std": 0.08100006622611457,
+      "min": 0.1366666666666667,
+      "max": 0.6733333333333333,
+      "count": 2567
+    },
+    "stable": {
+      "mean": 0.5018797755736669,
+      "std": 0.08246919049195947,
+      "min": 0.17,
+      "max": 0.6416666666666667,
+      "count": 1858
+    },
+    "spike": {
+      "mean": 0.3982687570474456,
+      "std": 0.10516911671004991,
+      "min": 0.19125,
+      "max": 0.6000000000000001,
+      "count": 366
+    }
+  },
+  "domain_coverage": {
+    "art": 82,
+    "biology": 87,
+    "chemistry": 90,
+    "economics": 88,
+    "engineering": 75,
+    "finance": 51,
+    "geography": 92,
+    "history": 80,
+    "law": 24,
+    "literature": 42,
+    "math": 65,
+    "medical": 66,
+    "music": 64,
+    "philosophy": 29,
+    "physics": 83,
+    "programming": 84,
+    "psychology": 54,
+    "sociology": 20,
+    "sports": 87,
+    "technology": 83,
+    "art+history": 125,
+    "art+literature": 142,
+    "art+music": 183,
+    "biology+chemistry": 165,
+    "biology+medical": 162,
+    "biology+physics": 159,
+    "chemistry+engineering": 199,
+    "economics+finance": 220,
+    "economics+geography": 206,
+    "economics+history": 158,
+    "economics+sociology": 229,
+    "engineering+finance": 206,
+    "engineering+geography": 186,
+    "engineering+physics": 245,
+    "finance+geography": 186,
+    "geography+history": 89,
+    "geography+sociology": 161,
+    "history+music": 130,
+    "literature+philosophy": 80,
+    "literature+psychology": 70,
+    "philosophy+psychology": 84,
+    "philosophy+sociology": 136,
+    "psychology+sociology": 58,
+    "psychology+technology": 170,
+    "biology+chemistry+physics": 279,
+    "chemistry+engineering+physics": 274,
+    "economics+engineering+geography": 177,
+    "economics+finance+geography": 216,
+    "economics+geography+history": 143,
+    "economics+geography+sociology": 224,
+    "finance+chemistry+physics": 263,
+    "literature+philosophy+psychology": 104,
+    "philosophy+psychology+sociology": 132,
+    "psychology+sociology+technology": 293,
+    "chemistry+physics+biology+engineering": 280,
+    "chemistry+physics+biology+medical": 286,
+    "finance+sociology+economics+geography": 93,
+    "finance+sociology+economics+history": 123,
+    "finance+sociology+geography+history": 94,
+    "psychology+sociology+literature+philosophy": 90,
+    "psychology+sociology+technology+literature": 207,
+    "psychology+sociology+technology+philosophy": 225
+  }
+}

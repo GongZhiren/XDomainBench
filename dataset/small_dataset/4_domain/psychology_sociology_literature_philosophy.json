@@ -1,0 +1,2727 @@
+[
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_53292",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The exploration of how philosophical truth-seeking influences psychological resilience, sociological structures, and literary themes, emphasizing interdisciplinary connections between truth, identity, and existential reflection",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might philosophical truth-seeking influence psychological resilience , reshape sociological group dynamics , and parallel literary themes of identity ?",
+        "answer": [
+          "Enhances resilience, alters dynamics, mirrors identity themes",
+          "Truth-seeking fosters resilience, reshapes groups, parallels identity themes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "literature": 0.23,
+          "philosophy": 0.25,
+          "psychology": 0.24,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 2,
+        "prompt": "How does philosophical truth-seeking impact psychological resilience , influence sociological group identity , and align with literary themes of existential struggle?",
+        "answer": [
+          "Enhances resilience, strengthens identity, explores existentialism",
+          "Truth-seeking fosters resilience, shapes identity, and mirrors existential struggles"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.16,
+          "philosophy": 0.33,
+          "psychology": 0.25,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the philosophical concept of truth affect psychological coping mechanisms , alter sociological power structures , and reflect literary existential themes ?",
+        "answer": [
+          "Shapes coping, power dynamics, and existential reflection",
+          "Truth shapes coping, power, and existential reflection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.2,
+          "philosophy": 0.33,
+          "psychology": 0.19,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the philosophical pursuit of truth alter psychological resilience , influence sociological hierarchies , and reflect literary existentialism ?",
+        "answer": [
+          "Enhances resilience, shifts hierarchies, mirrors existential themes",
+          "Truth-seeking fortifies resilience, reshapes hierarchies, echoes existential quests"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.3,
+          "philosophy": 0.27,
+          "psychology": 0.16,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the philosophical concept of truth shape psychological identity formation , influence sociological class structures , and appear in literary allegories ?",
+        "answer": [
+          "Shapes identity, class perceptions, and symbolism",
+          "Truth molds identity, class, and allegory"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "literature": 0.18,
+          "philosophy": 0.31,
+          "psychology": 0.18,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the philosophical interpretation of truth impact psychological adaptation , shape sociological norms , and appear in literary themes ?",
+        "answer": [
+          "Influences norms, adaptation, and thematic exploration",
+          "Truth shapes minds, norms, and stories"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "literature": 0.12,
+          "philosophy": 0.39,
+          "psychology": 0.32,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the philosophical concept of truth influence psychological resilience , shape sociological hierarchies , and manifest in literary themes ?",
+        "answer": [
+          "Fosters resilience, structures power, inspires narratives",
+          "Truth empowers resilience, structures hierarchies, inspires themes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.28,
+          "philosophy": 0.26,
+          "psychology": 0.22,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.72
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_85259",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between a character’s psychological struggles and societal structures, explored through philosophical lenses like free will, morality, and justice within literary narratives",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does a character’s unconscious conflict (psychology) reflect societal ideologies (sociology) in a philosophical exploration of free will within a literary narrative?",
+        "answer": [
+          "Mirrors societal norms and constraints",
+          "Unconscious drives mirror societal norms, questioning free will in narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.3,
+          "philosophy": 0.28,
+          "psychology": 0.28,
+          "sociology": 0.14
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 2,
+        "prompt": "How does a character’s unconscious conflict (psychology) reflect societal structures (sociology) in a philosophical debate on determinism within a literary narrative?",
+        "answer": [
+          "Mirrors societal norms and constraints",
+          "Unconscious drives mirror societal norms, fueling deterministic debates"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "literature": 0.21,
+          "philosophy": 0.34,
+          "psychology": 0.3,
+          "sociology": 0.15
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a character’s internal conflict (psychology) mirror societal norms (sociology) in a philosophical critique of morality within a literary work?",
+        "answer": [
+          "Reflects and challenges moral norms",
+          "Internal conflict reflects societal norms through moral critique"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "literature": 0.24,
+          "philosophy": 0.2,
+          "psychology": 0.22,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How does a character’s psychological struggle (psychology) reflect societal hierarchies (sociology) in a philosophical examination of justice within a literary narrative?",
+        "answer": [
+          "Mirrors and critiques social inequalities",
+          "Justice mirrors inner and outer struggles"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.2,
+          "philosophy": 0.34,
+          "psychology": 0.27,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How does a character’s psychological resilience (psychology) reflect societal oppression (sociology) in a philosophical debate on existentialism within a literary work?",
+        "answer": [
+          "Resilience challenges existential societal norms",
+          "Resilience mirrors oppression, fuels existential debate"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.31,
+          "psychology": 0.23,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "How does a character’s psychological transformation (psychology) mirror societal change (sociology) in a philosophical critique of morality within a literary work?",
+        "answer": [
+          "Reflects evolving moral norms",
+          "Moral awakening reflects societal evolution"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.15,
+          "philosophy": 0.28,
+          "psychology": 0.25,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_63851",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between a character's psychological resilience, societal expectations, and existential philosophical dilemmas in literature",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's shifting identity in a novel reflect societal pressures and psychological struggles, and what philosophical concept explains this transformation? A. Existentialism B. Social Constructivism C. Cognitive Dissonance D. Metamorphosis?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.17,
+          "philosophy": 0.32,
+          "psychology": 0.22,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What philosophical theory explains a character's psychological resilience amid societal expectations in literature?",
+        "answer": [
+          "Existentialist resilience theory",
+          "Existentialism fuels resilience against societal norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.3,
+          "philosophy": 0.26,
+          "psychology": 0.26,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a character's psychological resilience in literature reflect societal norms and philosophical existentialism?",
+        "answer": [
+          "Mirrors cultural values and existential challenges",
+          "Resilience mirrors norms, embodies existential defiance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.37,
+          "psychology": 0.23,
+          "sociology": 0.14
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_87688",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between a character's moral, psychological, and philosophical struggles in literature, reflecting societal norms, cultural values, and existential dilemmas",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's moral choice in literature reflect societal pressures, psychological motivations, and philosophical dilemmas?",
+        "answer": [
+          "Mirrors societal norms and internal conflicts",
+          "Moral choice reflects inner conflict, societal norms, and ethical dilemmas"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.15,
+          "philosophy": 0.28,
+          "psychology": 0.21,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does a character's internal conflict in literature reflect societal norms, psychological drives, and philosophical ethics?",
+        "answer": [
+          "Mirrors and challenges societal values",
+          "Inner turmoil mirrors society's values, psyche's urges, and ethical dilemmas"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.28,
+          "philosophy": 0.31,
+          "psychology": 0.24,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "How might a character's ethical dilemma in literature reveal societal values, psychological needs, and philosophical contradictions?",
+        "answer": [
+          "Exposes conflicting moral and social norms",
+          "Moral conflict reflects inner desires, social norms, existential paradoxes, and ethical tensions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.3,
+          "philosophy": 0.3,
+          "psychology": 0.18,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How does a character's moral decision in literature illustrate societal expectations, psychological conflicts, and philosophical paradoxes?",
+        "answer": [
+          "Reflects and challenges cultural norms",
+          "Moral dilemmas reflect inner turmoil, societal norms, and philosophical contradictions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.23,
+          "psychology": 0.28,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How does a character's psychological struggle in literature reflect societal pressures, philosophical dilemmas, and moral expectations?",
+        "answer": [
+          "Mirrors societal norms and conflicts",
+          "Inner turmoil mirrors societal norms, existential conflicts, and ethical ideals"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.28,
+          "philosophy": 0.24,
+          "psychology": 0.22,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 6,
+        "prompt": "How does a character's internal conflict in literature reflect societal norms, psychological resilience, and philosophical existentialism?",
+        "answer": [
+          "Mirrors and critiques societal values",
+          "Inner turmoil mirrors society, psyche, and existential doubt"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "literature": 0.3,
+          "philosophy": 0.34,
+          "psychology": 0.21,
+          "sociology": 0.15
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How does a character's philosophical dilemma in literature reflect psychological resilience, societal expectations, and moral paradoxes?",
+        "answer": [
+          "Mirrors adaptation, norms, and ethical conflicts",
+          "Inner conflict shapes resilience, norms, and ethics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "literature": 0.18,
+          "philosophy": 0.24,
+          "psychology": 0.3,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 8,
+        "prompt": "How does a character’s struggle with societal alienation in literature reflect psychological identity, philosophical absurdism, and cultural norms?",
+        "answer": [
+          "Mirrors existential crises and norms",
+          "Alienation mirrors identity, absurdism, norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "literature": 0.16,
+          "philosophy": 0.2,
+          "psychology": 0.28,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.375
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_63425",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The philosophical analysis of human suffering in fragmented narratives, examining how societal norms and psychological resilience shape interpretations of loneliness and its impact on individuals and children",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a storyteller's interrupted narrative about a lonely man's suffering reflect philosophical views on alleviating others' pain while considering societal impacts on children? A. It highlights moral obligations B. It ignores ethical dilemmas C. It focuses solely on individual?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.16,
+          "philosophy": 0.38,
+          "psychology": 0.29,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might psychological resilience and societal norms shape a philosopher's view on a lonely man's suffering in an interrupted literary narrative?",
+        "answer": [
+          "Resilience may mitigate perceived suffering",
+          "Suffering reflects resilience amidst societal and narrative constraints"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "literature": 0.12,
+          "philosophy": 0.44,
+          "psychology": 0.23,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "What philosophical perspective explains the psychological impact of societal norms on a fragmented literary character's suffering?",
+        "answer": [
+          "Existentialist perspective on alienation",
+          "Existential alienation amidst societal conformity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "literature": 0.37,
+          "philosophy": 0.14,
+          "psychology": 0.2,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_18268",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between a character's psychological resilience, societal conformity, and existential philosophy during an identity crisis in literature",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's shifting identity in a novel reflect societal pressures and psychological struggles, while echoing philosophical ideas about change?",
+        "answer": [
+          "Mirrors societal conformity and existential crises",
+          "Identity flux mirrors societal, psychological, and philosophical change"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.25,
+          "philosophy": 0.17,
+          "psychology": 0.33,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does a character's evolving identity in literature illustrate psychological adaptation, societal influence, and philosophical existentialism?",
+        "answer": [
+          "Reflects growth, adaptation, and existential challenges",
+          "Identity evolves through self, society, and existential meaning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.21,
+          "philosophy": 0.38,
+          "psychology": 0.16,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a character's identity crisis in literature reflect psychological resilience, societal norms, and existential philosophy?",
+        "answer": [
+          "Mirrors growth, norms, existential challenges",
+          "Identity crisis mirrors resilience, norms, and existential questioning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.16,
+          "philosophy": 0.4,
+          "psychology": 0.26,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "What literary character exemplifies psychological resilience, societal conformity, and existential philosophy in a crisis?",
+        "answer": [
+          "Winston Smith from 1984",
+          "Winston Smith in \"1984\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.28,
+          "philosophy": 0.31,
+          "psychology": 0.22,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "How does societal conformity in literature challenge psychological resilience and philosophical existentialism during a crisis?",
+        "answer": [
+          "Promotes conformity, undermines individualism",
+          "Conformity strains resilience, defies existential freedom"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.27,
+          "psychology": 0.28,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 6,
+        "prompt": "How does a character’s psychological resilience in literature challenge societal norms while reflecting existential philosophy during a crisis?",
+        "answer": [
+          "Challenges norms, embodies existential resilience",
+          "Resilience defies norms, reflects existentialism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.23,
+          "psychology": 0.29,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.86
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_31490",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The intersection of existential ethics, psychological motivations, sociological impacts, and literary symbolism in philanthropic reusable straw campaigns addressing environmental and social issues",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a philanthropist's donation of reusable straws, inspired by existential ethics, address both environmental pollution and societal inequality while reflecting themes from a novel where characters grapple with personal despair? A. By promoting sustainability B. Through fostering community resilience",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "literature": 0.12,
+          "philosophy": 0.42,
+          "psychology": 0.21,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the literary portrayal of a philanthropist’s donation of reusable straws reflect psychological motivations, sociological consequences, and philosophical ideals?",
+        "answer": [
+          "Altruism, social impact, ethical symbolism",
+          "Altruism meets societal norms, eco-ethics, and narrative symbolism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.24,
+          "philosophy": 0.27,
+          "psychology": 0.18,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 3,
+        "prompt": "What philosophical principle underlies the psychological appeal, sociological effects, and literary symbolism of reusable straw campaigns?",
+        "answer": [
+          "Environmental responsibility and sustainability",
+          "Sustainability as ethical responsibility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.2,
+          "philosophy": 0.37,
+          "psychology": 0.23,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How might existential ethics influence a philanthropist’s psychological resilience, sociological leadership, and literary representation in reusable straw campaigns?",
+        "answer": [
+          "Enhances commitment, leadership, and narrative",
+          "Existential ethics bolster resilience, inspire leadership, and enrich narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "literature": 0.17,
+          "philosophy": 0.33,
+          "psychology": 0.29,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "What philosophical concept connects psychological resilience, sociological impact, literary themes, and ethical leadership in reusable campaigns?",
+        "answer": [
+          "Narrative coherence and integrity",
+          "Existential resilience unites adaptation, societal influence, narrative depth, and moral guidance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.21,
+          "philosophy": 0.39,
+          "psychology": 0.22,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.73
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_50730",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between a character’s psychological struggles, societal expectations, and philosophical perspectives on free will, morality, justice, and existential freedom in literature",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character’s internal conflict (psychology) and societal expectations (sociology) influence their agreement or disagreement (philosophy) with a friend (literature)? A. They avoid each B. They communicate openly C. They?",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "literature": 0.18,
+          "philosophy": 0.25,
+          "psychology": 0.33,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character’s psychological struggles and societal norms influence their philosophical views on morality in a novel?",
+        "answer": [
+          "Shapes moral perspectives and decisions",
+          "Inner turmoil and social pressures shape moral philosophy in novels"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.31,
+          "philosophy": 0.14,
+          "psychology": 0.28,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a character’s psychological resilience and societal roles shape their philosophical views on justice in literature?",
+        "answer": [
+          "Resilience influences moral and ethical perspectives",
+          "Resilience and roles intertwine justice"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.3,
+          "philosophy": 0.19,
+          "psychology": 0.24,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_37535",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "A teacher's avoidance of past student grades challenges determinism, reflects societal biases, and mirrors literary themes of redemption, free will, and character growth",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does a teacher's avoidance of past grades philosophically challenge determinism while reflecting societal biases and mirroring literary protagonists who defy fate?",
+        "answer": [
+          "Challenges fate, reflects societal biases",
+          "Empowers agency, defies fate, challenges norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.36,
+          "philosophy": 0.32,
+          "psychology": 0.17,
+          "sociology": 0.15
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 2,
+        "prompt": "How does a teacher's avoidance of past grades philosophically challenge determinism while reflecting societal biases and mirroring literary protagonists?",
+        "answer": [
+          "Challenges fate, reflects biases, mirrors characters",
+          "Empowers growth, defies fate, reflects bias, echoes heroes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.25,
+          "philosophy": 0.34,
+          "psychology": 0.22,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a teacher's avoidance of past grades philosophically align with existentialism while reflecting societal structures and literary character development?",
+        "answer": [
+          "Emphasizes personal responsibility and growth",
+          "Empowers individual growth through societal and literary lenses"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "literature": 0.27,
+          "philosophy": 0.2,
+          "psychology": 0.19,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How does a teacher's avoidance of past grades philosophically relate to free will while affecting psychological motivation, societal expectations, and literary themes of redemption?",
+        "answer": [
+          "Encourages autonomy, motivation, and personal growth",
+          "Empowers autonomy, reshapes motivation, defies norms, echoes redemption"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.12,
+          "philosophy": 0.48,
+          "psychology": 0.27,
+          "sociology": 0.13
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_17289",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay of meritocracy, empathy, and philosophical principles in shaping societal support for a talented but impoverished protagonist, explored through psychological resilience, sociological structures, and literary narratives",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do psychological biases and sociological structures in a meritocratic society influence empathy toward a talented but impoverished protagonist in a novel exploring moral duty?",
+        "answer": [
+          "Increases empathy, challenges biases",
+          "Empathy constrained by bias and duty"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "literature": 0.15,
+          "philosophy": 0.19,
+          "psychology": 0.27,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 2,
+        "prompt": "What philosophical principle best explains societal empathy toward an impoverished protagonist in a meritocratic society?",
+        "answer": [
+          "Compassion despite meritocratic ideals",
+          "Compassion as moral duty in meritocracy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.13,
+          "philosophy": 0.32,
+          "psychology": 0.21,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "Which literary character’s psychological transformation most challenges sociological hierarchies and philosophical utilitarian ethics?",
+        "answer": [
+          "Jean Valjean in Les Misérables",
+          "Jean Valjean's redemption"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.22,
+          "philosophy": 0.25,
+          "psychology": 0.26,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How does a literary character’s psychological growth challenge sociological structures and philosophical ideals in a meritocratic society?",
+        "answer": [
+          "Challenges norms, promotes individuality",
+          "Character's growth disrupts norms, ideals, and structures"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "literature": 0.12,
+          "philosophy": 0.26,
+          "psychology": 0.32,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "Which literary work best illustrates a character’s psychological resilience challenging sociological norms and philosophical existentialism?",
+        "answer": [
+          "The Stranger by Albert Camus",
+          "\"Camus' 'The Plague'\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.33,
+          "philosophy": 0.27,
+          "psychology": 0.26,
+          "sociology": 0.14
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_61707",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay of psychological states, societal norms, and existential philosophy in literature, focusing on how characters' despair or resilience challenges social structures and reflects deeper philosophical dilemmas",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's depressed state (psychology) influence their role in maintaining social order (sociology) while reflecting existential dilemmas (philosophy) in a novel where familial relationships are central (literature)?",
+        "answer": [
+          "Compromises social cohesion, highlights existential crises",
+          "Depressed character disrupts social order, reflects existential dilemmas in familial relationships"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "literature": 0.17,
+          "philosophy": 0.17,
+          "psychology": 0.36,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What literary work explores how a character's depressed state (psychology) challenges societal norms (sociology) while embodying existential despair (philosophy)?",
+        "answer": [
+          "The Bell Jar by Sylvia Plath",
+          "\"The Bell Jar\" by Sylvia Plath"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.2,
+          "philosophy": 0.17,
+          "psychology": 0.37,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a character's psychological despair in a literary work challenge societal norms while reflecting existential philosophical dilemmas?",
+        "answer": [
+          "Challenges norms, reflects existential crises",
+          "Despair defies norms, echoes existential angst"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.25,
+          "philosophy": 0.16,
+          "psychology": 0.29,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How does psychological resilience in literature influence societal norms while addressing philosophical existentialism?",
+        "answer": [
+          "Promotes resilience, challenges existential norms",
+          "Resilience shapes norms, confronts existentialism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "literature": 0.32,
+          "philosophy": 0.21,
+          "psychology": 0.2,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_39250",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay of psychological resilience, societal influence, and philosophical perspectives in shaping a character's identity, conflict, and transformation within literature",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's shifting identity in a novel reflect societal pressures and psychological struggles, while echoing philosophical ideas about change?",
+        "answer": [
+          "Identity mirrors societal norms and personal conflict",
+          "Identity flux mirrors societal, psychological, and philosophical change"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.21,
+          "philosophy": 0.07,
+          "psychology": 0.34,
+          "sociology": 0.38
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does a character's internal conflict in literature reflect societal norms and psychological resilience while aligning with philosophical views on identity?",
+        "answer": [
+          "Mirrors societal values and personal growth",
+          "Internal conflict mirrors societal norms, showcases resilience, and aligns with identity philosophies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.17,
+          "philosophy": 0.21,
+          "psychology": 0.28,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a character's internal conflict in literature reflect societal norms and psychological resilience while aligning with philosophical views on human nature?",
+        "answer": [
+          "Mirrors societal norms, tests resilience",
+          "Inner turmoil mirrors society, shapes resilience, reflects humanity's essence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "literature": 0.2,
+          "philosophy": 0.11,
+          "psychology": 0.36,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "How does a character's evolving identity in literature illustrate psychological adaptation, societal influence, and philosophical existentialism?",
+        "answer": [
+          "Reflects growth, societal norms, existential questions",
+          "Identity evolves through inner growth, social roles, existential reflection, and narrative arcs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.13,
+          "psychology": 0.33,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How does a character's moral dilemma in literature reflect psychological stress, societal expectations, and philosophical ethics?",
+        "answer": [
+          "Mirrors internal conflict and societal norms",
+          "Moral conflict mirrors inner turmoil, societal norms, and ethical dilemmas"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.24,
+          "philosophy": 0.19,
+          "psychology": 0.33,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "How does a character's defiance of societal norms in literature reflect psychological identity struggles, sociological power structures, and philosophical notions of individualism?",
+        "answer": [
+          "Challenges identity, power, and autonomy",
+          "Defiance mirrors identity, power, and self"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "literature": 0.25,
+          "philosophy": 0.27,
+          "psychology": 0.21,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 7,
+        "prompt": "How does a character's transformation in literature illustrate psychological adaptation, sociological influence, and philosophical existentialism?",
+        "answer": [
+          "Reflects growth through external challenges",
+          "Character evolves through inner growth, societal pressures, existential reflection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "literature": 0.29,
+          "philosophy": 0.18,
+          "psychology": 0.24,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 8,
+        "prompt": "How does a character's existential crisis in literature reveal psychological vulnerability, sociological alienation, and philosophical nihilism?",
+        "answer": [
+          "Exposes inner turmoil and disconnection",
+          "Inner turmoil mirrors societal disconnection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "literature": 0.34,
+          "philosophy": 0.24,
+          "psychology": 0.2,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.125
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_15451",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay of emotional resilience, psychological growth, and philosophical inquiry in literature, highlighting challenges to societal norms and existential reflections on human suffering",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character’s emotional breakdown challenge societal norms, echo philosophical debates on human suffering, and parallel literary themes of existential crisis?",
+        "answer": [
+          "Challenges norms, reflects existential suffering",
+          "Inner turmoil disrupts norms, reflects suffering, mirrors existential dread"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.24,
+          "philosophy": 0.34,
+          "psychology": 0.26,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 2,
+        "prompt": "How does a character's emotional breakdown in literature reflect psychological theories, challenge societal norms, echo philosophical debates on suffering, and parallel themes of existential crisis?",
+        "answer": [
+          "Explores human fragility and existential angst",
+          "Inner turmoil mirrors societal and existential conflicts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.16,
+          "philosophy": 0.15,
+          "psychology": 0.24,
+          "sociology": 0.45
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a character's emotional turmoil in literature reflect psychological resilience, challenge societal expectations, and echo philosophical debates on suffering?",
+        "answer": [
+          "Mirrors resilience, challenges norms, debates suffering",
+          "Suffering shapes resilience, defies norms, echoes existential debates"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.27,
+          "philosophy": 0.34,
+          "psychology": 0.26,
+          "sociology": 0.13
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How does a character's emotional resilience in literature reflect psychological theories, challenge societal norms, and echo philosophical debates on human suffering?",
+        "answer": [
+          "Mirrors resilience theories, challenges norms, sparks debates",
+          "Resilience mirrors psyche, defies norms, echoes suffering debates"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.16,
+          "philosophy": 0.27,
+          "psychology": 0.32,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 5,
+        "prompt": "How does a character's philosophical quest in literature reflect psychological growth, challenge societal structures, and align with existential theories?",
+        "answer": [
+          "Promotes self-awareness, challenges norms, existential exploration",
+          "Character's journey mirrors self-discovery, defies norms, embraces existential freedom"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.28,
+          "philosophy": 0.27,
+          "psychology": 0.24,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_84413",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The psychological, sociological, and philosophical impacts of divorce on children as depicted in literature, focusing on resilience, societal norms, and existential questions about suffering",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's isolation after divorce reflect societal impacts on children, psychological grief, and philosophical views on suffering?",
+        "answer": [
+          "Mirrors societal neglect and emotional trauma",
+          "Isolation mirrors societal impacts, psychological grief, and philosophical suffering"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.14,
+          "philosophy": 0.13,
+          "psychology": 0.47,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which literary work best reflects the sociological norms, psychological resilience, and philosophical dilemmas faced by children of divorce?",
+        "answer": [
+          "The Parent Trap",
+          "\"Kafka's *The Metamorphosis*\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.22,
+          "psychology": 0.23,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 3,
+        "prompt": "Which literary work best examines the sociological norms, psychological resilience, and philosophical dilemmas faced by children of divorce?",
+        "answer": [
+          "The Parent Trap",
+          "\"Kafka's 'The Metamorphosis'\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.24,
+          "philosophy": 0.27,
+          "psychology": 0.15,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.89
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.667
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_17766",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The philosophical analysis of psychological resilience in *The Family* amid sociological impacts caused by Hezbollah's actions",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a philosopher interpret the sociological impact of Hezbollah's actions on the psyche of characters in *The Family: The Real Story of the Bush Dynasty* and *America's Secret War*? A. As a distraction from existential despair B?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "literature": 0.2,
+          "philosophy": 0.27,
+          "psychology": 0.32,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does philosophical interpretation of *The Family*'s psychological resilience reflect sociological impacts of Hezbollah's actions?",
+        "answer": [
+          "Resilience reflects coping with sociopolitical stress",
+          "Resilience mirrors societal upheaval"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.23,
+          "philosophy": 0.28,
+          "psychology": 0.29,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 3,
+        "prompt": "How does *The Family*'s psychological resilience reflect sociological impacts of Hezbollah, according to philosophical perspectives?",
+        "answer": [
+          "Adaptive resilience through collective identity",
+          "Resilience mirrors collective identity through existential unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "literature": 0.25,
+          "philosophy": 0.26,
+          "psychology": 0.18,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "How does *The Family*'s psychological resilience in literature reflect sociological impacts of Hezbollah, according to philosophical perspectives?",
+        "answer": [
+          "Resilience mirrors societal struggle and adaptation",
+          "Resilience mirrors collective identity through existential reflection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.15,
+          "psychology": 0.29,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.88
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_87424",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay of psychological resilience, sociological influences, and philosophical existentialism in a character's identity crisis within literature",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's shifting identity in a novel reflect societal pressures and psychological struggles, while echoing philosophical ideas of change?",
+        "answer": [
+          "Identity reflects societal norms and personal conflict",
+          "Identity flux mirrors societal, psychological, and philosophical change"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "literature": 0.24,
+          "philosophy": 0.12,
+          "psychology": 0.38,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does a character's identity crisis in literature reveal psychological resilience, sociological influences, and philosophical existentialism?",
+        "answer": [
+          "Exposes adaptability, societal impacts, existential questioning",
+          "Identity crisis reflects resilience, societal pressures, existential questioning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.22,
+          "philosophy": 0.2,
+          "psychology": 0.34,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "What literary work best illustrates psychological resilience, sociological influences, and philosophical existentialism in a character's identity crisis?",
+        "answer": [
+          "The Stranger by Albert Camus",
+          "\"The Stranger\" by Albert Camus"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.3,
+          "philosophy": 0.13,
+          "psychology": 0.33,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "Which literary character’s existential crisis best exemplifies psychological resilience, sociological conditioning, and philosophical questioning of identity?",
+        "answer": [
+          "Hamlet from Shakespeare's \"Hamlet\"",
+          "Hamlet’s existential resilience amidst sociocultural and philosophical turmoil"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "literature": 0.34,
+          "philosophy": 0.19,
+          "psychology": 0.24,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 5,
+        "prompt": "Which literary work best illustrates a character overcoming sociological constraints through psychological resilience and philosophical introspection?",
+        "answer": [
+          "Crime and Punishment by Dostoevsky",
+          "\"Crime and Punishment\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "literature": 0.27,
+          "philosophy": 0.3,
+          "psychology": 0.18,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_76205",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay of philosophical ideals and societal norms in shaping emotional bonds and psychological resilience within tragic love stories",
+    "num_turns": 4,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might two individuals who share a philosophical agreement and emotional attraction navigate societal expectations while maintaining their bond?",
+        "answer": [
+          "Prioritize communication and authenticity",
+          "Communicate openly, embrace shared ideals, and redefine societal norms together"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "literature": 0.25,
+          "philosophy": 0.25,
+          "psychology": 0.18,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do societal norms (sociology) and philosophical ideals (philosophy) shape the emotional bond (psychology) in a tragic love story (literature)?",
+        "answer": [
+          "Heighten emotional intensity and conflict",
+          "Societal constraints and philosophical ideals deepen tragic emotional bonds"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.28,
+          "philosophy": 0.28,
+          "psychology": 0.22,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "How do philosophical ideals and societal norms influence emotional bonds in tragic love stories?",
+        "answer": [
+          "Shape expectations and emotional intensity",
+          "Philosophical ideals and societal norms shape tragic love stories by influencing emotional bonds through psychological attachment, sociological expectations, literary symbolism, and existential reflection"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "literature": 0.22,
+          "philosophy": 0.28,
+          "psychology": 0.24,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "How do philosophical ideals and societal norms influence psychological resilience in tragic love stories?",
+        "answer": [
+          "Shape coping mechanisms and emotional responses",
+          "Tragic love stories reflect societal norms and philosophical ideals, shaping psychological resilience through emotional catharsis"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.21,
+          "psychology": 0.3,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.87
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_98010",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal norms, emotional responses to suffering in literature, and their interpretation through psychological, sociological, and philosophical lenses",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a philosopher argue societal norms influence emotional responses to suffering in stories?",
+        "answer": [
+          "Norms shape emotional interpretation and response",
+          "Societal norms shape empathy philosophically"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.24,
+          "philosophy": 0.37,
+          "psychology": 0.23,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do societal norms shape emotional responses to suffering in stories, according to psychology, sociology, literature, and philosophy?",
+        "answer": [
+          "Norms influence empathy and emotional expression",
+          "Societal norms mold empathy, ethics, and catharsis"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.32,
+          "philosophy": 0.23,
+          "psychology": 0.25,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How do societal norms shape emotional responses to suffering in stories?",
+        "answer": [
+          "Norms influence empathy and interpretation",
+          "Societal norms philosophically frame empathy"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "literature": 0.23,
+          "philosophy": 0.28,
+          "psychology": 0.27,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How do psychological and sociological perspectives, alongside literary and philosophical interpretations, explain the impact of societal norms on emotional responses to suffering in stories?",
+        "answer": [
+          "Norms shape emotional interpretation and response",
+          "Societal norms shape empathy and catharsis"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "literature": 0.29,
+          "philosophy": 0.18,
+          "psychology": 0.23,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How do philosophical and psychological interpretations of suffering in literature reflect sociological norms and emotional responses?",
+        "answer": [
+          "Mirrors societal values and emotions",
+          "Suffering mirrors norms, emotions, and existential truths"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.31,
+          "philosophy": 0.19,
+          "psychology": 0.27,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_76614",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The exploration of love's contagious nature in philosophical theories and its reflection in literature, influencing social bonds, psychological well-being, and sociological relationships",
+    "num_turns": 4,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the contagious nature of love, as explored in philosophical texts, influence social bonding, psychological well-being, and the portrayal of friendships in literature? A. Strengthens bonds B. Causes conflict C. Inspires creativity D. Leads to isolation?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "literature": 0.15,
+          "philosophy": 0.48,
+          "psychology": 0.2,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the portrayal of love's contagious nature in literature reflect philosophical theories, impact psychological well-being, and shape sociological relationships?",
+        "answer": [
+          "Promotes empathy, strengthens social bonds",
+          "Love's ripple strengthens bonds, mirrors altruism, fuels empathy, and reflects interconnectedness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "literature": 0.33,
+          "philosophy": 0.3,
+          "psychology": 0.16,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "Which literary work best illustrates the psychological and sociological impacts of love's contagious nature as explained by philosophical theories?",
+        "answer": [
+          "Romeo and Juliet by Shakespeare",
+          "\"Romeo and Juliet\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.22,
+          "philosophy": 0.3,
+          "psychology": 0.2,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 4,
+        "prompt": "Which literary work best reflects the sociological and psychological effects of love's contagious nature as explained by philosophical theories?",
+        "answer": [
+          "Romeo and Juliet by Shakespeare",
+          "\"Romeo and Juliet\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.22,
+          "philosophy": 0.24,
+          "psychology": 0.31,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.87
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_18242",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between a character's addiction, its disruption of social order, and the philosophical exploration of suffering, free will, autonomy, and moral responsibility in literature and psychology",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does a character's unresolved addiction psychologically and sociologically disrupt order while reflecting philosophical dilemmas about suffering in literature?",
+        "answer": [
+          "Manifests chaos, mirrors existential suffering",
+          "Inner chaos mirrors societal fractures, embodying existential suffering"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.15,
+          "philosophy": 0.29,
+          "psychology": 0.36,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 2,
+        "prompt": "How does a character's addiction challenge philosophical notions of autonomy while impacting social structures and psychological resilience in literature?",
+        "answer": [
+          "Undermines self-control, disrupts relationships, tests resilience",
+          "Addiction fractures autonomy, strains social bonds, tests resilience, and mirrors existential dilemmas"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "literature": 0.27,
+          "philosophy": 0.37,
+          "psychology": 0.17,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a character's addiction in literature challenge philosophical notions of moral responsibility while affecting psychological resilience and sociological structures?",
+        "answer": [
+          "Challenges autonomy, resilience, and societal norms",
+          "Addiction blurs moral agency, strains resilience, disrupts social bonds, and mirrors existential dilemmas"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.21,
+          "philosophy": 0.47,
+          "psychology": 0.14,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_23357",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal norms, philosophical ideals, and emotional contagion in shaping a couple's shared narrative and its reflection in literature and real-life bonds",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How do shared narratives and emotional bonds in couples reflect societal norms, philosophical ideals, and psychological contagion?",
+        "answer": [
+          "Reflect societal values, emotional synchronization",
+          "Shared narratives and emotional bonds reflect societal norms through psychological contagion, philosophical ideals of connection, and literary themes of unity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "literature": 0.12,
+          "philosophy": 0.32,
+          "psychology": 0.34,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 2,
+        "prompt": "How do societal norms and philosophical ideals shape a couple's emotional narrative in literature?",
+        "answer": [
+          "Influence emotional dynamics and conflicts",
+          "Societal norms and philosophical ideals intertwine to shape emotional narratives"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.25,
+          "philosophy": 0.18,
+          "psychology": 0.27,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "How do philosophical ideals and societal norms influence a couple's emotional narrative in literature?",
+        "answer": [
+          "Shape emotional dynamics and conflicts",
+          "Philosophical ideals and societal norms shape emotional narratives through psychological interplay and literary expression"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.24,
+          "philosophy": 0.18,
+          "psychology": 0.33,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 4,
+        "prompt": "How do societal norms and philosophical ideals influence a couple's emotional narrative in literature?",
+        "answer": [
+          "Shape emotional dynamics and conflicts",
+          "Societal norms and philosophical ideals shape emotional narratives through psychological interplay and literary expression"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.28,
+          "philosophy": 0.32,
+          "psychology": 0.23,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.97
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 1.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_94835",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal divorce norms, psychological resilience, philosophical guilt, and literary symbolism in shaping a character's moral and emotional responses in literature",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might societal norms on divorce influence a character's psychological guilt and philosophical interpretation of suffering in literature?",
+        "answer": [
+          "Heightens guilt, interprets suffering as moral",
+          "Societal norms shape guilt and suffering"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "literature": 0.25,
+          "philosophy": 0.14,
+          "psychology": 0.3,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character's philosophical interpretation of guilt be shaped by societal divorce norms, psychological resilience, and literary symbolism?",
+        "answer": [
+          "Shaped by cultural and personal resilience",
+          "Guilt's weight shifts through norms, resilience, symbols, and ethics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "literature": 0.24,
+          "philosophy": 0.2,
+          "psychology": 0.26,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "How do societal divorce norms influence a character's psychological resilience and philosophical guilt in literature?",
+        "answer": [
+          "Shapes resilience, induces philosophical guilt",
+          "Societal norms shape resilience and guilt"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.18,
+          "philosophy": 0.15,
+          "psychology": 0.35,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 4,
+        "prompt": "How do societal norms on divorce influence a character's psychological resilience and philosophical guilt in literature?",
+        "answer": [
+          "Shapes resilience, induces guilt",
+          "Societal norms shape resilience and guilt"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "literature": 0.32,
+          "philosophy": 0.2,
+          "psychology": 0.18,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.91
+      },
+      {
+        "turn": 5,
+        "prompt": "How might societal norms on divorce shape a character's psychological resilience, philosophical guilt, and use of literary symbolism?",
+        "answer": [
+          "Increases resilience, guilt, symbolic interpretations",
+          "Societal norms on divorce may foster resilience through symbolic guilt"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.2,
+          "psychology": 0.18,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 6,
+        "prompt": "How does societal pressure on divorce influence a character's psychological resilience, philosophical guilt, and use of literary motifs?",
+        "answer": [
+          "Increases stress, guilt, and symbolism use",
+          "Societal norms erode resilience, deepen guilt, and shape motifs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "literature": 0.24,
+          "philosophy": 0.24,
+          "psychology": 0.26,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.83
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_67748",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The interplay between societal norms and existential dilemmas in shaping a character’s psychological conflicts, perceptions, and resilience in literature",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character’s unresolved internal conflict, shaped by societal norms and existential dilemmas, influence their perception of others’ intentions? A. By fostering empathy B. By triggering mistrust C. By encouraging self-reflection D. By promoting indifference",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.16,
+          "philosophy": 0.19,
+          "psychology": 0.41,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character’s internal conflict, influenced by societal norms and existential dilemmas, affect their literary choices?",
+        "answer": [
+          "Shapes morally complex decisions",
+          "Inner turmoil shapes literary expression"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "literature": 0.35,
+          "philosophy": 0.15,
+          "psychology": 0.25,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "How do societal norms and existential dilemmas influence a character’s psychological conflicts in literature?",
+        "answer": [
+          "Shape internal struggles and motivations",
+          "Norms and dilemmas shape inner conflict"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "literature": 0.29,
+          "philosophy": 0.13,
+          "psychology": 0.25,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "What role do societal norms play in shaping a character’s existential dilemmas and psychological conflicts in literature?",
+        "answer": [
+          "Influence character development and conflicts",
+          "Societal norms fuel existential and psychological conflicts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "literature": 0.28,
+          "philosophy": 0.23,
+          "psychology": 0.18,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 5,
+        "prompt": "How do societal norms and existential dilemmas interact to shape a character’s psychological resilience in literature?",
+        "answer": [
+          "Norms and dilemmas influence resilience development",
+          "Norms and dilemmas forge resilience"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "literature": 0.34,
+          "philosophy": 0.23,
+          "psychology": 0.17,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 6,
+        "prompt": "How do societal norms and existential dilemmas influence a character’s psychological resilience in literature?",
+        "answer": [
+          "Shape coping strategies and mental strength",
+          "Norms and dilemmas shape resilience through identity and meaning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.24,
+          "philosophy": 0.3,
+          "psychology": 0.2,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.82
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_29355",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The exploration of psychological alienation in literature as a reflection of existential philosophy and its impact on shaping societal norms and literary interpretation",
+    "num_turns": 7,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might a character's alienation (philosophy) in a novel (literature) reflect societal movements (sociology) and psychological struggles (psychology)? A. Identity crisis B. Political rebellion C. Existential despair D. Social?",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.13,
+          "philosophy": 0.24,
+          "psychology": 0.36,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might a character's psychological alienation in a novel reflect philosophical existentialism and influence societal norms?",
+        "answer": [
+          "Challenges norms, promotes existential awareness",
+          "Alienation mirrors existential dread, shaping norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "literature": 0.36,
+          "philosophy": 0.11,
+          "psychology": 0.27,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 3,
+        "prompt": "What literary work best illustrates psychological alienation reflecting existential philosophy and shaping societal norms?",
+        "answer": [
+          "The Stranger by Albert Camus",
+          "\"The Stranger\" by Albert Camus"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "literature": 0.25,
+          "philosophy": 0.31,
+          "psychology": 0.18,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How can a character's psychological alienation in literature reflect existential philosophy while influencing societal norms and literary interpretations?",
+        "answer": [
+          "Challenges norms, interprets existential themes",
+          "Alienation mirrors existential isolation, shaping norms and interpretations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "literature": 0.2,
+          "philosophy": 0.4,
+          "psychology": 0.23,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 5,
+        "prompt": "Which literary character’s psychological alienation best illustrates existential philosophy while shaping societal norms?",
+        "answer": [
+          "Gregor Samsa in \"The Metamorphosis\"",
+          "Meursault in \"The Stranger\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.31,
+          "philosophy": 0.17,
+          "psychology": 0.26,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 6,
+        "prompt": "How does a character’s psychological alienation in literature reflect existential philosophy while shaping societal norms?",
+        "answer": [
+          "Highlights existential isolation, influences cultural values",
+          "Alienation mirrors existential isolation, shaping norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "literature": 0.31,
+          "philosophy": 0.15,
+          "psychology": 0.36,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.88
+      },
+      {
+        "turn": 7,
+        "prompt": "Which literary work best illustrates psychological alienation influencing societal norms through an existential philosophical lens?",
+        "answer": [
+          "The Stranger by Albert Camus",
+          "\"The Stranger\" by Albert Camus"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "literature": 0.26,
+          "philosophy": 0.16,
+          "psychology": 0.3,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_psychology_sociology_literature_philosophy_64711",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "psychology",
+      "sociology",
+      "literature",
+      "philosophy"
+    ],
+    "cross_domain_id": [
+      7,
+      12,
+      13,
+      17
+    ],
+    "topic_description": "The ethical, philosophical, and psychological exploration of a child smacking another, examining moral reasoning, social order, and theoretical justifications through existentialism, virtue ethics, and social contract theory in literature",
+    "num_turns": 4,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might existentialism in literature, supported by psychological and sociological theories, address the ethical implications of a child smacking another?",
+        "answer": [
+          "Exploring responsibility and societal norms",
+          "\"Freedom and responsibility intertwine in shaping ethical actions.\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "literature": 0.28,
+          "philosophy": 0.22,
+          "psychology": 0.27,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 2,
+        "prompt": "How might virtue ethics in literature, supported by psychological and sociological theories, address the moral development of a child smacking another?",
+        "answer": [
+          "Promoting empathy and moral reasoning",
+          "Virtue ethics guides moral growth through empathy, social norms, and literary role models"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "literature": 0.17,
+          "philosophy": 0.35,
+          "psychology": 0.23,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "How might social contract theory in literature, supported by psychological and sociological perspectives, explore the ethical reasoning of a child smacking another?",
+        "answer": [
+          "Examining norms and moral development",
+          "Moral development reflects societal norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "literature": 0.23,
+          "philosophy": 0.23,
+          "psychology": 0.28,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "What philosophical theory in literature aligns with psychological and sociological views on a child’s moral reasoning when smacking another?",
+        "answer": [
+          "Piaget's Theory of Moral Development",
+          "Empathy-driven moral development aligns with social norms"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "literature": 0.28,
+          "philosophy": 0.24,
+          "psychology": 0.24,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  }
+]

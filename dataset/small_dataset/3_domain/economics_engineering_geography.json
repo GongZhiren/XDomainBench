@@ -1,0 +1,2889 @@
+[
+  {
+    "scenario_id": "cross3_economics_engineering_geography_38331",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The economic and engineering implications of synthetic ivory production, trade, and distribution driven by geographic factors, market behaviors, and logistical considerations",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.8,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the economic impact of a global ban on ivory, driven by geographic scarcity and engineered alternatives, influence market behaviors?",
+        "answer": "Shift to alternative materials",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.31,
+          "geography": 0.23,
+          "economics": 0.46
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How could geographic distribution of synthetic ivory production facilities impact economic trade balances and engineering logistics?",
+        "answer": "Alters trade, complicates logistics",
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.34,
+          "geography": 0.3,
+          "economics": 0.36
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How might geographic proximity of synthetic ivory plants to major ports affect economic shipping costs and engineering supply chain efficiency?",
+        "answer": "Reduces costs, improves efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.28,
+          "geography": 0.29,
+          "economics": 0.43
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How might geographic clustering of synthetic ivory plants impact economic scalability and engineering adaptability?",
+        "answer": "Enhances scalability, flexibility",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.37,
+          "geography": 0.29,
+          "economics": 0.34
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "What geographic factors most significantly influence the economic viability and engineering design of synthetic ivory distribution hubs?",
+        "answer": "Transport routes, local regulations",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.19,
+          "geography": 0.31,
+          "economics": 0.5
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How do geographic features influence the economic trade-offs and engineering constraints of synthetic ivory export routes?",
+        "answer": "Terrain affects transport costs",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.29,
+          "geography": 0.42,
+          "economics": 0.29
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_19534",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay between wealth distribution, economic factors, and geographic variations in tropical regions influencing material choice and cost-effectiveness of insect-resistant clothing design",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might wealth distribution (0.39) influence the design of insect-resistant clothing (0.27) in tropical regions (0.34)?",
+        "answer": "Affordability and accessibility",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.23,
+          "geography": 0.4,
+          "economics": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What materials?",
+        "answer": "Insufficient context provided",
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.49,
+          "geography": 0.24,
+          "economics": 0.27
+        },
+        "theme_consistency_score": 0.4
+      },
+      {
+        "turn": 3,
+        "prompt": "How do economic factors influence material choice for insect-resistant clothing in tropical climates?",
+        "answer": "Cost, availability, effectiveness",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.4,
+          "geography": 0.16,
+          "economics": 0.44
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "How do economic incentives (0.438) drive engineering innovations (0.230) for insect-resistant clothing in geographically diverse tropical areas (0.333)?",
+        "answer": "Profit motivates innovation",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.29,
+          "geography": 0.35,
+          "economics": 0.36
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How do geographic variations in tropical climates influence the cost-effectiveness of engineering insect-resistant clothing materials?",
+        "answer": "Increases production costs",
+        "task_type": "reasoning",
+        "difficulty": 0.71,
+        "domain_weights": {
+          "engineering": 0.42,
+          "geography": 0.22,
+          "economics": 0.36
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_82077",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The role of hydroelectric dam projects in a U.S. state bordering Canada, emphasizing engineering innovation, geographic adaptability, and economic impact, particularly in the context of celebrating its centenary in 1990",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which state, bordering Canada and celebrating its centenary in 1990, had a GDP boost from engineering innovations like hydroelectric dams? A. Idaho B. Wyoming C. Montana D. North Dakota?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "engineering": 0.32,
+          "geography": 0.27,
+          "economics": 0.41
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which state's hydroelectric dams, bordering Canada, impacted its GDP and required geographic consideration for placement? A. Idaho B. Wyoming C. Montana D. North Dakota?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.32,
+          "geography": 0.25,
+          "economics": 0.43
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 3,
+        "prompt": "Which state's hydroelectric dam placement required economic investment, geographic analysis, and engineering expertise? A. Idaho B. Wyoming C. Montana D. North Dakota?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "engineering": 0.43,
+          "geography": 0.23,
+          "economics": 0.34
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "Which state's hydroelectric dam design required geographic adaptation, engineering precision, and long-term economic sustainability? A. Idaho B. Wyoming C. Montana D. North Dakota?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "domain_weights": {
+          "engineering": 0.42,
+          "geography": 0.35,
+          "economics": 0.23
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "Which state's hydroelectric dam project required engineering resilience, geographic adaptability, and economic trade-off analysis? A. Idaho B. Wyoming C. Montana D. North Dakota?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.51,
+          "geography": 0.28,
+          "economics": 0.21
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_94015",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "A Bay of Bengal nation leveraging Airbus A320 trade routes to balance economic growth, geographic vulnerabilities, and fuel efficiency in global partnerships",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country on the Bay of Bengal uses Airbus A320s for trade and borders nations involved in major economic deals like those at the London Stock Exchange?",
+        "answer": "Myanmar uses Airbus A320s for trade",
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.32,
+          "geography": 0.42,
+          "economics": 0.26
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which Bay of Bengal country uses Airbus A320s for trade while balancing economic deals and geographic vulnerabilities?",
+        "answer": "Bangladesh",
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.23,
+          "geography": 0.42,
+          "economics": 0.35
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "Which Bay of Bengal nation optimizes Airbus A320 trade routes while addressing geographic risks and economic partnerships?",
+        "answer": "India optimizes Airbus A320 routes",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.23,
+          "geography": 0.43,
+          "economics": 0.34
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "Which Bay of Bengal nation integrates Airbus A320 trade efficiency with geographic risk mitigation and economic growth strategies?",
+        "answer": "Bangladesh",
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.26,
+          "geography": 0.42,
+          "economics": 0.32
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "Which Bay of Bengal nation optimizes Airbus A320 fuel efficiency while addressing geographic and economic challenges?",
+        "answer": "Bangladesh optimizes Airbus A320 efficiency",
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.33,
+          "geography": 0.42,
+          "economics": 0.25
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_29118",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay of geographic, economic, and engineering factors in shaping sustainable textile production, recycling, and waste management systems across varying climates and global scales",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might wealth distribution (0.34) influence the design of clothing (0.20) in regions with varying climates (0.45)?",
+        "answer": "Adapts to purchasing power",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.22,
+          "geography": 0.43,
+          "economics": 0.35
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might climate zones (0.41) and wealth distribution (0.23) affect the choice of sustainable materials (0.36) in clothing production?",
+        "answer": "Influences material selection",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.27,
+          "geography": 0.45,
+          "economics": 0.28
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "How do geographic climate zones (0.46) and economic trade policies (0.30) influence the engineering of durable textiles (0.24)?",
+        "answer": "Adapt materials, modify tariffs",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.23,
+          "geography": 0.52,
+          "economics": 0.25
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 4,
+        "prompt": "How do geographic climate zones (0.39) and economic trade policies (0.33) impact the engineering of textile recycling systems (0.28)?",
+        "answer": "Influences design and efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.3,
+          "geography": 0.35,
+          "economics": 0.35
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "How do geographic climate zones (0.34), economic trade policies (0.29), and engineering innovations (0.37) collectively influence the development of biodegradable textiles?",
+        "answer": "Enhance sustainable production",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.33,
+          "geography": 0.35,
+          "economics": 0.32
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 6,
+        "prompt": "How do geographic climate zones (0.51), economic trade policies (0.26), and engineering advancements (0.23) affect the sustainability of textile production systems?",
+        "answer": "Influence production efficiency and costs",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.26,
+          "geography": 0.51,
+          "economics": 0.23
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 7,
+        "prompt": "How do geographic climate zones (0.46), economic trade policies (0.30), and engineering innovations (0.24) influence the optimization of textile waste management systems?",
+        "answer": "Enhance efficiency and sustainability",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.18,
+          "geography": 0.51,
+          "economics": 0.31
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 8,
+        "prompt": "What geographic factors (0.535), economic incentives (0.225), and engineering solutions (0.24) are critical for scaling biodegradable textile production globally?",
+        "answer": "Subsidies, climate, recycling technology",
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.21,
+          "geography": 0.55,
+          "economics": 0.24
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 9,
+        "prompt": "How do geographic resource distributions (0.406), economic subsidies (0.296), and engineering efficiencies (0.299) determine the feasibility of global textile recycling hubs?",
+        "answer": "Resource-efficient global hubs",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.29,
+          "geography": 0.38,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_29759",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The influence of Maastricht's geographic centrality and historical significance on economic policies, infrastructure resilience, trade routes, and sustainable engineering innovations for regional and long-term growth",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What concept, debated at the 1991 Maastricht summit in a city known for its historical treaties, influenced both economic integration and structural design principles?",
+        "answer": "Federalism in Maastricht",
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.24,
+          "geography": 0.13,
+          "economics": 0.63
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the 1991 Maastricht summit's location influence economic policies and infrastructure design in border regions?",
+        "answer": "Enhanced cross-border cooperation",
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.32,
+          "geography": 0.23,
+          "economics": 0.45
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the Maastricht summit's location impact trade policies, border infrastructure resilience, and regional geographic advantages?",
+        "answer": "No significant impact",
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.29,
+          "geography": 0.29,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the Maastricht summit's location influence future economic policies, infrastructure resilience, and geographic trade advantages?",
+        "answer": "Enhanced regional cooperation",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.25,
+          "geography": 0.24,
+          "economics": 0.51
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 5,
+        "prompt": "How could the Maastricht summit's location affect long-term economic growth, infrastructure sustainability, and geographic connectivity?",
+        "answer": "Enhances regional development opportunities",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.26,
+          "geography": 0.3,
+          "economics": 0.44
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the Maastricht summit’s location influence engineering innovations, geographic trade routes, and economic policy integration?",
+        "answer": "Central European collaboration boost",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.38,
+          "geography": 0.22,
+          "economics": 0.4
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 7,
+        "prompt": "What engineering adaptations could optimize Maastricht's geographic position for sustainable economic trade routes?",
+        "answer": "Enhanced river and rail links",
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.39,
+          "geography": 0.32,
+          "economics": 0.29
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 8,
+        "prompt": "How could Maastricht’s geographic centrality drive engineering solutions to enhance economic resilience?",
+        "answer": "Centralized logistics optimization",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.43,
+          "geography": 0.23,
+          "economics": 0.34
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 9,
+        "prompt": "How might Maastricht's geographic advantages and economic policies inform engineering strategies for regional trade optimization?",
+        "answer": "Leverage central location, streamline logistics",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.51,
+          "geography": 0.2,
+          "economics": 0.29
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 10,
+        "prompt": "How can Maastricht’s geographic features and economic policies guide engineering designs for sustainable urban infrastructure?",
+        "answer": "Leverage floodplain management strategies",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.34,
+          "geography": 0.37,
+          "economics": 0.29
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_74710",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay of economic incentives, geographic constraints, and cultural norms in shaping engineering solutions for sustainable development and resource use in isolated regions",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.571,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the fear of wealth influence engineering projects in regions with high nudity-related cultural taboos?",
+        "answer": "Increased project costs",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.31,
+          "geography": 0.4,
+          "economics": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What economic factors influence engineering adaptations in geographically isolated regions with cultural taboos?",
+        "answer": "Resource availability, local beliefs",
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.37,
+          "geography": 0.3,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How do economic incentives drive engineering solutions in geographically isolated areas with unique cultural norms?",
+        "answer": "Tailored local solutions",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.26,
+          "geography": 0.28,
+          "economics": 0.46
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How do economic policies shape engineering adaptations in geographically constrained regions with unique cultural norms?",
+        "answer": "Incentivize targeted innovations",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.37,
+          "geography": 0.19,
+          "economics": 0.44
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 5,
+        "prompt": "What engineering innovations address economic and geographic challenges in isolated regions with unique cultural norms?",
+        "answer": "Modular solar microgrids",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.44,
+          "geography": 0.22,
+          "economics": 0.34
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "How do geographic features influence engineering costs and economic outcomes in isolated regions with unique cultural norms?",
+        "answer": "Increase costs, affect outcomes",
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.36,
+          "geography": 0.3,
+          "economics": 0.34
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How do economic incentives drive engineering solutions for sustainable resource use in geographically diverse regions?",
+        "answer": "Promoting cost-effective innovations",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.33,
+          "geography": 0.32,
+          "economics": 0.35
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 8,
+        "prompt": "How do geographic constraints and economic trade-offs influence the selection of resilient engineering materials in isolated regions?",
+        "answer": "Optimize cost and availability",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.44,
+          "geography": 0.33,
+          "economics": 0.23
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_85933",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The influence of the 1991 Maastricht Treaty on European economic policies, engineering standards, geographic infrastructure, and their collective impact on economic integration and regional disparities",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the 1991 Maastricht Treaty influence both the European Community's economic policies and engineering federalism debates while addressing territorial disputes like India-Bangladesh's border resolution?",
+        "answer": "Introduced Euro, enhanced integration",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.2,
+          "geography": 0.24,
+          "economics": 0.56
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Maastricht Treaty's economic policies influence engineering standards and geographic border resolutions in Europe?",
+        "answer": "No direct influence",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.36,
+          "geography": 0.19,
+          "economics": 0.45
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the Maastricht Treaty's engineering standards impact economic integration and geographic connectivity in Europe?",
+        "answer": "Enhanced trade and mobility",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.33,
+          "geography": 0.31,
+          "economics": 0.36
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the Maastricht Treaty's engineering standards influence geographic infrastructure and economic trade routes in Europe?",
+        "answer": "Standardized transport networks",
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.32,
+          "geography": 0.26,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 5,
+        "prompt": "How did geographic features and engineering innovations post-Maastricht Treaty affect regional economic disparities in Europe?",
+        "answer": "Reduced regional disparities",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.32,
+          "geography": 0.35,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_67259",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay of wealth-related fears, geographical challenges, and economic factors in shaping engineering project costs, timelines, and design choices in high-altitude regions with cultural taboos",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the fear of wealth influence engineering projects in regions with high nudity taboos?",
+        "answer": "Increased project costs",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.32,
+          "geography": 0.16,
+          "economics": 0.52
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What geographical features most impact engineering project costs in regions with wealth-related fears?",
+        "answer": "Terrain and climate conditions",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.35,
+          "geography": 0.38,
+          "economics": 0.27
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How do geographical barriers and wealth fears affect engineering project timelines in high-altitude regions?",
+        "answer": "Increase project duration",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.35,
+          "geography": 0.39,
+          "economics": 0.26
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How do economic incentives and geographical constraints influence engineering design choices in high-altitude regions with wealth-related fears?",
+        "answer": "Cost-effective, resilient infrastructure",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.51,
+          "geography": 0.19,
+          "economics": 0.3
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "What geographical and economic factors most influence engineering material costs in high-altitude regions with wealth-related fears?",
+        "answer": "Transportation, scarcity, investor sentiment",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.36,
+          "geography": 0.35,
+          "economics": 0.29
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 6,
+        "prompt": "How do economic policies and geographical conditions impact engineering labor costs in high-altitude regions?",
+        "answer": "Increase labor costs significantly",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.47,
+          "geography": 0.28,
+          "economics": 0.25
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "What engineering solutions balance economic costs and geographical challenges in high-altitude infrastructure projects?",
+        "answer": "Modular construction, terrain adaptation",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.46,
+          "geography": 0.23,
+          "economics": 0.31
+        },
+        "theme_consistency_score": 0.68
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_82105",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay between European economic policies post-Maastricht and geographic factors in shaping engineering projects, infrastructure design, and resource allocation across diverse regions",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.375,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the Treaty of Maastricht influence federalism and regional integration in Europe?",
+        "answer": "Enhanced federalism, regional integration",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.2,
+          "geography": 0.27,
+          "economics": 0.53
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might the economic policies influenced by the Treaty of Maastricht impact engineering projects and geographical resource distribution in Europe?",
+        "answer": "Increased cross-border collaboration",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.31,
+          "geography": 0.22,
+          "economics": 0.47
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How do economic policies post-Maastricht influence engineering infrastructure and geographic resource allocation in Europe?",
+        "answer": "Increased investment, regional development",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.29,
+          "geography": 0.31,
+          "economics": 0.4
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "What economic policies post-Maastricht most significantly impacted engineering projects in geographically diverse regions of Europe?",
+        "answer": "Cohesion Fund investments",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.29,
+          "geography": 0.21,
+          "economics": 0.5
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How do geographic constraints and economic incentives shape the engineering design of cross-border infrastructure in Europe?",
+        "answer": "Optimizing cost and accessibility",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.49,
+          "geography": 0.29,
+          "economics": 0.22
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "What geographic features most significantly affect the economic feasibility of engineering cross-border transportation systems in Europe?",
+        "answer": "Mountain ranges, rivers",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.16,
+          "geography": 0.5,
+          "economics": 0.34
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 7,
+        "prompt": "How do geographic variations influence the economic sustainability of engineering renewable energy projects in Europe?",
+        "answer": "Resource availability, cost variability",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.27,
+          "geography": 0.4,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 8,
+        "prompt": "What geographic and economic factors determine the engineering specifications for flood control systems in Europe?",
+        "answer": "Topography, climate, economic resources",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.34,
+          "geography": 0.37,
+          "economics": 0.29
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 9,
+        "prompt": "How do economic policies and geographic constraints influence the engineering design of resilient urban infrastructure in Europe?",
+        "answer": "Adapting costs and materials",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.42,
+          "geography": 0.26,
+          "economics": 0.32
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_66945",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The economic, engineering, and geographic impacts of relocating the London Bridge to Arizona, focusing on its influence on regional development, infrastructure innovation, and long-term sustainability",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the engineering challenges of relocating the London Bridge influence economic development and alter geographic connectivity in Arizona?",
+        "answer": "Boosted tourism, enhanced connectivity",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.38,
+          "geography": 0.24,
+          "economics": 0.38
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the London Bridge relocation impact Arizona’s trade routes, structural design innovations, and regional geography?",
+        "answer": "No significant impact",
+        "task_type": "factual",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.22,
+          "geography": 0.42,
+          "economics": 0.36
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the London Bridge relocation influence Arizona's economic growth, engineering practices, and geographic identity?",
+        "answer": "Boosted tourism, engineering interest",
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.39,
+          "geography": 0.12,
+          "economics": 0.49
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the London Bridge relocation affect Arizona's economic resilience, engineering adaptability, and geographic accessibility in the long term?",
+        "answer": "Boosted tourism and accessibility",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.3,
+          "geography": 0.26,
+          "economics": 0.44
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Arizona's economic policies, engineering advancements, and geographic features interact to sustain the London Bridge's influence on regional development?",
+        "answer": "Boosting tourism and investment",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.41,
+          "geography": 0.18,
+          "economics": 0.41
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 6,
+        "prompt": "How could Arizona's geographic features and engineering innovations balance economic pressures while preserving the London Bridge's cultural impact?",
+        "answer": "Tourism and infrastructure development",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.38,
+          "geography": 0.32,
+          "economics": 0.3
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 7,
+        "prompt": "How might Arizona's geographic challenges and economic policies influence engineering solutions for sustainable bridge maintenance?",
+        "answer": "Cost-effective, climate-resilient methods",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.34,
+          "geography": 0.33,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 8,
+        "prompt": "How might Arizona's economic incentives and geographic constraints shape engineering designs to maximize the London Bridge's long-term regional impact?",
+        "answer": "Climate-resilient infrastructure development",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.26,
+          "geography": 0.42,
+          "economics": 0.32
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 9,
+        "prompt": "What economic, engineering, and geographic factors determine Arizona's optimal bridge retrofitting strategy?",
+        "answer": "Cost, seismic activity, terrain",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.39,
+          "geography": 0.22,
+          "economics": 0.39
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_36881",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay between economic factors, geographic constraints, and engineering innovations in textile production within disease-prone, isolated regions and their impact on sustainability and global trade",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the economic impact of clothing production in a region with high dermatological disease rates influence global trade?",
+        "answer": "Reduces export attractiveness",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.26,
+          "geography": 0.25,
+          "economics": 0.49
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What economic factors influence engineering adaptations for textile production in geographically isolated disease-prone regions?",
+        "answer": "Cost-driven resilient designs",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.39,
+          "geography": 0.1,
+          "economics": 0.51
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How might geographic isolation and economic constraints impact the engineering of sustainable textile solutions in disease-prone areas?",
+        "answer": "Increases costs, limits innovation",
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "engineering": 0.39,
+          "geography": 0.32,
+          "economics": 0.29
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "What economic policies most effectively support engineering innovations for textile production in geographically isolated, climate-sensitive regions?",
+        "answer": "Subsidies, tax incentives, grants",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.36,
+          "geography": 0.24,
+          "economics": 0.4
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "What economic incentives drive engineering adaptations for textile production in geographically isolated regions?",
+        "answer": "Reduced transportation costs",
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.38,
+          "geography": 0.11,
+          "economics": 0.51
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How do geographic barriers and economic policies constrain engineering solutions for sustainable textile production in remote regions?",
+        "answer": "Increased costs, limited access",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.46,
+          "geography": 0.14,
+          "economics": 0.4
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 7,
+        "prompt": "How do economic subsidies influence engineering designs for textile production in geographically constrained, high-altitude regions?",
+        "answer": "Promote cost-effective solutions",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.33,
+          "geography": 0.26,
+          "economics": 0.41
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_85968",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay between geographic features, monsoon patterns, and engineering innovations in the Bay of Bengal region and their collective impact on economic trade routes, infrastructure costs, and policy adaptations",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.375,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which engineering innovation in the Bay of Bengal region, bordering China and Bangladesh, impacted trade agreements at the London Stock Exchange?",
+        "answer": "Port of Chittagong expansion",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.29,
+          "geography": 0.19,
+          "economics": 0.52
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the geographical features of the Bay of Bengal influence the engineering design and economic feasibility of regional trade infrastructure?",
+        "answer": "Enhanced port and shipping facilities",
+        "task_type": "factual",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.36,
+          "geography": 0.33,
+          "economics": 0.31
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 3,
+        "prompt": "How do monsoon patterns in the Bay of Bengal affect engineering logistics and economic trade routes?",
+        "answer": "Disrupts shipping schedules",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "engineering": 0.3,
+          "geography": 0.42,
+          "economics": 0.28
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How do trade tariffs influence engineering adaptations for monsoon-affected shipping routes in the Bay of Bengal?",
+        "answer": "Increases investment in resilience",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.38,
+          "geography": 0.32,
+          "economics": 0.3
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 5,
+        "prompt": "How do coastal erosion patterns in the Bay of Bengal impact engineering solutions and economic trade flows?",
+        "answer": "Increases infrastructure costs",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.31,
+          "geography": 0.38,
+          "economics": 0.31
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "What economic impact does geographic variability in monsoon intensity have on engineering infrastructure costs in the Bay of Bengal region?",
+        "answer": "Increases infrastructure costs",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.28,
+          "geography": 0.4,
+          "economics": 0.32
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 7,
+        "prompt": "How do geographic features in the Bay of Bengal influence engineering adaptations and economic trade efficiency during monsoon disruptions?",
+        "answer": "Monsoon-driven adaptations optimize trade",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.22,
+          "geography": 0.39,
+          "economics": 0.39
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 8,
+        "prompt": "How do geographic shifts in the Bay of Bengal's coastline influence engineering design costs and economic trade routes?",
+        "answer": "Increases costs, reroutes trade",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.43,
+          "geography": 0.29,
+          "economics": 0.28
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 9,
+        "prompt": "How does geographic variability in monsoon patterns influence economic trade policies and engineering resilience strategies in the Bay of Bengal region?",
+        "answer": "Adjusts trade, infrastructure resilience",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.38,
+          "geography": 0.27,
+          "economics": 0.35
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_77342",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay between geographic, economic, and engineering factors in the Bay of Bengal, focusing on port development, biodiversity, sediment patterns, monsoon impacts, and trade economics",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which Southeast Asian country with a coastline on the Bay of Bengal is known for its arcualia-rich biodiversity and has a stock exchange that operates on the motto \"My Name is My Bond\"?",
+        "answer": "Myanmar",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.2,
+          "geography": 0.35,
+          "economics": 0.45
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "Which engineering project in the Bay of Bengal region impacts both biodiversity and economic trade routes?",
+        "answer": "Sunderbans Bridge Project",
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.37,
+          "geography": 0.2,
+          "economics": 0.43
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the deep-sea port construction near the Bay of Bengal affect trade economics, marine biodiversity, and regional geographic connectivity?",
+        "answer": "Boosts trade, impacts biodiversity",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.34,
+          "geography": 0.21,
+          "economics": 0.45
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the Bay of Bengal's geographic features influence engineering decisions and economic trade policies?",
+        "answer": "Shaping port infrastructure, trade routes",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.39,
+          "geography": 0.23,
+          "economics": 0.38
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How do geographic sediment patterns in the Bay of Bengal affect engineering port designs and economic shipping efficiency?",
+        "answer": "Increases construction costs",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.5,
+          "geography": 0.17,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How do monsoon patterns in the Bay of Bengal impact port engineering costs and regional trade economics?",
+        "answer": "Increases costs, disrupts trade",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.4,
+          "geography": 0.27,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 7,
+        "prompt": "What engineering adaptations are needed for monsoon-driven geographic changes impacting Bay of Bengal trade economics?",
+        "answer": "Adaptive port infrastructure",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.36,
+          "geography": 0.27,
+          "economics": 0.37
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 8,
+        "prompt": "What engineering solutions address geographic sediment shifts and economic trade disruptions in the Bay of Bengal?",
+        "answer": "Dredging and port expansion",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.54,
+          "geography": 0.29,
+          "economics": 0.17
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_57735",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay between economic factors, geographic features, and engineering decisions in designing and optimizing resilient coastal flood defenses and infrastructure",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.571,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might wealth inequality (economics) influence the design of infrastructure (engineering) in coastal cities (geography)?",
+        "answer": "Unequal resource allocation",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.37,
+          "geography": 0.21,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might economic disparities (economics) affect the choice of materials (engineering) for flood defenses in low-lying coastal regions (geography)?",
+        "answer": "Cheaper, less effective materials",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.24,
+          "geography": 0.39,
+          "economics": 0.37
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "What economic factors influence the engineering decisions for coastal flood defenses in geographically vulnerable regions?",
+        "answer": "Budget, risk assessment, funding availability",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.35,
+          "geography": 0.2,
+          "economics": 0.45
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How do economic constraints impact the engineering of resilient infrastructure in geographically diverse coastal areas?",
+        "answer": "Limits design and materials choices",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.36,
+          "geography": 0.23,
+          "economics": 0.41
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How do economic trade-offs influence engineering designs for flood defenses in geographically varied coastal zones?",
+        "answer": "Balancing cost and effectiveness",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.41,
+          "geography": 0.23,
+          "economics": 0.36
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 6,
+        "prompt": "What geographic features most impact the economic efficiency of engineering flood barriers in coastal regions?",
+        "answer": "Coastline shape, elevation changes",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.4,
+          "geography": 0.35,
+          "economics": 0.25
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 7,
+        "prompt": "How do geographic variations influence the economic optimization of engineering solutions for coastal erosion?",
+        "answer": "Affects cost-effectiveness, solution suitability",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.33,
+          "geography": 0.39,
+          "economics": 0.28
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 8,
+        "prompt": "How do geographic constraints and economic costs affect the engineering scalability of coastal flood defenses?",
+        "answer": "Increases costs, limits scalability",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.44,
+          "geography": 0.27,
+          "economics": 0.29
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_55356",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay between engineering innovations, economic policies, and geographic challenges in Burma's transportation systems and their impact on regional trade and global connectivity",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which engineering innovation in transportation significantly boosted the economy of Burma, a country bordered by China, Laos, Thailand, Bangladesh, and Nepal, while also impacting global trade routes through the Bay of Bengal?",
+        "answer": "Ledo Road construction",
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.3,
+          "geography": 0.28,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the engineering of Burma's transport routes alter trade economics and regional geography?",
+        "answer": "Boosted trade, reshaped geography",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.16,
+          "geography": 0.47,
+          "economics": 0.37
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Burma's transport engineering innovations impact regional trade economics and geographic connectivity?",
+        "answer": "Enhanced trade, improved connectivity",
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.35,
+          "geography": 0.28,
+          "economics": 0.37
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How did economic policies in Burma influence engineering decisions and geographic trade routes?",
+        "answer": "Redirected trade, influenced infrastructure",
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.26,
+          "geography": 0.34,
+          "economics": 0.4
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How might economic incentives drive engineering adaptations to overcome geographic barriers in Burma's trade routes?",
+        "answer": "Enhanced infrastructure investment",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.34,
+          "geography": 0.23,
+          "economics": 0.43
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "How could economic policies in Burma optimize engineering solutions for geographically isolated trade hubs?",
+        "answer": "Invest in infrastructure, subsidies",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.37,
+          "geography": 0.21,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 7,
+        "prompt": "How can economic trade-offs guide engineering designs to adapt to Burma's geographic constraints in step 7?",
+        "answer": "Optimize cost-benefit balance",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.35,
+          "geography": 0.23,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_82807",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The engineering adaptations of London Bridge's relocation to Arizona, examining how geographic and economic factors influenced its structural resilience, foundation design, water flow systems, load distribution, and sustainability",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did geographic and economic constraints shape the engineering decisions for the London Bridge's foundation in Arizona?",
+        "answer": "Adapted to desert conditions",
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.41,
+          "geography": 0.28,
+          "economics": 0.31
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 2,
+        "prompt": "How did geographic features and economic trade routes influence the engineering design of London Bridge's water flow systems in Arizona?",
+        "answer": "No significant influence",
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.41,
+          "geography": 0.33,
+          "economics": 0.26
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How might changes in Arizona's economic trade routes impact the engineering resilience of London Bridge's structural adaptations to geographic erosion?",
+        "answer": "No significant impact",
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "engineering": 0.38,
+          "geography": 0.41,
+          "economics": 0.21
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How could Arizona's geographic shifts and trade economics affect London Bridge's engineering load distribution?",
+        "answer": "No significant impact",
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.38,
+          "geography": 0.3,
+          "economics": 0.32
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Arizona's economic policies and geographic changes impact the engineering sustainability of London Bridge's water management systems?",
+        "answer": "No significant impact",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.44,
+          "geography": 0.28,
+          "economics": 0.28
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_30935",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay between the Maastricht Treaty's economic and fiscal policies, geographic constraints, and engineering innovations in shaping infrastructure and urban development across the European Community",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What term, debated at the 1991 Maastricht summit, influenced both the European Community's structure and its regional treaties?",
+        "answer": "Economic and Monetary Union",
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.26,
+          "geography": 0.15,
+          "economics": 0.59
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Maastricht Treaty's economic policies influence engineering projects and geographic infrastructure development in the European Community?",
+        "answer": "Boosted cross-border infrastructure",
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.29,
+          "geography": 0.21,
+          "economics": 0.5
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the Maastricht Treaty's fiscal policies impact engineering standards and geographic planning in the European Community?",
+        "answer": "No direct impact",
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.27,
+          "geography": 0.25,
+          "economics": 0.48
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How did geographic constraints influence engineering adaptations and economic trade-offs post-Maastricht Treaty?",
+        "answer": "Enhanced transport infrastructure investments",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.34,
+          "geography": 0.26,
+          "economics": 0.4
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 5,
+        "prompt": "How did post-Maastricht economic policies shape engineering solutions for geographic flood-prone regions?",
+        "answer": "Increased infrastructure investment",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.45,
+          "geography": 0.3,
+          "economics": 0.25
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How do geographic features and economic incentives influence engineering design choices in post-Maastricht infrastructure projects?",
+        "answer": "Optimize cost and functionality",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.41,
+          "geography": 0.26,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 7,
+        "prompt": "What engineering innovations addressed geographic challenges and economic demands in post-Maastricht urban development?",
+        "answer": "Smart transit systems",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.39,
+          "geography": 0.37,
+          "economics": 0.24
+        },
+        "theme_consistency_score": 0.66
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_40565",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay of Rhode Island's population density, geography, and economic policies in optimizing sustainable urban infrastructure and renewable energy systems through engineering innovations and economic incentives",
+    "num_turns": 9,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 6,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might Rhode Island's higher population density compared to South Dakota influence the design of sustainable urban infrastructure in its largest city?",
+        "answer": "Higher-density infrastructure planning",
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.37,
+          "geography": 0.21,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What impact does Rhode Island's population density have on the economic feasibility of implementing renewable energy systems in its largest city?",
+        "answer": "Increases installation costs",
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.36,
+          "geography": 0.23,
+          "economics": 0.41
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Rhode Island's geography and population density affect the economic viability of engineering solar farms in its largest city?",
+        "answer": "Limited space, high costs",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.31,
+          "geography": 0.3,
+          "economics": 0.39
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How might Rhode Island's geography and population density influence the economic optimization of engineering wind energy solutions in its largest city?",
+        "answer": "Enhanced offshore wind potential",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.32,
+          "geography": 0.33,
+          "economics": 0.35
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "What geographical features in Rhode Island could economically optimize engineering hydropower systems?",
+        "answer": "Rivers, elevation changes",
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.34,
+          "geography": 0.26,
+          "economics": 0.4
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How can Rhode Island's geography and economic policies optimize engineering tidal energy systems in its coastal regions?",
+        "answer": "Incentivize renewable energy investments",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.36,
+          "geography": 0.33,
+          "economics": 0.31
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How can Rhode Island's economic policies and coastal geography optimize engineering solar panel efficiency in urban areas?",
+        "answer": "Incentives for rooftop installations",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.41,
+          "geography": 0.3,
+          "economics": 0.29
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 8,
+        "prompt": "What engineering methods can Rhode Island use to economically enhance wind energy production in its geographically optimal inland areas?",
+        "answer": "Optimize turbine placement",
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.47,
+          "geography": 0.25,
+          "economics": 0.28
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 9,
+        "prompt": "How can Rhode Island integrate economic incentives, geographic data, and engineering innovations to maximize renewable energy storage solutions?",
+        "answer": "Incentivize green technology investments",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.46,
+          "geography": 0.28,
+          "economics": 0.26
+        },
+        "theme_consistency_score": 0.63
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_83425",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay between the Mackinac Bridge's engineering design, geographic factors, and economic impacts on regional trade, accessibility, and resilience to natural hazards",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the Mackinac Bridge's material durability affect regional trade, geographic accessibility, and economic growth during extreme weather?",
+        "answer": "Durability ensures trade resilience",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.31,
+          "geography": 0.3,
+          "economics": 0.39
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 2,
+        "prompt": "What geographic features determine the Mackinac Bridge's susceptibility to seismic activity and its economic impact?",
+        "answer": "Low seismic risk area",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.48,
+          "geography": 0.27,
+          "economics": 0.25
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "How do economic trade patterns influence engineering adaptations for the Mackinac Bridge's resilience to geographic hazards?",
+        "answer": "Promotes safety-focused innovations",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.37,
+          "geography": 0.19,
+          "economics": 0.44
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How do geographic wind patterns influence engineering design and economic costs for the Mackinac Bridge's maintenance?",
+        "answer": "Increases maintenance costs",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.38,
+          "geography": 0.27,
+          "economics": 0.35
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 5,
+        "prompt": "How do geographic climate variations impact the economic feasibility of engineering upgrades for the Mackinac Bridge's structural integrity?",
+        "answer": "Increases costs significantly",
+        "task_type": "reasoning",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "engineering": 0.54,
+          "geography": 0.18,
+          "economics": 0.28
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How do geographic erosion patterns and economic constraints influence engineering solutions for the Mackinac Bridge's foundation stability?",
+        "answer": "Cost-effective stabilization methods",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.4,
+          "geography": 0.32,
+          "economics": 0.28
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_44747",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay of geography, monsoon patterns, and engineering solutions in shaping trade economics and port infrastructure in the Bay of Bengal region",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country on the Bay of Bengal shares borders with five nations and hosts a major stock exchange known for its trust-based trading system?",
+        "answer": "India",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.3,
+          "geography": 0.39,
+          "economics": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the country's geography influence its engineering projects and economic trade policies?",
+        "answer": "Shapes infrastructure and trade priorities",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.35,
+          "geography": 0.27,
+          "economics": 0.38
+        },
+        "theme_consistency_score": 0.47
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the country's coastal geography impact its port engineering and trade economics?",
+        "answer": "Enhances port accessibility, trade volume",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.27,
+          "geography": 0.24,
+          "economics": 0.49
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How do monsoon patterns influence port engineering and trade economics in the Bay of Bengal region?",
+        "answer": "Affects shipping schedules, infrastructure",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.32,
+          "geography": 0.37,
+          "economics": 0.31
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 5,
+        "prompt": "What engineering solutions address monsoon-driven economic disruptions in the Bay of Bengal region?",
+        "answer": "Flood-resistant infrastructure",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.5,
+          "geography": 0.22,
+          "economics": 0.28
+        },
+        "theme_consistency_score": 0.71
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_10471",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The Maastricht Treaty's economic and fiscal policies reshaped Europe's federal structure, engineering projects, infrastructure development, urban planning, trade routes, and climate adaptation strategies",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What term, debated at the 1991 Maastricht summit, influenced both the European Community's name change and its federal structure while shaping international agreements?",
+        "answer": "Maastricht Treaty",
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.33,
+          "geography": 0.13,
+          "economics": 0.54
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the Maastricht Treaty's economic policies influence engineering projects and geographic infrastructure development in Europe?",
+        "answer": "Boosted cross-border infrastructure",
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.35,
+          "geography": 0.37,
+          "economics": 0.28
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the Maastricht Treaty's fiscal policies impact engineering innovations and geographic urban planning in Europe?",
+        "answer": "Minimal direct impact",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.29,
+          "geography": 0.24,
+          "economics": 0.47
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the Maastricht Treaty's engineering-driven infrastructure projects alter geographic trade routes and economic interdependence in Europe?",
+        "answer": "Enhanced trade connectivity",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.41,
+          "geography": 0.32,
+          "economics": 0.27
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "How did economic policies post-Maastricht Treaty influence engineering adaptations to geographic climate challenges in Europe?",
+        "answer": "Enhanced infrastructure funding",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.36,
+          "geography": 0.21,
+          "economics": 0.43
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_83885",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay between geographic factors, economic considerations, and engineering solutions in diverse regions, focusing on sustainability, resilience, and adaptability in infrastructure development",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might the fear of wealth influence engineering projects in geographically diverse regions?",
+        "answer": "Increased project costs, delays",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.32,
+          "geography": 0.24,
+          "economics": 0.44
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do geographic features impact the economic sustainability of engineering projects in diverse regions?",
+        "answer": "Influences costs and feasibility",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.34,
+          "geography": 0.38,
+          "economics": 0.28
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How do geographic barriers influence the economic viability of engineering infrastructure in diverse regions?",
+        "answer": "Increase construction costs",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.34,
+          "geography": 0.33,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How do economic incentives and geographic constraints shape engineering solutions in diverse regions?",
+        "answer": "Drive region-specific innovations",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.32,
+          "geography": 0.35,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "How do economic policies influence engineering adaptations to geographic challenges in diverse regions?",
+        "answer": "Funding and regulatory incentives",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.4,
+          "geography": 0.19,
+          "economics": 0.41
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "What geographic factors most significantly impact the economic sustainability of engineering projects in coastal regions?",
+        "answer": "Sea level, storm frequency",
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.26,
+          "geography": 0.38,
+          "economics": 0.36
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 7,
+        "prompt": "How do economic trade-offs influence engineering designs for geographically dispersed energy grids?",
+        "answer": "Optimize cost and efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.47,
+          "geography": 0.15,
+          "economics": 0.38
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 8,
+        "prompt": "How do geographic constraints and economic incentives shape engineering solutions for cross-border infrastructure in step 8?",
+        "answer": "Optimize cost and functionality",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.36,
+          "geography": 0.3,
+          "economics": 0.34
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 9,
+        "prompt": "What geographic and economic factors determine the optimal engineering design for resilient coastal infrastructure in step 9?",
+        "answer": "Climate, topography, budget constraints",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.39,
+          "geography": 0.27,
+          "economics": 0.34
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_37090",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay between Rhode Island's geographic constraints, economic reliance on Theodore Francis International Airport, and engineering challenges in developing sustainable and resilient airport infrastructure",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.8,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Rhode Island's economic reliance on Theodore Francis International Airport influence its engineering infrastructure and geographic development?",
+        "answer": "Boosts transport-focused development",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.37,
+          "geography": 0.21,
+          "economics": 0.42
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What engineering challenges arise from Rhode Island's geographic constraints and economic dependence on Theodore Francis International Airport?",
+        "answer": "Infrastructure expansion limitations",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.52,
+          "geography": 0.17,
+          "economics": 0.31
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "How do geographic limitations and economic demands affect engineering solutions for Rhode Island's airport expansion?",
+        "answer": "Innovative, compact designs",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.44,
+          "geography": 0.23,
+          "economics": 0.33
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How do Rhode Island's geographic features and economic needs influence engineering decisions for sustainable airport infrastructure?",
+        "answer": "Coastal erosion, flood management",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.33,
+          "geography": 0.49,
+          "economics": 0.18
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "What economic factors influence engineering adaptations to Rhode Island's coastal geography for airport resilience?",
+        "answer": "Funding, cost-benefit analysis",
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.31,
+          "geography": 0.33,
+          "economics": 0.36
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 6,
+        "prompt": "How do Rhode Island's geographic constraints and economic priorities influence engineering strategies for airport expansion sustainability?",
+        "answer": "Compact, efficient design prioritized",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.41,
+          "geography": 0.34,
+          "economics": 0.25
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross3_economics_engineering_geography_61577",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "economics",
+      "engineering",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      19
+    ],
+    "topic_description": "The interplay between Rhode Island's geography, economic demands, and the engineering design, costs, and profitability of Theodore Francis International Airport's infrastructure and expansions",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the economic impact of Theodore Francis International Airport's engineering design reflect Rhode Island's geographic advantages?",
+        "answer": "Enhances coastal trade access",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.27,
+          "geography": 0.35,
+          "economics": 0.38
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do Rhode Island's geographic features influence the economic viability of Theodore Francis International Airport's engineering expansions?",
+        "answer": "Limited space, coastal weather risks",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.22,
+          "geography": 0.37,
+          "economics": 0.41
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 3,
+        "prompt": "What geographic features of Rhode Island most significantly affect the engineering costs and economic outcomes of Theodore Francis International Airport's infrastructure?",
+        "answer": "Coastal location, limited space",
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.39,
+          "geography": 0.43,
+          "economics": 0.18
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How do Rhode Island's geographic constraints and economic demands influence the engineering trade-offs for Theodore Francis International Airport's terminal expansion?",
+        "answer": "Limited space, high costs",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.39,
+          "geography": 0.29,
+          "economics": 0.32
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Rhode Island's geographic and economic factors influence the long-term profitability of Theodore Francis International Airport's engineering upgrades?",
+        "answer": "Increased tourism and trade potential",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.3,
+          "geography": 0.34,
+          "economics": 0.36
+        },
+        "theme_consistency_score": 0.76
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

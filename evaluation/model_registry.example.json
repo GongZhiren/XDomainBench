@@ -1,0 +1,36 @@
+{
+  "paper_model_families": {
+    "openai": [
+      "gpt-5.2",
+      "gpt-5-mini"
+    ],
+    "anthropic": [
+      "anthropic/claude-4.5-sonnet",
+      "anthropic/claude-4.5-haiku"
+    ],
+    "google": [
+      "gemini/gemini-2.5-flash",
+      "gemini/gemini-2.0-flash"
+    ],
+    "qwen": [
+      "openai/qwen2.5-72b-instruct",
+      "openai/qwen2.5-14b-instruct",
+      "openai/qwen2.5-7b-instruct",
+      "openai/qwen3-next-80b"
+    ],
+    "meta_llama": [
+      "openai/llama-3.1-8b-instruct",
+      "openai/llama-3.2-3b-instruct"
+    ],
+    "gemma": [
+      "openai/gemma-2-2b-it"
+    ],
+    "mistral": [
+      "openai/mixtral-8x7b-instruct"
+    ]
+  },
+  "notes": [
+    "Use provider-specific LiteLLM model IDs available in your serving endpoint.",
+    "These are example IDs to document paper model coverage."
+  ]
+}

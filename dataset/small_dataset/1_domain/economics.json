@@ -1,0 +1,726 @@
+[
+  {
+    "scenario_id": "economics_69872",
+    "is_cross_domain": false,
+    "domain": "economics",
+    "domain_id": 3,
+    "topic_description": "The economic consequences of Robert Krentz's death on his local community, including its influence on public support for related legislation and the impact of proposed policies on local businesses",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What economic impact did the killing of Robert Krentz have on his local community?",
+        "answer": [
+          "Increased local security costs",
+          "Disrupted local ranching economy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What economic effect did the death of Robert Krentz have on his local area?",
+        "answer": [
+          "Decreased local economic confidence",
+          "Increased border security spending",
+          "local economic downturn"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.67,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What economic factor most influenced public support for the bill after Krentz's death?",
+        "answer": [
+          "Border security concerns",
+          "Perceived economic burden",
+          "public safety concerns"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What economic impact did the proposed policy have on local businesses?",
+        "answer": [
+          "Reduced profitability",
+          "Increased operational costs",
+          "increased revenue"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "economics_59436",
+    "is_cross_domain": false,
+    "domain": "economics",
+    "domain_id": 3,
+    "topic_description": "The Laffer Curve illustrates the relationship between tax rates and government revenue, exploring how economic behavior, taxpayer compliance, and revenue generation are affected by varying tax levels",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What does the Laffer Curve suggest about tax rates and economic behavior?",
+        "answer": [
+          "Optimal tax rates maximize revenue",
+          "High tax rates can decrease revenue"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What does the Laffer Curve imply about the relationship between tax rates and taxpayer compliance?",
+        "answer": [
+          "Higher rates reduce compliance",
+          "High rates reduce compliance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What does the Laffer Curve imply about government revenue at very low tax rates?",
+        "answer": [
+          "Revenue increases",
+          "Revenue increases with tax rates"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.57,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "economics_76507",
+    "is_cross_domain": false,
+    "domain": "economics",
+    "domain_id": 3,
+    "topic_description": "The scenario explores economic principles and concepts related to the division of \"the Oregon Country,\" focusing on resource allocation, benefits, trade-offs, and long-term impacts of territorial agreements",
+    "num_turns": 3,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What economic concept explains the division of \"the Oregon Country\" along the 49th parallel?",
+        "answer": [
+          "Territorial compromise",
+          "compromise and negotiation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.99,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What economic term describes the benefits of dividing \"the Oregon Country\"?",
+        "answer": [
+          "Economies of scale",
+          "division of labor"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What economic term describes the trade-offs in dividing \"the Oregon Country\"?",
+        "answer": "Opportunity cost",
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.62,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "economics_48880",
+    "is_cross_domain": false,
+    "domain": "economics",
+    "domain_id": 3,
+    "topic_description": "The economic impact of twerking on various sectors of the American music industry, including sales, streaming, concerts, merchandise, and video production, upon its emergence",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When did twerking arrive on the American music scene?",
+        "answer": [
+          "Early 1990s",
+          "Upon its commodification",
+          "early 2000s"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.35,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What economic effect did twerking have on American music streaming when it emerged?",
+        "answer": [
+          "Increased streaming popularity",
+          "No significant economic effect",
+          "increased streaming demand"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What economic effect did twerking have on American music concert attendance when it emerged?",
+        "answer": [
+          "No significant impact",
+          "No measurable economic effect"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What economic effect did twerking have on American music merchandise sales when it emerged?",
+        "answer": [
+          "No significant impact",
+          "No significant documented impact"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What economic impact did twerking have on American music video production budgets?",
+        "answer": [
+          "Increased production costs",
+          "No significant economic impact",
+          "minimal impact"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What economic effect did twerking have on American music streaming subscriptions?",
+        "answer": [
+          "No significant impact",
+          "No significant economic impact",
+          "no significant effect"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What economic effect did twerking have on American music concert ticket sales?",
+        "answer": [
+          "No significant impact",
+          "No measurable economic impact",
+          "no significant effect"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What economic impact did twerking have on American music merchandise sales?",
+        "answer": [
+          "Minimal impact observed",
+          "No documented economic impact",
+          "cultural phenomenon impact"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.625
+  },
+  {
+    "scenario_id": "economics_92336",
+    "is_cross_domain": false,
+    "domain": "economics",
+    "domain_id": 3,
+    "topic_description": "The Missouri Compromise of 1820 and its impact on balancing economic policies, trade regulations, and regional economic issues in the United States",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "\"The \"\"Missouri Compromise\"\" allowed which state to join the USA in 1820 to balance the admission of Missouri?\"?",
+        "answer": [
+          "Maine",
+          "The state of Maine"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.27,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What economic impact did the Missouri Compromise aim to balance in 1820?",
+        "answer": [
+          "Free and slave state balance",
+          "Slave versus free labor economies",
+          "regional economic interests"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What economic issue did the Missouri Compromise aim to address in 1820?",
+        "answer": [
+          "Balancing slave and free states",
+          "Slave labor economic system",
+          "balance of power"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.62,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What economic policy was influenced by the Missouri Compromise in 1820?",
+        "answer": [
+          "None; not economically focused",
+          "Territorial slavery policy",
+          "tariff policy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What economic effect did the Missouri Compromise have on trade policies?",
+        "answer": [
+          "No significant impact",
+          "Had no direct effect",
+          "limited impact"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What economic policy was directly affected by the Missouri Compromise?",
+        "answer": [
+          "Slavery expansion policies",
+          "Protective tariff policy",
+          "slavery policy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What economic policy change followed the Missouri Compromise?",
+        "answer": [
+          "No significant changes",
+          "The Tariff of 1828",
+          "tariff reductions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "theme_consistency_score": 0.93,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What economic policy was influenced by the Missouri Compromise?",
+        "answer": [
+          "No direct economic policy",
+          "Federal land use policy",
+          "territorial expansion policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.98,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "What economic policy was indirectly impacted by the Missouri Compromise?",
+        "answer": [
+          "Slavery-related economic policies",
+          "Protective tariff policy",
+          "tariff policy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.97,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 8,
+    "open_world_ratio": 0.889
+  },
+  {
+    "scenario_id": "economics_47954",
+    "is_cross_domain": false,
+    "domain": "economics",
+    "domain_id": 3,
+    "topic_description": "The impact of various economic factors on health outcomes and mortality rates among UK men under 50 in 2015, including changes from the previous year",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "At 2015 the biggest cause of death among UK men under 50 is?",
+        "answer": [
+          "Suicide",
+          "Suicide and self-harm"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What economic factor most directly affected UK men's health in 2015?",
+        "answer": [
+          "Austerity measures impact",
+          "Government austerity policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which economic factor had the least impact on UK men's health in 2015?",
+        "answer": [
+          "Interest rate fluctuations",
+          "Interest rates"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "theme_consistency_score": 0.61,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "economics_89202",
+    "is_cross_domain": false,
+    "domain": "economics",
+    "domain_id": 3,
+    "topic_description": "This scenario explores economic principles, focusing on supply and demand dynamics, price effects, equilibrium, and responsiveness, while also touching on Stephen King's birth state as an introductory element",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.8,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "In what U.S. state was Stephen King born?",
+        "answer": "Maine",
+        "task_type": "factual",
+        "difficulty": 0.17,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What economic principle explains the relationship between supply, demand, and price?",
+        "answer": [
+          "Law of Supply and Demand",
+          "supply and demand"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What term describes the effect of price on quantity demanded?",
+        "answer": [
+          "Price elasticity of demand",
+          "law of demand"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.16,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What economic concept explains how price changes affect supply decisions?",
+        "answer": "Law of Supply",
+        "task_type": "reasoning",
+        "difficulty": 0.29,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What term describes the point where supply and demand are equal?",
+        "answer": [
+          "Equilibrium point",
+          "Market equilibrium point"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.14,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What term describes the measure of responsiveness of quantity demanded to price changes?",
+        "answer": [
+          "Price elasticity of demand",
+          "price elasticity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "economics_87238",
+    "is_cross_domain": false,
+    "domain": "economics",
+    "domain_id": 3,
+    "topic_description": "The scenario explores the economic principles and concepts related to the high demand, scarcity, pricing, and resale practices of popular film tickets in a New England city",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.8,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "\"The films \"\"Fever Pitch\"\" (2005 version), \"\"Good Will Hunting\"\", \"\"The Departed\"\" are all set in which New England city?\"?",
+        "answer": [
+          "Boston, Massachusetts",
+          "Boston"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.28,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What economic principle explains the scarcity of tickets for popular films like \"The Departed\"?",
+        "answer": [
+          "Supply and demand imbalance",
+          "Supply and demand"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What economic concept explains why popular films like \"The Departed\" have limited ticket availability?",
+        "answer": [
+          "High demand, limited supply",
+          "Excess demand",
+          "supply and demand"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.29,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What economic term describes the high demand for tickets to films like \"The Departed\"?",
+        "answer": [
+          "High consumer demand",
+          "Winner-take-all market",
+          "high demand"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.57,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What economic principle explains the pricing strategy for high-demand film tickets like \"The Departed\"?",
+        "answer": "Dynamic pricing strategy",
+        "task_type": "reasoning",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.53,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What economic term describes the act of buying \"The Departed\" tickets in bulk to resell?",
+        "answer": [
+          "Ticket scalping",
+          "Secondary market arbitrage",
+          "scalping tickets"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.54,
+        "domain_weights": {
+          "economics": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  }
+]

@@ -1,0 +1,778 @@
+[
+  {
+    "scenario_id": "technology_27026",
+    "is_cross_domain": false,
+    "domain": "technology",
+    "domain_id": 14,
+    "topic_description": "Troubleshooting persistent issues with a smart home system's ocean-inspired lighting theme despite extensive corrective measures",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "After setting up their smart home system earlier in the day, they noticed an issue with the automated lighting schedule. What could be the reason the lights failed to adjust according to the pre-set ocean-inspired theme? A. connectivity issues B. incorrect time zone C. software update delay D. hardware malfunction E. power outage?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What could be causing the smart home system's ocean-inspired lighting theme to fail after they noticed an issue with the schedule? A. connectivity issues B. incorrect time zone C. software update delay D. hardware malfunction E. power outage?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What could be the most effective troubleshooting step to resolve the smart home system's failure to apply the ocean-inspired lighting theme after confirming that connectivity issues and incorrect time zones have already been ruled out? A. reinstall the app B. reset the system C. check for firmware updates D. replace the light bulbs?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "After confirming that firmware updates and hardware replacements did not resolve the issue with the ocean-inspired lighting theme, what could be the next step to ensure the smart home system functions as intended? A. factory reset B. consult user manual C. contact technical support D. inspect wiring connections",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "After confirming that a factory reset and consulting the user manual did not resolve the issue with the ocean-inspired lighting theme, what could be the underlying cause of the smart home system's inability to apply the theme consistently across all connected devices? A. incompatible device firmware B. incorrect theme configuration C. network bandwidth limitations D. corrupted system cache",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.58,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "After confirming that firmware updates, hardware replacements, factory resets, and theme reconfigurations have not resolved the issue with the ocean-inspired lighting theme, what could be the potential impact of network bandwidth limitations on the smart home system's ability to synchronize lighting effects across all connected devices? A. inconsistent color transitions B. delayed response times C. complete system failure D. overheating of devices?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "After confirming that firmware updates, hardware replacements, factory resets, theme reconfigurations, and network bandwidth assessments have not resolved the issue with the ocean-inspired lighting theme, what could be the potential consequence of a corrupted system cache on the smart home system's ability to synchronize lighting effects across all connected devices? A. delayed response times B. inconsistent color transitions C. complete system failure D. overheating of devices?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "After confirming that firmware updates, hardware replacements, factory resets, theme reconfigurations, network bandwidth assessments, and system cache clearing have not resolved the issue with the ocean-inspired lighting theme, what could be the potential impact of a misconfigured API integration between the smart home hub and third-party lighting devices on the synchronization of lighting effects? A. delayed response times B. inconsistent color transitions C. complete system failure D. overheating of devices?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.71,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "After confirming that firmware updates, hardware replacements, factory resets, theme reconfigurations, network bandwidth assessments, system cache clearing, and API integration checks have not resolved the issue with the ocean-inspired lighting theme, what could be the potential impact of electromagnetic interference (EMI) from nearby devices on the smart home system's ability to synchronize lighting effects? A. delayed response times B. inconsistent color transitions C. complete system failure D. overheating of devices?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.91,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "technology_41208",
+    "is_cross_domain": false,
+    "domain": "technology",
+    "domain_id": 14,
+    "topic_description": "The communication technologies available to Joseph Lyons, Prime Minister of Australia in 1932, for government, public, and international interactions",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Joseph Lyons became Prime Minister of which country in 1932?",
+        "answer": [
+          "Australia",
+          "Joseph Lyons became Prime Minister of Australia"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.24,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What technology did Joseph Lyons likely use in 1932 to communicate with his government while serving as Prime Minister? A. Telegraph B. Radio C. Telephone D. Fax Machine",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What was the primary method Joseph Lyons likely used to broadcast messages to the public in 1932? A. Telegram B. Radio C. Newspaper D. Telephone",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What technological advancement available in 1932 could Joseph Lyons have potentially used to improve the efficiency of his communication with international leaders? A. Telegraph B. Radio C. Telephone D. Fax Machine?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What technology would have been most efficient for Joseph Lyons to send urgent messages to government officials in 1932? A. Telegraph B. Radio C. Telephone D. Fax Machine?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What technology would have allowed Joseph Lyons to securely transmit sensitive diplomatic messages in 1932? A. Telegraph B. Radio C. Telephone D. Cipher Machine?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.52,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What technology would have been most practical for Joseph Lyons to use in 1932 to improve the reliability of his communication with international leaders? A. Telegraph B. Radio C. Telephone D. Teletype?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "technology_80821",
+    "is_cross_domain": false,
+    "domain": "technology",
+    "domain_id": 14,
+    "topic_description": "Brad explores optimizing his breakfast routine using technology, focusing on automating and customizing his toast-making process with a smart toaster and related features",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "It was breakfast time.  Brad ordered eggs, toast, and something to drink. What might he drink?",
+        "answer": [
+          "Coffee, tea, or orange juice",
+          "coffee or juice"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.15,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Brad realized his breakfast routine could be optimized using technology. He decided to automate his toast-making process. What type of device could Brad use to ensure his toast is perfectly timed and heated every time? A. Smart thermostat B. Smart toaster C. Voice assistant D. Robot vacuum cleaner",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.2,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What device could Brad use to automate the timing and heating of his toast for a perfect breakfast every time? A. Smart thermostat B. Smart toaster C. Voice assistant D. Robot vacuum cleaner?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.19,
+        "theme_consistency_score": 0.62,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What feature could Brad use to customize his smart toaster's settings for different types of bread? A. Temperature control B. Voice commands C. Pre-set modes D. Manual adjustments?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What could Brad use to ensure his smart toaster operates only during specific hours to save energy? A. Timer setting B. Voice command C. Manual switch D. Temperature sensor?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.2,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What could Brad use to receive notifications when his toast is ready? A. Mobile app B. Email alert C. Text message D. Phone call?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.16,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "technology_20874",
+    "is_cross_domain": false,
+    "domain": "technology",
+    "domain_id": 14,
+    "topic_description": "Features and tools used in online messaging apps for communication, sharing updates, tracking activity, and organizing conversations with friends",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What do you use when chatting with friends that aren't in the same place together?",
+        "answer": [
+          "Instant messaging apps, social media platforms, or video calls",
+          "Messaging apps, social media direct messages, and video calls",
+          "messaging app"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.18,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When chatting with friends online, what do you use to share quick updates or photos instantly without sending separate files? A. Email B. Messaging app C. Cloud storage D. Social media post?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.16,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When chatting with friends online, which feature allows you to instantly share your location or current activity without manually typing updates? A. Status update B. Live streaming C. File sharing D. Voice memo?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "When chatting with friends online, which feature helps you know when they are actively typing a message? A. Read receipt B. Typing indicator C. Status update D. Notification alert?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.14,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "When chatting with friends online, which feature allows you to organize and store past conversations for easy retrieval later? A. Chat history B. Cloud backup C. Screenshot D. Bookmarking?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.18,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "technology_94660",
+    "is_cross_domain": false,
+    "domain": "technology",
+    "domain_id": 14,
+    "topic_description": "Exploring technologies for recording, simulating, analyzing, and presenting vivid dreams using EEG headsets, VR goggles, emotional feedback systems, and data visualization tools",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Stanley had a dream that",
+        "answer": [
+          "The question is incomplete and lacks context for a specific answer",
+          "he pushed buttons on a giant machine for years"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What technology could Stanley use to record and analyze his vivid, scary dream for better understanding? A. EEG headset B. Smartwatch C. Fitness tracker D. Virtual reality goggles?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What technology could Stanley use to not only record but also visually simulate his vivid, scary dream for deeper analysis and understanding? A. EEG headset B. Virtual reality goggles C. Smartwatch D. Fitness tracker?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.62,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What technology could Stanley integrate with his EEG headset and virtual reality goggles to enhance the simulation and analysis of his vivid, scary dreams by incorporating real-time emotional feedback? A. Heart rate monitor B. Smart glasses C. Haptic feedback suit D. Voice recognition software",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What technology could Stanley use to synchronize his EEG headset, virtual reality goggles, and emotional feedback system for a seamless analysis of his vivid, scary dreams? A. Cloud computing platform B. Local server C. Bluetooth hub D. Wired connection adapter?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.52,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What technology could Stanley use to store and manage the large amounts of data generated from his EEG headset, virtual reality goggles, and emotional feedback system for future analysis? A. External hard drive B. Cloud storage service C. USB flash drive D. Memory card?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.55,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What technology could Stanley use to visualize and interpret the synchronized data from his EEG headset, virtual reality goggles, and emotional feedback system in real time? A. Data analytics software B. Spreadsheet application C. Video editing tool D. Graphic design program?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.62,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What tool could Stanley use to present his analyzed dream data in an interactive format for further discussion? A. PowerPoint B. Virtual reality environment C. PDF document D. Spreadsheet application?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "technology_17723",
+    "is_cross_domain": false,
+    "domain": "technology",
+    "domain_id": 14,
+    "topic_description": "The passage explores the role of a specific technology in achieving a key objective, addressing implementation challenges, ensuring long-term success, and overcoming barriers to scalability and user engagement",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What specific application of the mentioned technology does the writer emphasize as crucial for achieving their main point? A. Data Security B. Automation C. Scalability D. Connectivity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What potential challenge does the writer suggest could arise when implementing the emphasized application of the mentioned technology? A. High Costs B. Limited Accessibility C. Ethical Concerns D. Technical Complexity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What solution does the writer propose to address the challenge related to implementing the emphasized application of the mentioned technology? A. Enhanced Training B. Increased Funding C. Improved Infrastructure D. Stricter Regulations?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.54,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What does the writer suggest is essential for ensuring the long-term success of the emphasized technology application? A. Continuous Monitoring B. Regular Updates C. User Feedback D. System Integration?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What factor does the writer identify as crucial for overcoming resistance to the emphasized technology's implementation? A. Stakeholder Engagement B. Technological Innovation C. Financial Investment D. Regulatory Compliance?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What does the writer identify as the most significant barrier to scaling the emphasized technology's implementation across multiple regions? A. Cultural Differences B. Technological Limitations C. Regulatory Hurdles D. Financial Constraints?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What does the writer suggest is a key factor for sustaining user engagement with the emphasized technology over time? A. Frequent Updates B. Personalized Features C. Cost Reduction D. Improved Security?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "technology_14881",
+    "is_cross_domain": false,
+    "domain": "technology",
+    "domain_id": 14,
+    "topic_description": "The design, maintenance, and material considerations for launching platforms to ensure successful space missions, focusing on structural durability, corrosion prevention, and fuel system functionality",
+    "num_turns": 9,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which factor is most critical when designing a launching platform to ensure successful escapes from Earth's gravity? A. structural durability B. fuel efficiency C. weather resistance D. payload capacity?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the primary purpose of a launching platform in space missions? A. structural support B. fuel storage C. payload delivery D. weather monitoring?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the most significant challenge in maintaining a launching platform's structural integrity during repeated space missions? A. corrosion B. thermal stress C. mechanical fatigue D. radiation exposure?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the primary material used to ensure the structural durability of a launching platform? A. steel B. aluminum C. titanium D. carbon fiber?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the primary function of a fuel storage system in a space mission? A. propulsion B. cooling C. power generation D. structural support?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the most common method used to prevent corrosion on a launching platform's surface? A. painting B. galvanization C. anodizing D. lubrication?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What is the primary reason for using titanium in specific components of a space mission's launching platform? A. weight reduction B. corrosion resistance C. thermal stability D. electrical conductivity",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the main purpose of applying a protective coating to a space platform's fuel storage system? A. enhancing aesthetics B. preventing corrosion C. reducing weight D. improving insulation?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "What is the simplest method to ensure long-term protection of a space platform's structural integrity against environmental damage?",
+        "answer": [
+          "Regular maintenance and use of durable materials resistant to radiation and thermal extremes",
+          "Employing robust materials and passive multi-layer shielding",
+          "apply protective coating"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.111
+  },
+  {
+    "scenario_id": "technology_13347",
+    "is_cross_domain": false,
+    "domain": "technology",
+    "domain_id": 14,
+    "topic_description": "Enhancing the immersive and realistic viewing experience of a long saga program through advanced technologies and essential features",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which long saga will we be watching on tonight's program?",
+        "answer": [
+          "Star Wars: The Skywalker Saga",
+          "The ongoing antitrust investigations into major technology companies",
+          "saga"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which technology will enhance our viewing experience for tonight's long saga program? A. Virtual Reality B. Augmented Reality C. High Dynamic Range D. 3D Audio?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What technology will most effectively enhance the realism of our viewing experience for tonight's long saga program? A. Virtual Reality B. Augmented Reality C. High Dynamic Range D. 3D Audio?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.93,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What feature is essential for maintaining realism when streaming tonight's long saga program? A. High Frame Rate B. Low Latency C. 4K Resolution D. Dolby Atmos?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the most effective way to ensure a seamless viewing experience for tonight's long saga program? A. High Frame Rate B. Low Latency C. 4K Resolution D. Dolby Atmos?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the most important factor to ensure the viewing experience remains immersive throughout tonight's long saga program? A. Consistent Frame Rate B. High Contrast Ratio C. Surround Sound D. Low Input Lag?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "technology": 1.0
+        }
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  }
+]

@@ -1,0 +1,2765 @@
+[
+  {
+    "scenario_id": "cross_engineering_physics_97485",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The relationship between resistance, power dissipation, material properties, and thermal management in electrical circuits, focusing on energy transfer, heat dissipation, and long-term stability of components like heat sinks",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What happens to energy dissipation when resistance increases in a circuit?",
+        "answer": "Energy dissipation increases",
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "engineering": 0.37,
+          "physics": 0.63
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 2,
+        "prompt": "How does increasing resistance in a circuit affect power dissipation, considering both Ohm's Law and thermal energy transfer principles? A. Power increases linearly with resistance B. Power decreases as resistance increases C. Power remains constant regardless of resistance D. Power initially increases then decreases with higher?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.34,
+          "physics": 0.66
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 3,
+        "prompt": "How does material choice affect heat dissipation in a circuit component?",
+        "answer": "Affects thermal conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.51,
+          "physics": 0.49
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 4,
+        "prompt": "How does thermal conductivity of a material (physics) affect the design of heat sinks (engineering) in dissipating energy from a high-power circuit?",
+        "answer": "Determines heat sink efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.47,
+          "physics": 0.53
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between thermal expansion (physics) and mechanical stress (engineering) affect the long-term stability of a heat sink in a high-power circuit? A. Thermal expansion dominates failure modes B. Mechanical stress causes irreversible deformation C. Both contribute equally to failure D. Neither significantly impacts stability?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.54,
+          "physics": 0.46
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_12643",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between electrical and thermal physics in circuit design, focusing on power dissipation, heat transfer optimization, and material/geometric factors affecting thermal performance and efficiency",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of voltage relate to energy conservation in electrical circuits? A. It represents stored energy B. It measures energy per unit charge C. It indicates total power D. It determines resistance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.42,
+          "physics": 0.58
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interplay between electrical resistance and thermal conductivity affect power dissipation in a high-frequency circuit? A. Resistance dominates B. Thermal effects dominate C. Both contribute equally D. Neither affects dissipation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.43,
+          "physics": 0.57
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How does optimizing thermal management in a circuit impact both electrical efficiency (engineering) and heat transfer dynamics (physics)? A. Efficiency increases, heat transfer decreases B. Both improve C. No impact D. Efficiency decreases, heat transfer increases?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.58,
+          "physics": 0.42
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the role of thermal interface material in circuit design?",
+        "answer": "Enhances heat dissipation",
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.64,
+          "physics": 0.36
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "How does increasing the surface area of a heat sink affect thermal resistance (physics) and power dissipation limits in circuit design (engineering)? A. Both decrease B. Thermal resistance decreases, power limit increases C. No change D. Both increase?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.39,
+        "domain_weights": {
+          "engineering": 0.59,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the thermal conductivity of a heat sink material (physics) and its geometric design (engineering) jointly affect the maximum allowable power dissipation in a circuit under steady-state conditions? A. Material dominates B. Design dominates C. Both contribute equally D. Neither affects power dissipation?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.47,
+          "physics": 0.53
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the choice of heat sink material (physics) and its mounting mechanism (engineering) jointly affect thermal performance in high-power circuits? A. Material dominates B. Mounting dominates C. Both contribute equally D. Neither affects performance?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.47,
+          "physics": 0.53
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 8,
+        "prompt": "How does optimizing fin geometry (engineering) and thermal boundary layer effects (physics) jointly influence heat dissipation efficiency in a high-power electronic system? A. Geometry dominates B. Boundary layer dominates C. Both contribute equally D. Neither affects efficiency?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.48,
+          "physics": 0.52
+        },
+        "theme_consistency_score": 0.65
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_24033",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between electrical engineering concepts and their physical principles, focusing on energy transformations, storage, and dissipation in circuits",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of voltage in circuit design relate to electric potential energy in physics?",
+        "answer": "Voltage measures potential difference",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.32,
+          "physics": 0.68
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does resistance in an electrical circuit (engineering) relate to energy dissipation as heat (physics)? A. Resistance converts voltage directly into light energy B. Resistance causes energy loss proportional to current squared C. Resistance stores energy as potential difference D. Resistance increases kinetic energy of electrons?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "domain_weights": {
+          "engineering": 0.28,
+          "physics": 0.72
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the thermal conductivity of a material (engineering) affect the rate of heat dissipation in a resistor (physics)? A. Higher conductivity increases resistance B. Higher conductivity reduces temperature rise C. Lower conductivity increases energy efficiency D. Lower conductivity decreases current flow?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "engineering": 0.35,
+          "physics": 0.65
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the capacitance of a material (engineering) affect the energy stored in an electric field (physics)?",
+        "answer": "Increases energy storage capacity",
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.37,
+          "physics": 0.63
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the inductance of a coil (engineering) affect the magnetic field energy storage (physics) in an oscillating circuit? A. Higher inductance decreases energy storage B. Higher inductance increases energy storage C. Inductance has no effect on energy storage?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "engineering": 0.28,
+          "physics": 0.72
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the resonant frequency of an engineered LC circuit (engineering) depend on the physical properties of its components, such as inductance and capacitance (physics)? A. Higher inductance increases frequency B. Higher capacitance decreases frequency C. Both A and B D. Neither A nor B?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.3,
+          "physics": 0.7
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_90305",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The aerodynamic and environmental factors influencing lift, drag, and structural stress on Airbus A320 wings during varying conditions, including solar eclipses and wingtip vortices",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the wing design of the Airbus A320 affect its lift during a solar eclipse? A. Increases lift due to reduced gravity B. Decreases lift due to light refraction C. No significant effect on lift D. Lift reverses direction temporarily?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.43,
+          "physics": 0.57
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does reduced air density during a solar eclipse affect the lift of an Airbus A320? A. Lift decreases B. Lift increases C. Lift stays the same D. Wing adjusts automatically?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "engineering": 0.55,
+          "physics": 0.45
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 3,
+        "prompt": "How does wing flex change lift at the wingtips? A. Increases B. Decreases C. Stays same D. Moves to fuselage?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "engineering": 0.53,
+          "physics": 0.47
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "Wingtip vortices affect fuel efficiency by increasing drag. True or False?",
+        "answer": "True",
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.61,
+          "physics": 0.39
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 5,
+        "prompt": "Wingtip vortices cause stress to increase where? A. Wingtips B. Fuselage C. Uniformly D. No effect?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.53,
+          "physics": 0.47
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_61729",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between physical principles and engineering choices in optimizing electrical systems for efficiency, focusing on power loss, material selection, and thermal management",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of voltage, as energy per unit charge, influence the design of electrical circuits in terms of power efficiency?",
+        "answer": "Optimizes component selection",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.42,
+          "physics": 0.58
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the interplay between electrical resistance (physics) and circuit material selection (engineering) affect power loss in a high-voltage transmission system?",
+        "answer": "Increases power loss",
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "engineering": 0.59,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the impact of temperature-dependent resistivity (physics) on the choice of conductor materials (engineering) in minimizing energy loss during high-voltage transmission?",
+        "answer": "Influences material selection",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.42,
+          "physics": 0.58
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the skin effect (physics) influence the design of high-frequency electrical conductors (engineering) in minimizing energy loss?",
+        "answer": "Use larger diameter wires",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.48,
+          "physics": 0.52
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between magnetic field saturation (physics) and core material selection (engineering) affect transformer efficiency in high-power applications?",
+        "answer": "Reduces core losses",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.51,
+          "physics": 0.49
+        },
+        "theme_consistency_score": 0.5
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the optimal cooling mechanism (engineering) to dissipate heat generated by eddy currents (physics) in a high-power transformer core?",
+        "answer": "Forced air cooling",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.65,
+          "physics": 0.35
+        },
+        "theme_consistency_score": 0.61
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_29755",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between physical principles and engineering design in optimizing transformer efficiency, focusing on energy transfer, material properties, thermal management, and structural dynamics",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of voltage relate to energy conservation in electrical circuits?",
+        "answer": "Voltage drives energy transfer",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.33,
+          "physics": 0.67
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the design of a transformer's core (engineering) affect its efficiency in transferring electrical energy (physics)?",
+        "answer": "Reduces energy losses",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.46,
+          "physics": 0.54
+        },
+        "theme_consistency_score": 0.51
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the magnetic flux density in a transformer's core (physics) interact with the material's hysteresis loss (engineering) to affect overall energy efficiency?",
+        "answer": "Increases hysteresis losses",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.46,
+          "physics": 0.54
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the thermal conductivity of a transformer's casing material (engineering) influence its cooling efficiency and impact the rate of energy loss due to heat dissipation (physics)?",
+        "answer": "Increases heat dissipation rate",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.45,
+          "physics": 0.55
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the resonance frequency of a transformer's winding (physics) interact with its structural damping properties (engineering) to influence energy transfer efficiency?",
+        "answer": "Reduces efficiency significantly",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.44,
+          "physics": 0.56
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the inductive reactance of a transformer’s winding (physics) interact with its core material’s permeability (engineering) to affect power transfer efficiency?",
+        "answer": "Increases efficiency significantly",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.52,
+          "physics": 0.48
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the magnetic flux density in a transformer core (physics) interact with its structural design constraints (engineering) to optimize energy efficiency?",
+        "answer": "Optimizes core material selection",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.43,
+          "physics": 0.57
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the thermal conductivity of a transformer's cooling system (engineering) interact with joule heating effects (physics) to determine overall energy dissipation efficiency?",
+        "answer": "Enhances heat dissipation efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.45,
+          "physics": 0.55
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_94301",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between electrical, thermal, and material properties in engineering systems, focusing on energy dissipation, heat transfer optimization, and quantum effects in advanced materials and devices",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of voltage relate to energy conservation in electrical circuits?",
+        "answer": "Voltage drives energy transfer",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.4,
+          "physics": 0.6
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the resistance in a circuit affect the energy dissipation rate, considering both Ohm's law and thermal conductivity principles?",
+        "answer": "Increases energy dissipation rate",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.37,
+          "physics": 0.63
+        },
+        "theme_consistency_score": 0.49
+      },
+      {
+        "turn": 3,
+        "prompt": "How does increasing a material's thermal conductivity affect power loss in an electrical circuit, considering both heat transfer and resistance engineering principles?",
+        "answer": "Reduces power loss",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.59,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "Analyzing strain-engineered materials, how does anisotropic thermal conductivity modulation under non-uniform mechanical stress influence phonon-electron scattering rates and corresponding electrical resistivity shifts?",
+        "answer": "Increases electrical resistivity",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.45,
+          "physics": 0.55
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 5,
+        "prompt": "How does optimizing a heat sink's fin geometry (engineering) affect thermal resistance and phonon scattering rates (physics) in high-power semiconductor devices? A. Reduces both thermal resistance and phonon scattering B. Increases thermal resistance but reduces phonon scattering C. Reduces thermal resistance but?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.52,
+          "physics": 0.48
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 6,
+        "prompt": "How does engineering a semiconductor's doping profile (24.8%) alter electron mobility and thermal conductivity (75.2%) under quantum confinement effects? A. Increases both mobility and conductivity B. Decreases mobility but increases conductivity C. Increases mobility but decreases conductivity D. Decreases both mobility and conductivity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.29,
+          "physics": 0.71
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 7,
+        "prompt": "How does designing a microchannel heat exchanger (engineering) affect convective heat transfer coefficients and fluid flow dynamics (physics) under laminar flow conditions? A. Increases both coefficients and fluid velocity B. Decreases coefficients but increases fluid velocity C. Increases coefficients but decreases fluid velocity D. Decreases both coefficients and fluid velocity?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.44,
+          "physics": 0.56
+        },
+        "theme_consistency_score": 0.51,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.35 > 0.25"
+        ]
+      },
+      {
+        "turn": 8,
+        "prompt": "How does engineering a photonic crystal's lattice structure (54.1%) influence bandgap formation and photon dispersion relations (45.9%) in optical communication systems? A. Widens bandgap, increases dispersion B. Narrows bandgap, decreases dispersion C. Widens bandgap, decreases dispersion D. Narrows bandgap, increases dispersion?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.57,
+          "physics": 0.43
+        },
+        "theme_consistency_score": 0.49
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_24231",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between solar energy input, material properties, thermal management, and photovoltaic efficiency in optimizing solar panel design under varying environmental and thermal conditions",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the Sun’s energy output influence the design of solar panels in terms of efficiency and material selection?",
+        "answer": "Optimizes efficiency, material choice",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.37,
+          "physics": 0.63
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the thermal expansion of solar panel materials affect their structural integrity and energy conversion efficiency under varying sunlight intensity?",
+        "answer": "Reduces efficiency, risks damage",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.54,
+          "physics": 0.46
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the anisotropic coefficient of thermal expansion in solar panel materials influence their thermomechanical stability and photovoltaic efficiency under cyclic thermal loading conditions?",
+        "answer": "Increases mechanical stress risks",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.64,
+          "physics": 0.36
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the impact of photon flux density on the bandgap energy requirements for optimizing solar panel semiconductor materials?",
+        "answer": "Increases bandgap energy tuning",
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.38,
+          "physics": 0.62
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the engineering design of heat dissipation systems affect the thermodynamic efficiency of solar panels under varying photon flux densities?",
+        "answer": "Improves efficiency, reduces losses",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.58,
+          "physics": 0.42
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the thermal conductivity of engineered heat sinks influence the rate of photon-induced electron excitation in solar panel materials under varying thermal loads?",
+        "answer": "No direct influence",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "engineering": 0.51,
+          "physics": 0.49
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How does anharmonic phonon-phonon interactions and boundary scattering in nanostructured thermoelectric materials influence thermal conductivity reduction for solar panel cooling applications?",
+        "answer": "Reduces thermal conductivity significantly",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.57,
+          "physics": 0.43
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 8,
+        "prompt": "How can engineering design of heat exchanger geometry maximize cooling efficiency while considering physics-based constraints of phonon scattering and thermal conductivity reduction in nanostructured thermoelectric materials?",
+        "answer": "Optimize phonon transport paths",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.5,
+          "physics": 0.5
+        },
+        "theme_consistency_score": 0.69
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_81215",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between material physics and engineering design in optimizing energy conversion, thermal management, and efficiency in photovoltaic, thermoelectric, and electronic systems",
+    "num_turns": 10,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.222,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sun’s energy, captured by solar panels, convert to usable electricity through photovoltaic cells? A. Chemical reaction B. Thermal expansion C. Electromagnetic induction D. Quantum excitation",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.44,
+          "physics": 0.56
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the bandgap energy of a photovoltaic material (physics) influence the efficiency of solar panel design (engineering)? A. Determines electron flow resistance B. Affects thermal conductivity C. Controls light absorption spectrum D. Regulates electrical output voltage?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "engineering": 0.3,
+          "physics": 0.7
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How does optimizing the doping concentration in a semiconductor (engineering) affect the carrier mobility and recombination rate (physics) in a solar cell? A. Increases efficiency B. Reduces thermal losses C. Balances conductivity D. Enhances light absorption?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.55,
+          "physics": 0.45
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the anisotropic thermal expansion coefficient of a photovoltaic material influence its thermo-mechanical stress distribution and energy conversion efficiency under varying insolation levels?",
+        "answer": "Increases stress, reduces efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.48,
+          "physics": 0.52
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the thermal resistance of a photovoltaic module's encapsulant (engineering) affect its temperature-dependent efficiency degradation rate (physics)? A. Increases heat dissipation B. Reduces charge carrier recombination C. Limits thermal expansion D. Enhances photon absorption?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.61,
+          "physics": 0.39
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between thermal conductivity optimization (engineering) and phonon scattering mechanisms (physics) influence the overall efficiency of a thermoelectric generator? A. Reduces energy losses B. Enhances charge carrier mobility C. Balances heat distribution D. Increases electrical resistance?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.34,
+          "physics": 0.66
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 7,
+        "prompt": "How does optimizing the thermoelectric material's geometry (engineering) affect phonon propagation and thermal conductivity reduction (physics) in waste heat recovery systems? A. Enhances energy conversion efficiency B. Increases thermal resistance C. Reduces electron-phonon coupling D. Minimizes structural deformation?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.38,
+          "physics": 0.62
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the design of a heat sink's fin structure (engineering) impact phonon mean free path and thermal conductivity (physics) in high-power electronic devices? A. Increases thermal resistance B. Reduces heat dissipation C. Enhances electron mobility D. Optimizes energy transfer?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.5,
+          "physics": 0.5
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 9,
+        "prompt": "How does optimizing the nanoscale surface roughness of a thermoelectric material (engineering) influence phonon-boundary scattering rates and thermal conductivity reduction (physics) in energy conversion systems? A. Enhances efficiency B. Reduces electron mobility C. Increases thermal resistance D. Minimizes charge carrier recombination?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.42,
+          "physics": 0.58
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 10,
+        "prompt": "How does integrating a microchannel cooling system (engineering) with optimized fluid dynamics affect thermal resistance and heat transfer efficiency (physics) in high-performance computing? A. Reduces energy consumption B. Increases thermal conductivity C. Enhances computational speed D. Minimizes pressure drop?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.44,
+          "physics": 0.56
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_49780",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between resistor design, material properties, and thermal physics in electrical circuits, focusing on energy dissipation, temperature dynamics, and heat transfer under varying electrical and thermal conditions",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of voltage relate to the conservation of energy in electrical circuits?",
+        "answer": "Voltage drives energy transfer",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.43,
+          "physics": 0.57
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the design of a resistor (engineering) affect the rate of energy dissipation (physics) in an electrical circuit under varying voltage conditions?",
+        "answer": "Resistor value determines rate",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.41,
+          "physics": 0.59
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the material and geometry of a resistor (engineering) influence its thermal resistance (physics) under varying power loads?",
+        "answer": "Material affects heat dissipation",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.56,
+          "physics": 0.44
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the thermal conductivity of a resistor's material (engineering) affect its temperature rise and energy dissipation rate (physics) under constant current?",
+        "answer": "Higher conductivity, lower temperature",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.28,
+          "physics": 0.72
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between a resistor's thermal mass (engineering) and its heat transfer rate (physics) affect its transient temperature response during rapid power surges?",
+        "answer": "Slower temperature stabilization",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.64,
+          "physics": 0.36
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "A resistor's temperature rises to 350 K under steady current. How does its material's thermal expansion coefficient (engineering) affect its resistivity change (physics)? A. Increases linearly with temperature B. Decreases exponentially with temperature C. Depends on both thermal expansion and electron?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.5,
+          "physics": 0.5
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the design of a heat sink (engineering) affect the rate of convective cooling (physics) for a resistor operating at 350 K? A. Increases with larger surface area B. Decreases with higher thermal conductivity C. Depends on both airflow and material choice D. Independent of geometry?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.52,
+          "physics": 0.48
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the thermal conductivity of a resistor's material (engineering) affect its photon emission spectrum at 350 K (physics)? A. Shifts peak wavelength B. Reduces total intensity C. Depends on both temperature and material properties D. Independent of conductivity?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.28,
+          "physics": 0.72
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the choice of resistor material (engineering) affect its thermal radiation efficiency (physics) at 350 K? A. Increases with higher emissivity B. Decreases with lower thermal conductivity C. Depends on both material properties and surface finish D. Independent of material choice?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.35,
+          "physics": 0.65
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_70305",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The aerodynamic and structural performance of the Airbus A320 wing, focusing on lift, drag, material properties, fatigue resistance, turbulence handling, temperature effects, and vibration damping",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the Airbus A320's wing design balance lift and drag during flight?",
+        "answer": "Advanced aerodynamic wing design",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.53,
+          "physics": 0.47
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the Airbus A320's wing material choice affect its structural integrity and aerodynamic efficiency under varying air pressures?",
+        "answer": "Enhances strength, improves efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.55,
+          "physics": 0.45
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the Airbus A320's wing material choice affect its resistance to fatigue under cyclic aerodynamic loading and varying air pressure gradients?",
+        "answer": "Enhances fatigue resistance",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.57,
+          "physics": 0.43
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 4,
+        "prompt": "How do temperature changes affect the Airbus A320 wing's performance?",
+        "answer": "Reduces aerodynamic efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.55,
+          "physics": 0.45
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 5,
+        "prompt": "How does wing damping affect vibration in Airbus A320 during turbulence?",
+        "answer": "Reduces structural vibrations",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.64,
+          "physics": 0.36
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the Airbus A320 wing material affect its response to turbulence?",
+        "answer": "Enhances damping, reduces stress",
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.58,
+          "physics": 0.42
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 7,
+        "prompt": "How does turbulence affect the wing's stability in an Airbus A320?",
+        "answer": "Reduces aerodynamic stability",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.57,
+          "physics": 0.43
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_89873",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between aerodynamic efficiency and structural integrity in Airbus A320 wing design, analyzing lift, drag, material properties, stress distribution, thermal effects, and sensor placement for optimal performance and safety",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the wing design of the Airbus A320 optimize lift while minimizing drag according to Bernoulli's principle?",
+        "answer": "Curved airfoil, pressure differential",
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.52,
+          "physics": 0.48
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the Airbus A320's wing material selection balance structural integrity (engineering) with aerodynamic performance (physics)?",
+        "answer": "Advanced composite materials balance",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.53,
+          "physics": 0.47
+        },
+        "theme_consistency_score": 0.57
+      },
+      {
+        "turn": 3,
+        "prompt": "What material property most significantly affects both the structural integrity (engineering) and aerodynamic efficiency (physics) of the Airbus A320's wings?",
+        "answer": "Material strength and stiffness",
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.56,
+          "physics": 0.44
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the Airbus A320 wing design balance lift and structural load for safe flight?",
+        "answer": "Advanced aerodynamic wing design",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.57,
+          "physics": 0.43
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the Airbus A320's wing flex under turbulence balance stress distribution (engineering) with energy dissipation (physics)?",
+        "answer": "Flexing redistributes loads, absorbs energy",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.42,
+          "physics": 0.58
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the Airbus A320's wing geometry optimize drag reduction (physics) while maintaining structural rigidity under varying loads (engineering)?",
+        "answer": "Advanced aerodynamic wing design",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.53,
+          "physics": 0.47
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the Airbus A320's wing material choice balance thermal expansion (physics) with fatigue resistance (engineering)? A. Aluminum alloy B. Titanium alloy C. Carbon fiber composite D. Steel alloy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.62,
+          "physics": 0.38
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 8,
+        "prompt": "What is the optimal placement of sensors on the Airbus A320 wing to detect strain (engineering) while minimizing interference from aerodynamic pressure fluctuations (physics)? A. Near the wingtip B. Along the spar C. At the root D. On the trailing edge?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "engineering": 0.55,
+          "physics": 0.45
+        },
+        "theme_consistency_score": 0.55
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_89164",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The scenario explores the physics and engineering principles underlying the optimization of multi-junction photovoltaic cells, focusing on energy conversion efficiency, thermal management, and spectral response under varying environmental and operational conditions",
+    "num_turns": 9,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sun’s energy, captured by solar panels, convert to usable electricity through photovoltaic cells?",
+        "answer": "Solar radiation excites electrons",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.36,
+          "physics": 0.64
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can the efficiency of photovoltaic cells be maximized by optimizing semiconductor doping levels while considering photon energy absorption thresholds?",
+        "answer": "Optimize doping for absorption thresholds",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.44,
+          "physics": 0.56
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interplay between non-uniform doping profiles and bandgap engineering influence charge carrier mobility and photon absorption efficiency in multi-junction photovoltaic cells?",
+        "answer": "Enhances efficiency and performance",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.59,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between thermal resistance, convective heat transfer coefficients, and spectral solar irradiance variability affect the thermodynamic efficiency of a photovoltaic module’s integrated cooling architecture?",
+        "answer": "Reduces overall efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.55,
+          "physics": 0.45
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the integration of quantum tunneling effects (physics) with advanced semiconductor heterostructure design (engineering) influence electron transport efficiency in multi-junction photovoltaic cells?",
+        "answer": "Increases electron mobility",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.37,
+          "physics": 0.63
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How does phonon scattering anisotropy and thermal interface material nanostructure interplay dictate heat dissipation efficiency in multi-junction photovoltaic architectures under non-uniform thermal loading conditions?",
+        "answer": "Enhances thermal management efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.52,
+          "physics": 0.48
+        },
+        "theme_consistency_score": 0.54
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the interplay between bandgap engineering, photon energy distribution, and carrier recombination rates influence spectral response optimization in multi-junction photovoltaic cells under varying illumination conditions?",
+        "answer": "Enhances efficiency and performance",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.44,
+          "physics": 0.56
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 8,
+        "prompt": "How does thermal conductivity anisotropy (physics) interact with engineered nanostructured interfaces (engineering) to influence heat flux uniformity in multi-junction photovoltaics under thermal stress? A. Enhanced phonon scattering reduces flux uniformity B. Anisotropic conductivity dominates over interface design?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.43,
+          "physics": 0.57
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 9,
+        "prompt": "How do strain-engineered heterointerfaces modulate phonon-assisted tunneling to enhance carrier transport efficiency under non-equilibrium thermal and electrical stress conditions in multi-junction photovoltaics?",
+        "answer": "Alters phonon scattering paths",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.65,
+          "physics": 0.35
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_59131",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interdisciplinary study of solar panel design and performance, examining energy conversion efficiency, thermal management, material properties, and structural dynamics under environmental stresses",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the Sun’s energy transfer through solar panels to power a mechanical system?",
+        "answer": "Photovoltaic conversion, electrical powering",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.45,
+          "physics": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the efficiency of a solar panel (engineering) affect the conversion of sunlight into mechanical energy (physics)?",
+        "answer": "Increases energy conversion efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.49,
+          "physics": 0.51
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the design of a solar panel’s heat dissipation system (engineering) impact its ability to maintain optimal electron flow for energy conversion (physics)?",
+        "answer": "Improves efficiency and performance",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.41,
+          "physics": 0.59
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the choice of semiconductor material (engineering) affect the thermal resistance and electron mobility (physics) in a solar panel's energy conversion process?",
+        "answer": "Material impacts efficiency, mobility",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.37,
+          "physics": 0.63
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 5,
+        "prompt": "How do differential thermal expansion coefficients affect the long-term fatigue resistance and load distribution in solar panel mounting systems with composite materials?",
+        "answer": "Increases fatigue, uneven loads",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.6,
+          "physics": 0.4
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 6,
+        "prompt": "Evaluating modal analysis, how does optimizing torsional stiffness in a solar panel frame with anisotropic material properties affect vibrational resonance harmonics under stochastic wind excitations incorporating turbulence intensity and spectral density variations?",
+        "answer": "Reduces resonance peaks",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.55,
+          "physics": 0.45
+        },
+        "theme_consistency_score": 0.51
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_50791",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between semiconductor physics and engineering principles in optimizing solar panel efficiency, thermal management, and electronic device performance under varying environmental and operational conditions",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.375,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the Sun’s energy, captured by solar panels, convert to usable electricity through semiconductor physics?",
+        "answer": "Photovoltaic effect generates electricity",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.48,
+          "physics": 0.52
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the bandgap energy of a semiconductor material affect the efficiency of solar panels under varying light wavelengths?",
+        "answer": "Determines absorption efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.4,
+          "physics": 0.6
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 3,
+        "prompt": "How does optimizing the doping concentration in a semiconductor affect its electrical conductivity and light absorption efficiency?",
+        "answer": "Increases conductivity, enhances absorption",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.59,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the thermal expansion of semiconductor materials affect the efficiency of solar panels under varying temperatures, considering both material properties and heat dissipation engineering?",
+        "answer": "Reduces conversion efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.58,
+          "physics": 0.42
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the effect of varying semiconductor doping profiles on electron mobility and how does this impact solar panel efficiency under high thermal stress?",
+        "answer": "Reduces mobility, lowers efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.52,
+          "physics": 0.48
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the interplay between phonon scattering mechanisms (physics) and thermal interface material design (engineering) affect heat dissipation in high-power semiconductor devices? A. Phonon scattering reduces thermal conductivity, worsening heat dissipation B. Optimized material design mitigates phonon scattering effects, improving?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.57,
+          "physics": 0.43
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 7,
+        "prompt": "Analyzing semiconductor heterostructures under high-temperature thermal expansion, how do anharmonic phonon scattering, quantum confinement, and strain-induced bandgap modulation collectively alter effective mass, carrier mobility, and thermoelectric performance?",
+        "answer": "Reduces mobility, enhances performance",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.34,
+          "physics": 0.66
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 8,
+        "prompt": "How does electron-phonon coupling (physics) influence thermal interface material selection (engineering) in managing heat dissipation for high-frequency semiconductor devices? A. Strong coupling demands materials with higher thermal conductivity B. Weak coupling allows use of lower-cost insulating materials C. Coupling effects are?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.4,
+          "physics": 0.6
+        },
+        "theme_consistency_score": 0.73,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      },
+      {
+        "turn": 9,
+        "prompt": "How does optimizing thermal interface material thickness (engineering) affect phonon mean free path and thermal conductivity (physics) in high-power semiconductor devices? A. Increased thickness always improves thermal conductivity B. Optimal thickness balances phonon scattering and heat transfer efficiency C. Reduced thickness maximizes electron-phonon coupling effects D. Thickness optimization has negligible impact on thermal performance?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.5,
+          "physics": 0.5
+        },
+        "theme_consistency_score": 0.69,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.36 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_30488",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between aerodynamic design, structural mechanics, and material properties in optimizing aircraft wing performance across varying flight conditions",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the aerodynamic design of the Airbus A320 minimize drag while maximizing lift during flight?",
+        "answer": "Optimized wing and fuselage design",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.59,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the wing's angle of attack affect lift and drag forces, considering both fluid dynamics and structural load distribution?",
+        "answer": "Increases lift, increases drag",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.45,
+          "physics": 0.55
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the wing's structural deformation under aerodynamic loads affect lift distribution and induced drag, requiring both material stress analysis and fluid dynamics?",
+        "answer": "Alters lift, increases drag",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.55,
+          "physics": 0.45
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interaction between wingtip vortices and structural damping influence energy dissipation? A. Vortices increase damping, reducing energy loss B. Damping suppresses vortices, increasing energy retention C. Vortices and damping are unrelated, with no effect on energy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.4,
+          "physics": 0.6
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 5,
+        "prompt": "How does optimizing wing material stiffness (73% engineering) affect vortex-induced vibrations (26% physics) during high-speed flight? A. Reduces vibrations B. Increases vibrations C. No effect D. Depends on altitude?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.6,
+          "physics": 0.4
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 6,
+        "prompt": "How does wing material fatigue (54.8% engineering) alter the propagation of shock waves (45.2% physics) during transonic flight? A. Increases wave drag B. Reduces wave drag C. No effect D. Depends on temperature?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.36,
+          "physics": 0.64
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 7,
+        "prompt": "How does thermal expansion of wing materials (43.5% engineering) affect aerodynamic lift distribution (56.5% physics) at supersonic speeds? A. Increases lift uniformly B. Causes uneven lift distribution C. Reduces overall lift D. No significant effect?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.48,
+          "physics": 0.52
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 8,
+        "prompt": "How does smoothing wing surfaces affect airflow at high speeds? A. Reduces drag B. Increases drag C. No effect D. Depends on temperature?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "domain_weights": {
+          "engineering": 0.59,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_19525",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between thermal, mechanical, and material properties in solar panel frame design, focusing on energy transfer, stress optimization, vibrational damping, and structural integrity under thermomechanical loads",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sun’s energy transfer through radiation and conduction influence the design of solar panels?",
+        "answer": "Optimizes efficiency and durability",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.46,
+          "physics": 0.54
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can anisotropic thermal expansion in solar panel frame materials be mitigated through advanced material selection and structural optimization while accounting for heat flux, coefficient of thermal expansion, and thermomechanical stress distribution?",
+        "answer": "Use isotropic composite materials",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.59,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "Analyzing the impact of thermomechanical stress optimization on solar panel frame energy efficiency requires understanding how reduced structural deformation influences thermal resistance and electrical performance?",
+        "answer": "Improves efficiency and durability",
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.36,
+          "physics": 0.64
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 4,
+        "prompt": "How does optimizing the solar panel frame's resonance frequency using damping materials (engineering) affect its thermal energy dissipation rate (physics)?",
+        "answer": "Reduces dissipation rate",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.45,
+          "physics": 0.55
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 5,
+        "prompt": "How can engineering-based structural modifications to a solar panel frame minimize vibrational energy transfer while considering the physics of wave propagation and damping efficiency?",
+        "answer": "Damping materials, optimized geometry",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.42,
+          "physics": 0.58
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 6,
+        "prompt": "What is the minimum thickness of an aluminum solar panel frame (engineering) required to prevent buckling under a thermal expansion-induced stress of 50 MPa (physics)?",
+        "answer": "Calculation required",
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "engineering": 0.52,
+          "physics": 0.48
+        },
+        "theme_consistency_score": 0.59
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_73608",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between engineering design and physical principles in optimizing energy transfer, heat dissipation, and thermal efficiency across electrical, mechanical, and thermal systems",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of voltage in electrical engineering relate to potential energy differences in physics?",
+        "answer": "Voltage measures potential energy difference",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.45,
+          "physics": 0.55
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the design of a resistor in an electrical circuit (engineering) affect the dissipation of thermal energy (physics)?",
+        "answer": "Increases heat dissipation rate",
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "engineering": 0.36,
+          "physics": 0.64
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the material composition of a resistor (engineering) influence its thermal conductivity and heat dissipation rate (physics)?",
+        "answer": "Affects heat transfer efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "engineering": 0.54,
+          "physics": 0.46
+        },
+        "theme_consistency_score": 0.68
+      },
+      {
+        "turn": 4,
+        "prompt": "What is the relationship between the thermal resistance of a material (engineering) and its specific heat capacity (physics) in determining heat dissipation rates?",
+        "answer": "Indirectly related factors",
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.57,
+          "physics": 0.43
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the geometry of a heat sink (engineering) affect the convective heat transfer coefficient (physics) in thermal management systems?",
+        "answer": "Increases heat dissipation efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.64,
+          "physics": 0.36
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the surface roughness of a heat exchanger (engineering) affect its thermal boundary layer thickness and heat transfer efficiency (physics)?",
+        "answer": "Increases thickness, reduces efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.42,
+          "physics": 0.58
+        },
+        "theme_consistency_score": 0.62
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the thermal conductivity of a material (engineering) influence the rate of entropy generation (physics) in a heat transfer process?",
+        "answer": "Higher conductivity, lower entropy",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.5,
+          "physics": 0.5
+        },
+        "theme_consistency_score": 0.59
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the design of a turbine blade (engineering) affect the boundary layer separation and energy loss due to viscous drag (physics)?",
+        "answer": "Optimizes flow, reduces drag",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.46,
+          "physics": 0.54
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the aerodynamic shape of a heat exchanger (engineering) influence the turbulence intensity and thermal mixing efficiency (physics)?",
+        "answer": "Enhances turbulence, improves mixing",
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "engineering": 0.56,
+          "physics": 0.44
+        },
+        "theme_consistency_score": 0.54
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_72723",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between electrical engineering principles and physics concepts in optimizing circuit performance, energy conservation, and thermal management",
+    "num_turns": 5,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of voltage relate to both electrical circuit design and the conservation of energy in physics?",
+        "answer": "Voltage drives energy flow",
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "engineering": 0.37,
+          "physics": 0.63
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the resistance in a circuit affect both the power dissipation (engineering) and the thermal energy transfer (physics)?",
+        "answer": "Increases power and heat",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.45,
+          "physics": 0.55
+        },
+        "theme_consistency_score": 0.61
+      },
+      {
+        "turn": 3,
+        "prompt": "How does optimizing a circuit's resistance for minimal power loss (engineering) affect the rate of entropy increase in thermal energy transfer (physics)?",
+        "answer": "Reduces entropy production",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.44,
+          "physics": 0.56
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between electromagnetic induction (physics) and transformer design efficiency (engineering) affect power transmission losses?",
+        "answer": "Reduces energy losses",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.39,
+          "physics": 0.61
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "In designing a heat sink for a power transistor, which factor?",
+        "answer": "Thermal conductivity, size",
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "domain_weights": {
+          "engineering": 0.66,
+          "physics": 0.34
+        },
+        "theme_consistency_score": 0.51,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.27 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_66626",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "Advanced photovoltaic design and optimization, focusing on thermal management, material properties, quantum effects, and phonon dynamics to enhance efficiency under varying environmental conditions",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the Sun’s energy output influence the design of solar panels in terms of efficiency and heat dissipation?",
+        "answer": "Optimizes efficiency, heat management",
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "engineering": 0.41,
+          "physics": 0.59
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can thermal expansion in multi-layered photovoltaic systems be mitigated while optimizing energy yield under dynamic irradiance and temperature gradients using advanced material selection and structural design principles",
+        "answer": "Use adaptive thermal materials",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.42,
+          "physics": 0.58
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 3,
+        "prompt": "How do anisotropic thermal expansion coefficients and bandgap engineering influence thermal stress and efficiency in multi-junction photovoltaic cells under non-uniform irradiance?",
+        "answer": "Increases stress, reduces efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "engineering": 0.57,
+          "physics": 0.43
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How does quantum tunneling interplay with non-uniform doping profiles to influence carrier dynamics and recombination rates in multi-junction photovoltaic architectures?",
+        "answer": "Enhances efficiency, reduces lifetime",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.34,
+          "physics": 0.66
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 5,
+        "prompt": "How does anharmonic phonon-phonon interactions and boundary scattering influence thermal conductivity in nanostructured photovoltaic materials engineered for thermoelectric efficiency?",
+        "answer": "Reduces thermal conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.51,
+          "physics": 0.49
+        },
+        "theme_consistency_score": 0.53
+      },
+      {
+        "turn": 6,
+        "prompt": "How do strain-balanced quantum wells with engineered heterostructures influence phonon-limited mobility in photovoltaic materials through bandgap modulation and carrier scattering dynamics?",
+        "answer": "Enhances carrier mobility",
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "engineering": 0.42,
+          "physics": 0.58
+        },
+        "theme_consistency_score": 0.6
+      },
+      {
+        "turn": 7,
+        "prompt": "How does anisotropic piezoelectric strain alter electron-phonon coupling in heterostructures with quantum-confined Stark effects for enhanced photovoltaic efficiency?",
+        "answer": "Enhances carrier separation efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.25,
+          "physics": 0.75
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 8,
+        "prompt": "How do phononic crystal structures with engineered bandgaps and anisotropic thermal transport properties influence phonon scattering mechanisms and modulate thermal conductivity in photovoltaic materials through dispersion engineering?",
+        "answer": "Reduce thermal conductivity",
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "engineering": 0.62,
+          "physics": 0.38
+        },
+        "theme_consistency_score": 0.64
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_81109",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between electrical engineering principles (voltage, Ohm's Law, power dissipation) and physics concepts (thermal conductivity, thermal expansion, mechanical stress) in designing efficient, stable heat-dissipating electrical systems",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of voltage in electrical engineering relate to potential energy differences in physics?",
+        "answer": "Voltage measures energy difference",
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.37,
+          "physics": 0.63
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can Ohm's Law in electrical engineering be used to calculate the power dissipated as heat in a resistor, considering thermal conductivity from physics?",
+        "answer": "Use P = I²R formula",
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.65,
+          "physics": 0.35
+        },
+        "theme_consistency_score": 0.48
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the thermal resistance of a material, based on its thermal conductivity in physics, affect the efficiency of heat dissipation in an engineered electrical system?",
+        "answer": "Increases heat dissipation efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.53,
+          "physics": 0.47
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 4,
+        "prompt": "How does material choice affect heat dissipation in an electrical system?",
+        "answer": "Affects thermal conductivity efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.61,
+          "physics": 0.39
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the interplay between thermal expansion coefficients (physics) and mechanical stress analysis (engineering) affect the long-term stability of a heat-dissipating electrical component?",
+        "answer": "Increases mechanical failure risk",
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "engineering": 0.58,
+          "physics": 0.42
+        },
+        "theme_consistency_score": 0.6
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_51155",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The interplay between electrical performance, thermal dissipation, material properties, and environmental factors in resistors, emphasizing energy conservation and circuit reliability under varying thermal conditions",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the concept of voltage relate to energy conservation in electrical circuits and physical systems?",
+        "answer": "Voltage measures energy transfer",
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.27,
+          "physics": 0.73
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the design of a resistor's material and geometry affect its thermal dissipation and electrical resistance in a circuit?",
+        "answer": "Material affects heat, resistance",
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "engineering": 0.59,
+          "physics": 0.41
+        },
+        "theme_consistency_score": 0.48
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the thermal conductivity of a resistor's material influence its electrical performance and heat dissipation in a circuit?",
+        "answer": "Improves stability, efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.57,
+          "physics": 0.43
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 4,
+        "prompt": "Analyze how differential thermal expansion coefficients in resistor material design impact circuit reliability across non-linear temperature gradients?",
+        "answer": "Increases failure risk",
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "engineering": 0.51,
+          "physics": 0.49
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 5,
+        "prompt": "What is the impact of thermal radiation on a resistor's power dissipation when its emissivity and surface area are optimized for heat transfer? A. Increases linearly with temperature B. Decreases exponentially with temperature C. Remains constant regardless of temperature D. Depends on both material properties?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.38,
+          "physics": 0.62
+        },
+        "theme_consistency_score": 0.62
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_17763",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The scenario explores the physics and engineering principles underlying photovoltaic energy conversion, focusing on material properties, efficiency optimization, thermal effects, and system design for solar energy applications",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the sun’s energy, captured by solar panels, convert to usable electricity through photovoltaic cells?",
+        "answer": "Sunlight converts to electricity",
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "engineering": 0.44,
+          "physics": 0.56
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the efficiency of a photovoltaic cell depend on its material properties and the wavelength distribution of incident sunlight?",
+        "answer": "Bandgap and absorption spectrum",
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "engineering": 0.41,
+          "physics": 0.59
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 3,
+        "prompt": "How can the bandgap energy of a photovoltaic material be engineered to maximize efficiency under specific solar spectrum conditions?",
+        "answer": "Adjust material doping levels",
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "engineering": 0.4,
+          "physics": 0.6
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the quantum efficiency of a photovoltaic cell vary with doping profile, photon absorption physics, and carrier recombination dynamics?",
+        "answer": "Varies significantly",
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "engineering": 0.3,
+          "physics": 0.7
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the thermal expansion of photovoltaic materials affect carrier mobility and overall cell efficiency under varying temperature conditions?",
+        "answer": "Decreases mobility, reduces efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.62,
+          "physics": 0.38
+        },
+        "theme_consistency_score": 0.58
+      },
+      {
+        "turn": 6,
+        "prompt": "In designing a photovoltaic inverter, how does the choice of switching frequency (engineering) affect the electromagnetic interference (physics) and thermal management (engineering)? A. Higher frequency reduces EMI but increases thermal load B. Lower frequency increases EMI but reduces thermal load C. Frequency?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.47,
+          "physics": 0.53
+        },
+        "theme_consistency_score": 0.52
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the quantum efficiency of a photovoltaic cell (physics) depend on the doping concentration and junction design (engineering) under varying illumination wavelengths?",
+        "answer": "Increases with optimal design",
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "engineering": 0.23,
+          "physics": 0.77
+        },
+        "theme_consistency_score": 0.57,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.36 > 0.25"
+        ]
+      },
+      {
+        "turn": 8,
+        "prompt": "In optimizing a thermoelectric generator’s efficiency (engineering), how does the Seebeck coefficient’s temperature dependence (physics) influence material selection and heat exchanger design? A. Higher Seebeck coefficient always improves efficiency regardless of temperature B. Material with linear Seebeck coefficient vs. temperature is ideal?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "engineering": 0.56,
+          "physics": 0.44
+        },
+        "theme_consistency_score": 0.56,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.42 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_14098",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The physical and engineering limitations of an Airbus A320, including thrust-to-weight ratio, material stress, aerodynamic drag, and turbine design, in determining its performance capabilities such as acceleration, maximum velocity, and fuel efficiency",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the thrust-to-weight ratio of an Airbus A320 affect its ability to achieve escape velocity? A. It can easily reach escape velocity B. It cannot reach escape velocity due to insufficient thrust C. Escape velocity depends solely on altitude D. The thrust-to-weight ratio?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "engineering": 0.23,
+          "physics": 0.77
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What limits the maximum acceleration of an Airbus A320's airframe?",
+        "answer": "Structural stress limits",
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "engineering": 0.56,
+          "physics": 0.44
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "What role do material stress limits and Newton's second law play in determining the Airbus A320's maximum acceleration?",
+        "answer": "Define structural and dynamic limits",
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "engineering": 0.45,
+          "physics": 0.55
+        },
+        "theme_consistency_score": 0.63,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.26 > 0.25"
+        ]
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the interplay between aerodynamic drag forces (physics) and engine thrust efficiency (engineering) limit the Airbus A320's maximum velocity at cruising altitude? A. Drag forces exceed thrust capacity B. Thrust efficiency decreases with altitude C. Material stress limits velocity D. Both B?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "engineering": 0.45,
+          "physics": 0.55
+        },
+        "theme_consistency_score": 0.55
+      },
+      {
+        "turn": 5,
+        "prompt": "How does turbine design impact fuel use in an Airbus A320?",
+        "answer": "Improves fuel efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "engineering": 0.7,
+          "physics": 0.3
+        },
+        "theme_consistency_score": 0.51
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross_engineering_physics_55622",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "engineering",
+      "physics"
+    ],
+    "cross_domain_id": [
+      11,
+      19
+    ],
+    "topic_description": "The aerodynamic and structural design of the Airbus A320 wing, focusing on lift optimization, drag reduction, turbulence management, material properties, and energy efficiency during flight",
+    "num_turns": 8,
+    "difficulty_pattern": "spike",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.286,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the wing design of the Airbus A320 optimize lift while minimizing drag during flight?",
+        "answer": "Advanced aerodynamic wing design",
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.55,
+          "physics": 0.45
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does wing pressure impact the A320's safety during flight?",
+        "answer": "Enhances structural integrity",
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "domain_weights": {
+          "engineering": 0.57,
+          "physics": 0.43
+        },
+        "theme_consistency_score": 0.56
+      },
+      {
+        "turn": 3,
+        "prompt": "What impact does the A320 wing material have on its stability during turbulence?",
+        "answer": "Enhances aerodynamic performance",
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "engineering": 0.58,
+          "physics": 0.42
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the A320 wing's structural design balance aerodynamic lift forces with material stress limits during high-speed flight?",
+        "answer": "Optimized load distribution",
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "engineering": 0.52,
+          "physics": 0.48
+        },
+        "theme_consistency_score": 0.59,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.29 > 0.25"
+        ]
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the A320 wing's material elasticity interact with aerodynamic pressure distribution to minimize energy loss during turbulence?",
+        "answer": "Flexibility reduces load impact",
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "engineering": 0.41,
+          "physics": 0.59
+        },
+        "theme_consistency_score": 0.65,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.26 > 0.25"
+        ]
+      },
+      {
+        "turn": 6,
+        "prompt": "How does material damping in the A320 wing reduce vibrations during turbulence?",
+        "answer": "Absorbs kinetic energy",
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "engineering": 0.56,
+          "physics": 0.44
+        },
+        "theme_consistency_score": 0.64
+      },
+      {
+        "turn": 7,
+        "prompt": "How does wing damping help prevent flutter in the A320 at high speeds?",
+        "answer": "Reduces aerodynamic instability",
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "domain_weights": {
+          "engineering": 0.65,
+          "physics": 0.35
+        },
+        "theme_consistency_score": 0.65
+      },
+      {
+        "turn": 8,
+        "prompt": "How does optimizing the A320 wing's structural stiffness (60% engineering) affect its aerodynamic lift distribution and energy efficiency (40% physics)?",
+        "answer": "Improves lift, enhances efficiency",
+        "task_type": "reasoning",
+        "difficulty": 0.7,
+        "domain_weights": {
+          "engineering": 0.49,
+          "physics": 0.51
+        },
+        "theme_consistency_score": 0.56,
+        "validation_warning": 1,
+        "validation_issues": [
+          "Knowledge shift too abrupt: weight change 0.30 > 0.25"
+        ]
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

@@ -1,0 +1,2923 @@
+[
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_55022",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The interplay between sociopolitical movements, geographic trade routes, and economic policies in Bay of Bengal countries, and their impact on regional stability, global financial standing, and strategic alliances",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country on the Bay of Bengal, influenced by sociopolitical movements and economic trade dynamics, impacts global finance through its geographic location? A. India B. Bangladesh C. Myanmar D. Thailand",
+        "answer": "C",
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.21,
+          "economics": 0.19,
+          "finance": 0.29,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does a Bay of Bengal country's sociopolitical movements and geographic trade routes influence its economic policies and global financial standing?",
+        "answer": [
+          "Sociopolitical movements shape trade policies; geographic routes affect global trade ties",
+          "Trade routes and sociopolitical stability shape economic policies and financial standing"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.2,
+          "economics": 0.29,
+          "finance": 0.23,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 3,
+        "prompt": "How do sociopolitical movements in a Bay of Bengal country affect its economic policies, trade routes, and global financial influence?",
+        "answer": [
+          "Movements can reshape economic policies, disrupt trade, and alter international financial status",
+          "Sociopolitical movements in Bay of Bengal countries reshape trade routes, economic policies, and financial influence through geographic vulnerabilities and social demands"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.14,
+          "finance": 0.25,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.88
+      },
+      {
+        "turn": 4,
+        "prompt": "How do sociopolitical movements in a Bay of Bengal country influence its trade routes, economic stability, and global financial standing?",
+        "answer": [
+          "Disruptions can alter trade flows, affect currency stability, and impact international investment perceptions",
+          "Sociopolitical movements disrupt trade routes, destabilize economies, and weaken financial standing"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.23,
+          "economics": 0.23,
+          "finance": 0.19,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 0.92
+      },
+      {
+        "turn": 5,
+        "prompt": "How do sociopolitical movements in a Bay of Bengal country affect its geographic trade routes, economic stability, and global financial standing?",
+        "answer": [
+          "Disrupt trade routes, destabilize economy, weaken global financial position",
+          "Sociopolitical unrest disrupts trade, destabilizes economies, and weakens financial standing"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.2,
+          "economics": 0.24,
+          "finance": 0.3,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.94
+      },
+      {
+        "turn": 6,
+        "prompt": "How might sociopolitical movements in a Bay of Bengal country alter its financial strategies, economic trade dependencies, and regional geographic alliances?",
+        "answer": [
+          "Shift financial focus, diversify trade partners, realign regional alliances",
+          "Sociopolitical shifts may diversify trade, realign alliances, and reshape financial policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.17,
+          "economics": 0.24,
+          "finance": 0.28,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 7,
+        "prompt": "What impact do sociopolitical movements in Bay of Bengal countries have on their geographic trade routes, economic policies, financial investments, and regional social structures?",
+        "answer": [
+          "Disrupt trade, influence economic policies, affect investments, reshape social structures",
+          "Sociopolitical movements alter trade routes, economic policies, financial investments, and social structures"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.21,
+          "economics": 0.27,
+          "finance": 0.22,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_54203",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The impact of South Africa's apartheid-era geographic isolation on global investment, regional economic disparities, and social cohesion",
+    "num_turns": 7,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did South Africa's apartheid policy impact global investment patterns amid social turmoil?",
+        "answer": [
+          "International divestment and sanctions reduced foreign investments",
+          "Apartheid deterred global investments during social and economic unrest"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.07,
+          "economics": 0.26,
+          "finance": 0.43,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did apartheid-era social policies in South Africa influence global investment flows, economic sanctions, and regional development disparities?",
+        "answer": [
+          "Apartheid policies led to international sanctions, reduced foreign investments, and exacerbated regional inequalities",
+          "Apartheid policies segregated societies, deterring global investments, prompting sanctions, and deepening regional economic disparities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.1,
+          "economics": 0.27,
+          "finance": 0.31,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How did apartheid-era policies in South Africa shape global investment flows, regional economic disparities, and social cohesion amid geographic isolation?",
+        "answer": [
+          "Apartheid reduced foreign investment, exacerbated regional inequalities, and fragmented social unity",
+          "Apartheid policies deterred global investment, exacerbated regional economic disparities, weakened social cohesion, and reinforced geographic isolation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.19,
+          "economics": 0.27,
+          "finance": 0.26,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "What role did geographic isolation play in shaping South Africa's regional economic disparities during the apartheid era?",
+        "answer": [
+          "Geographic isolation reinforced economic segregation and development disparities",
+          "Geographic isolation deepened economic disparities through restricted resource access and social segregation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.16,
+          "economics": 0.3,
+          "finance": 0.24,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "How did geographic isolation during apartheid influence social cohesion and economic investment in South Africa's regional development?",
+        "answer": [
+          "Geographic isolation reduced social integration and limited regional economic growth",
+          "Geographic isolation during apartheid fragmented social cohesion, deterred economic investment, and entrenched regional disparities"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.1,
+          "economics": 0.37,
+          "finance": 0.25,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 6,
+        "prompt": "How did apartheid-era geographic isolation influence social cohesion and regional economic investment patterns in South Africa?",
+        "answer": [
+          "Apartheid hindered social integration and concentrated investments in white-dominated areas",
+          "Apartheid's geographic isolation fragmented social cohesion, skewed economic investment, and entrenched regional disparities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.19,
+          "economics": 0.25,
+          "finance": 0.2,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 7,
+        "prompt": "How did geographic isolation during apartheid shape social investment patterns and regional economic disparities in South Africa?",
+        "answer": [
+          "Geographic isolation reinforced economic disparities by limiting social investments in marginalized areas",
+          "Geographic isolation entrenched social and economic divides"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.17,
+          "economics": 0.29,
+          "finance": 0.21,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.86
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_73471",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The influence of post-rationing financial and economic policies on social rebuilding and recovery in sugar-importing regions, particularly those geographically isolated or affected by apartheid",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did the end of sugar rationing in the UK influence social rebuilding and economic recovery in regions affected by apartheid after Rhode Island's bi-centenary? A. Boosted trade B. Increased hostility C. Fostered peace D. Ignited turmoil",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "geography": 0.07,
+          "economics": 0.24,
+          "finance": 0.37,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did financial policies post-sugar rationing influence social recovery in geographically isolated regions?",
+        "answer": [
+          "Boosted economic resilience and community rebuilding efforts",
+          "Post-sugar rationing financial policies boosted social recovery in isolated regions through economic stimulus and community-focused investments"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.2,
+          "economics": 0.24,
+          "finance": 0.24,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 3,
+        "prompt": "Which economic policies most effectively supported social recovery in geographically isolated sugar-importing regions post-rationing?",
+        "answer": [
+          "Subsidized sugar imports and infrastructure development grants",
+          "Subsidized imports and community-focused financial programs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.17,
+          "economics": 0.34,
+          "finance": 0.27,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 4,
+        "prompt": "How did geographic isolation influence economic recovery in sugar-importing regions post-rationing?",
+        "answer": [
+          "Geographic isolation slowed economic recovery due to increased import costs",
+          "Geographic isolation hindered recovery by limiting trade and social adaptation"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.23,
+          "economics": 0.41,
+          "finance": 0.16,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.79
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_44080",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The impact of geographic isolation and linguistic diversity in Spain's Basque and Galician regions on economic recovery, social cohesion, and policy development following post-Rome Treaty trade challenges",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European country, known for its linguistic diversity including Basque and Galician, faced economic rebuilding challenges and social turmoil after treaties in Rome reshaped trade relations following the assassination in Sarajevo?",
+        "answer": [
+          "Spain",
+          "Spain faced turmoil after Rome treaties reshaped trade"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.31,
+          "finance": 0.12,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did linguistic diversity in Basque and Galician regions influence economic rebuilding and social integration in this European country?",
+        "answer": [
+          "Linguistic diversity hindered uniform economic policies and social cohesion",
+          "Linguistic diversity fostered economic resilience and social cohesion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.15,
+          "economics": 0.29,
+          "finance": 0.2,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 3,
+        "prompt": "How did geographic and linguistic factors in Basque and Galician regions impact economic recovery and social cohesion in this European country?",
+        "answer": [
+          "Linguistic diversity hindered unified economic policies, affecting recovery and cohesion",
+          "Geographic isolation and linguistic diversity slowed economic recovery and social cohesion in Basque and Galician regions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.25,
+          "finance": 0.21,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How did geographic isolation and linguistic diversity in Basque and Galician regions affect economic policies and social integration in this European country?",
+        "answer": [
+          "Fostered regional economic autonomy and cultural preservation initiatives",
+          "Geographic isolation and linguistic diversity hindered economic policies and social integration in Spain"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.25,
+          "finance": 0.24,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 5,
+        "prompt": "How did geographic isolation and linguistic diversity in Basque and Galician regions shape financial strategies, economic recovery, and social cohesion in this European country?",
+        "answer": [
+          "Enhanced local financial autonomy, resilient regional economies, strong community bonds",
+          "Geographic isolation and linguistic diversity fostered unique financial strategies, resilient economic recovery, and strong social cohesion in Basque and Galician regions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.21,
+          "finance": 0.26,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.84
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.2
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_52201",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The interplay between geographic factors, sociopolitical movements, and economic policies in shaping global market valuations of Andy Warhol's art",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country's economic policies, influenced by its sociopolitical movements and geographic location, impacted the valuation of Andy Warhol’s art in global markets?",
+        "answer": [
+          "United States, during its consumerism and pop culture surge",
+          "United States"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.12,
+          "economics": 0.17,
+          "finance": 0.42,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did geographic location and sociopolitical movements influence a country's economic policies, affecting Andy Warhol’s art valuation?",
+        "answer": [
+          "Cold War tensions increased interest in American pop art, boosting Warhol's market value",
+          "Geographic hubs and sociopolitical shifts shaped economic policies, boosting Warhol's art valuation"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "geography": 0.07,
+          "economics": 0.19,
+          "finance": 0.42,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 3,
+        "prompt": "How did sociopolitical movements and geographic factors shape a country’s economic policies, influencing Andy Warhol's art market valuation?",
+        "answer": [
+          "Sociopolitical movements and geographic factors increased global exposure, boosting Warhol's market value",
+          "Sociopolitical shifts and geographic influences altered economic policies, boosting Warhol's market value"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.18,
+          "economics": 0.28,
+          "finance": 0.28,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 4,
+        "prompt": "How might geographic proximity to art hubs and sociopolitical stability influence a country’s economic policies, thereby affecting Andy Warhol's art market valuation?",
+        "answer": [
+          "Stability attracts investment, boosting art market prices including Warhol's",
+          "Proximity to art hubs and stability boost valuation through economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "geography": 0.16,
+          "economics": 0.18,
+          "finance": 0.36,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 5,
+        "prompt": "How do geographic trade routes and sociopolitical movements interact to shape economic policies influencing Andy Warhol's art valuation?",
+        "answer": [
+          "Trade routes and movements influence market access and cultural trends, affecting Warhol's art value",
+          "Trade routes and sociopolitical shifts influence Warhol's market value through global economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.21,
+          "finance": 0.24,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 6,
+        "prompt": "How do geographic trade routes and sociopolitical movements interact to influence economic policies affecting Andy Warhol's art market?",
+        "answer": [
+          "Trade routes and movements shape tariffs and cultural exchange, impacting Warhol's art prices",
+          "Global trade routes and cultural shifts shape Warhol's market dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.28,
+          "finance": 0.19,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 7,
+        "prompt": "How do geographic proximity to financial hubs and sociopolitical movements jointly influence economic policies affecting art markets?",
+        "answer": [
+          "Proximity facilitates market access; sociopolitical movements can shift regulatory focus",
+          "Proximity to hubs and movements shape policies влиять на рынки искусства"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.74,
+        "domain_weights": {
+          "geography": 0.19,
+          "economics": 0.27,
+          "finance": 0.25,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.7
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_20820",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "Hezbollah's sociopolitical and geographic control of Levantine trade routes and its impact on regional economic stability and global financial systems",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which economic policy, influenced by geographic trade routes and sociopolitical movements like Hezbollah, impacts global finance systems?",
+        "answer": [
+          "Sanctions on Iran affecting global oil markets and finance",
+          "Hezbollah's influence on trade routes impacts global finance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.23,
+          "economics": 0.25,
+          "finance": 0.28,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Hezbollah's influence on trade routes in the Levant affect global finance?",
+        "answer": [
+          "Increases risk and volatility in regional and global markets",
+          "Hezbollah's control of Levant trade routes disrupts global finance through geographic chokepoints, socio-economic instability, and economic sanctions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.24,
+          "finance": 0.26,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 3,
+        "prompt": "How do Hezbollah's sociopolitical actions in the Levant alter trade routes, impacting global finance and economic stability?",
+        "answer": [
+          "Hezbollah activities can disrupt Middle Eastern trade routes, affecting global market stability",
+          "Hezbollah's actions disrupt Levant trade, straining global finance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.29,
+          "finance": 0.2,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Hezbollah's influence on Levantine trade routes affect global finance?",
+        "answer": [
+          "Increases risk and volatility in regional and global markets",
+          "Hezbollah's control disrupts trade, impacting global markets sociopolitically and geoeconomically"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.29,
+          "finance": 0.21,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.84
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does Hezbollah's control of Levantine trade routes play in shaping regional economic geography and global financial stability?",
+        "answer": [
+          "Increases regional economic instability and affects global trade dynamics",
+          "Hezbollah's control disrupts trade, fuels illicit finance, and reshapes regional economic geography"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.3,
+          "finance": 0.27,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 6,
+        "prompt": "How does Hezbollah's sociopolitical influence on Levantine trade routes reshape regional economic geography and impact global financial systems?",
+        "answer": [
+          "Hezbollah's influence disrupts trade, affecting regional stability and global markets",
+          "Hezbollah's influence disrupts Levantine trade, reshaping economic geography and indirectly affecting global finance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.23,
+          "finance": 0.2,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 7,
+        "prompt": "How does Hezbollah's sociopolitical and geographic control of Levantine trade routes influence regional economic stability and global financial networks?",
+        "answer": [
+          "Increases regional economic instability, disrupts global financial networks",
+          "Hezbollah's control disrupts trade, fuels instability, and impacts global finance"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.15,
+          "finance": 0.2,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.84
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.429
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_24261",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "Hezbollah's influence on Lebanon's financial systems and its impact on global economic stability, cross-border social dynamics, and regional power structures",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.8,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Hezbollah's actions in Lebanon influence global financial systems and regional economic stability while shaping social dynamics across borders?",
+        "answer": [
+          "Hezbollah's actions increased regional economic instability and influenced social dynamics internationally",
+          "Hezbollah's actions destabilized Lebanon, influenced global finance, altered regional economics, and reshaped cross-border social dynamics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.69,
+        "domain_weights": {
+          "geography": 0.2,
+          "economics": 0.24,
+          "finance": 0.27,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What geographic regions experienced economic shifts due to Hezbollah's influence on Lebanon's financial systems and cross-border social dynamics?",
+        "answer": [
+          "Lebanon, Israel, and Syria",
+          "Lebanon and neighboring regions faced economic shifts due to Hezbollah's financial and social influence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.16,
+          "economics": 0.22,
+          "finance": 0.37,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 3,
+        "prompt": "How might Hezbollah's influence in Lebanon affect financial systems, social dynamics, economic stability, and geographic alliances globally?",
+        "answer": [
+          "Potential destabilization of regional financial markets and alliances",
+          "Hezbollah's influence disrupts finance, strains social cohesion, destabilizes economics, and shifts alliances"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.16,
+          "economics": 0.24,
+          "finance": 0.32,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "Which geographic regions saw shifts in social dynamics and economic stability due to Hezbollah's influence on Lebanon's financial systems?",
+        "answer": [
+          "Southern Lebanon and Beirut experienced significant shifts",
+          "Southern Lebanon and Beirut suburbs experienced shifts"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.19,
+          "finance": 0.27,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Hezbollah's influence on Lebanon's financial systems reshape social structures and economic policies in neighboring geographic regions?",
+        "answer": [
+          "Increased regional instability and shifts in investment climates",
+          "Regional instability may drive economic shifts and social realignments"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.13,
+          "economics": 0.36,
+          "finance": 0.25,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 6,
+        "prompt": "How could Hezbollah's financial influence in Lebanon alter economic policies and social structures across neighboring geographic regions?",
+        "answer": [
+          "May influence regional stability, investment climates, and cross-border trade policies",
+          "Hezbollah's financial influence could reshape regional economic policies and social dynamics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.29,
+          "finance": 0.24,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.89
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_66039",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The influence of social movements and geographic trade routes on economic policies shaping London's global financial role and the London Stock Exchange's international impact",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which economic policy, influenced by social movements and geographic trade routes, impacts the London Stock Exchange's global role?",
+        "answer": [
+          "Brexit and evolving global trade policies",
+          "Trade liberalization policies, shaped by social activism and global trade routes, strengthen London's financial hub role"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.28,
+          "finance": 0.2,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How do social movements and geographic trade routes influence economic policies affecting the London Stock Exchange's global financial role?",
+        "answer": [
+          "Social movements and trade routes shape regulatory and investment strategies",
+          "Trade routes and social movements shape policies impacting London's financial role"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.23,
+          "finance": 0.31,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 3,
+        "prompt": "How do geographic trade routes and social movements shape economic policies that influence London's financial role globally?",
+        "answer": [
+          "Trade routes and social movements drive regulatory adaptations, enhancing London's global financial status",
+          "Trade routes and social movements mold London's global financial role"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.18,
+          "economics": 0.26,
+          "finance": 0.34,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 4,
+        "prompt": "How do geographic trade routes influence London's financial policies?",
+        "answer": [
+          "Trade routes affect regulatory focus on international finance and trade laws",
+          "Trade routes shape London's finance via global economic and social interconnectivity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.26,
+          "finance": 0.3,
+          "sociology": 0.1
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 5,
+        "prompt": "How do social movements along geographic trade routes impact economic policies shaping London's financial role globally?",
+        "answer": [
+          "Social movements influence policy adjustments, affecting London's global financial status",
+          "Social movements along trade routes influence London's financial policies through economic and geographic interconnectedness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.21,
+          "finance": 0.26,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.89
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_77946",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "Bilbao's geography and linguistic diversity shape its financial hubs, sociolinguistic identity, and participation in economic treaties and trade routes",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which European city, known for its linguistic diversity including Basque and Galician, plays a key role in economic treaties and reflects sociological theories of inequality through its financial districts? A. London B. Rome C. Madrid D. Paris",
+        "answer": "C",
+        "task_type": "reasoning",
+        "difficulty": 0.35,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.18,
+          "finance": 0.25,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does Bilbao's geography play in its economic treaties and sociolinguistic identity?",
+        "answer": [
+          "Bilbao's port facilitates trade; its Basque culture influences language identity",
+          "Bilbao's geography drives trade, shapes identity, and fosters economic treaties"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.21,
+          "finance": 0.26,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.7
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Bilbao's geographic location influence its economic treaties, sociolinguistic identity, and financial development?",
+        "answer": [
+          "Port access boosts trade; cultural crossroads enriches sociolinguistic diversity and financial growth",
+          "Bilbao's coastal geography drives economic treaties, fosters Basque sociolinguistic identity, and boosts financial development through trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.23,
+          "finance": 0.2,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Bilbao's geography influence its financial hubs, sociolinguistic dynamics, and economic trade routes?",
+        "answer": [
+          "Port access boosts trade; mountainous terrain shapes distinct cultural and economic zones",
+          "Bilbao's geography fosters financial hubs, sociolinguistic diversity, and trade routes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.16,
+          "finance": 0.22,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does Bilbao's geography play in shaping its financial hubs, sociolinguistic identity, and economic trade routes?",
+        "answer": [
+          "Port access boosts trade; mountainous terrain influences sociolinguistic isolation and economic focus",
+          "Bilbao's geography fosters financial hubs, Basque identity, and Atlantic trade routes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.22,
+          "finance": 0.28,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.82
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.4
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_79779",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The influence of the Bay of Bengal's geographic centrality on a key financial hub's role in shaping economic policies, regional trade, and sociocultural integration among neighboring nations",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "stable",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the Bay of Bengal country's financial hub, bordering five nations, impact regional trade, cultural exchange, and economic policies?",
+        "answer": [
+          "Boosts trade, enhances cultural ties, influences regional economic policies",
+          "Chittagong fosters trade, cultural ties, and policy alignment"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.36,
+          "finance": 0.21,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the financial hub's geographic location influence economic policies and sociocultural dynamics among neighboring nations?",
+        "answer": [
+          "Facilitates trade, investment flows, and cultural exchange",
+          "Geographic centrality of financial hubs fosters economic interdependence and cultural exchange"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.28,
+          "finance": 0.25,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.66
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does the Bay of Bengal's geographic centrality play in shaping financial policies and sociocultural exchanges among neighboring nations?",
+        "answer": [
+          "Facilitates trade and investment, enhancing regional economic integration",
+          "Bay of Bengal's centrality fosters trade, cultural ties, and economic policies"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.19,
+          "finance": 0.29,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the Bay of Bengal's financial hub leverage geographic centrality to influence economic policies and sociocultural integration among neighboring nations?",
+        "answer": [
+          "Facilitates trade and policy coordination among South Asian countries",
+          "Bay of Bengal hub uses centrality to boost trade, cultural ties, and policy alignment"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.25,
+          "finance": 0.33,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the Bay of Bengal's geographic centrality influence financial hubs' role in shaping economic policies and sociocultural integration among neighboring nations?",
+        "answer": [
+          "Enhances regional cooperation, trade, and economic policy alignment",
+          "Bay of Bengal's centrality fosters financial hubs driving economic policies and sociocultural integration"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.22,
+          "finance": 0.26,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the Bay of Bengal's geographic centrality impact financial policies, economic growth, sociocultural exchanges, and regional trade routes?",
+        "answer": [
+          "Enhances trade, economic integration, and cultural exchanges across South Asia",
+          "Bay of Bengal's centrality boosts trade, growth, and cultural exchange"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.26,
+          "finance": 0.28,
+          "sociology": 0.14
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_76920",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The interplay between geographic features near the Bay of Bengal, sociopolitical movements, economic policies, and their collective impact on global financial systems and trade routes",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did geographic proximity to the Bay of Bengal influence a country's economic policies shaped by sociopolitical movements and their global financial impact?",
+        "answer": [
+          "Proximity influenced trade policies, focus on maritime economy and disaster management",
+          "Bay of Bengal proximity fostered trade-centric policies, sociopolitical reforms, and regional economic integration"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.2,
+          "finance": 0.26,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 2,
+        "prompt": "How might sociopolitical movements near the Bay of Bengal influence economic policies and global financial stability?",
+        "answer": [
+          "Movements may prompt trade restrictions, impacting market volatility and investor confidence",
+          "Sociopolitical movements near the Bay of Bengal could disrupt trade routes, influence regional economic policies, and impact global financial stability through interconnected markets"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.64,
+        "domain_weights": {
+          "geography": 0.15,
+          "economics": 0.24,
+          "finance": 0.41,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.81
+      },
+      {
+        "turn": 3,
+        "prompt": "How might geographic features near the Bay of Bengal impact sociopolitical movements, economic policies, and global financial systems?",
+        "answer": [
+          "Influence trade routes, resource access, and regional economic stability",
+          "Monsoon-driven agriculture fuels sociopolitical shifts, trade imbalances, and financial market volatility"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "geography": 0.21,
+          "economics": 0.36,
+          "finance": 0.2,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 4,
+        "prompt": "What geographic feature near the Bay of Bengal most directly influenced sociopolitical movements, economic trade routes, and regional financial systems?",
+        "answer": [
+          "Himalayan mountain range influences trade and politics",
+          "The Ganges Delta shaped trade, finance, and sociopolitical systems"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.21,
+          "finance": 0.26,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 5,
+        "prompt": "How could geographic features near the Bay of Bengal alter sociopolitical movements, reshape economic trade policies, and affect global financial stability?",
+        "answer": [
+          "Geographic features can influence trade routes, political tensions, and economic agreements",
+          "Monsoon patterns influence trade, social unrest, and financial markets"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.26,
+          "finance": 0.24,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 6,
+        "prompt": "How do geographic features near the Bay of Bengal influence sociopolitical movements, economic trade policies, and financial stability?",
+        "answer": [
+          "Strategic location fosters trade, influences regional politics, and impacts economic stability",
+          "Bay of Bengal's geography drives trade, stability, and sociopolitical dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.41,
+          "economics": 0.15,
+          "finance": 0.2,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.83
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_81764",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The impact of South Africa's apartheid-era geographic policies on global trade, economic inequality, social mobility, and wealth distribution among marginalized communities",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did South Africa's apartheid policies (geography) affect global trade balances (economics), wealth distribution among its citizens (finance), and social inequality theories (sociology)?",
+        "answer": [
+          "Apartheid skewed wealth distribution, increased social inequality, disrupted global trade relations",
+          "Apartheid segregated races, skewed trade, worsened wealth gaps, and reinforced inequality theories"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.67,
+        "domain_weights": {
+          "geography": 0.33,
+          "economics": 0.26,
+          "finance": 0.14,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did South Africa's apartheid-era geographic segregation policies influence global trade imbalances, economic inequality, and social mobility within the region?",
+        "answer": [
+          "Policies exacerbated economic disparities and limited social mobility",
+          "Apartheid's geographic segregation deepened economic inequality, hindered social mobility, and skewed global trade imbalances through regionally concentrated resource control"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.29,
+          "finance": 0.2,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 3,
+        "prompt": "How did South Africa's apartheid-era geographic policies influence global trade imbalances, economic inequality, and social mobility within marginalized communities?",
+        "answer": [
+          "Apartheid limited economic opportunities, exacerbating trade imbalances and social inequalities",
+          "Apartheid's spatial segregation entrenched economic inequality, hindered social mobility, and skewed global trade dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.14,
+          "economics": 0.27,
+          "finance": 0.27,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 4,
+        "prompt": "What impact did South Africa's apartheid-era geographic policies have on global trade imbalances, economic inequality, social mobility, and wealth distribution among marginalized communities?",
+        "answer": [
+          "Increased economic inequality and limited social mobility in marginalized communities",
+          "Apartheid policies entrenched inequality, hindered mobility, skewed wealth, and disrupted trade"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.31,
+          "finance": 0.25,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 5,
+        "prompt": "How did South Africa's apartheid-era geographic policies affect global trade imbalances, wealth distribution, and social hierarchies?",
+        "answer": [
+          "Increased economic isolation, exacerbated wealth inequality, reinforced racial hierarchies",
+          "Apartheid's spatial segregation entrenched economic disparities, hindered global trade equity, and reinforced social stratification"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.19,
+          "finance": 0.23,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 6,
+        "prompt": "What role did South Africa's apartheid-era geographic policies play in shaping global trade routes, socioeconomic hierarchies, and regional economic disparities?",
+        "answer": [
+          "Reinforced economic isolation and exacerbated regional inequalities",
+          "Apartheid's spatial segregation entrenched economic disparities, shaped global trade routes, and reinforced socioeconomic hierarchies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.31,
+          "economics": 0.25,
+          "finance": 0.13,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 7,
+        "prompt": "How did South Africa's apartheid-era geographic policies influence global trade networks, socioeconomic structures, regional economic development, and wealth distribution?",
+        "answer": [
+          "Apartheid policies isolated South Africa, hindering economic integration and wealth equality",
+          "Apartheid's spatial segregation entrenched economic disparities, shaping global trade and wealth distribution"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.22,
+          "finance": 0.17,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.77
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.143
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_75532",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The influence of the Bay of Bengal's geography on global trade, economic policies, financial systems, and sociopolitical movements, with a focus on regional impacts and international interconnectedness",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country on the Bay of Bengal influences global trade while its cultural exports, tied to social movements, affect financial markets in cities like London?",
+        "answer": [
+          "India influences global trade and affects financial markets through its cultural exports",
+          "Myanmar impacts trade and culture, influencing London's markets"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.32,
+          "economics": 0.2,
+          "finance": 0.28,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the geography of the Bay of Bengal country influence its economic policies, cultural exports, and sociopolitical movements affecting global trade?",
+        "answer": [
+          "Strategic location promotes trade, influences cultural exchanges, and fosters regional cooperation",
+          "Bay of Bengal's geography drives economic policies, cultural exports, and sociopolitical movements"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.25,
+          "finance": 0.17,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "What role does the Bay of Bengal's geography play in shaping financial markets, sociopolitical movements, and economic trade policies globally?",
+        "answer": [
+          "Influences regional trade routes, weather patterns, and resource distribution",
+          "Bay of Bengal's geography influences global trade, finance, and sociopolitical dynamics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.22,
+          "finance": 0.29,
+          "sociology": 0.19
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How do the Bay of Bengal's geographic features influence financial systems, sociopolitical dynamics, and global trade economics?",
+        "answer": [
+          "Facilitates maritime trade, impacts regional economies and geopolitical relations",
+          "Bay of Bengal's geography drives trade, finance, and sociopolitical connections"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.73,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.26,
+          "finance": 0.23,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 5,
+        "prompt": "How do the Bay of Bengal's geographic features influence sociopolitical movements, economic trade policies, and financial systems globally?",
+        "answer": [
+          "Strategic location fosters trade, influences regional security, and affects international relations",
+          "Bay of Bengal's geography drives trade, sociopolitical shifts, and global financial interdependence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.19,
+          "finance": 0.23,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 6,
+        "prompt": "How do geographic features of the Bay of Bengal impact global trade economics, financial systems, and sociopolitical movements?",
+        "answer": [
+          "Facilitates trade routes, affects regional economies and political relations",
+          "Bay of Bengal's geography influences trade routes, economic policies, financial investments, and sociopolitical dynamics"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.15,
+          "economics": 0.27,
+          "finance": 0.25,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.89
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 1,
+    "open_world_ratio": 0.167
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_68212",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The influence of geographic features and sociopolitical movements near the Bay of Bengal on economic policies and financial stability in a specific country during 2009",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "gradual_shift",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which country's economic policies, influenced by its sociopolitical movements and geographic location near the Bay of Bengal, were analyzed in a 2009 Economist article discussing market trends and bonds?",
+        "answer": [
+          "Bangladesh's economic policies were analyzed",
+          "Myanmar's policies influenced by sociopolitical movements near the Bay of Bengal were analyzed in The Economist"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "domain_weights": {
+          "geography": 0.08,
+          "economics": 0.26,
+          "finance": 0.34,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did sociopolitical movements near the Bay of Bengal influence a country's economic policies and financial stability in 2009?",
+        "answer": [
+          "Sociopolitical movements increased regulatory scrutiny and fiscal reforms",
+          "Sociopolitical unrest near the Bay of Bengal in 2009 prompted policy shifts, impacting financial stability through trade disruptions and regional economic interdependence"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.11,
+          "economics": 0.22,
+          "finance": 0.33,
+          "sociology": 0.34
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How did geographic proximity to the Bay of Bengal shape sociopolitical movements that influenced economic policies and financial outcomes in 2009?",
+        "answer": [
+          "Cyclone Aila influenced regional economic recovery policies",
+          "Bay of Bengal proximity fueled sociopolitical movements, shaping economic policies and financial outcomes in 2009"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.23,
+          "finance": 0.24,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 4,
+        "prompt": "How did geographic features near the Bay of Bengal influence sociopolitical movements that shaped economic policies and financial stability in 2009?",
+        "answer": [
+          "Cyclone Aila influenced economic relief and reconstruction policies",
+          "Cyclones and coastal geography fueled sociopolitical unrest, impacting economic reforms and financial stability in 2009"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.15,
+          "economics": 0.28,
+          "finance": 0.25,
+          "sociology": 0.32
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 5,
+        "prompt": "How might geographic proximity to the Bay of Bengal in 2009 have influenced sociopolitical movements, thereby altering economic policies and financial market stability?",
+        "answer": [
+          "Increased cyclone risks led to disaster management focus, affecting local economic policies",
+          "Bay of Bengal proximity fueled sociopolitical unrest, shifting economic policies and destabilizing financial markets"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.21,
+          "finance": 0.29,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 6,
+        "prompt": "How did sociopolitical movements near the Bay of Bengal in 2009 alter economic policies and financial stability through geographic influence?",
+        "answer": [
+          "No significant changes to economic policies or financial stability identified",
+          "Sociopolitical movements near the Bay of Bengal in 2009 reshaped economic policies and financial stability through geographic influence"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.15,
+          "economics": 0.24,
+          "finance": 0.31,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 7,
+        "prompt": "How did geographic features near the Bay of Bengal in 2009 influence sociopolitical movements to alter financial stability and economic trade policies?",
+        "answer": [
+          "Cyclone Aila disrupted trade and prompted infrastructure investments",
+          "Geographic isolation near the Bay of Bengal in 2009 fueled sociopolitical unrest, disrupting trade routes and financial stability"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.28,
+          "finance": 0.16,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.86
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 5,
+    "open_world_ratio": 0.714
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_38367",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The influence of Milton Friedman's monetarism on Rome's economic policies, shaped by its geographic trade networks and centrality, in addressing social inequality and apartheid's legacy",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.8,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Milton Friedman's monetarism influence the economic policies in Rome while addressing social inequality and apartheid’s geographic legacy?",
+        "answer": [
+          "Milton Friedman's monetarism did not influence policies in Rome regarding these issues",
+          "Monetarism shaped Rome's policies, addressing inequality and apartheid's geographic legacy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.13,
+          "economics": 0.41,
+          "finance": 0.13,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might Rome's economic geography have shaped Friedman's monetarist policies in addressing social inequality?",
+        "answer": [
+          "No direct influence; Friedman's theories are independent of Rome's economic geography",
+          "Rome's trade hubs influenced monetarist focus on wealth distribution"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.28,
+          "finance": 0.24,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Rome's geographic trade routes influence monetarist policies in addressing social inequality?",
+        "answer": [
+          "Rome's extensive trade routes facilitated wealth accumulation, indirectly exacerbating social inequalities",
+          "Rome's trade routes enabled monetarist policies to reduce inequality through economic integration and social mobility"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.17,
+          "economics": 0.34,
+          "finance": 0.26,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Rome's geographic trade hubs impact monetarist financial policies in reducing social inequality?",
+        "answer": [
+          "Trade hubs facilitated wealth distribution, indirectly reducing inequality",
+          "Rome's trade hubs enabled monetarist policies that reduced inequality through economic integration and social mobility"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.17,
+          "economics": 0.37,
+          "finance": 0.19,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Rome's geographic centrality in trade networks influence Friedman's monetarist policies to address social inequality through economic and financial reforms?",
+        "answer": [
+          "Enhanced trade could boost economic growth, indirectly supporting Friedman's policies",
+          "Rome's centrality boosts trade, aiding monetarist policies to reduce inequality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.25,
+          "finance": 0.32,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Rome's geographic centrality influence monetarist policies to address social inequality?",
+        "answer": [
+          "Central location facilitated trade, spreading wealth and reducing regional disparities",
+          "Rome's centrality enabled monetarist policies to redistribute wealth and stabilize society"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.11,
+          "economics": 0.39,
+          "finance": 0.19,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.82
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.5
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_24039",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "How a Bay of Bengal nation leverages its geography and economic policies to enhance financial trade, build sociocultural trust, and strengthen regional cooperation with its five neighboring countries",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which economic policy, tied to a country on the Bay of Bengal bordered by five nations, impacts global trade and reflects social trust similar to the London Stock Exchange's \"My Name is My Bond\" motto?",
+        "answer": [
+          "India's Look East Policy fosters regional trade and trust",
+          "Myanmar's trade policy reflects social trust like London's \"My Name is My Bond.\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.24,
+          "finance": 0.29,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does geography play in a Bay of Bengal nation's economic policy to enhance financial trade and sociocultural trust among its neighbors?",
+        "answer": [
+          "Facilitates regional trade agreements and cultural exchanges",
+          "Geography guides trade routes, fostering economic and sociocultural ties"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.23,
+          "finance": 0.28,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 3,
+        "prompt": "How can a Bay of Bengal nation use geographic advantages to design economic policies that boost financial trade and foster sociocultural trust among its neighbors?",
+        "answer": [
+          "Develop port infrastructure and promote regional trade agreements",
+          "Leverage coastal geography for trade hubs, fostering economic interdependence and sociocultural exchange"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.27,
+          "finance": 0.35,
+          "sociology": 0.12
+        },
+        "theme_consistency_score": 0.78
+      },
+      {
+        "turn": 4,
+        "prompt": "How can geographic trade routes in the Bay of Bengal region enhance economic policies, build sociocultural trust, and attract international financial investments?",
+        "answer": [
+          "Boost trade efficiency, foster regional cooperation, and increase foreign investment attractiveness",
+          "Bay of Bengal trade routes boost economic policies, sociocultural trust, and financial investments through strategic geographic connectivity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.62,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.16,
+          "finance": 0.25,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.77
+      },
+      {
+        "turn": 5,
+        "prompt": "What geographic feature in the Bay of Bengal region most significantly impacts financial trade, economic policy design, and sociocultural trust-building among neighboring nations?",
+        "answer": [
+          "Strategic maritime routes and ports in the region",
+          "The Sundarbans mangrove forest"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.34,
+          "finance": 0.18,
+          "sociology": 0.13
+        },
+        "theme_consistency_score": 0.78
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.6
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_86489",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The role of geographic diversity and functionalist perspectives on inequality in explaining Sullom Voe's economic impact and influence on Spain's oil trade and trade policies",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.429,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What role does geographic diversity play in Sullom Voe's oil export success according to functionalist views on economic inequality?",
+        "answer": [
+          "Geographic diversity reduces risk and stabilizes export revenues",
+          "Geographic diversity boosts Sullom Voe's oil exports via global market access and resource distribution"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.63,
+        "domain_weights": {
+          "geography": 0.15,
+          "economics": 0.35,
+          "finance": 0.2,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 2,
+        "prompt": "How does geographic diversity influence Sullom Voe's oil export financial success under functionalist perspectives on economic inequality?",
+        "answer": [
+          "Geographic diversity stabilizes revenue by accessing multiple markets",
+          "Geographic diversity boosts Sullom Voe's exports, financial stability, and economic equity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.25,
+          "finance": 0.32,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.8
+      },
+      {
+        "turn": 3,
+        "prompt": "How might geographic diversity and functionalist views on inequality explain Sullom Voe's financial success in oil exports across Spain?",
+        "answer": [
+          "Geographic diversity facilitates market access; functionalism optimizes operational efficiency",
+          "Geographic diversity and functionalist inequality drive Sullom Voe's oil export success"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.15,
+          "economics": 0.24,
+          "finance": 0.37,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How does geographic diversity influence Sullom Voe's financial success under functionalist views on economic inequality?",
+        "answer": [
+          "Geographic diversity mitigates risks, stabilizing revenue streams",
+          "Geographic diversity boosts Sullom Voe's financial success via resource optimization and social cohesion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.68,
+        "domain_weights": {
+          "geography": 0.12,
+          "economics": 0.32,
+          "finance": 0.28,
+          "sociology": 0.28
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does geographic diversity play in Sullom Voe's economic impact under functionalist perspectives?",
+        "answer": [
+          "Enhances economic resilience by spreading risk across locations",
+          "Geographic diversity boosts Sullom Voe's economic resilience and social cohesion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.35,
+          "economics": 0.26,
+          "finance": 0.16,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 6,
+        "prompt": "How might geographic diversity and functionalist views on inequality explain Sullom Voe's economic influence on Spain's oil trade?",
+        "answer": [
+          "Sullom Voe lacks direct economic influence on Spain's oil trade",
+          "Geographic diversity and functionalist inequality explain Sullom Voe's economic influence on Spain's oil trade through financial interdependence, sociological labor structures, economic resource distribution, and geographic strategic positioning"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.13,
+          "economics": 0.33,
+          "finance": 0.32,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.73
+      },
+      {
+        "turn": 7,
+        "prompt": "How might Sullom Voe's geographic diversity and functionalist perspectives on inequality influence Spain's economic trade policies?",
+        "answer": [
+          "No direct influence; Sullom Voe and Spain are unrelated in this context",
+          "Sullom Voe's diversity and inequality views may shape Spain's trade policies through financial, social, economic, and geographic lenses"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.16,
+          "economics": 0.29,
+          "finance": 0.29,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 8,
+        "prompt": "How does Sullom Voe's geographic diversity influence Spain's trade policies under functionalist perspectives?",
+        "answer": [
+          "No direct influence; Sullom Voe and Spain's trade policies are unrelated",
+          "Sullom Voe's diversity boosts Spain's trade via finance, sociology, economics, geography"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.34,
+          "economics": 0.26,
+          "finance": 0.22,
+          "sociology": 0.18
+        },
+        "theme_consistency_score": 0.86
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.25
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_31868",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The influence of consumer culture on art markets, economic priorities, wealth disparities, and sociocultural values, analyzed through the lens of a $100 million painting sale and its global geographic implications",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which artist, tied to the rise of consumer culture and known for a 1963 painting sold for $100 million, influenced both Western economic markets and social movements while being celebrated in a city on the River Thames?",
+        "answer": [
+          "Andy Warhol, celebrated in London",
+          "Andy Warhol, celebrated in London on the Thames"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "domain_weights": {
+          "geography": 0.11,
+          "economics": 0.23,
+          "finance": 0.31,
+          "sociology": 0.35
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the $100 million sale of the 1963 painting reflect global urban centers' economic and social dynamics tied to consumer culture?",
+        "answer": [
+          "Sale highlighted investment in art as a status symbol reflecting wealth accumulation",
+          "Urban wealth hubs drive art as status symbol"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.66,
+        "domain_weights": {
+          "geography": 0.17,
+          "economics": 0.18,
+          "finance": 0.28,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 0.82
+      },
+      {
+        "turn": 3,
+        "prompt": "How might the $100 million painting sale reflect shifting global economic priorities and their sociocultural and geographic implications?",
+        "answer": [
+          "Indicates wealth concentration and shifting cultural values",
+          "Wealth redistribution reflects cultural values and global economic shifts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.65,
+        "domain_weights": {
+          "geography": 0.09,
+          "economics": 0.45,
+          "finance": 0.25,
+          "sociology": 0.21
+        },
+        "theme_consistency_score": 0.74
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the $100 million painting sale reflect geographic disparities in wealth distribution and their sociocultural and economic implications?",
+        "answer": [
+          "Highlights wealth concentration in affluent regions, impacting local economies and cultural investments",
+          "High-value art sales highlight wealth gaps, cultural capital, economic inequality, and geographic wealth clusters"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.22,
+          "economics": 0.3,
+          "finance": 0.24,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 0.76
+      },
+      {
+        "turn": 5,
+        "prompt": "How might the $100 million painting sale reflect geographic wealth disparities and their sociocultural, economic, and financial implications?",
+        "answer": [
+          "Highlights concentrated wealth and investment in high-value art markets",
+          "High-value art sales highlight wealth gaps, cultural capital, economic inequality, and geographic financial hubs"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.18,
+          "economics": 0.16,
+          "finance": 0.27,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.9
+      },
+      {
+        "turn": 6,
+        "prompt": "How might the $100 million painting sale reflect shifting sociocultural values and their geographic, economic, and financial implications?",
+        "answer": [
+          "Reflects wealth concentration, changing art valuation, and regional economic shifts",
+          "Art as a global economic and cultural barometer"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.14,
+          "economics": 0.23,
+          "finance": 0.24,
+          "sociology": 0.39
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 7,
+        "prompt": "What geographic regions show the greatest sociocultural influence on art markets and their economic and financial dynamics?",
+        "answer": [
+          "Western Europe, North America, and East Asia",
+          "Urban centers in Europe and North America"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.3,
+          "finance": 0.2,
+          "sociology": 0.23
+        },
+        "theme_consistency_score": 0.67
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.286
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_60840",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The influence of geographic trade routes on the economic impact of trust-based systems like the London Stock Exchange in shaping social movements and structures in regions such as Asia and Africa",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did geographic trade routes influence the economic impact of trust-based systems like the London Stock Exchange on social movements in regions such as Burma?",
+        "answer": [
+          "Trade routes facilitated capital flow, boosting regional investments and social development",
+          "Trade routes linked trust systems, boosting economic and social change"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "domain_weights": {
+          "geography": 0.23,
+          "economics": 0.25,
+          "finance": 0.25,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.89
+      },
+      {
+        "turn": 2,
+        "prompt": "How did geographic trade routes influence the economic role of trust-based systems like the London Stock Exchange in shaping social hierarchies?",
+        "answer": [
+          "Trade routes expanded markets, enhancing trust and investment, stratifying economic classes",
+          "Trade routes fostered trust systems, shaping hierarchies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.3,
+          "economics": 0.29,
+          "finance": 0.21,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.85
+      },
+      {
+        "turn": 3,
+        "prompt": "What role did geographic trade routes play in the economic integration of trust-based systems like the London Stock Exchange and their impact on social structures?",
+        "answer": [
+          "Facilitated capital flow and trust, influencing global economic and social dynamics",
+          "Trade routes fostered trust, integrated markets, and reshaped societies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "domain_weights": {
+          "geography": 0.2,
+          "economics": 0.26,
+          "finance": 0.24,
+          "sociology": 0.3
+        },
+        "theme_consistency_score": 0.82
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_97088",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The impact of financial reforms and social movements on wealth distribution and urban development in coastal cities on the Bay of Bengal, analyzed through economic theories and geographic factors",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did financial reforms, driven by social movements and economic theories, influence the urban development of a coastal city on the Bay of Bengal?",
+        "answer": [
+          "Reforms spurred infrastructure investment and modernized urban planning",
+          "Financial reforms spurred urban growth in a Bay of Bengal coastal city"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.26,
+          "economics": 0.22,
+          "finance": 0.3,
+          "sociology": 0.22
+        },
+        "theme_consistency_score": 0.63
+      },
+      {
+        "turn": 2,
+        "prompt": "How might financial policies, shaped by social movements and economic theories, influence the geographic distribution of wealth in a coastal city on the Bay of Bengal?",
+        "answer": [
+          "Policies can redirect investment, affecting wealth concentration and infrastructure development",
+          "Financial policies driven by social equity and economic theories can redistribute wealth, reshaping coastal urban geographies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.21,
+          "finance": 0.25,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 0.83
+      },
+      {
+        "turn": 3,
+        "prompt": "How might financial reforms, influenced by social movements and economic theories, alter the geographic distribution of wealth in a coastal city on the Bay of Bengal?",
+        "answer": [
+          "Promote wealth redistribution, potentially reducing coastal wealth disparities",
+          "Financial reforms driven by social movements and economic theories could redistribute wealth inland from the coastal city"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "domain_weights": {
+          "geography": 0.29,
+          "economics": 0.26,
+          "finance": 0.28,
+          "sociology": 0.17
+        },
+        "theme_consistency_score": 0.87
+      },
+      {
+        "turn": 4,
+        "prompt": "How might financial reforms, influenced by social movements and economic theories, affect the geographic distribution of wealth in a coastal city on the Bay of Bengal?",
+        "answer": [
+          "May redistribute wealth, potentially reducing coastal wealth disparities",
+          "Equitable reforms could reduce wealth disparities in coastal regions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.23,
+          "economics": 0.33,
+          "finance": 0.18,
+          "sociology": 0.26
+        },
+        "theme_consistency_score": 0.92
+      },
+      {
+        "turn": 5,
+        "prompt": "How might geographic disparities in wealth distribution shift amid financial reforms driven by social movements and economic theories?",
+        "answer": [
+          "Wealth may redistribute, favoring historically underprivileged regions",
+          "Geographic wealth gaps may narrow as financial reforms, influenced by social movements and economic theories, redistribute resources"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.22,
+          "finance": 0.27,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.75
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 4,
+    "open_world_ratio": 0.8
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_27809",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "Hezbollah's influence in Lebanon during the 1980s and its impact on financial systems, socioeconomic structures, trade economics, and regional geography compared to other actors and neighboring countries",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How did Hezbollah's influence in Lebanon during the 1980s impact global financial markets and regional trade dynamics?",
+        "answer": [
+          "Hezbollah's influence led to increased regional instability, affecting investor confidence and trade",
+          "Hezbollah's rise disrupted trade, heightened geopolitical risk, and rattled global markets"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.07,
+          "economics": 0.14,
+          "finance": 0.55,
+          "sociology": 0.24
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How did Hezbollah's influence in Lebanon during the 1980s alter socioeconomic structures and regional trade routes?",
+        "answer": [
+          "Hezbollah's rise disrupted traditional trade, shifting economic power and alignments",
+          "Hezbollah's rise reshaped Lebanon's finance, society, trade, and geography"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.2,
+          "economics": 0.22,
+          "finance": 0.27,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.75
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Hezbollah's influence in Lebanon during the 1980s reshape financial systems, socioeconomic hierarchies, trade economics, and regional geographic dynamics?",
+        "answer": [
+          "Hezbollah's influence led to increased informal economy and altered regional trade dynamics",
+          "Hezbollah's rise altered Lebanon's financial systems, socioeconomic hierarchies, trade economics, and regional geographic dynamics"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "domain_weights": {
+          "geography": 0.15,
+          "economics": 0.29,
+          "finance": 0.23,
+          "sociology": 0.33
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Hezbollah's influence in Lebanon during the 1980s alter financial systems, socioeconomic hierarchies, trade economics, and regional geography?",
+        "answer": [
+          "Hezbollah's influence increased informal economies and altered trade routes",
+          "Hezbollah's rise reshaped Lebanon's financial, social, economic, and geographic landscape"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.16,
+          "economics": 0.26,
+          "finance": 0.33,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.88
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Hezbollah's influence in Lebanon during the 1980s impact financial systems, socioeconomic hierarchies, trade economics, and regional geography differently than other non-state actors?",
+        "answer": [
+          "Hezbollah centralized economic control, influenced trade routes, and altered regional power dynamics",
+          "Hezbollah's 1980s influence reshaped Lebanon's financial systems, socioeconomic hierarchies, trade economics, and regional geography uniquely compared to non-state actors"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.14,
+          "economics": 0.3,
+          "finance": 0.31,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Hezbollah's influence in Lebanon during the 1980s reshape financial systems, socioeconomic hierarchies, trade economics, and regional geography?",
+        "answer": [
+          "Hezbollah's influence led to increased informal economy and sectarian economic divides",
+          "Hezbollah's rise altered Lebanon's financial systems, socioeconomic hierarchies, trade economics, and regional geography"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.24,
+          "economics": 0.25,
+          "finance": 0.2,
+          "sociology": 0.31
+        },
+        "theme_consistency_score": 0.86
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 2,
+    "open_world_ratio": 0.333
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_81043",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The application of \"Nudge\" theory and behavioral finance to design economic policies addressing racial and geographic disparities in post-apartheid South Africa",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How might \"Nudge\" theory influence economic policies in a society with historical racial segregation like South Africa’s apartheid?",
+        "answer": [
+          "Nudge theory can promote racially inclusive economic behaviors and policies",
+          "Nudge theory could reshape economic policies in post-apartheid South Africa by subtly addressing racial inequality"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "domain_weights": {
+          "geography": 0.08,
+          "economics": 0.26,
+          "finance": 0.29,
+          "sociology": 0.37
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How can \"Nudge\" theory inform financial policies to address economic disparities in racially segregated regions like South Africa post-apartheid?",
+        "answer": [
+          "Nudge theory can promote financial literacy and inclusive banking services",
+          "\"Nudge financial tools to empower segregated communities economically.\""
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "domain_weights": {
+          "geography": 0.18,
+          "economics": 0.27,
+          "finance": 0.19,
+          "sociology": 0.36
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 3,
+        "prompt": "What financial policies informed by \"Nudge\" theory could address economic disparities in geographically segregated regions like South Africa post-apartheid?",
+        "answer": [
+          "Subsidized savings programs, tax incentives for local investments",
+          "Nudge-based tax incentives for geographically segregated communities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "domain_weights": {
+          "geography": 0.12,
+          "economics": 0.28,
+          "finance": 0.31,
+          "sociology": 0.29
+        },
+        "theme_consistency_score": 0.86
+      },
+      {
+        "turn": 4,
+        "prompt": "How do geographic barriers in racially segregated regions like South Africa influence the design of economic policies informed by behavioral finance theories?",
+        "answer": [
+          "Policies focus on improving access and reducing economic disparities",
+          "Geographic barriers in segregated regions like South Africa shape economic policies by influencing behavioral finance theories through spatial constraints, social dynamics, and resource distribution"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.57,
+        "domain_weights": {
+          "geography": 0.43,
+          "economics": 0.12,
+          "finance": 0.3,
+          "sociology": 0.15
+        },
+        "theme_consistency_score": 0.74
+      }
+    ],
+    "is_open_world": true,
+    "open_world_turn_count": 3,
+    "open_world_ratio": 0.75
+  },
+  {
+    "scenario_id": "cross4_finance_sociology_economics_geography_53737",
+    "is_cross_domain": true,
+    "cross_domains": [
+      "finance",
+      "sociology",
+      "economics",
+      "geography"
+    ],
+    "cross_domain_id": [
+      3,
+      5,
+      5,
+      17
+    ],
+    "topic_description": "The interplay between foreign investments, financial systems, and geographic factors in unstable regions and their effects on GDP growth, social cohesion, and economic stability",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "weight_pattern": "fluctuate",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "A. Increased foreign investments B. Reduced GDP and heightened turmoil C. Improved social",
+        "answer": "B",
+        "task_type": "reasoning",
+        "difficulty": 0.34,
+        "domain_weights": {
+          "geography": 0.38,
+          "economics": 0.25,
+          "finance": 0.21,
+          "sociology": 0.16
+        },
+        "theme_consistency_score": 1.0
+      },
+      {
+        "turn": 2,
+        "prompt": "How might increased foreign investments in a geopolitically unstable region (geography) affect GDP growth (economics), social cohesion (sociology), and financial market stability (finance)?",
+        "answer": [
+          "Boosts GDP growth, may destabilize markets, risks social fragmentation",
+          "Boosts GDP, strains social cohesion, risks financial instability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.24,
+          "finance": 0.22,
+          "sociology": 0.27
+        },
+        "theme_consistency_score": 0.67
+      },
+      {
+        "turn": 3,
+        "prompt": "What impact does foreign investment in unstable regions have on GDP, social structures, and financial systems?",
+        "answer": [
+          "Can boost GDP, destabilize social structures, and strain financial systems",
+          "Boosts GDP, strains social structures, destabilizes finance, hinges on geography"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "domain_weights": {
+          "geography": 0.25,
+          "economics": 0.2,
+          "finance": 0.3,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.69
+      },
+      {
+        "turn": 4,
+        "prompt": "How do financial systems (finance) in geopolitically unstable areas (geography) influence social cohesion (sociology) and economic growth (economics)?",
+        "answer": [
+          "Financial instability reduces social cohesion and hampers economic growth",
+          "Unstable financial systems erode social cohesion and hinder growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.27,
+          "economics": 0.38,
+          "finance": 0.2,
+          "sociology": 0.15
+        },
+        "theme_consistency_score": 0.79
+      },
+      {
+        "turn": 5,
+        "prompt": "How do financial policies in unstable regions (finance) affect social trust (sociology), trade balances (economics), and migration patterns (geography)?",
+        "answer": [
+          "Unstable policies reduce trust, worsen trade deficits, and increase emigration",
+          "Unstable financial policies erode social trust, worsen trade deficits, and drive migration flows"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "domain_weights": {
+          "geography": 0.2,
+          "economics": 0.21,
+          "finance": 0.34,
+          "sociology": 0.25
+        },
+        "theme_consistency_score": 0.71
+      },
+      {
+        "turn": 6,
+        "prompt": "What role do geographic trade routes play in shaping financial policies, social trust, and economic stability in unstable regions?",
+        "answer": [
+          "Influence financial policies, foster cooperation, stabilize economies",
+          "Trade routes anchor financial policies, foster social trust, stabilize economies, and connect unstable regions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "domain_weights": {
+          "geography": 0.37,
+          "economics": 0.32,
+          "finance": 0.19,
+          "sociology": 0.12
+        },
+        "theme_consistency_score": 0.72
+      },
+      {
+        "turn": 7,
+        "prompt": "How do geographic trade routes in unstable regions impact financial systems, social trust, and economic policies?",
+        "answer": [
+          "Increases financial risk, undermines social trust, influences restrictive policies",
+          "Trade routes in unstable regions disrupt financial systems, erode social trust, and necessitate adaptive economic policies"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "domain_weights": {
+          "geography": 0.28,
+          "economics": 0.32,
+          "finance": 0.2,
+          "sociology": 0.2
+        },
+        "theme_consistency_score": 0.8
+      }
+    ],
+    "is_open_world": false,
+    "open_world_turn_count": 0,
+    "open_world_ratio": 0.0
+  }
+]

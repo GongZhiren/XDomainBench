@@ -1,0 +1,22 @@
+{
+  "system_base": "You are a helpful assistant. Follow the task instruction and output format exactly. Do not include extra text beyond the required answer format.",
+  "history_header": "Previous turns (for reference only):",
+  "task_contracts": {
+    "multiple_choice": [
+      "Output ONLY a single option letter (for example, A, B, C, or D).",
+      "No explanation. No extra words. No punctuation."
+    ],
+    "factual": [
+      "Output ONLY the key entity, noun phrase, or short span.",
+      "No full sentence. No prefix such as 'Answer:' or 'The answer is'."
+    ],
+    "reasoning": [
+      "Output ONLY the final answer.",
+      "Do not include intermediate reasoning steps."
+    ],
+    "code": [
+      "Output ONLY code.",
+      "Do not add markdown fences or explanations."
+    ]
+  }
+}

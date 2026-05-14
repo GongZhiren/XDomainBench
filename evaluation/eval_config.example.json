@@ -1,0 +1,22 @@
+{
+  "dataset_root": "../dataset/small_dataset",
+  "output_dir": "../outputs",
+  "use_history": true,
+  "max_history_turns": 10,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "max_tokens": 128,
+  "timeout_seconds": 60,
+  "retries": 2,
+  "session_success_threshold": 0.5,
+  "models": [
+    {
+      "id": "gpt-4o-mini",
+      "api_key_env": "OPENAI_API_KEY"
+    },
+    {
+      "id": "anthropic/claude-3-7-sonnet-latest",
+      "api_key_env": "ANTHROPIC_API_KEY"
+    }
+  ]
+}

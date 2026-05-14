@@ -1,0 +1,5118 @@
+[
+  {
+    "scenario_id": "literature_41582",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The mysterious disappearance of a sailing ship's crew, its potential causes, and the impact on the story's resolution, exploring themes of maritime enigma and literary influence",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What might have caused the crew of the small sailing ship to abandon it?",
+        "answer": [
+          "Storm or critical damage",
+          "The ship was taking on water",
+          "a severe storm or navigational hazard"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What literary theme is explored through the crew's mysterious disappearance?",
+        "answer": [
+          "Mystery of human existence",
+          "The limits of human knowledge",
+          "The theme of isolation is explored"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which literary work inspired the mysterious crew's disappearance theme?",
+        "answer": [
+          "\"The Marie Celeste\"",
+          "The Rime of the Ancient Mariner",
+          "The Mary Celeste incident"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.57,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How might the crew's disappearance affect the story's resolution?",
+        "answer": [
+          "Creates unresolved tension",
+          "The mystery remains unsolved",
+          "This creates mystery and drives the plot"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_72295",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "This scenario explores common pitfalls, essential elements, and analytical considerations when writing non-fiction book reports, including summarization, thematic analysis, anecdotal purpose, and historical context",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "For a book report on non-fiction, it's not advised to _ .",
+        "answer": [
+          "summarize fictional elements",
+          "invent characters or plot",
+          "include fictional elements or made-up events"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.18,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "When writing a book report on non-fiction, it's not advised to _ .",
+        "answer": [
+          "include personal opinions",
+          "ignore the author's thesis",
+          "include personal opinions without evidence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.95,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "When writing a book report on non-fiction, it's not advised to _ ?",
+        "answer": [
+          "include personal opinions",
+          "Summarize the plot",
+          "include personal opinions without evidence"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.28,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What is often overlooked when analyzing non-fiction themes?",
+        "answer": [
+          "Cultural and historical context",
+          "The author's purpose and bias",
+          "the author's personal bias or perspective"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What is a key element to include when writing a non-fiction book report?",
+        "answer": [
+          "Summary of main points",
+          "The author's main argument",
+          "A key element is the book's main argument"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.75,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What is a primary reason non-fiction authors use anecdotes?",
+        "answer": [
+          "To illustrate points effectively",
+          "To connect with the reader",
+          "to illustrate a point with a personal story"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What role do historical events play in shaping non-fiction narratives?",
+        "answer": [
+          "Provide context and authenticity",
+          "Provide the narrative's factual framework",
+          "They provide context and authenticity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_96761",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The influence of a story's moral on character decisions, thematic development, and narrative resolution, explored through character representation, contrasting elements, and the reinforcement of key themes",
+    "num_turns": 4,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What role does the moral play in shaping the protagonist's choices?",
+        "answer": [
+          "Guides and influences decisions",
+          "Provides a guiding framework",
+          "This guides their decisions and actions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the moral of the story affect the resolution?",
+        "answer": [
+          "Guides characters' decisions and outcomes",
+          "It determines the final outcome",
+          "It guides the outcome of the story"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which story element helps readers understand the moral through contrast?",
+        "answer": [
+          "Character foil",
+          "Foil character",
+          "the contrast between characters' choices"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which theme is most reinforced by the character's final decision?",
+        "answer": [
+          "Personal growth and independence",
+          "The power of individual choice",
+          "The theme of redemption is most reinforced"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_82757",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The scenario explores how characters in literature accept consequences, grow, and transform, influencing plot development and resolution through literary devices like symbolism and themes of redemption or self-discovery",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 5,
+    "task_type_change_frequency": 0.714,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What's the meaning of \"to face the music\"?",
+        "answer": [
+          "Accept consequences or criticism",
+          "Accept unpleasant consequences",
+          "to accept the consequences"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.21,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the phrase \"to face the music\" relate to character development in literature?",
+        "answer": [
+          "Confronting consequences, personal growth",
+          "Accepting consequences drives character growth",
+          "It shows a character's courage or accountability"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which literary term describes a character's growth after accepting consequences?",
+        "answer": [
+          "Character development",
+          "Positive Character Arc",
+          "Character development through consequence acceptance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which term describes a character's acceptance of consequences in literature?",
+        "answer": [
+          "Character's moral responsibility",
+          "Moral reckoning",
+          "This term is \"tragic recognition.\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How does a character's acceptance of consequences typically influence the plot?",
+        "answer": [
+          "Drives narrative development",
+          "Drives the plot toward resolution",
+          "This often leads to resolution or growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which literary device often highlights a character's growth after consequences?",
+        "answer": [
+          "Character development",
+          "Character development through consequences"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which literary term describes a character's transformation after consequences?",
+        "answer": [
+          "Character development or transformation",
+          "Character arc",
+          "Character development through consequences"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.54,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "How does a character's final decision typically affect the story's resolution?",
+        "answer": [
+          "Determines the story's outcome",
+          "It resolves the central conflict",
+          "This decision often resolves the central conflict"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_20636",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The role of literary devices and title construction in shaping reader engagement, setting tone, building suspense, and resolving narrative tension in literature",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which element of the title helps engage the reader's curiosity?",
+        "answer": [
+          "Intriguing or mysterious words",
+          "The element of mystery or intrigue"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.33,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the title's structure affect the reader's initial interest?",
+        "answer": [
+          "Sparks curiosity and engagement",
+          "Creates intrigue and sets expectations",
+          "This structure creates curiosity or sets expectations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What is the main purpose of using a metaphor in literature?",
+        "answer": [
+          "Enhance understanding and expression",
+          "To create deeper meaning",
+          "to convey complex ideas through comparison"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which literary device is primarily used to create suspense in a story?",
+        "answer": [
+          "Foreshadowing and cliffhangers",
+          "Primarily foreshadowing",
+          "Foreshadowing"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.29,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the use of foreshadowing differ from creating suspense in literature?",
+        "answer": [
+          "Foreshadowing hints, suspense builds tension",
+          "Foreshadowing reveals; suspense conceals",
+          "Foreshadowing hints at future events; suspense builds tension"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_26139",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "An in-depth analysis of how Ridley's book develops its central themes through character arcs, literary devices, and structural elements, with a focus on symbolism, foreshadowing, and climactic reinforcement",
+    "num_turns": 8,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.571,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which character in Ridley's book most clearly embodies the theme?",
+        "answer": [
+          "Protagonist John Smith",
+          "The protagonist, Matt, embodies the theme"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.58,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which literary device does Ridley use most effectively to reinforce the theme in the climax?",
+        "answer": [
+          "Irony and symbolism",
+          "The use of symbolism"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.61,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Ridley's use of symbolism in the middle chapters affect the theme?",
+        "answer": [
+          "Enhances thematic complexity",
+          "Reinforces and complicates the theme",
+          "This deepens the theme's emotional impact"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which chapter in Ridley's book introduces the theme most clearly?",
+        "answer": [
+          "Chapter Three",
+          "Chapter 1",
+          "The third chapter introduces the theme most clearly"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.7,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which chapter in Ridley's book best demonstrates the use of foreshadowing?",
+        "answer": [
+          "Chapter Three",
+          "The first chapter",
+          "Chapter 3 best demonstrates foreshadowing"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.6,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which literary device is most prominent in Ridley's final chapters?",
+        "answer": [
+          "Foreshadowing and suspense",
+          "The use of foreshadowing"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which theme in Ridley's book is least developed in the final chapters?",
+        "answer": [
+          "The theme of societal corruption",
+          "The theme of forgiveness"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What conclusion about Ridley's themes can be drawn from the final chapters?",
+        "answer": [
+          "Exploration of human resilience",
+          "The redemptive power of storytelling",
+          "This highlights the inevitability of fate"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_54867",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "A German boy's act of throwing a bottle into the sea symbolizes his hopes, dreams, and emotional journey, reflecting both personal aspirations and the unpredictable nature of fate",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When the German boy threw the bottle into the sea, _ .",
+        "answer": [
+          "it drifted across the ocean",
+          "he hoped someone would find it",
+          "it carried a message across the ocean"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.18,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What might the German boy have hoped to achieve by throwing the bottle into the sea?",
+        "answer": [
+          "Communicate across distances",
+          "To connect with someone",
+          "A message to reach someone far away"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.23,
+        "theme_consistency_score": 0.76,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What might the German boy's feelings about the bottle reveal about his hopes?",
+        "answer": [
+          "Desire for connection or rescue",
+          "This reveals his hope for connection"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.73,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What might the bottle's journey reveal about the boy's hopes and dreams?",
+        "answer": [
+          "Aspirations for distant connection",
+          "A longing for connection and adventure",
+          "The boy's hopes and dreams"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What might the bottle's final destination suggest about the boy's future?",
+        "answer": [
+          "Uncertain, potentially adventurous future",
+          "He will find his place",
+          "This suggests uncertainty about his future path"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_90466",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The scenario explores how skilled writers surpass ordinary readers in understanding key literary elements, particularly narrative structure and character development",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Compared with ordinary readers, a skilled writer does better in _ .",
+        "answer": [
+          "crafting narrative and style",
+          "evaluating writing craft",
+          "crafting vivid, engaging descriptions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.31,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Compared with ordinary readers, a skilled writer excels in understanding _ .",
+        "answer": [
+          "nuances of language and narrative",
+          "the author's choices",
+          "the nuances of language and structure"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.83,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Compared with ordinary readers, a skilled writer excels in understanding what aspect of literature?",
+        "answer": [
+          "Narrative structure and style",
+          "Literary craft and technique",
+          "the nuances of character development"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Compared with ordinary readers, a skilled writer better understands what element of storytelling?",
+        "answer": [
+          "Narrative structure and pacing",
+          "Narrative structure and technique",
+          "the nuances of character development"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.93,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Compared with ordinary readers, a skilled writer better understands what aspect of character development?",
+        "answer": [
+          "Character motivation and complexity",
+          "The underlying craft and structure",
+          "the complexity of character motivations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.95,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What aspect of literature do skilled writers understand better than ordinary readers?",
+        "answer": [
+          "Nuances of narrative structure",
+          "Structural and stylistic choices",
+          "the nuances of narrative structure"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.54,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What distinguishes a skilled writer's understanding of narrative structure from ordinary readers'?",
+        "answer": [
+          "Deep understanding of plot mechanics",
+          "Understanding of its deliberate construction",
+          "A deeper grasp of plot mechanics and pacing"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_77294",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The man's statement about \"getting a pass into this place\" reflects his complex emotions, past struggles, current attachment, and future intentions regarding the location",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 1.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What does the phrase \"I got a pass into this place\" imply about the man's situation?",
+        "answer": [
+          "He has authorized entry",
+          "He has been granted an exception",
+          "This suggests he gained entry unexpectedly"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the man's statement reflect his current emotional state?",
+        "answer": [
+          "Expresses his emotional turmoil",
+          "It exposes his emotional vulnerability",
+          "This reveals his inner turmoil"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What does the man's final remark imply about his future intentions?",
+        "answer": [
+          "He plans to leave",
+          "He plans to seek revenge",
+          "This suggests he plans to take action"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_24221",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The symbolic role and evolving perception of the \"shadow land\" in shaping the protagonist's journey, thematic contrasts, and ultimate realization",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What does the repeated use of \"shadow land\" suggest about the theme?",
+        "answer": [
+          "Exploration of uncertainty and mystery",
+          "A realm between life and death",
+          "This suggests a theme of uncertainty or transition"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What role does the \"shadow land\" play in the protagonist's journey?",
+        "answer": [
+          "Symbolizes personal growth and transformation",
+          "A trial of the protagonist's soul",
+          "It represents the protagonist's inner struggles"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which element of the \"shadow land\" is most symbolic in the story?",
+        "answer": [
+          "Darkness and obscurity",
+          "The perpetual twilight",
+          "The darkness represents fear and uncertainty"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.81,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What role does the \"shadow land\" play in the story's resolution?",
+        "answer": [
+          "Catalyst for protagonist's transformation",
+          "Crucible for final transformation",
+          "It symbolizes the protagonist's inner conflict"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_70505",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The ideal length and structural elements of a short story, focusing on how plot, pacing, and word choice influence its effectiveness within a constrained word count",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.75,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which element most significantly affects a short story's pacing? A. Dialogue B. Description C. Plot twists D. Character introspection?",
+        "answer": "C",
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which element is most essential for maintaining a short story's ideal length? A. Theme B. Plot C. Word choice D. Setting description?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which element is most often sacrificed to maintain a short story's pacing? A. Theme B. Plot C. Dialogue D. Description?",
+        "answer": "D",
+        "task_type": "factual",
+        "difficulty": 0.36,
+        "theme_consistency_score": 0.81,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which element is most often emphasized to achieve an ideal short story length? A. Theme B. Plot C. Dialogue D. Description?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which element is most crucial for resolving a short story's plot within its ideal length? A. Theme B. Dialogue C. Description D. Pacing?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.97,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_90912",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The scenario explores environmental responsibility, focusing on humanity's duty to preserve nature, highlighted through literary devices, character actions, and thematic critiques of negligence and fragility",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which character in the passage best symbolizes environmental responsibility? A. The activist B. The critic C. The observer D. The educator?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which literary technique in the passage critiques human negligence toward nature? A. Hyperbole B. Personification C. Satire D. Imagery?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which character in the passage directly inspires others to protect nature? A. The activist B. The critic C. The observer D. The educator?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which literary device in the passage highlights nature's vulnerability? A. Metaphor B. Irony C. Allusion D. Symbolism?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which literary work emphasizes nature's fragility through a character's journey? A. Novel B. Poem C. Essay D. Play?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which theme in the passage reflects humanity's responsibility toward nature? A. Restoration B. Exploitation C. Preservation D. Indifference?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory",
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_85063",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The phrase \"Go for it!\" is analyzed for its origins, implications, and effects on attitudes, emotions, risk perception, urgency, and literary symbolism, exploring its role in decision-making and thematic contrasts",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "The expression \"Go for it!\" comes from _ .",
+        "answer": [
+          "20th-century colloquial English",
+          "*The Right Stuff* by Tom Wolfe",
+          "the phrase originates from sports commentary"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What does the phrase \"Go for it!\" imply about the speaker's attitude?",
+        "answer": [
+          "Encouragement, supportive attitude",
+          "Encouraging and supportive",
+          "The speaker is encouraging and supportive"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.17,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What does the phrase \"Go for it!\" reveal about the speaker's emotional state?",
+        "answer": [
+          "Encouraging, enthusiastic support",
+          "Enthusiastic, supportive, and encouraging",
+          "The speaker feels encouraging and supportive"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What literary device is often used to convey the urgency in phrases like \"Go for it!\"?",
+        "answer": "Imperative mood",
+        "task_type": "factual",
+        "difficulty": 0.3,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the urgency in \"Go for it!\" affect character decisions in literature?",
+        "answer": [
+          "Prompts decisive, bold actions",
+          "Encourages impulsive, risky actions",
+          "This urgency often drives characters to act impulsively"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which literary work contrasts \"Go for it!\" with hesitation to highlight a theme?",
+        "answer": [
+          "Hamlet by William Shakespeare",
+          "Shakespeare's Hamlet",
+          "This contrast appears in \"Hamlet.\""
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_74369",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The exploration of mutual help, redemption, and justice in Victor Hugo's \"Les Misérables,\" focusing on characters like Jean Valjean and their transformative journeys",
+    "num_turns": 7,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which literary work explores the theme of mutual help most deeply? A. Les Misérables B. The Stranger C. Madame Bovary D. Candide?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which French writer is known for exploring themes of mutual help? A. Victor Hugo B. Albert Camus C. Gustave Flaubert D. Voltaire?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which character in Les Misérables exemplifies mutual help? A. Jean Valjean B. Javert C. Fantine D. Cosette?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.52,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which theme in Les Misérables is reflected through Jean Valjean's actions? A. Revenge B. Redemption C. Isolation D. Ambition?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which character in Les Misérables shows redemption through sacrifice? A. Jean Valjean B. Javert C. Fantine D. Cosette?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which character in Les Misérables represents the struggle for justice? A. Jean Valjean B. Javert C. Fantine D. Cosette?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which character in Les Misérables ultimately finds peace through redemption? A. Jean Valjean B. Javert C. Fantine D. Cosette?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_17427",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "Watson's journey of self-reflection and growth, focusing on how his past decisions shaped his mindset, influenced his reaction to an unexpected second chance, and guided his future choices and lessons learned",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.6,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Why did Watson's second chance seem unexpected?",
+        "answer": [
+          "He was previously incompetent",
+          "He had already had many chances",
+          "This chance arose from an unforeseen turn of events"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.47,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What might have influenced Watson's reaction to his second chance?",
+        "answer": [
+          "Gratitude and redemption opportunity",
+          "Guilt and the hope for redemption",
+          "his past experiences and growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How did Watson's second chance influence his future decisions?",
+        "answer": [
+          "Made more cautious decisions",
+          "He became more mature and responsible",
+          "It led to more cautious choices"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.54,
+        "theme_consistency_score": 0.95,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How did Watson's past decisions shape his current mindset?",
+        "answer": [
+          "Fostered caution and skepticism",
+          "His past instilled loyalty and pragmatism",
+          "His past decisions shaped his mindset"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Watson's future decisions reflect his current mindset?",
+        "answer": [
+          "Reflective of current mindset",
+          "Prioritizing friendship over personal safety",
+          "This depends on his current values and priorities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What lesson did Watson ultimately learn about his past decisions?",
+        "answer": [
+          "Value of trust and observation",
+          "To trust Holmes's deductive reasoning",
+          "The importance of trust and loyalty"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies",
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_87068",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The scenario explores the clerk's search for a lost necklace, focusing on the reasoning, clues, actions taken upon finding it, and potential consequences of not locating it promptly",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Why did the clerk search for the necklace in that specific location?",
+        "answer": [
+          "Believed it was lost there",
+          "She lost it on the way",
+          "The clerk searched there due to a clue"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What clue led the clerk to search for the necklace in that specific location?",
+        "answer": [
+          "Found receipt in drawer",
+          "The cab's license number",
+          "The torn piece of fabric"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.76,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What might the clerk have done if no one had asked about the necklace?",
+        "answer": [
+          "Kept it undisclosed",
+          "Avoided poverty and hardship",
+          "The clerk might have kept the necklace"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_38307",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The scenario explores the clerk's moral decision-making process and internal conflict when finding and choosing to keep a necklace, revealing their character, values, and intentions",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.167,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Where did the clerk find the necklace at last?",
+        "answer": [
+          "In a jewelry shop",
+          "The necklace was never found",
+          "In the jeweler's shop"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.29,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What did the clerk do after finding the necklace at last?",
+        "answer": [
+          "Returned it to Madame Forestier",
+          "He bought a replacement",
+          "The clerk returned the necklace to its owner"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.67,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What did the clerk’s reaction to finding the necklace reveal about their character?",
+        "answer": [
+          "Honesty and responsibility",
+          "His profound sense of responsibility",
+          "The clerk's reaction revealed their honesty"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.58,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What might the clerk’s next action reveal about their intentions?",
+        "answer": [
+          "Indicates motive or purpose",
+          "Their true character and intentions",
+          "This might show the clerk's true intentions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What might the clerk’s decision to keep the necklace suggest about their values?",
+        "answer": [
+          "Values material wealth highly",
+          "They value wealth over honesty",
+          "This suggests the clerk values material possessions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.61,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What might the clerk’s hesitation to return the necklace indicate about their internal conflict?",
+        "answer": [
+          "Fear of consequences, guilt",
+          "Conflict between honesty and desire",
+          "The clerk's hesitation suggests internal conflict"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.59,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What might the clerk’s decision to keep the necklace suggest about their values? How does the clerk’s choice to keep the necklace reflect their personal values? Final Question:?",
+        "answer": [
+          "Values material wealth or security",
+          "Values materialism over honesty",
+          "This suggests the clerk values material possessions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.67,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_90896",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "Exploring connections between fantasy literature and literary techniques, focusing on works by J.K. Rowling, J.R.R. Tolkien, and C.S. Lewis, and their use of allegory, symbolism, and world-building in magical settings",
+    "num_turns": 9,
+    "difficulty_pattern": "spike",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.125,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "If a Harry Potter fan travels to Oxford, he'll probably visit _ .",
+        "answer": [
+          "Christ Church College, Bodleian Library",
+          "Christ Church and the Bodleian",
+          "the Bodleian Library or Christ Church College"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.23,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which literary work might a Harry Potter fan explore after visiting Oxford? A. The Hobbit B. Pride and Prejudice C. War and Peace D. Moby Dick?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which author's works might a Harry Potter fan explore after Tolkien? A. C.S. Lewis B. Jane Austen C. Mark Twain D. Leo Tolstoy?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.54,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which literary technique connects Tolkien's world-building with Rowling's magical settings? A. Allegory B. Symbolism C. Imagery D. Foreshadowing?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which literary work features a magical school like Hogwarts? A. The Hobbit B. The Lion, the Witch and the Wardrobe C. War and Peace D. Moby Dick?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which author is known for using allegory in a magical setting? A. C.S. Lewis B. J.R.R. Tolkien C. J.K. Rowling D. George Orwell",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which author used allegory to explore morality in a magical world? A. C.S. Lewis B. J.R.R. Tolkien C. J.K. Rowling D. George Orwell?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which literary work explores allegory through a magical wardrobe? A. The Hobbit B. The Lion, the Witch and the Wardrobe C. War and Peace D. Moby Dick?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.18,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "Which literary device in \"The Lion, the Witch and the Wardrobe\" symbolizes good versus evil? A. Allegory B. Metaphor C. Simile D. Irony?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_41148",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The scenario explores the characteristics and elements of novels, focusing on narrative structure, plot development, conflict resolution, and literary devices used to build suspense and provide resolution",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which literary form is most likely to include a plot? A. Poetry B. Drama C. Novel D. Essay?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.23,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which element is most essential to the structure of a novel? A. Characters B. Setting C. Plot D. Theme?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which element is often used to develop a novel's plot? A. Dialogue B. Setting C. Theme D. Conflict?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.21,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which element often helps to resolve a novel's conflict? A. Setting B. Dialogue C. Climax D. Theme?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.23,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which element is often used to build suspense in a novel's plot? A. Foreshadowing B. Setting C. Theme D. Dialogue?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.24,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which element often provides the final resolution in a novel's plot? A. Dialogue B. Setting C. Climax D. Theme?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.71,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_55302",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.4,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What does Peter's passion for mountains reveal about his character?",
+        "answer": [
+          "Adventurous, determined spirit",
+          "His ambitious and solitary nature",
+          "This reveals his adventurous spirit"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.29,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What does Peter's love for climbing suggest about his personality?",
+        "answer": [
+          "Adventurous, risk-taking personality",
+          "He is ambitious and a risk-taker",
+          "This suggests Peter is adventurous and determined"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What might Peter's passion for climbing reveal about his inner desires?",
+        "answer": [
+          "Desire for freedom or adventure",
+          "A desire to overcome obstacles",
+          "This reveals a desire for challenge and freedom"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What might Peter's climbing achievements symbolize in his personal journey?",
+        "answer": [
+          "Overcoming personal challenges",
+          "Overcoming personal obstacles and growth",
+          "This might symbolize his personal growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.58,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How might Peter's climbing experiences reflect his personal growth?",
+        "answer": [
+          "Symbolizes maturity and resilience",
+          "Overcoming challenges, gaining new perspectives",
+          "This climbing reflects his resilience and growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.55,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What might Peter's climbing journey ultimately represent in his life story?",
+        "answer": [
+          "Personal growth and challenges",
+          "The journey to self-realization",
+          "This journey symbolizes personal growth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_45501",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The scenario explores Shakespeare's linguistic choices in his works, focusing on the languages used in his plays, poems, and sonnets, as well as the primary language spoken by his characters",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which language did Shakespeare primarily use in his plays and poems? A. Latin B. French C. English D. Italian?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.17,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which language did Shakespeare use less frequently in his works? A. Latin B. French C. English D. Italian?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.79,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which language did Shakespeare rarely use in his plays? A. Latin B. French C. English D. Italian?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which language did Shakespeare use in his sonnets? A. Latin B. French C. English D. Italian?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.17,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which language did Shakespeare use most distinctively in his tragedies? A. Latin B. French C. English D. Italian?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.22,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_91484",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The role of symbolism, emotional impact, and thematic elements in crafting a story's title and its influence on reader interpretation and perception of conflict and meaning",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which element most directly influences a reader's emotional response to a story's title?",
+        "answer": [
+          "Word choice and connotations",
+          "The words' connotations",
+          "The title's emotional tone"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which element most directly influences a story's symbolic meaning?",
+        "answer": [
+          "Symbolism and thematic elements",
+          "Recurring motifs and imagery",
+          "The story's central theme or motif"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How does a story's title influence the reader's perception of its central conflict?",
+        "answer": [
+          "Sets expectations and tone",
+          "It frames the central conflict",
+          "It sets the tone and hints at the central conflict"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How does a story's title typically affect its overall theme?",
+        "answer": [
+          "Frames and emphasizes key ideas",
+          "It encapsulates or suggests the theme",
+          "It often hints at or reflects the central theme"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How does a story's title typically influence its symbolic elements?",
+        "answer": [
+          "Guides interpretation and meaning",
+          "Introduces or highlights key symbols",
+          "It often reflects or enhances the story's central themes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "How does a story's title typically influence its emotional impact on readers?",
+        "answer": [
+          "Sets tone and expectations",
+          "Creates emotional expectations and tone",
+          "It sets the tone and evokes curiosity"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.47,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_87914",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The scenario explores themes of revenge, fate, and tragedy in Shakespeare's \"Hamlet,\" focusing on character analysis and connections to other revenge-themed plays like \"Macbeth\" and \"King Lear",
+    "num_turns": 8,
+    "difficulty_pattern": "spike",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which literary period influenced Mo's Master's thesis? A. Romanticism B. Modernism C. Renaissance D. Victorian?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.36,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which author's work primarily influenced Mo's thesis? A. Shakespeare B. Joyce C. Dickens D. Eliot?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which literary work did Mo focus on in his thesis? A. Hamlet B. Ulysses C. Great Expectations D. The Waste Land",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which theme did Mo explore in Shakespeare's Hamlet? A. Love B. Revenge C. Power D. Fate",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.22,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which character in Hamlet is most associated with fate? A. Hamlet B. Ophelia C. Claudius D. Laertes?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which Shakespeare play features a ghost seeking revenge? A. Hamlet B. Macbeth C. Othello D. King Lear?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.18,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which Shakespeare play features a king seeking revenge? A. Hamlet B. Macbeth C. Othello D. King Lear?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which Shakespeare play features a tragic king? A. Hamlet B. Macbeth C. Othello D. King Lear?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.27,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_70775",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The enduring drama and thematic richness of Shakespeare's works, particularly focusing on their timeless relevance and the celebration of his contributions to literature",
+    "num_turns": 5,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What is a key reason Shakespeare's works remain dramatic over time?",
+        "answer": [
+          "Universal themes and emotions",
+          "Timeless exploration of human nature",
+          "This exploration of universal human themes"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is a common theme in Shakespeare's birthday celebrations over time?",
+        "answer": [
+          "Literary appreciation and performances",
+          "Celebration of national identity",
+          "a celebration of his plays and sonnets"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which theme is most commonly celebrated during Shakespeare's birthday events?",
+        "answer": [
+          "Shakespeare's literary legacy",
+          "His life and works",
+          "the theme of love and romance"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which aspect of Shakespeare's works is often highlighted during birthday celebrations?",
+        "answer": [
+          "Genius and linguistic mastery",
+          "The immortality of his verse",
+          "his plays and sonnets are celebrated"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.34,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which Shakespearean theme is simplest to identify in his plays?",
+        "answer": [
+          "Love and betrayal",
+          "Love and its consequences",
+          "The theme of love is simplest to identify"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.45,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Historical & Humanistic Analysis",
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory",
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_70918",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "A comparative analysis of Mark Twain's and Harriet Beecher Stowe's approaches to portraying slavery, societal critique, humor, sentimentality, moral lessons, influence, and effectiveness in driving social change",
+    "num_turns": 8,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which author's approach to slavery is described as less direct? A. Twain B. Stowe C. Both D. Neither?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.44,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which author's portrayal of slavery is considered more subtle? A. Twain B. Stowe C. Both D. Neither?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which author's work is often seen as more humorous? A. Twain B. Stowe C. Both D. Neither?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.9,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which author's work is often seen as more critical of societal norms? A. Twain B. Stowe C. Both D. Neither?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.9,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which author's work is often seen as more sentimental? A. Twain B. Stowe C. Both D. Neither?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.29,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which author's work is often seen as more influential in shaping societal norms? A. Twain B. Stowe C. Both D. Neither?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which author's work is often seen as more focused on moral lessons? A. Twain B. Stowe C. Both D. Neither?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "Which author's work is often seen as more effective in provoking social change? A. Twain B. Stowe C. Both D. Neither?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.4,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_69531",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "Adams explores the significance of \"whatever,\" examining its societal implications, emotional impact, and role in reflecting or shaping cultural attitudes and reactions",
+    "num_turns": 5,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.25,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "In Adams' opinion, the reason why \"whatever\",?",
+        "answer": [
+          "Question is incomplete",
+          "The universe is absurd",
+          "it reflects indifference or lack of concern"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "In Adams' view, what might explain the strong reaction to \"whatever\"?",
+        "answer": [
+          "Ambiguity and uncertainty",
+          "Its passive-aggressive, dismissive nature",
+          "This phrase's ambiguity fuels strong reactions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "In Adams' view, why might \"whatever\" provoke such a strong reaction?",
+        "answer": [
+          "Perceived dismissiveness or indifference",
+          "It's a passive-aggressive dismissal",
+          "It reflects indifference or dismissiveness"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.82,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "In Adams' view, what might \"whatever\" signify about societal attitudes?",
+        "answer": [
+          "Indifference or apathy towards issues",
+          "Apathy and disengagement",
+          "This signifies apathy or indifference"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What might Adams suggest about the role of \"whatever\" in shaping societal attitudes?",
+        "answer": [
+          "Indifference promotes societal apathy",
+          "A symptom of terminal indifference",
+          "This indifference reflects societal apathy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.6,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_90722",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The scenario explores relationships between books, focusing on shared publishers, publication timelines, thematic connections, and the order in which books are mentioned",
+    "num_turns": 6,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which of the two books are published by the same publisher?",
+        "answer": "Nineteen Eighty-Four and Animal Farm",
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which book shares a publisher with the first book mentioned?",
+        "answer": [
+          "Pride and Prejudice",
+          "The Sun Also Rises",
+          "The second book shares a publisher"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which book shares a publisher with the first book mentioned? A. Book A B. Book B C. Book C D. Book D?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.54,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which book was published earlier, Book A or Book B? A. Book A B. Book B C. Both same year D. Not mentioned",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which book shares a theme with the first book mentioned? A. Book A B. Book B C. Book C D. Book D?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which book was mentioned first in this scenario? A. Book A B. Book B C. Book C D. Book D?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_60168",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The scenario explores the shared and distinct writing aspects of Mo Yan and Shen Congwen, focusing on their emphasis on themes, techniques, humor, experiences, rural settings, and historical influences in their literary works",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which writing aspect do Mo Yan and Shen Congwen both emphasize? A. Humor B. Themes C. Experiences D. Techniques?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which aspect of writing do Mo Yan and Shen Congwen both focus on? A. Humor B. Themes C. Experiences D. Techniques?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which aspect of Mo Yan's writing is most influenced by Shen Congwen? A. Humor B. Themes C. Experiences D. Techniques",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.52,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which aspect do Mo Yan and Shen Congwen both highlight in their works? A. Humor B. Themes C. Experiences D. Techniques?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.47,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which writer is known for exploring rural experiences in their works? A. Mo Yan B. Shen Congwen C. Both D. Neither?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "theme_consistency_score": 0.53,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which writer’s rural themes are more influenced by historical context? A. Mo Yan B. Shen Congwen C. Both D. Neither?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.56,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which writer focuses more on personal experiences in their rural themes? A. Mo Yan B. Shen Congwen C. Both D. Neither?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.8,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory",
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_81039",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "A comparative analysis of how Twain and Stowe critiqued slavery, focusing on their use of implicit criticism, humor, satire, and emotional appeal to highlight the moral contradictions of slavery",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which author's portrayal of slavery focused more on subtle criticism? A. Twain B. Stowe C. Both D. Neither?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which author used humor to critique slavery? A. Twain B. Stowe C. Both D. Neither?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.64,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which author's work highlighted the moral contradictions of slavery through satire? A. Twain B. Stowe C. Both D. Neither?",
+        "answer": "A",
+        "task_type": "multiple_choice",
+        "difficulty": 0.42,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which author's work is known for its emotional appeal against slavery? A. Twain B. Stowe C. Both D. Neither?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.23,
+        "theme_consistency_score": 0.98,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which author's portrayal of slavery emphasized both satire and emotion? A. Twain B. Stowe C. Both D. Neither?",
+        "answer": "C",
+        "task_type": "multiple_choice",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.87,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "Which author's work is most associated with highlighting slavery's moral issues through emotion? A. Twain B. Stowe C. Both D. Neither?",
+        "answer": "B",
+        "task_type": "multiple_choice",
+        "difficulty": 0.3,
+        "theme_consistency_score": 0.84,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_26493",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "Analyzing character dynamics, motivations, and relationships through dialogue to infer emotions, social status, and evolving attitudes within a specific setting",
+    "num_turns": 10,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What we can infer from the Q&A?",
+        "answer": [
+          "Insights into literary interpretation",
+          "Author's intent and deeper meaning",
+          "the reader's interpretation is subjective"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What can we deduce about the characters' motives from their dialogue?",
+        "answer": [
+          "Intentions and emotional states",
+          "Their desires, fears, and intentions",
+          "Their underlying desires and conflicts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What can we infer about the characters' relationships from their dialogue?",
+        "answer": [
+          "Nature and depth of their interactions",
+          "Their intimacy and power dynamics",
+          "Their interactions reveal underlying tensions and unspoken emotions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.58,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What can we deduce about the setting from the characters' dialogue?",
+        "answer": [
+          "Cultural and historical context",
+          "Time, place, and social context",
+          "The time period and location"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.61,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What can we deduce about the characters' emotions from their dialogue?",
+        "answer": [
+          "Emotions revealed through speech patterns",
+          "Feelings, motives, and relationships",
+          "Their emotions are revealed through tone and word choice"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.96,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What can we infer about the characters' motivations from their dialogue?",
+        "answer": [
+          "Reveals desires and intentions",
+          "Their goals, fears, and values",
+          "Their desires and conflicts"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.94,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What can we learn about the characters' relationships from their dialogue?",
+        "answer": [
+          "Personal dynamics and emotional states",
+          "Their feelings, status, and history",
+          "Their true feelings and intentions"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.74,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "What can we identify about the characters' social status from their dialogue?",
+        "answer": [
+          "Education level, vocabulary, politeness",
+          "Social class and educational background",
+          "Their vocabulary and speech patterns"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.68,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the dialogue reveal the characters' changing attitudes toward each ?",
+        "answer": [
+          "Shifts in tone and phrasing",
+          "Through shifting tone and word choice",
+          "Their evolving perspectives emerge through subtle shifts in tone and word choice"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 10,
+        "prompt": "What can we recall about the characters' relationships from their dialogue?",
+        "answer": [
+          "Personalities and emotional connections",
+          "Their power dynamics and history",
+          "Their dialogue reveals emotional connections"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.81,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Historical & Humanistic Analysis",
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_11888",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The role of alcohol in shaping a story's tone, mood, character development, pacing, decisions, resolution, and thematic depth",
+    "num_turns": 6,
+    "difficulty_pattern": "stable",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does the author's focus on alcohol affect character development?",
+        "answer": [
+          "Deepens emotional and psychological complexity",
+          "Reveals flaws and inner conflicts",
+          "This highlights characters' vulnerabilities"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the author's focus on alcohol affect the story's pacing?",
+        "answer": [
+          "Slows narrative progression",
+          "Slows and distorts narrative progression",
+          "It slows the narrative pace"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.79,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the author's focus on alcohol impact the story's mood?",
+        "answer": [
+          "Creates a somber, reflective atmosphere",
+          "Creates a bleak, hopeless mood",
+          "It creates a somber, reflective mood"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.45,
+        "theme_consistency_score": 0.84,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the author's focus on alcohol influence the characters' decisions?",
+        "answer": [
+          "Promotes poor judgment, risky behaviors",
+          "Clouds judgment, causing rash decisions",
+          "It clouds their judgment and leads to reckless choices"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.55,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the author's focus on alcohol affect the resolution?",
+        "answer": [
+          "Complicates or resolves conflicts",
+          "It complicates the resolution",
+          "This focus creates a tragic resolution"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the author's focus on alcohol relate to the story's overall theme?",
+        "answer": [
+          "Symbolizes character deterioration",
+          "Represents escapism and self-destruction",
+          "It highlights the theme of escapism"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.48,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_15435",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The phrase \"shadow land\" explores its symbolic, atmospheric, and emotional impacts on the story's setting, mood, tone, and themes, shaping reader perception and resonance",
+    "num_turns": 9,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 3,
+    "task_type_change_frequency": 0.375,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What does the phrase \"shadow land\" suggest about the setting's atmosphere?",
+        "answer": [
+          "Mysterious, uncertain, or ominous atmosphere",
+          "A mysterious, gloomy, unreal atmosphere",
+          "a mysterious and eerie environment"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.3,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the \"shadow land\" phrase influence the reader's perception of the setting's mood?",
+        "answer": [
+          "Evokes a mysterious, ominous mood",
+          "Creates a mysterious, foreboding mood",
+          "It evokes a mysterious, somber atmosphere"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What effect does the \"shadow land\" phrase have on the story's tone?",
+        "answer": [
+          "Creates a mysterious, foreboding atmosphere",
+          "Creates an ominous, mysterious tone",
+          "It creates a mysterious, ominous tone"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.7,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How does the \"shadow land\" phrase affect the reader's emotional response to the setting?",
+        "answer": [
+          "Evokes mystery and unease",
+          "Creates a sense of foreboding",
+          "This evokes a sense of mystery and foreboding"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.81,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How does the \"shadow land\" phrase contribute to the story's symbolic meaning?",
+        "answer": [
+          "Symbolizes uncertainty and danger",
+          "Foreshadows death and spiritual decay",
+          "This phrase symbolizes the blurred line between reality and illusion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the \"shadow land\" phrase influence the story's atmosphere?",
+        "answer": [
+          "Creates eerie, mysterious mood",
+          "Creates a mysterious, somber atmosphere",
+          "It evokes mystery and foreboding"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.37,
+        "theme_consistency_score": 0.55,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "How does the \"shadow land\" phrase affect the story's mood?",
+        "answer": [
+          "Creates a mysterious, ominous atmosphere",
+          "Creates a somber and foreboding mood",
+          "It creates a somber, mysterious atmosphere"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.54,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "How does the \"shadow land\" phrase shape the story's emotional resonance?",
+        "answer": [
+          "Enhances mood and mystery",
+          "Creates a somber, melancholic mood",
+          "It evokes a sense of mystery and longing"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 9,
+        "prompt": "How does the \"shadow land\" phrase contribute to the story's overall theme?",
+        "answer": [
+          "Symbolizes uncertainty and mystery",
+          "Symbolizes mortality and uncertainty",
+          "It symbolizes the blurred line between reality and illusion"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.65,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_29116",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The scenario explores the use of literary devices, particularly irony, to effectively express and enhance complaints in English, focusing on their impact on communication skills",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_decrease",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which literary device is most effective for expressing complaints in English? A. Metaphor B. Simile C. Irony D. Hyperbole?",
+        "answer": "C",
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.52,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "Which aspect of English is most improved by using irony effectively? A. Vocabulary B. Grammar C. Complaints D. Pronunciation?",
+        "answer": "A",
+        "task_type": "reasoning",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.48,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "Which literary device is often used to enhance complaints in English? A. Metaphor B. Simile C. Irony D. Hyperbole?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which literary device is most often used to enhance irony in complaints? A. Metaphor B. Simile C. Irony D. Hyperbole?",
+        "answer": "D",
+        "task_type": "multiple_choice",
+        "difficulty": 0.31,
+        "theme_consistency_score": 0.79,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_88771",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "Rocky's reactions and actions upon waking reveal insights into his character, emotional state, and their impact on his behavior and relationships",
+    "num_turns": 4,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What might Rocky's reaction reveal about his character when he woke up?",
+        "answer": [
+          "Resilient, determined, or confused",
+          "His resilience and fighting spirit",
+          "This might show Rocky's resilience and determination"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.54,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What might Rocky's reaction suggest about his emotional state when he woke up?",
+        "answer": [
+          "Confused and disoriented",
+          "Confused and disoriented from a nightmare",
+          "This might suggest Rocky felt disoriented or anxious"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.38,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What might Rocky's actions after waking up reveal about his character?",
+        "answer": [
+          "Determination and resilience",
+          "Intelligent, methodical, and cooperative",
+          "This shows Rocky's resilience and determination"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.42,
+        "theme_consistency_score": 0.65,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What might Rocky's reaction upon waking reveal about his character?",
+        "answer": [
+          "Resilient, adaptable, or disoriented",
+          "His resilience and determination",
+          "This reveals Rocky's resilience and determination"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.44,
+        "theme_consistency_score": 0.93,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_12138",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "Clemmons' innovative kite design, driven by personal values and material choices, reflects her aspirations and the impact of inspiration on creative problem-solving",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What made Clemmons think of her kite-lifting idea?",
+        "answer": [
+          "Wind's lifting power",
+          "Seeing a boy flying a kite",
+          "The wind's strength gave her the idea"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.27,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What inspired Clemmons to pursue her unique kite-lifting concept?",
+        "answer": [
+          "Childhood fascination with flight",
+          "The flight of birds",
+          "The wind's gentle pull inspired her"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.55,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What material did Clemmons choose for her innovative kite design?",
+        "answer": [
+          "Carbon fiber and silk",
+          "Oilcloth from the kitchen table",
+          "The material Clemmons chose was nylon fabric"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.25,
+        "theme_consistency_score": 0.71,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What was the main purpose of Clemmons' innovative kite design?",
+        "answer": [
+          "To improve flight stability",
+          "To carry a rope across a chasm",
+          "This kite design aimed to improve flight stability"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How did Clemmons' innovative kite design reflect her personal values?",
+        "answer": [
+          "Promoted sustainability and creativity",
+          "Embodied her unconventional spirit",
+          "This reflected her creativity and passion"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.83,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "How did Clemmons' values shape her final decision about the kite's design?",
+        "answer": [
+          "Prioritized simplicity and functionality",
+          "She valued function over aesthetics",
+          "This reflected her commitment to simplicity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.78,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_92790",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "Mr. Paratico's latest book is analyzed for its thematic, narrative, and character connections to his earlier works, as well as its resolution of unresolved themes and storylines",
+    "num_turns": 5,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "How does Mr. Paratico's latest book reflect his previous literary themes?",
+        "answer": [
+          "Explores similar existential themes",
+          "It expands upon previous themes",
+          "This book revisits his recurring themes of identity and cultural displacement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.49,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How does Mr. Paratico's latest book connect to his earlier works thematically?",
+        "answer": [
+          "Exploration of human emotions",
+          "Continued exploration of identity",
+          "This book revisits his recurring themes of identity and cultural displacement"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.51,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How does Mr. Paratico's latest book expand on his earlier works' narrative techniques?",
+        "answer": [
+          "Incorporates multiple narrative perspectives",
+          "It introduces a polyphonic narrative",
+          "This book deepens his nonlinear storytelling approach"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.9,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How does Mr. Paratico's latest book reflect his earlier works' character development?",
+        "answer": [
+          "Consistent thematic exploration",
+          "It deepens his established archetypes",
+          "This book continues his focus on complex, evolving characters"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How does Mr. Paratico's latest book conclude his earlier works' storylines?",
+        "answer": [
+          "Resolves all major plotlines",
+          "It resolves the central mystery",
+          "This ties up loose ends from previous books"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.92,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_63435",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The phrase \"shadow land\" explores its symbolic meaning, atmospheric implications, and influence on mood, setting, character development, and story resolution, shaping both reader perception and narrative depth",
+    "num_turns": 5,
+    "difficulty_pattern": "spike",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.5,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What does the phrase \"shadow land\" suggest about the setting's atmosphere?",
+        "answer": [
+          "Mysterious, ominous, uncertain atmosphere",
+          "Mysterious, gloomy, and unreal atmosphere",
+          "a mysterious and eerie environment"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.3,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How does the \"shadow land\" phrase influence the mood of the setting?",
+        "answer": [
+          "Creates a mysterious, ominous atmosphere",
+          "Creates a mysterious, foreboding mood",
+          "It evokes a mysterious, somber atmosphere"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.33,
+        "theme_consistency_score": 0.5,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the \"shadow land\" phrase affect the reader's perception of the setting?",
+        "answer": [
+          "Evokes mystery and unease",
+          "Creates a mysterious, ominous mood",
+          "This evokes a sense of mystery and uncertainty"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.43,
+        "theme_consistency_score": 0.98,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What effect does the \"shadow land\" phrase have on the story's atmosphere?",
+        "answer": [
+          "Creates a mysterious, ominous mood",
+          "Creates a mysterious, ominous atmosphere",
+          "This phrase creates a mysterious, ominous atmosphere"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.66,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What role does the \"shadow land\" phrase play in shaping the story's resolution?",
+        "answer": [
+          "Symbolizes unresolved conflicts",
+          "Frames the resolution as transcendence",
+          "It symbolizes the story's unresolved tension"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.52,
+        "theme_consistency_score": 0.6,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_66813",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The dynamics of power and control in character interactions, motivations, and relationships, and how these themes shape the story's resolution",
+    "num_turns": 3,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 0,
+    "task_type_change_frequency": 0.0,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What we can infer from the Q&A?",
+        "answer": [
+          "Insights from interaction analysis",
+          "The author's intended meaning",
+          "the reader's interpretation is subjective"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What can we infer about the characters' relationships from their dialogue?",
+        "answer": [
+          "Complexity and emotional depth",
+          "Power dynamics, intimacy, and conflict",
+          "Their dialogue reveals underlying tensions and unspoken emotions"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.42,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the resolution of the story reinforce or challenge the established themes of power and control?",
+        "answer": [
+          "Challenges traditional power dynamics",
+          "It ultimately defines their limits",
+          "This resolution challenges themes of power and control"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "theme_consistency_score": 0.41,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies",
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_96986",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The impact of sponsorship changes on the Booker Prize's reputation, global recognition, selection criteria, literary influence, audience engagement, and long-term legacy",
+    "num_turns": 8,
+    "difficulty_pattern": "gradual_increase",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.143,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "Which detail about the Booker Prize sponsorship is accurate?",
+        "answer": [
+          "Currently sponsored by Crankstart",
+          "Sponsored by Crankstart since 2019",
+          "The sponsorship is currently held by Cranes"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "How did the sponsorship changes impact the Booker Prize's reputation?",
+        "answer": [
+          "Enhanced global prestige and interest",
+          "Caused controversy over commercialization",
+          "This broadened its global literary influence"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.55,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How did the sponsorship changes affect the Booker Prize's global recognition?",
+        "answer": [
+          "Increased its international prestige",
+          "Expanded eligibility to global authors",
+          "This increased its global recognition"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.51,
+        "theme_consistency_score": 0.93,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "How did the sponsorship changes influence the Booker Prize's selection criteria?",
+        "answer": [
+          "Broadened geographical eligibility",
+          "Increased emphasis on readability",
+          "This broadened its global author eligibility"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "How did the sponsorship changes alter the Booker Prize's influence on literary trends?",
+        "answer": [
+          "Broadened global literary focus",
+          "It had little discernible effect",
+          "This expanded its global reach and diversity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.95,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "How did the sponsorship changes impact the Booker Prize's reputation among readers?",
+        "answer": [
+          "Enhanced its global prestige",
+          "Caused controversy over corporate sponsorship",
+          "This increased its global recognition"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.82,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "How did the sponsorship changes affect the Booker Prize's ability to engage new audiences?",
+        "answer": [
+          "Broadened international interest",
+          "Expanded its reach to global audiences",
+          "This expanded its reach and appeal"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.55,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 8,
+        "prompt": "How did the sponsorship changes influence the Booker Prize's long-term legacy among literary awards?",
+        "answer": [
+          "Increased prestige and global recognition",
+          "Ensured financial stability and global prestige",
+          "This expanded its global influence and prestige"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.84,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory",
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_68242",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The role of tone in shaping reader perception, emotional response, character development, and narrative engagement, and how literary devices enhance its impact throughout a story",
+    "num_turns": 7,
+    "difficulty_pattern": "spike",
+    "task_type_change_count": 4,
+    "task_type_change_frequency": 0.667,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What role does tone play in shaping the reader's emotional response?",
+        "answer": [
+          "Elicits emotional engagement",
+          "Sets the emotional mood",
+          "It evokes specific feelings in readers"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.34,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What is the primary purpose of using tone in literature?",
+        "answer": [
+          "Convey emotions and atmosphere",
+          "To convey the author's attitude",
+          "to convey the author's attitude or mood"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.23,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "How does the interplay between tone and emotional response influence character development?",
+        "answer": [
+          "Shapes emotional character arcs",
+          "Shapes character arc through empathy",
+          "This interplay reveals deeper character motivations"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.59,
+        "theme_consistency_score": 0.49,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "Which element most directly affects a reader's emotional connection to tone?",
+        "answer": [
+          "Author's choice of words",
+          "Author's word choice",
+          "The author's choice of words and phrasing"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.3,
+        "theme_consistency_score": 0.44,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "Which literary device enhances tone to deepen emotional engagement?",
+        "answer": [
+          "Imagery and tone",
+          "Imagery and connotative diction",
+          "Imagery enhances tone to deepen emotional engagement"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.32,
+        "theme_consistency_score": 0.4,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "How does the evolution of tone throughout a narrative impact character development and reader engagement?",
+        "answer": [
+          "Enhances empathy, maintains interest",
+          "Reflects growth, deepens reader investment",
+          "This evolution deepens engagement and reveals character growth"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.56,
+        "theme_consistency_score": 0.43,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "Which aspect of tone most directly influences a character's perceived growth?",
+        "answer": [
+          "Character's emotional development tone",
+          "Shift in narrative attitude",
+          "The character's emotional depth"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.5,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_99985",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "The explorers' discoveries about the moon people's knowledge, communication, values, daily routines, and social interactions reveal insights into their way of life and its impact on their cultural priorities",
+    "num_turns": 7,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 2,
+    "task_type_change_frequency": 0.333,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "What surprised the explorers most about the moon people's knowledge?",
+        "answer": [
+          "Their advanced astronomical knowledge",
+          "Its lack of practical application",
+          "Their advanced understanding of astronomy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.48,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What did the explorers learn about the moon people's communication methods?",
+        "answer": [
+          "Telepathic communication methods",
+          "They used a non-verbal language",
+          "The moon people used telepathy"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.4,
+        "theme_consistency_score": 0.46,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What did the explorers conclude about the moon people's values?",
+        "answer": [
+          "Peaceful and technologically advanced",
+          "Valued the collective over the individual",
+          "The moon people valued peace and simplicity"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.39,
+        "theme_consistency_score": 0.96,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What did the explorers find most surprising about the moon people's way of life?",
+        "answer": [
+          "Their advanced peaceful society",
+          "Their specialized, caste-based society",
+          "Their peaceful coexistence with nature"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.58,
+        "theme_consistency_score": 0.84,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What did the explorers observe about the moon people's daily routines?",
+        "answer": [
+          "Varied, complex social behaviors",
+          "They lived and worked underground",
+          "The moon people worked and rested in harmony"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.47,
+        "theme_consistency_score": 0.77,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "What did the explorers conclude about the moon people's values based on their observations?",
+        "answer": [
+          "Moon people value peace and simplicity",
+          "They valued conformity over individuality",
+          "The moon people valued peace and harmony"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.28,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 7,
+        "prompt": "What conclusion might the explorers draw about the moon people’s routines influencing their values?",
+        "answer": [
+          "Routines reflect cultural values",
+          "Their values arise from daily routines",
+          "their routines reflect communal values"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.72,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Thought & Cultural Studies",
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Aesthetics & Art Theory"
+        ],
+        "is_primary": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "literature_52702",
+    "is_cross_domain": false,
+    "domain": "literature",
+    "domain_id": 7,
+    "topic_description": "Rocky's reaction upon waking is analyzed to understand his character, emotional state, past experiences, resilience, and how these factors shape his present and future actions",
+    "num_turns": 6,
+    "difficulty_pattern": "fluctuate",
+    "task_type_change_count": 1,
+    "task_type_change_frequency": 0.2,
+    "turns": [
+      {
+        "turn": 1,
+        "prompt": "When he woke up,Rocky _ .",
+        "answer": [
+          "felt confused and disoriented",
+          "called for Adrian",
+          "he was confused about his surroundings"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.22,
+        "theme_consistency_score": 1.0,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 2,
+        "prompt": "What might Rocky's reaction reveal about his character when he woke up?",
+        "answer": [
+          "Resilient and determined",
+          "His resilience and fighting spirit",
+          "This might show Rocky's resilience and determination"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.54,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 3,
+        "prompt": "What might Rocky's reaction suggest about his emotional state when he woke up?",
+        "answer": [
+          "Confused and disoriented",
+          "A state of shock and confusion",
+          "This might suggest Rocky felt disoriented or anxious"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.41,
+        "theme_consistency_score": 0.85,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 4,
+        "prompt": "What might Rocky's initial reaction upon waking suggest about his personality?",
+        "answer": [
+          "Impulsive and reactive",
+          "Peaceful, intelligent, and curious",
+          "This suggests Rocky is alert and curious"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.35,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 5,
+        "prompt": "What might Rocky's reaction upon waking reveal about his past experiences?",
+        "answer": [
+          "Trauma or distress from past experiences",
+          "A history of trauma or violence",
+          "This might show his past trauma"
+        ],
+        "task_type": "factual",
+        "difficulty": 0.46,
+        "theme_consistency_score": 0.79,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      },
+      {
+        "turn": 6,
+        "prompt": "How might Rocky's past experiences influence his reaction upon waking?",
+        "answer": [
+          "Heightened caution or fear",
+          "Reacts with caution and suspicion",
+          "This depends on Rocky's specific past experiences"
+        ],
+        "task_type": "reasoning",
+        "difficulty": 0.53,
+        "theme_consistency_score": 0.69,
+        "domain_weights": {
+          "literature": 1.0
+        }
+      }
+    ],
+    "interdisciplinary_categories": [
+      {
+        "category_id": 5,
+        "category_name": "Humanities-Social Sciences Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "Historical & Humanistic Analysis"
+        ],
+        "is_primary": true
+      },
+      {
+        "category_id": 6,
+        "category_name": "Humanities-Arts Interdisciplinary",
+        "match_ratio": 1.0,
+        "matched_domains": [
+          "literature"
+        ],
+        "task_types": [
+          "History & Cultural Heritage"
+        ],
+        "is_primary": false
+      }
+    ]
+  }
+]

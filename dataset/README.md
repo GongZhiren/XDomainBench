@@ -1,9 +1,30 @@
+---
+license: mit
+language:
+  - en
+pretty_name: XDomainBench
+tags:
+  - benchmark
+  - reasoning
+  - multi-domain
+  - scientific-reasoning
+  - dialogue
+task_categories:
+  - text-generation
+size_categories:
+  - 10K<n<100K
+---
+
 # Dataset Guide
 
 This folder provides two benchmark options:
 
 - `full_dataset/`: full benchmark set for comprehensive evaluation
 - `small_dataset/`: compact subset for rapid iteration and debugging
+
+## Hugging Face hub
+
+The same files are mirrored on the Hub as a **file-based dataset** (JSON shards), not a single table in Parquet/CSV. The built-in **Dataset viewer** may stay disabled for the default split; that is expected. Download or clone the repo files, or browse them under **Files and versions**.
 
 ## Directory Structure
 

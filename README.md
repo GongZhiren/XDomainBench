@@ -33,6 +33,7 @@ Current dataset scale:
 
 ## Quick Links
 
+- Dataset on Hugging Face: [https://huggingface.co/datasets/ZHIREN001/XDomainBench](https://huggingface.co/datasets/ZHIREN001/XDomainBench)
 - Dataset usage: `dataset/README.md`
 - Evaluation usage: `evaluation/README.md`
 - Citation metadata: `CITATION.cff`

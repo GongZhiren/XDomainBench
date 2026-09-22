@@ -1,46 +1,103 @@
+<div align="center">
+
 # XDomainBench
 
-![License](https://img.shields.io/badge/license-MIT-green.svg)
-![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)
-![Release Scope](https://img.shields.io/badge/release-dataset%20%2B%20evaluation-purple.svg)
+### Diagnosing Reasoning Collapse in High-Dimensional Scientific Knowledge Composition
 
-**XDomainBench** is an open benchmark for diagnosing reasoning collapse in high-dimensional scientific knowledge composition.
+**XDomainBench is an open benchmark that stress-tests large models on cross-domain
+scientific knowledge composition — combining concepts across fields — to reveal
+where and why reasoning collapses as compositional complexity grows.**
 
-This open-source release intentionally focuses on:
-- benchmark datasets (`full_dataset` + `small_dataset`)
-- a unified, reproducible evaluation runner
-- history-aware evaluation (**enabled by default**)
-- multi-provider model API support via `litellm`
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://openreview.net/forum?id=U8x5SYtT5b"><strong>📄 Read the paper</strong></a><br>
+      <sub>ICML 2026 · method &amp; full results</sub>
+    </td>
+    <td align="center">
+      <a href="https://gongzhiren.github.io/XDomainBench-website/"><strong>🌐 Explore the project</strong></a><br>
+      <sub>Visual story and highlights</sub>
+    </td>
+    <td align="center">
+      <a href="https://huggingface.co/datasets/ZHIREN001/XDomainBench"><strong>🤗 Get the dataset</strong></a><br>
+      <sub>Full + small splits on the Hub</sub>
+    </td>
+    <td align="center">
+      <a href="#quick-start"><strong>⚡ Run the evaluator</strong></a><br>
+      <sub>One reproducible CLI, any provider</sub>
+    </td>
+  </tr>
+</table>
+
+[![Paper](https://img.shields.io/badge/OpenReview-U8x5SYtT5b-b31b1b.svg)](https://openreview.net/forum?id=U8x5SYtT5b)
+[![Venue](https://img.shields.io/badge/ICML-2026-8a2be2.svg)](https://openreview.net/forum?id=U8x5SYtT5b)
+[![Dataset](https://img.shields.io/badge/🤗_dataset-XDomainBench-yellow.svg)](https://huggingface.co/datasets/ZHIREN001/XDomainBench)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
+[Highlights](#highlights) · [Dataset](#dataset) · [Quick start](#quick-start) · [Models](#model-api-configuration) · [Outputs](#output-artifacts) · [Citation](#citation)
+
+</div>
+
+<p align="center">
+  <img src="assets/overview.png" alt="XDomainBench: high-quality data construction, interdisciplinary richness, content complexity, and diagnosability of reasoning collapse" width="100%">
+</p>
+
+<p align="center"><em>XDomainBench pairs a high-quality, interdisciplinary, difficulty-controlled dataset with a diagnosis protocol that surfaces cross-domain reasoning collapse and joint-reasoning limitations.</em></p>
+
+## News
+
+- **2026 — ICML release.** Public dataset (`full` + `small`), a unified reproducible
+  evaluation runner with history-aware scoring, and multi-provider model support via `litellm`.
+
+## Why XDomainBench?
+
+Most benchmarks probe knowledge one field at a time. Real scientific reasoning is
+**compositional** — it fuses concepts across domains. XDomainBench isolates exactly
+that axis and turns a diffuse failure mode into a measurable, diagnosable signal:
+
+- **Cross-domain composition** — scenarios deliberately combine concepts from
+  different scientific fields, scaling compositional complexity in a controlled way.
+- **Collapse diagnosis** — the protocol pinpoints *where* and *why* accuracy drops as
+  domains are composed, rather than reporting a single opaque score.
+- **Reproducible by construction** — one CLI, config-driven runs, versioned prompt
+  contracts, and history-aware evaluation enabled by default.
+
+The release is privacy-conscious: no local machine paths, no hardcoded keys, and an
+environment-based credential workflow.
 
 ## Highlights
 
-- **Two evaluation scales**
-  - `dataset/full_dataset`: full benchmark set
-  - `dataset/small_dataset`: lightweight set for fast iteration
-- **Unified evaluator**
-  - single CLI: `evaluation/run_evaluation.py`
-  - default history mode with configurable history window (default covers full sessions)
-  - config-driven reproducible runs (`evaluation/eval_config.example.json`)
-  - versioned prompt contracts (`evaluation/prompt_templates.json`)
-- **Privacy-conscious release**
-  - no local machine paths in docs
-  - no hardcoded API keys
-  - environment-based credential workflow
+<table>
+  <tr>
+    <td align="center"><strong>20 domains</strong><br><sub>6 scientific categories</sub></td>
+    <td align="center"><strong>8,598</strong><br><sub>scenarios (full split)</sub></td>
+    <td align="center"><strong>52,582</strong><br><sub>turns (full split)</sub></td>
+    <td align="center"><strong>4 task types</strong><br><sub>× 5 difficulty levels</sub></td>
+  </tr>
+</table>
 
-Current dataset scale:
-- `full_dataset`: 64 JSON files, 8,598 scenarios, 52,582 turns
-- `small_dataset`: 64 JSON files, 1,137 scenarios, 6,659 turns
+- **Two evaluation scales** — `dataset/full_dataset` (full benchmark) and
+  `dataset/small_dataset` (lightweight, for fast iteration).
+- **Unified evaluator** — a single CLI (`evaluation/run_evaluation.py`), default
+  history mode with a configurable window, config-driven runs
+  (`evaluation/eval_config.example.json`), and versioned prompt contracts
+  (`evaluation/prompt_templates.json`).
+- **Multi-provider** — model access through `litellm` model strings (OpenAI,
+  Anthropic, Gemini, and OpenAI-compatible endpoints).
 
-## Quick Links
+## Dataset
 
-- Dataset on Hugging Face: [https://huggingface.co/datasets/ZHIREN001/XDomainBench](https://huggingface.co/datasets/ZHIREN001/XDomainBench)
-- Project website: [https://gongzhiren.github.io/XDomainBench-website/](https://gongzhiren.github.io/XDomainBench-website/)
-- Project website source: `website/`
-- Dataset usage: `dataset/README.md`
-- Evaluation usage: `evaluation/README.md`
-- Citation metadata: `CITATION.cff`
+| Split | Files | Scenarios | Turns |
+|---|---|---|---|
+| `dataset/full_dataset` | 64 | 8,598 | 52,582 |
+| `dataset/small_dataset` | 64 | 1,137 | 6,659 |
 
-## Repository Layout
+- **On the Hub:** [huggingface.co/datasets/ZHIREN001/XDomainBench](https://huggingface.co/datasets/ZHIREN001/XDomainBench)
+- **Dataset usage:** [`dataset/README.md`](dataset/README.md) · **Evaluation usage:** [`evaluation/README.md`](evaluation/README.md)
+
+<details>
+<summary><strong>Repository layout</strong></summary>
 
 ```text
 XDomainBench/
@@ -56,29 +113,25 @@ XDomainBench/
 │   ├── model_registry.example.json
 │   ├── requirements.txt
 │   └── README.md
-├── website/
-│   ├── index.html
-│   ├── styles.css
-│   ├── script.js
-│   ├── assets/
-│   └── README.md
+├── website/            # project website source
 ├── .env.example
-├── .gitignore
 ├── CITATION.cff
 ├── LICENSE
 └── README.md
 ```
 
-## Quick Start
+</details>
 
-### 1) Install dependencies
+## Quick start
+
+**1. Install**
 
 ```bash
 cd evaluation
 pip install -r requirements.txt
 ```
 
-### 2) Configure API credentials
+**2. Configure API credentials**
 
 ```bash
 export OPENAI_API_KEY="your_key_here"
@@ -86,7 +139,7 @@ export ANTHROPIC_API_KEY="your_key_here"
 export GEMINI_API_KEY="your_key_here"
 ```
 
-### 3) Run on the small split
+**3. Run on the small split**
 
 ```bash
 python run_evaluation.py \
@@ -95,13 +148,13 @@ python run_evaluation.py \
   --output-dir ../outputs
 ```
 
-Or run with a reproducible JSON config:
+Or with a reproducible JSON config:
 
 ```bash
 python run_evaluation.py --config eval_config.example.json
 ```
 
-### 4) Run on the full split
+**4. Run on the full split**
 
 ```bash
 python run_evaluation.py \
@@ -110,7 +163,7 @@ python run_evaluation.py \
   --output-dir ../outputs
 ```
 
-### 5) Disable history (optional ablation)
+**5. Disable history (optional ablation)**
 
 ```bash
 python run_evaluation.py \
@@ -120,33 +173,30 @@ python run_evaluation.py \
   --output-dir ../outputs
 ```
 
-## Model API Configuration
+## Model API configuration
 
 `run_evaluation.py` uses `litellm`, so many providers are available through model strings:
-- OpenAI: `gpt-4o-mini`
-- Anthropic: `anthropic/claude-3-7-sonnet-latest`
-- Gemini: `gemini/gemini-2.5-pro`
-- OpenAI-compatible endpoints via `--api-base`
 
-Paper-aligned default runtime:
-- `temperature=1.0`
-- `top_p=1.0`
-- `timeout_seconds=60`
+- OpenAI — `gpt-4o-mini`
+- Anthropic — `anthropic/claude-3-7-sonnet-latest`
+- Gemini — `gemini/gemini-2.5-pro`
+- OpenAI-compatible endpoints — via `--api-base`
 
-### Paper Model Roster (Supported)
+Paper-aligned default runtime: `temperature=1.0`, `top_p=1.0`, `timeout_seconds=60`.
 
-The paper evaluates these model families, and all are supported by the current evaluator through LiteLLM-compatible model IDs:
-- OpenAI: GPT-5.2, GPT-5-mini
-- Anthropic: Claude 4.5 Sonnet, Claude 4.5 Haiku
-- Google: Gemini 2.5 Flash, Gemini 2.0 Flash
-- Qwen: Qwen2.5-72B, Qwen2.5-14B, Qwen2.5-7B, Qwen3-Next-80B
-- Meta: Llama-3.1-8B, Llama-3.2-3B
-- Google Gemma: Gemma-2-2B-IT
-- Mistral: Mixtral-8x7B
+<details>
+<summary><strong>Paper model roster (all supported via LiteLLM model IDs)</strong></summary>
 
-In practice, exact model IDs vary by provider endpoint. Use your provider-specific LiteLLM model string while keeping the same benchmark protocol.
+- **OpenAI** — GPT-5.2, GPT-5-mini
+- **Anthropic** — Claude 4.5 Sonnet, Claude 4.5 Haiku
+- **Google** — Gemini 2.5 Flash, Gemini 2.0 Flash
+- **Qwen** — Qwen2.5-72B, Qwen2.5-14B, Qwen2.5-7B, Qwen3-Next-80B
+- **Meta** — Llama-3.1-8B, Llama-3.2-3B
+- **Gemma** — Gemma-2-2B-IT
+- **Mistral** — Mixtral-8x7B
 
-Example:
+Exact model IDs vary by provider endpoint — use your provider-specific LiteLLM model
+string while keeping the same benchmark protocol:
 
 ```bash
 python run_evaluation.py \
@@ -157,15 +207,18 @@ python run_evaluation.py \
   --output-dir ../outputs
 ```
 
-## Output Artifacts
+</details>
+
+## Output artifacts
 
 Each run writes to a timestamped folder:
-- `leaderboard.json`: model ranking in the run
-- `<model_dir>/summary.json`: configuration and aggregate metrics
-- `<model_dir>/predictions.jsonl`: turn-level predictions with correctness flags
-- `<model_dir>/complete_results.json`: scenario-grouped complete result records
 
-## Paper
+- `leaderboard.json` — model ranking for the run
+- `<model_dir>/summary.json` — configuration and aggregate metrics
+- `<model_dir>/predictions.jsonl` — turn-level predictions with correctness flags
+- `<model_dir>/complete_results.json` — scenario-grouped complete records
+
+## Citation
 
 ```bibtex
 @inproceedings{gong2026xdomainbench,
@@ -179,4 +232,4 @@ Each run writes to a timestamped folder:
 
 ## License
 
-This project is released under the MIT License. See `LICENSE`.
+Released under the MIT License. See [`LICENSE`](LICENSE).

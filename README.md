@@ -8,6 +8,10 @@
 scientific knowledge composition — combining concepts across fields — to reveal
 where and why reasoning collapses as compositional complexity grows.**
 
+<p align="center">
+  <a href="https://gongzhiren.github.io/personal-website/"><strong>Zhiren Gong</strong></a>, Tiantong Wu, Jiaming Zhang, Fuyao Zhang, Che Wang, Yurong Hao, Yikun Hou, Foo Ping, Yilei Zhao, Fei Huang, Chau Yuen, Wei Yang Bryan Lim
+</p>
+
 <table>
   <tr>
     <td align="center">

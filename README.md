@@ -15,12 +15,12 @@ where and why reasoning collapses as compositional complexity grows.**
 <table>
   <tr>
     <td align="center">
-      <a href="https://openreview.net/forum?id=U8x5SYtT5b"><strong>📄 Read the paper</strong></a><br>
+      <a href="https://proceedings.mlr.press/v306/zhiren26b.html"><strong>📄 Read the paper</strong></a><br>
       <sub>ICML 2026 · method &amp; full results</sub>
     </td>
     <td align="center">
       <a href="https://gongzhiren.github.io/XDomainBench-website/"><strong>🌐 Explore the project</strong></a><br>
-      <sub>Visual story and highlights</sub>
+      <a href="https://gongzhiren.github.io/XDomainBench-website/tutorial.html"><sub>Watch the tutorial</sub></a>
     </td>
     <td align="center">
       <a href="https://huggingface.co/datasets/ZHIREN001/XDomainBench"><strong>🤗 Get the dataset</strong></a><br>
@@ -34,7 +34,7 @@ where and why reasoning collapses as compositional complexity grows.**
 </table>
 
 [![Paper](https://img.shields.io/badge/OpenReview-U8x5SYtT5b-b31b1b.svg)](https://openreview.net/forum?id=U8x5SYtT5b)
-[![Venue](https://img.shields.io/badge/ICML-2026-8a2be2.svg)](https://openreview.net/forum?id=U8x5SYtT5b)
+[![Venue](https://img.shields.io/badge/ICML-2026-8a2be2.svg)](https://proceedings.mlr.press/v306/zhiren26b.html)
 [![Dataset](https://img.shields.io/badge/🤗_dataset-XDomainBench-yellow.svg)](https://huggingface.co/datasets/ZHIREN001/XDomainBench)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
@@ -228,9 +228,12 @@ Each run writes to a timestamped folder:
 @inproceedings{gong2026xdomainbench,
   title     = {{XD}omainBench: Diagnosing Reasoning Collapse in High-Dimensional Scientific Knowledge Composition},
   author    = {Gong, Zhiren and Wu, Tiantong and Zhang, Jiaming and Zhang, Fuyao and Wang, Che and Hao, Yurong and Hou, Yikun and Foo, Ping and Zhao, Yilei and Huang, Fei and Yuen, Chau and Lim, Wei Yang Bryan},
-  booktitle = {Forty-third International Conference on Machine Learning},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
   year      = {2026},
-  url       = {https://openreview.net/forum?id=U8x5SYtT5b}
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {306},
+  pages     = {164145--164185},
+  url       = {https://proceedings.mlr.press/v306/zhiren26b.html}
 }
 ```
 

@@ -27,10 +27,11 @@ authors:
     given-names: Chau
   - family-names: Lim
     given-names: Wei Yang Bryan
-year: 2026
-url: "https://openreview.net/forum?id=U8x5SYtT5b"
+repository-code: "https://github.com/GongZhiren/XDomainBench"
+url: "https://gongzhiren.github.io/XDomainBench-website/"
 preferred-citation:
   type: conference-paper
+  title: "XDomainBench: Diagnosing Reasoning Collapse in High-Dimensional Scientific Knowledge Composition"
   authors:
     - family-names: Gong
       given-names: Zhiren
@@ -56,7 +57,9 @@ preferred-citation:
       given-names: Chau
     - family-names: Lim
       given-names: Wei Yang Bryan
-  title: "XDomainBench: Diagnosing Reasoning Collapse in High-Dimensional Scientific Knowledge Composition"
-  booktitle: "Forty-third International Conference on Machine Learning"
   year: 2026
-  url: "https://openreview.net/forum?id=U8x5SYtT5b"
+  collection-title: "Proceedings of the 43rd International Conference on Machine Learning"
+  volume: 306
+  start: 164145
+  end: 164185
+  url: "https://proceedings.mlr.press/v306/zhiren26b.html"

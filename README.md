@@ -27,7 +27,7 @@
     </td>
     <td align="center" width="230">
       <a href="https://huggingface.co/datasets/ZHIREN001/XDomainBench"><strong>🤗 Data</strong></a><br>
-      <sub>Full + small</sub>
+      <sub><a href="#dataset">Full + small</a></sub>
     </td>
   </tr>
 </table>
@@ -119,6 +119,7 @@ XDomainBench/
 ## Quick start
 
 Use the [small split](#dataset) for a first run. The same evaluator handles both splits.
+The examples use relative paths and read credentials from environment variables.
 
 **1. Install**
 
@@ -129,12 +130,15 @@ pip install -r requirements.txt
 
 **2. Configure API credentials**
 
-Set the environment variable for your provider. Keep keys out of configuration files.
+Set only the key for the provider you use. Keep credentials out of configuration files.
+Choose an available [LiteLLM model ID](#model-api-configuration) for the runs below.
 
 ```bash
+export XDOMAIN_MODEL="gpt-4o-mini"  # Example for OpenAI
 export OPENAI_API_KEY="your_key_here"
-export ANTHROPIC_API_KEY="your_key_here"
-export GEMINI_API_KEY="your_key_here"
+# For a different provider, change XDOMAIN_MODEL and set its key instead.
+# export ANTHROPIC_API_KEY="your_key_here"
+# export GEMINI_API_KEY="your_key_here"
 ```
 
 **3. Run on the small split**
@@ -142,11 +146,13 @@ export GEMINI_API_KEY="your_key_here"
 ```bash
 python run_evaluation.py \
   --dataset-root ../dataset/small_dataset \
-  --model gpt-4o-mini \
+  --model "${XDOMAIN_MODEL:?Set XDOMAIN_MODEL first}" \
   --output-dir ../outputs
 ```
 
-Or with a reproducible JSON config:
+For a reproducible run, first edit [the JSON template](evaluation/eval_config.example.json).
+Keep only the models you intend to run and replace the retired Claude 3.7 ID.
+The evaluator runs every entry in `models`, which takes precedence over `--model`.
 
 ```bash
 python run_evaluation.py --config eval_config.example.json
@@ -157,7 +163,7 @@ python run_evaluation.py --config eval_config.example.json
 ```bash
 python run_evaluation.py \
   --dataset-root ../dataset/full_dataset \
-  --model anthropic/claude-3-7-sonnet-latest \
+  --model "${XDOMAIN_MODEL:?Set XDOMAIN_MODEL first}" \
   --output-dir ../outputs
 ```
 
@@ -166,18 +172,21 @@ python run_evaluation.py \
 ```bash
 python run_evaluation.py \
   --dataset-root ../dataset/small_dataset \
-  --model gpt-4o-mini \
+  --model "${XDOMAIN_MODEL:?Set XDOMAIN_MODEL first}" \
   --no-history \
   --output-dir ../outputs
 ```
 
 ## Model API configuration
 
-`run_evaluation.py` uses `litellm`, so many providers are available through model strings:
+`run_evaluation.py` uses `litellm`. For Anthropic and Gemini, prefix the model ID with
+`anthropic/` or `gemini/`. Use the same model ID and endpoint when comparing splits.
 
-- OpenAI — `gpt-4o-mini`
-- Anthropic — `anthropic/claude-3-7-sonnet-latest`
-- Gemini — `gemini/gemini-2.5-pro`
+For reproducibility, check the provider’s model lifecycle before reusing these example IDs.
+
+- OpenAI — `gpt-4o-mini` · [model lifecycle](https://developers.openai.com/api/docs/deprecations)
+- Anthropic — `anthropic/claude-3-7-sonnet-latest` · [retired on the Claude API](https://platform.claude.com/docs/en/about-claude/model-deprecations)
+- Gemini — `gemini/gemini-2.5-pro` · [may route to a different model](https://ai.google.dev/gemini-api/docs/deprecations)
 - OpenAI-compatible endpoints — via `--api-base`
 
 Paper-aligned default runtime: `temperature=1.0`, `top_p=1.0`, `timeout_seconds=60`.

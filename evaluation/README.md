@@ -30,14 +30,22 @@ pip install -r requirements.txt
 
 ## Basic Usage
 
+Set `XDOMAIN_MODEL` to an available LiteLLM model ID and export the corresponding
+provider key. For example, use `export XDOMAIN_MODEL=gpt-4o-mini` with `OPENAI_API_KEY`.
+See [provider names and availability](../README.md#model-api-configuration).
+
 ```bash
 python run_evaluation.py \
   --dataset-root ../dataset/small_dataset \
-  --model gpt-4o-mini \
+  --model "${XDOMAIN_MODEL:?Set XDOMAIN_MODEL first}" \
   --output-dir ../outputs
 ```
 
 ## Reproducible Config Mode (Recommended)
+
+Edit [the example config](eval_config.example.json) before running it. Replace the
+retired Claude 3.7 ID and keep only models you can access. Each entry in `models`
+runs on the selected split. This list takes precedence over the CLI model.
 
 ```bash
 python run_evaluation.py --config eval_config.example.json
@@ -69,11 +77,14 @@ Paper-aligned defaults in this evaluator follow the benchmark protocol:
 
 ## Provider Examples
 
+Set `ANTHROPIC_MODEL` or `GEMINI_MODEL` to the model ID without its provider prefix.
+The commands add that prefix for LiteLLM.
+
 ```bash
 # Anthropic
 python run_evaluation.py \
   --dataset-root ../dataset/small_dataset \
-  --model anthropic/claude-3-7-sonnet-latest \
+  --model "anthropic/${ANTHROPIC_MODEL:?Set ANTHROPIC_MODEL first}" \
   --output-dir ../outputs
 ```
 
@@ -81,7 +92,7 @@ python run_evaluation.py \
 # Gemini
 python run_evaluation.py \
   --dataset-root ../dataset/small_dataset \
-  --model gemini/gemini-2.5-pro \
+  --model "gemini/${GEMINI_MODEL:?Set GEMINI_MODEL first}" \
   --output-dir ../outputs
 ```
 

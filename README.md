@@ -1,58 +1,45 @@
-<div align="center">
-
-# XDomainBench
-
-### Diagnosing Reasoning Collapse in High-Dimensional Scientific Knowledge Composition
-
-**XDomainBench is an open benchmark that stress-tests large models on cross-domain
-scientific knowledge composition — combining concepts across fields — to reveal
-where and why reasoning collapses as compositional complexity grows.**
-
 <p align="center">
-  <a href="https://gongzhiren.github.io/personal-website/"><strong>Zhiren Gong</strong></a>, Tiantong Wu, Jiaming Zhang, Fuyao Zhang, Che Wang, Yurong Hao, Yikun Hou, Foo Ping, Yilei Zhao, Fei Huang, Chau Yuen, Wei Yang Bryan Lim
+  <a name="xdomainbench"></a>
+  <a href="https://gongzhiren.github.io/XDomainBench-website/"><img src="assets/banner.png" width="100%" alt="XDomainBench project page"></a>
 </p>
 
+<h2 align="center">Diagnosing Reasoning Collapse in High-Dimensional Scientific Knowledge Composition</h2>
+
+<p align="center">
+  XDomainBench tests how reasoning changes as a task draws on more scientific fields.<br>
+  <strong>20 domains</strong> · 8,598 scenarios · 52,582 turns in the full benchmark
+</p>
+
+<p align="center">
+  <a href="https://gongzhiren.github.io/personal-website/"><strong>Zhiren&nbsp;Gong</strong></a> · Tiantong&nbsp;Wu · Jiaming&nbsp;Zhang · Fuyao&nbsp;Zhang · Che&nbsp;Wang · Yurong&nbsp;Hao · Yikun&nbsp;Hou · Foo&nbsp;Ping · Yilei&nbsp;Zhao · Fei&nbsp;Huang · Chau&nbsp;Yuen · Wei&nbsp;Yang&nbsp;Bryan&nbsp;Lim
+</p>
+
+<div align="center">
 <table>
   <tr>
-    <td align="center">
-      <a href="https://proceedings.mlr.press/v306/zhiren26b.html"><strong>📄 Read the paper</strong></a><br>
-      <sub>ICML 2026 · method &amp; full results</sub>
+    <td align="center" width="230">
+      <a href="https://proceedings.mlr.press/v306/zhiren26b.html"><strong>📄 Paper</strong></a><br>
+      <sub>ICML 2026</sub>
     </td>
-    <td align="center">
-      <a href="https://gongzhiren.github.io/XDomainBench-website/"><strong>🌐 Explore the project</strong></a><br>
-      <a href="https://gongzhiren.github.io/XDomainBench-website/tutorial.html"><sub>Watch the tutorial</sub></a>
+    <td align="center" width="230">
+      <a href="https://gongzhiren.github.io/XDomainBench-website/"><strong>🌐 Project</strong></a><br>
+      <sub><a href="https://gongzhiren.github.io/XDomainBench-website/tutorial.html">Tutorial</a></sub>
     </td>
-    <td align="center">
-      <a href="https://huggingface.co/datasets/ZHIREN001/XDomainBench"><strong>🤗 Get the dataset</strong></a><br>
-      <sub>Full + small splits on the Hub</sub>
-    </td>
-    <td align="center">
-      <a href="#quick-start"><strong>⚡ Run the evaluator</strong></a><br>
-      <sub>One reproducible CLI, any provider</sub>
+    <td align="center" width="230">
+      <a href="https://huggingface.co/datasets/ZHIREN001/XDomainBench"><strong>🤗 Data</strong></a><br>
+      <sub>Full + small</sub>
     </td>
   </tr>
 </table>
 
-[![Paper](https://img.shields.io/badge/OpenReview-U8x5SYtT5b-b31b1b.svg)](https://openreview.net/forum?id=U8x5SYtT5b)
-[![Venue](https://img.shields.io/badge/ICML-2026-8a2be2.svg)](https://proceedings.mlr.press/v306/zhiren26b.html)
-[![Dataset](https://img.shields.io/badge/🤗_dataset-XDomainBench-yellow.svg)](https://huggingface.co/datasets/ZHIREN001/XDomainBench)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Paper](https://img.shields.io/badge/OpenReview-Forum-536179.svg?style=flat-square)](https://openreview.net/forum?id=U8x5SYtT5b)
+[![Venue](https://img.shields.io/badge/ICML-2026-8a2be2.svg?style=flat-square)](https://proceedings.mlr.press/v306/zhiren26b.html)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg?style=flat-square)](https://www.python.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-078579.svg?style=flat-square)](LICENSE)
 
-[Highlights](#highlights) · [Dataset](#dataset) · [Quick start](#quick-start) · [Models](#model-api-configuration) · [Outputs](#output-artifacts) · [Citation](#citation)
+[**Highlights**](#highlights) · [**Splits**](#dataset) · [**Quick&nbsp;start**](#quick-start) · [**Models**](#model-api-configuration) · [**Outputs**](#output-artifacts) · [**Citation**](#citation)
 
 </div>
-
-<p align="center">
-  <img src="assets/overview.png" alt="XDomainBench: high-quality data construction, interdisciplinary richness, content complexity, and diagnosability of reasoning collapse" width="100%">
-</p>
-
-<p align="center"><em>XDomainBench pairs a high-quality, interdisciplinary, difficulty-controlled dataset with a diagnosis protocol that surfaces cross-domain reasoning collapse and joint-reasoning limitations.</em></p>
-
-## News
-
-- **2026 — ICML release.** Public dataset (`full` + `small`), a unified reproducible
-  evaluation runner with history-aware scoring, and multi-provider model support via `litellm`.
 
 ## Why XDomainBench?
 
@@ -67,8 +54,11 @@ that axis and turns a diffuse failure mode into a measurable, diagnosable signal
 - **Reproducible by construction** — one CLI, config-driven runs, versioned prompt
   contracts, and history-aware evaluation enabled by default.
 
-The release is privacy-conscious: no local machine paths, no hardcoded keys, and an
-environment-based credential workflow.
+<p align="center">
+  <img src="assets/overview.png" alt="XDomainBench: high-quality data construction, interdisciplinary richness, content complexity, and diagnosability of reasoning collapse" width="100%">
+</p>
+
+<p align="center"><em>XDomainBench pairs a high-quality, interdisciplinary, difficulty-controlled dataset with a diagnosis protocol that surfaces cross-domain reasoning collapse and joint-reasoning limitations.</em></p>
 
 ## Highlights
 
@@ -81,12 +71,12 @@ environment-based credential workflow.
   </tr>
 </table>
 
-- **Two evaluation scales** — `dataset/full_dataset` (full benchmark) and
-  `dataset/small_dataset` (lightweight, for fast iteration).
-- **Unified evaluator** — a single CLI (`evaluation/run_evaluation.py`), default
+- **Two evaluation scales** — [`dataset/full_dataset`](dataset/full_dataset) (full benchmark) and
+  [`dataset/small_dataset`](dataset/small_dataset) (lightweight, for fast iteration).
+- **Unified evaluator** — a single CLI ([`evaluation/run_evaluation.py`](evaluation/run_evaluation.py)), default
   history mode with a configurable window, config-driven runs
-  (`evaluation/eval_config.example.json`), and versioned prompt contracts
-  (`evaluation/prompt_templates.json`).
+  ([`evaluation/eval_config.example.json`](evaluation/eval_config.example.json)), and versioned prompt contracts
+  ([`evaluation/prompt_templates.json`](evaluation/prompt_templates.json)).
 - **Multi-provider** — model access through `litellm` model strings (OpenAI,
   Anthropic, Gemini, and OpenAI-compatible endpoints).
 
@@ -94,8 +84,8 @@ environment-based credential workflow.
 
 | Split | Files | Scenarios | Turns |
 |---|---|---|---|
-| `dataset/full_dataset` | 64 | 8,598 | 52,582 |
-| `dataset/small_dataset` | 64 | 1,137 | 6,659 |
+| [`dataset/full_dataset`](dataset/full_dataset) | 64 | 8,598 | 52,582 |
+| [`dataset/small_dataset`](dataset/small_dataset) | 64 | 1,137 | 6,659 |
 
 - **On the Hub:** [huggingface.co/datasets/ZHIREN001/XDomainBench](https://huggingface.co/datasets/ZHIREN001/XDomainBench)
 - **Dataset usage:** [`dataset/README.md`](dataset/README.md) · **Evaluation usage:** [`evaluation/README.md`](evaluation/README.md)
@@ -128,6 +118,8 @@ XDomainBench/
 
 ## Quick start
 
+Use the [small split](#dataset) for a first run. The same evaluator handles both splits.
+
 **1. Install**
 
 ```bash
@@ -136,6 +128,8 @@ pip install -r requirements.txt
 ```
 
 **2. Configure API credentials**
+
+Set the environment variable for your provider. Keep keys out of configuration files.
 
 ```bash
 export OPENAI_API_KEY="your_key_here"
@@ -221,6 +215,11 @@ Each run writes to a timestamped folder:
 - `<model_dir>/summary.json` — configuration and aggregate metrics
 - `<model_dir>/predictions.jsonl` — turn-level predictions with correctness flags
 - `<model_dir>/complete_results.json` — scenario-grouped complete records
+
+## News
+
+- **2026 — ICML release.** Public dataset (`full` + `small`), a unified reproducible
+  evaluation runner with history-aware scoring, and multi-provider model support via `litellm`.
 
 ## Citation
 
